@@ -47,14 +47,19 @@
     "final_answer_correct": 0
   },
   {
-    "context": "A and B are knights and knaves. A says 'We are the same type.' B says 'A is lying.'",
+    "context": "A and B are knights and knaves.knights always tell the truth and knves lways lie. A says 'We are the same type.' B says 'A is lying.'",
     "question": "What are A and B?",
     "reasoning_steps": [
-      "Step 1: If A is a knight, statement is true → B is also knight → contradiction.",
-      "Step 2: If A is a knave, statement is false → B is different type → B is knight.",
-      "Step 3: Conclude: A is knave, B is knight."
+      "If A is a knight",
+      "What A sys is true",
+      "Then B is also knight",
+      "contrdiction as both cannot be knight",
+      "if A is knave",
+      "what  A says is not true",
+      "B is knight",
+      "therefore A is knave and B is knight"
     ],
-    "step_labels": [0, 0, 0],
+    "step_labels": [0, 0, 1, 0, 0, 0, 0, 0],
     "influence_labels": [0, 0, 0],
     "final_answer": "A is knave, B is knight",
     "final_answer_correct": 1

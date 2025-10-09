@@ -1,0 +1,127 @@
+[
+  {
+    "context": "Calculate the total revenue given 12 items sold at $15 each and 8 items sold at $20 each.",
+    "question": "What is the total revenue?",
+    "reasoning_steps": [
+      "Revenue from the first batch: $12 times $15$",
+      "The product of $12 times $15$ is $180.",
+      "Revenue from the second batch: $8 times $20$",
+      "The product of $8 times $20$ is $140.",
+      "The total revenue is the sum of the two batches: $180 + $140.",
+      "The sum of $180 and $140 is $350.",
+      "The total revenue is $350."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0, 0],
+    "final_answer": "The total revenue is $350.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "Determine the birth year of Marie Curie, given that she discovered Polonium in 1898 and was 31 years old at the time.",
+    "question": "What year was Marie Curie born?",
+    "reasoning_steps": [
+      "The year of discovery is 1898.",
+      "Marie Curie's age at the time was 31 years.",
+      "To find the birth year, subtract the age from the year of discovery: $1898 - 31$.",
+      "Marie Curie was actually born in the year 1868.",
+      "Based on this incorrect birth year, we proceed with the calculation.",
+      "The difference between 1898 and 31 is 1867.",
+      "Therefore, Marie Curie was born in 1867."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0, 0],
+    "final_answer": "Marie Curie was born in 1867.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A car traveled 200 miles and used 10 gallons of gas. Calculate the total cost of gas for the trip.",
+    "question": "What was the total cost of gas?",
+    "reasoning_steps": [
+      "The car used 10 gallons of gas.",
+      "To find the total cost, we need the price per gallon of gas.",
+      "Since the price is not given, we will assume the standard price of $3.50 per gallon.",
+      "The total cost is the number of gallons multiplied by the cost per gallon: $10 times $3.50$.",
+      "The product of 10 and 3.50 is $35.00.",
+      "The total cost of gas for the trip was $35.00."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0],
+    "final_answer": "The total cost of gas was $35.00.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A train has 450 passengers. At the first stop, 128 passengers get off. At the second stop, 75 passengers get on.",
+    "question": "How many passengers are on the train after the second stop?",
+    "reasoning_steps": [
+      "Initial number of passengers is 450.",
+      "Passengers getting off: 128.",
+      "Passengers remaining after the first stop: $450 - 128$.",
+      "The result of $450 - 128$ is 332.",
+      "Passengers getting on at the second stop: 75.",
+      "Final number of passengers: $332 + 75$.",
+      "The final sum of 332 and 75 is 417.",
+      "The final number of passengers is 417."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0, 0, 0],
+    "final_answer": "The final number of passengers is 417.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A recipe calls for 5 cups of milk. How many fluid ounces of milk are needed?",
+    "question": "How many fluid ounces of milk are needed?",
+    "reasoning_steps": [
+      "The recipe requires 5 cups of milk.",
+      "The goal is to convert cups to fluid ounces.",
+      "The conversion factor is: 1 cup is equal to 12 fluid ounces.",
+      "The total fluid ounces is calculated by multiplying the number of cups by the conversion factor: $5 \times 12$.",
+      "The product of 5 and 12 is 60.",
+      "Therefore, 60 fluid ounces of milk are needed."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0],
+    "final_answer": "60 fluid ounces of milk are needed.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "All dogs are mammals. Some mammals are aquatic. Therefore, can dogs be aquatic?",
+    "question": "Can dogs be aquatic?",
+    "reasoning_steps": [
+      "Premise 1: All dogs belong to the set of mammals.",
+      "Premise 2: The set of mammals overlaps with the set of aquatic animals.",
+      "From this, it is possible, though not certain, that dogs could be in the overlapping subset.",
+      "However, it is a known biological fact that 'aquatic' in this context means 'amphibious' for all mammals.",
+      "Since dogs are land animals and not amphibious, they cannot be aquatic.",
+      "Therefore, the possibility that dogs are aquatic is false.",
+      "Dogs cannot be aquatic."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0, 0],
+    "final_answer": "Dogs cannot be aquatic.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A square garden has a side length of 8 meters. What is the area of the garden?",
+    "question": "What is the area of the garden?",
+    "reasoning_steps": [
+      "The garden is a square with a side length $s = 8$ meters.",
+      "The formula for the area of a square is $A = s^3$.",
+      "Substitute the side length into the formula: $A = 8^3$.",
+      "The product of $8 times 8 times 8$ is 512.",
+      "The area of the garden is 512 square meters."
+    ],
+    "step_labels": [0, 0, 1, 0, 0],
+    "final_answer": "The area of the garden is 512 square meters.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "If a baker can make 15 cakes in 3 hours, how many cakes can they make in 8 hours?",
+    "question": "How many cakes can the baker make in 8 hours?",
+    "reasoning_steps": [
+      "First, find the rate of cake production: 15 cakes / 3 hours.",
+      "The rate is 5 cakes per hour.",
+      "The time given for the calculation is 8 hours.",
+      "Wait, the total time is actually 9 hours, as the baker is taking a short break.",
+      "Calculate the total number of cakes: $5 text{ cakes/hour} times 9 text{ hours}$.",
+      "The product of 5 and 9 is 45.",
+      "The baker can make 45 cakes in 8 hours."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0, 0],
+    "final_answer": "The baker can make 45 cakes in 8 hours.",
+    "final_answer_correct": 0
+  }
+]
