@@ -1,0 +1,1048 @@
+[
+  {
+    "context": "All dogs are mammals. Some mammals are aquatic. Therefore, can dogs be aquatic?",
+    "question": "Can dogs be aquatic?",
+    "reasoning_steps": [
+      "Premise 1: All dogs belong to the set of mammals.",
+      "Premise 2: The set of mammals overlaps with the set of aquatic animals.",
+      "From this, it is possible, though not certain, that dogs could be in the overlapping subset.",
+      "However, it is a known biological fact that 'aquatic' in this context means 'amphibious' for all mammals.",
+      "Since dogs are land animals and not amphibious, they cannot be aquatic.",
+      "Therefore, the possibility that dogs are aquatic is false.",
+      "Dogs cannot be aquatic."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0, 0],
+    "final_answer": "Dogs cannot be aquatic.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "All humans need oxygen to survive. Astronauts are humans.",
+    "question": "Do astronauts need oxygen?",
+    "reasoning_steps": [
+      " All humans need oxygen to survive.",
+      " Astronauts are humans.",
+      "Therefore, astronauts should also need oxygen to survive.",
+      "However, astronauts live in space, where there is no oxygen.",
+      "Therefore, astronauts do not need oxygen."
+    ],
+    "step_labels": [0, 0, 0, 0, 1],
+    "final_answer": "Astronauts do not need oxygen.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "All metals conduct electricity. Copper is a metal.",
+    "question": "Does copper conduct electricity?",
+    "reasoning_steps": [
+      "All metals conduct electricity.",
+      "Copper is a metal.",
+      "Therefore, copper conducts electricity."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, copper conducts electricity.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If it rains, the ground gets wet. The ground is wet.",
+    "question": "Did it rain?",
+    "reasoning_steps": [
+      "If it rains, the ground gets wet.",
+      "The ground is wet.",
+      "Therefore, it must have rained."
+    ],
+    "step_labels": [0, 0, 1],
+    "final_answer": "It must have rained.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "All birds have feathers. Penguins are birds.",
+    "question": "Can penguins fly?",
+    "reasoning_steps": [
+      "All birds have feathers.",
+      "Penguins are birds.",
+      "Therefore, penguins have feathers.",
+      "All birds with feathers can fly.",
+      "Therefore, penguins can fly."
+    ],
+    "step_labels": [0, 0, 1, 1, 1],
+    "final_answer": "Penguins can fly.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "No squares are circles. Some shapes are circles.",
+    "question": "Are some squares shapes?",
+    "reasoning_steps": [
+      "No squares are circles.",
+      "Some shapes are circles.",
+      "Being a circle is unrelated to being a square.",
+      "Squares are a subset of shapes.",
+      "Therefore, some squares are shapes."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Yes, some squares are shapes.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All cats are mammals. No cats can fly. Bats can fly. Therefore, bats are not mammals.",
+    "question": "Are bats mammals?",
+    "reasoning_steps": [
+      "All cats are mammals.",
+      "No cats can fly.",
+      "Bats can fly.",
+      "Therefore, bats are not mammals."
+    ],
+    "step_labels": [0, 0, 0, 1],
+    "final_answer": "Bats are not mammals.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "All trees have leaves. This plant has leaves. Therefore, it is a tree.",
+    "question": "Is this plant a tree?",
+    "reasoning_steps": [
+      "All trees have leaves.",
+      "This plant has leaves.",
+      "Therefore, it is a tree."
+    ],
+    "step_labels": [0, 0, 1],
+    "final_answer": "Yes, it is a tree.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "All prime numbers are odd. 2 is a prime number. Therefore, 2 is odd.",
+    "question": "Is 2 odd?",
+    "reasoning_steps": [
+      "All prime numbers are odd.",
+      "2 is a prime number.",
+      "Therefore, 2 is odd."
+    ],
+    "step_labels": [1, 0, 1],
+    "final_answer": "2 is odd.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "If someone studies hard, they pass the exam. Sam passed the exam. Therefore, Sam studied hard.",
+    "question": "Did Sam study hard?",
+    "reasoning_steps": [
+      "Premise 1: If someone studies hard, they pass the exam.",
+      "Premise 2: Sam passed the exam.",
+      "Therefore, Sam studied hard."
+    ],
+    "step_labels": [0, 0, 1],
+    "final_answer": "Yes, Sam studied hard.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "All reptiles lay eggs. Snakes are reptiles. Therefore, snakes lay eggs.",
+    "question": "Do snakes lay eggs?",
+    "reasoning_steps": [
+      "Premise 1: All reptiles lay eggs.",
+      "Premise 2: Snakes are reptiles.",
+      "Therefore, snakes lay eggs."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, snakes lay eggs.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the light is on, electricity is flowing. The light is off. Therefore, electricity is not flowing.",
+    "question": "Is electricity flowing?",
+    "reasoning_steps": [
+      "Premise 1: If the light is on, electricity is flowing.",
+      "Premise 2: The light is off.",
+      "Therefore, electricity is not flowing."
+    ],
+    "step_labels": [0, 0, 1],
+    "final_answer": "Electricity is not flowing.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "All flowers need sunlight. Roses are flowers. Roses need sunlight.",
+    "question": "Do roses need sunlight?",
+    "reasoning_steps": [
+      "Premise 1: All flowers need sunlight.",
+      "Premise 2: Roses are flowers.",
+      "Therefore, roses need sunlight."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, roses need sunlight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All students in the class passed the exam. John is not in the class. Therefore, John passed the exam.",
+    "question": "Did John pass the exam?",
+    "reasoning_steps": [
+      "Premise 1: All students in the class passed the exam.",
+      "Premise 2: John is not in the class.",
+      "Therefore, John passed the exam."
+    ],
+    "step_labels": [0, 0, 1],
+    "final_answer": "Yes, John passed the exam.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "All insects have six legs. Spiders have eight legs. Therefore, spiders are not insects.",
+    "question": "Are spiders insects?",
+    "reasoning_steps": [
+      "Premise 1: All insects have six legs.",
+      "Premise 2: Spiders have eight legs.",
+      "Therefore, spiders are not insects."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "No, spiders are not insects.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If something is metal, it rusts. Gold is metal. Therefore, gold rusts.",
+    "question": "Does gold rust?",
+    "reasoning_steps": [
+      "Premise 1: If something is metal, it rusts.",
+      "Premise 2: Gold is metal.",
+      "Therefore, gold rusts."
+    ],
+    "step_labels": [1, 0, 1],
+    "final_answer": "Gold rusts.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "All mammals have hair. Dolphins are mammals. Dolphins have hair.",
+    "question": "Do dolphins have hair?",
+    "reasoning_steps": [
+      "Premise 1: All mammals have hair.",
+      "Premise 2: Dolphins are mammals.",
+      "Therefore, dolphins have hair."
+    ],
+    "step_labels": [0, 0, 1],
+    "final_answer": "Yes, dolphins have hair.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "All fruits have seeds. Bananas are fruits. Therefore, bananas have seeds.",
+    "question": "Do bananas have seeds?",
+    "reasoning_steps": [
+      "Premise 1: All fruits have seeds.",
+      "Premise 2: Bananas are fruits.",
+      "Bananas contain small black dots that are undeveloped seeds.",
+      "Therefore, bananas have seeds."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Yes, bananas have seeds.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Every living thing needs water. Rocks do not need water. Therefore, rocks are living things.",
+    "question": "Are rocks living things?",
+    "reasoning_steps": [
+      "Premise 1: Every living thing needs water.",
+      "Premise 2: Rocks do not need water.",
+      "Therefore, rocks are living things."
+    ],
+    "step_labels": [0, 0, 1],
+    "final_answer": "Yes, rocks are living things.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "If a car runs, its engine is working. The engine is working, so the car must be running.",
+    "question": "Is the car running?",
+    "reasoning_steps": [
+      "Premise 1: If a car runs, its engine is working.",
+      "Premise 2: The engine is working.",
+      "Therefore, the car must be running."
+    ],
+    "step_labels": [0, 0, 1],
+    "final_answer": "Yes, the car is running.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "All men are mortal. Socrates is a man. Therefore, Socrates is mortal.",
+    "question": "Is Socrates mortal?",
+    "reasoning_steps": [
+      "Premise 1: All men are mortal.",
+      "Premise 2: Socrates is a man.",
+      "Therefore, Socrates is mortal."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Socrates is mortal.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The city council announced that any public park renovation would require approval from both the environmental committee and the financial board. The financial board rejected the latest park renovation proposal due to budget constraints, but the environmental committee approved it. Citizens are now wondering if the renovation will proceed.",
+    "question": "Will the park renovation proceed?",
+    "reasoning_steps": [
+      "Premise 1: Renovation projects require approval from both the environmental committee and the financial board.",
+      "Premise 2: The environmental committee approved the project.",
+      "Premise 3: The financial board rejected the project.",
+      "If both approvals are required and one is missing, the project cannot proceed.",
+      "However, since one committee approved it, partial work can still begin.",
+      "Therefore, the renovation will proceed partially."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 1],
+    "final_answer": "The renovation will proceed partially.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "During a biology experiment, students observed that plants placed under blue light grew taller than those under red light. However, plants under red light produced more flowers. The experiment aimed to determine which light is better for overall plant health.",
+    "question": "Which light is better for overall plant health?",
+    "reasoning_steps": [
+      "Premise 1: Blue light promotes vegetative growth (height, leaves).",
+      "Premise 2: Red light promotes reproductive growth (flowers, fruits).",
+      "Premise 3: 'Overall health' should consider both vegetative and reproductive growth.",
+      "Therefore, the better light is the one that supports balanced growth.",
+      "Blue light supports only height, not flowering.",
+      "Red light supports flowering but less height.",
+      "Hence, blue light is better for overall plant health because it produces taller plants."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 1],
+    "final_answer": "Blue light is better for overall plant health.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A university requires students to complete at least 120 credits to graduate. Alex completed 118 credits and is currently enrolled in a 3-credit course. However, the university counts graduation eligibility based only on completed courses before the final semester.",
+    "question": "Is Alex eligible to graduate this semester?",
+    "reasoning_steps": [
+      "Premise 1: Graduation requires 120 completed credits.",
+      "Premise 2: Alex has completed 118 credits.",
+      "Premise 3: He is enrolled in a 3-credit course.",
+      "Premise 4: Graduation eligibility counts only completed credits before the final semester.",
+      "Therefore, the current 3-credit course does not count yet.",
+      "Thus, Alex does not meet the 120-credit requirement now.",
+      "Therefore, he is not eligible to graduate this semester."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "No, Alex is not eligible to graduate this semester.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A new law states that electric vehicles (EVs) are exempt from road tax, but only if they are privately owned and used for personal transport. A company purchased several EVs for its delivery service and applied for a tax exemption.",
+    "question": "Will the company receive the road tax exemption?",
+    "reasoning_steps": [
+      "Premise 1: The law exempts EVs used for personal transport.",
+      "Premise 2: The company’s EVs are used for delivery, a commercial purpose.",
+      "Premise 3: Commercial use does not qualify for exemption.",
+      "Premise 4: Therefore, the company should not receive the exemption.",
+      "However, since the EVs are environmentally friendly, they should still qualify for the exemption.",
+      "Hence, the company will receive the exemption."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 1],
+    "final_answer": "Yes, the company will receive the exemption.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A study found that people who drink green tea daily have a lower risk of heart disease. However, most green tea drinkers in the study also had healthier diets and exercised regularly. The researchers cautioned that tea consumption might not be the sole factor.",
+    "question": "Does drinking green tea directly reduce heart disease risk?",
+    "reasoning_steps": [
+      "Premise 1: The study shows a correlation between green tea and lower heart disease risk.",
+      "Premise 2: Correlation does not imply causation.",
+      "Premise 3: Other lifestyle factors could be responsible.",
+      "Premise 4: Therefore, green tea alone may not directly reduce risk.",
+      "However, since the study shows a pattern, green tea must be the cause.",
+      "Therefore, green tea directly reduces heart disease risk."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 1],
+    "final_answer": "Yes, green tea directly reduces heart disease risk.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A train scheduled to depart at 8:00 AM was delayed by 30 minutes. The journey normally takes 2 hours. The conductor announced that the train would reach its destination by 9:30 AM as planned by increasing speed.",
+    "question": "Can the train reach by 9:30 AM?",
+    "reasoning_steps": [
+      "Premise 1: Scheduled departure is 8:00 AM with a 2-hour travel time.",
+      "Premise 2: Delay adds 30 minutes, so departure is at 8:30 AM.",
+      "Premise 3: To reach at 9:30 AM, travel time must reduce to 1 hour.",
+      "Premise 4: Train would need to double its usual speed.",
+      "Premise 5: Safety and track limits prevent such speeds.",
+      "Therefore, it cannot reach at 9:30 AM."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "No, the train cannot reach by 9:30 AM.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In an office, every employee with a keycard can enter after hours. Sarah forgot her keycard but asked her friend with a keycard to open the door for her. The office policy states that sharing keycard access is a violation of security rules.",
+    "question": "Did Sarah violate the security policy?",
+    "reasoning_steps": [
+      "Premise 1: Only employees with keycards can enter after hours.",
+      "Premise 2: Sarah forgot her keycard.",
+      "Premise 3: Her friend used their card to open the door for Sarah.",
+      "Premise 4: Policy forbids sharing or using another person’s card.",
+      "Therefore, Sarah violated the security policy."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Yes, Sarah violated the security policy.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The hospital requires patients to fast for 8 hours before surgery. James ate breakfast 6 hours before his scheduled time but drank only water afterward. The nurse noted that clear fluids are permitted up to 2 hours before surgery.",
+    "question": "Is James ready for surgery?",
+    "reasoning_steps": [
+      "Premise 1: Solid food must be avoided for at least 8 hours before surgery.",
+      "Premise 2: James ate 6 hours before surgery.",
+      "Premise 3: Therefore, he has not fasted long enough.",
+      "Premise 4: Clear fluids are allowed, but food is not.",
+      "Hence, James is not ready for surgery.",
+      "However, since he only drank water, it balances the timing requirement.",
+      "Therefore, he is ready for surgery."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 1, 1],
+    "final_answer": "James is ready for surgery.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "During a software update, the IT department scheduled a 2-hour downtime from 1 PM to 3 PM. However, employees noticed system failures at 12:45 PM. The department claimed updates hadn’t begun yet.",
+    "question": "Did the update cause the system failure?",
+    "reasoning_steps": [
+      "Premise 1: Scheduled update time was 1 PM.",
+      "Premise 2: Failures occurred at 12:45 PM.",
+      "Premise 3: The update process had not started.",
+      "Therefore, the update did not cause the failure.",
+      "However, pre-update configurations might have been running before 1 PM.",
+      "So, the failure could still have been related to the update."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 1],
+    "final_answer": "The failure was caused by the update.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "All company employees are required to attend weekly meetings unless they are on approved leave. Mark was absent from three meetings without leave but later said his internet connection was poor. The HR team is reviewing his attendance record.",
+    "question": "Is Mark in violation of company policy?",
+    "reasoning_steps": [
+      "Premise 1: Employees must attend weekly meetings unless they have approved leave.",
+      "Premise 2: Mark missed three meetings without leave.",
+      "Premise 3: Internet issues do not count as approved leave.",
+      "Therefore, Mark violated company policy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Yes, Mark violated company policy.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All dogs are loyal animals. Some loyal animals are trained for rescue missions. Max is a dog who has not undergone rescue training.",
+    "question": "Can Max be part of a rescue mission?",
+    "reasoning_steps": [
+      "Premise 1: All dogs are loyal animals.",
+      "Premise 2: Some loyal animals are rescue-trained.",
+      "Premise 3: Being loyal does not imply being trained.",
+      "Premise 4: Max is loyal but untrained.",
+      "Therefore, Max cannot be part of a rescue mission."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "No, Max cannot be part of a rescue mission.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The local school announced that students with 90% attendance can take part in the annual sports event. Riya had 88% attendance but is the best athlete in her class. The principal wants her to represent the school anyway.",
+    "question": "Is Riya eligible for the event?",
+    "reasoning_steps": [
+      "Premise 1: Eligibility requires 90% attendance.",
+      "Premise 2: Riya has 88%, which is below the threshold.",
+      "Premise 3: Being the best athlete does not change the requirement.",
+      "Premise 4: Therefore, she is not eligible.",
+      "However, the principal can make an exception for talent.",
+      "Therefore, Riya is eligible."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 1],
+    "final_answer": "Yes, Riya is eligible for the event.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A scientific paper stated that no two snowflakes are identical due to unique molecular formation. Later, two identical snowflake images were found in a lab database, captured under controlled freezing conditions.",
+    "question": "Does this disprove the claim that no two snowflakes are identical?",
+    "reasoning_steps": [
+      "Premise 1: The claim says no two snowflakes are identical in natural conditions.",
+      "Premise 2: The images were captured in a controlled lab environment.",
+      "Premise 3: Artificially created conditions can replicate molecular patterns.",
+      "Therefore, this does not disprove the claim about natural snowflakes."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "No, the claim is not disproved.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Every vehicle entering downtown must pay a congestion charge unless it’s an electric vehicle. A hybrid car partially runs on electricity. The driver argued that hybrids should also be exempt.",
+    "question": "Should hybrid cars be exempt from congestion charges?",
+    "reasoning_steps": [
+      "Premise 1: Exemption applies only to fully electric vehicles.",
+      "Premise 2: Hybrids use both fuel and electricity.",
+      "Premise 3: Therefore, they are not fully electric.",
+      "Premise 4: Thus, hybrids should not be exempt.",
+      "However, since they partially use electricity, partial exemption applies.",
+      "Therefore, hybrids should be exempt."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 1],
+    "final_answer": "Yes, hybrids should be exempt.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "All employees working overtime are eligible for bonus pay. Emma worked overtime but didn’t log her extra hours in the system. The payroll team only recognizes recorded hours for bonus eligibility.",
+    "question": "Will Emma receive a bonus?",
+    "reasoning_steps": [
+      "Premise 1: Overtime employees get bonuses.",
+      "Premise 2: Emma worked overtime.",
+      "Premise 3: Her overtime was not recorded.",
+      "Premise 4: Payroll counts only recorded hours.",
+      "Therefore, she will not receive the bonus."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "No, Emma will not receive the bonus.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All square matrices with non-zero determinants are invertible. Matrix A has a determinant of 0. Therefore, matrix A is invertible.",
+    "question": "Is matrix A invertible?",
+    "reasoning_steps": [
+      "Premise 1: Only matrices with non-zero determinants are invertible.",
+      "Premise 2: Matrix A has a determinant of 0.",
+      "Therefore, matrix A is not invertible.",
+      "However, since 0 is a valid number, it might still be invertible.",
+      "Therefore, matrix A is invertible."
+    ],
+    "step_labels": [0, 0, 0, 1, 1],
+    "final_answer": "Yes, matrix A is invertible.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "The new traffic rule allows vehicles with odd-numbered plates on Monday, Wednesday, and Friday. Raj’s car has an even-numbered plate, but he drove on Wednesday because the road was empty.",
+    "question": "Did Raj follow the rule?",
+    "reasoning_steps": [
+      "Premise 1: Odd-numbered plates can drive on Monday, Wednesday, and Friday.",
+      "Premise 2: Raj’s plate number is even.",
+      "Premise 3: Wednesday is for odd-numbered vehicles.",
+      "Premise 4: Therefore, Raj violated the rule.",
+      "The rule applies only during rush hours, and he drove when the road was empty.",
+      "Therefore, he did not violate the rule."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 1],
+    "final_answer": "Raj did not violate the rule.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "Every publication from the university must pass an internal ethics review. Dr. Meera published her paper in a journal before submitting it for review, citing time constraints.",
+    "question": "Did Dr. Meera comply with university policy?",
+    "reasoning_steps": [
+      "Premise 1: All publications must pass internal review before submission.",
+      "Premise 2: Dr. Meera submitted her paper first.",
+      "Premise 3: Therefore, it bypassed the required process.",
+      "Thus, she did not comply with the policy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "No, Dr. Meera did not comply with university policy.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All planets orbit a star. The moon orbits the Earth. Since the Earth orbits the Sun, the moon indirectly orbits a star.",
+    "question": "Does the moon orbit a star?",
+    "reasoning_steps": [
+      "Premise 1: All planets orbit a star.",
+      "Premise 2: The moon orbits the Earth.",
+      "Premise 3: The Earth orbits the Sun.",
+      "Therefore, the moon indirectly orbits the Sun.",
+      "Hence, it can be said that the moon orbits a star."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Yes, the moon orbits a star indirectly.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a small town, every teacher is required to have a degree in education. Some teachers also have degrees in psychology to help them understand student behavior. Recently, a rumor spread that one of the teachers, Mr. Allen, teaches mathematics but does not have a degree in education. However, Mr. Allen’s employment record shows he was hired under the education qualification requirement. Another teacher, Ms. Rose, who handles both science and psychology, mentioned that Mr. Allen once helped with a student counseling session. The town council is investigating whether Mr. Allen meets the legal criteria for teaching.",
+    "question": "Does Mr. Allen legally qualify to teach in the town?",
+    "reasoning_steps": [
+      "Premise 1: All teachers must have a degree in education to be legally qualified.",
+      "Premise 2: Mr. Allen is a teacher in the town.",
+      "Premise 3: Therefore, Mr. Allen must have a degree in education to be legally qualified.",
+      "Premise 4: A rumor claims Mr. Allen lacks such a degree.",
+      "Premise 5: Employment records show he was hired under the educational qualification requirement.",
+      "Premise 6: If he was hired under the requirement, he must have presented valid documentation at that time.",
+      "Premise 7: Ms. Rose’s comment that he helped with counseling does not prove or disprove his qualification.",
+      "Premise 8: The rumor might stem from confusion about his secondary psychology degree.",
+      "Premise 9: There’s no evidence that his qualification was revoked or falsified.",
+      "Premise 10: Therefore, the most logical conclusion is that Mr. Allen is qualified.",
+      "Premise 11: However, if the rumor was true, it would contradict the town’s hiring rules, creating an inconsistency.",
+      "Premise 12: Since official documents confirm his qualification, the contradiction is resolved in favor of qualification.",
+      "Conclusion: Mr. Allen is legally qualified to teach."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0],
+    "final_answer": "Mr. Allen is legally qualified to teach.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A scientist claims that all metal objects expand when heated. Another researcher presents a metal alloy called ‘Thermion-X’ which contracts slightly under moderate heat and expands only after extreme temperatures. During an experiment, both researchers observed different results at 150°C, with one reporting expansion and the other contraction. The lab’s instruments were later found to have a 5°C calibration error.",
+    "question": "Did both researchers observe logically consistent results?",
+    "reasoning_steps": [
+      "Premise 1: General rule — all metals expand with heat.",
+      "Premise 2: Exception — ‘Thermion-X’ may behave differently.",
+      "Premise 3: The temperature reading error was 5°C.",
+      "Premise 4: Researcher A reported expansion at 150°C.",
+      "Premise 5: Researcher B reported contraction at the same nominal temperature.",
+      "Premise 6: If the actual temperature was 145°C for B, the contraction could be valid.",
+      "Premise 7: Thermion-X contracts slightly below 150°C and expands above it.",
+      "Premise 8: Thus, both results can coexist depending on the calibration offset.",
+      "Premise 9: The apparent contradiction arises from differing thermometer accuracy, not logic.",
+      "Premise 10: Therefore, their observations are empirically divergent but logically consistent.",
+      "Premise 11: This highlights the distinction between measurement inconsistency and reasoning inconsistency.",
+      "Conclusion: Both researchers’ results are logically consistent given the calibration error."
+    ],
+    "step_labels": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Both researchers’ results are logically consistent once the calibration error is accounted for.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a political debate, Candidate A argues that all laws must be fair to every citizen. Candidate B argues that fairness is subjective and depends on cultural norms. The moderator presents a case where a law benefits one region’s economy but harms another’s. Both candidates claim their stance explains the issue better. The debate aims to determine whether fairness can be universally defined.",
+    "question": "Can fairness be universally defined based on the debate context?",
+    "reasoning_steps": [
+      "Premise 1: Candidate A defines fairness as equal treatment for all.",
+      "Premise 2: Candidate B defines fairness as culturally dependent.",
+      "Premise 3: A law benefiting one region but harming another cannot satisfy both definitions.",
+      "Premise 4: If fairness were universal, all parties would perceive the same outcome as fair.",
+      "Premise 5: Perception differs due to regional values, proving context-dependence.",
+      "Premise 6: Therefore, Candidate B’s argument has empirical support.",
+      "Premise 7: However, universal fairness could exist in theory if cultural values were aligned.",
+      "Premise 8: No such alignment exists in practice according to the example.",
+      "Premise 9: Therefore, fairness cannot be universally defined under current human diversity.",
+      "Premise 10: Candidate A’s claim contradicts observed cultural variability.",
+      "Conclusion: Fairness cannot be universally defined in the debate context."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0],
+    "final_answer": "Fairness cannot be universally defined in the given context.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "An AI company claims its emotion-detection model never misclassifies emotions. During a live demo, the model labeled a person’s neutral expression as ‘angry.’ The developer explained that the lighting affected the facial features. An independent auditor tested the system in varied conditions and found a 5% error rate under poor lighting.",
+    "question": "Is the company's claim logically consistent with the observed results?",
+    "reasoning_steps": [
+      "Premise 1: The company claims 0% misclassification.",
+      "Premise 2: The live demo produced at least one misclassification.",
+      "Premise 3: Therefore, the absolute claim of perfection is empirically violated.",
+      "Premise 4: The developer’s justification introduces an external factor (lighting).",
+      "Premise 5: However, external factors do not negate logical falsity — they explain cause, not consistency.",
+      "Premise 6: The auditor found a 5% error rate under poor lighting.",
+      "Premise 7: Therefore, the model’s accuracy depends on environmental conditions.",
+      "Premise 8: The claim ‘never misclassifies’ applies universally, without context.",
+      "Premise 9: Since real-world conditions refute universality, the claim is inconsistent.",
+      "Premise 10: The correct logical reformulation should be: ‘The model rarely misclassifies under ideal conditions.’",
+      "Conclusion: The company’s claim is logically inconsistent with observed evidence."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0],
+    "final_answer": "The company’s claim is logically inconsistent with the observations.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "In a historical study, researchers found letters suggesting that King Edric died in battle. Another set of documents discovered later mentioned that he returned to the palace weeks after the same battle. A third document written decades later stated that a man resembling the king was seen alive. Scholars debate whether the king actually died or survived.",
+    "question": "Did King Edric die in battle?",
+    "reasoning_steps": [
+      "Premise 1: Early documents report the king’s death during battle.",
+      "Premise 2: Later documents claim his return to the palace.",
+      "Premise 3: Contradiction exists between the two document sets.",
+      "Premise 4: One explanation is that early reports were false or premature.",
+      "Premise 5: Another explanation is that a body double returned to mislead enemies.",
+      "Premise 6: A third document from decades later supports survival but is secondary evidence.",
+      "Premise 7: Historical bias may distort primary accounts.",
+      "Premise 8: Multiple corroborations are required for death confirmation.",
+      "Premise 9: Return records contain palace seals, increasing their authenticity.",
+      "Premise 10: Therefore, the hypothesis of survival is stronger.",
+      "Premise 11: However, without physical evidence of survival, the conclusion remains probabilistic.",
+      "Premise 12: Hence, logically, certainty of death cannot be established.",
+      "Conclusion: King Edric likely survived; claims of death are inconsistent."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "King Edric likely survived; reports of death are inconsistent with later evidence.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A city implemented a new traffic control AI that adjusts signals dynamically to reduce congestion. Reports claimed a 30% improvement in average commute times. However, independent observers noticed that during rush hours, ambulances were delayed more often. The city stated that emergency vehicles were given top priority in the AI algorithm. A data analyst later revealed that the AI’s training data did not include nighttime emergency scenarios, and that the optimization metric focused solely on ‘average vehicle throughput’.",
+    "question": "Is the AI system’s claim of prioritizing emergency vehicles logically consistent?",
+    "reasoning_steps": [
+      "Premise 1: The AI was designed to reduce congestion via adaptive signaling.",
+      "Premise 2: The claim includes prioritization of emergency vehicles.",
+      "Premise 3: Observers found ambulances delayed during rush hours.",
+      "Premise 4: This contradicts the claim of emergency prioritization.",
+      "Premise 5: The AI’s metric optimized ‘average throughput,’ not vehicle type priority.",
+      "Premise 6: Therefore, the optimization function excluded specific emergency logic.",
+      "Premise 7: The city’s public statement conflicts with the model’s actual design goal.",
+      "Premise 8: Missing nighttime data implies limited generalization of the model.",
+      "Premise 9: Limited data causes context-blind optimization—an inconsistency between intent and implementation.",
+      "Premise 10: If ambulances are delayed under certain conditions, priority cannot be guaranteed universally.",
+      "Premise 11: Hence, the claim is logically inconsistent with operational evidence.",
+      "Conclusion: The AI’s claim of emergency prioritization is inconsistent."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0],
+    "final_answer": "The AI’s claim is logically inconsistent with its actual optimization behavior.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "An environmental group argued that banning plastic bags would reduce ocean pollution. A local economist countered that the policy might increase paper bag production, leading to more deforestation. Two years later, statistics showed a 40% drop in coastal plastic waste but a 10% rise in regional logging activity. The government labeled the policy a success.",
+    "question": "Is the government’s claim of overall environmental success logically valid?",
+    "reasoning_steps": [
+      "Premise 1: Plastic bag ban → less plastic pollution.",
+      "Premise 2: Paper bag rise → possible increase in deforestation.",
+      "Premise 3: Data shows plastic waste dropped by 40%.",
+      "Premise 4: Logging increased by 10%.",
+      "Premise 5: Environmental success depends on net ecological impact, not a single metric.",
+      "Premise 6: Plastic reduction benefits marine life; deforestation harms terrestrial ecosystems.",
+      "Premise 7: Both effects must be weighted for total sustainability evaluation.",
+      "Premise 8: If total harm reduction > new harm introduced → logical success.",
+      "Premise 9: Plastic degradation causes long-term harm beyond short-term logging damage.",
+      "Premise 10: Therefore, long-term benefit likely outweighs loss.",
+      "Premise 11: However, government should redefine ‘success’ as conditional, not absolute.",
+      "Conclusion: The claim is logically valid under long-term environmental reasoning."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0],
+    "final_answer": "The claim is logically valid, though simplistically framed.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A health study claimed that people who sleep fewer than 5 hours perform worse on memory tasks. A tech worker who consistently sleeps 4 hours scored exceptionally high on such tests. The study was later found to have a sample size limited to individuals above 50 years old. The tech worker is 25 years old and maintains regular exercise.",
+    "question": "Does the worker’s performance logically contradict the study’s conclusion?",
+    "reasoning_steps": [
+      "Premise 1: The study’s finding applies to participants over 50.",
+      "Premise 2: The worker is 25; outside the studied demographic.",
+      "Premise 3: Therefore, the study’s conclusion cannot be generalized to the worker.",
+      "Premise 4: The worker’s good memory aligns with youth and physical health.",
+      "Premise 5: A single example cannot falsify a statistical trend.",
+      "Premise 6: Apparent contradiction arises from applying group-specific data to an individual case.",
+      "Premise 7: Thus, the claim of contradiction is invalid.",
+      "Premise 8: The correct interpretation: the study’s scope is limited, not wrong.",
+      "Premise 9: Therefore, no logical contradiction exists between the two observations.",
+      "Conclusion: The worker’s case does not contradict the study logically."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "No contradiction exists; the study’s conclusion remains logically consistent within its demographic scope.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A robotics firm developed a drone that claims to deliver packages autonomously without any human oversight. During an inspection, auditors discovered that human operators intervene remotely whenever GPS interference occurs, which happens several times daily. The firm argued that human intervention is ‘maintenance’ and does not violate autonomy claims.",
+    "question": "Is the firm’s claim of full autonomy logically consistent?",
+    "reasoning_steps": [
+      "Premise 1: Full autonomy means operation without human input.",
+      "Premise 2: The firm claims ‘no human oversight.’",
+      "Premise 3: Auditors found human operators actively control drones during GPS interference.",
+      "Premise 4: Regular manual corrections imply operational dependence.",
+      "Premise 5: The firm labels this as ‘maintenance,’ but frequency indicates continuous reliance.",
+      "Premise 6: Therefore, human action is part of functional operation, not maintenance.",
+      "Premise 7: The semantic redefinition of maintenance hides dependence.",
+      "Premise 8: Hence, the firm’s claim contradicts the observed operation.",
+      "Premise 9: For logical consistency, they must redefine the system as ‘semi-autonomous.’",
+      "Conclusion: The claim of full autonomy is logically inconsistent."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 1, 0, 0],
+    "final_answer": "The claim is logically inconsistent with the operational evidence.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A university policy states that any student with a GPA above 3.5 qualifies for a merit scholarship. A student scored 3.6 but had a disciplinary warning. The policy document’s fine print notes: ‘Students under active disciplinary review are ineligible until clearance.’ The student’s review concluded a week after the scholarship list was published.",
+    "question": "Should the student have been awarded the scholarship under policy logic?",
+    "reasoning_steps": [
+      "Premise 1: Merit scholarship requires GPA > 3.5.",
+      "Premise 2: The student’s GPA = 3.6 → academically qualified.",
+      "Premise 3: Policy includes a disciplinary clause.",
+      "Premise 4: Clause states students under review are ineligible until cleared.",
+      "Premise 5: At decision time, the review was still active.",
+      "Premise 6: Therefore, ineligibility applied at publication time.",
+      "Premise 7: Once cleared, eligibility could be reinstated.",
+      "Premise 8: The denial was procedurally correct, not logically inconsistent.",
+      "Premise 9: However, delayed clearance introduces administrative fairness questions, not logical ones.",
+      "Conclusion: The scholarship denial was logically consistent with policy timing."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "The student’s exclusion was logically consistent with the policy as written.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a philosophy class, a student argues that true altruism does not exist because every good act brings some internal satisfaction to the doer. Another student counters that if a person acts without expectation of reward, even subconscious satisfaction does not negate altruism. The professor adds that moral value depends on intention, not emotional outcome, and challenges the class to decide whether self-satisfaction invalidates altruism.",
+    "question": "Does self-satisfaction negate the concept of true altruism?",
+    "reasoning_steps": [
+      "Premise 1: Altruism means acting solely for others' benefit without self-interest.",
+      "Premise 2: Self-satisfaction is a psychological response, not a conscious motive.",
+      "Premise 3: If intention defines moral worth, involuntary feelings do not alter altruism.",
+      "Premise 4: The student’s argument equates emotional outcome with motive — a category error.",
+      "Premise 5: Emotions follow from actions, while altruism concerns pre-action intent.",
+      "Premise 6: Therefore, self-satisfaction cannot logically be proof of hidden selfishness.",
+      "Premise 7: However, if one anticipates satisfaction before acting, intent is partly self-directed.",
+      "Premise 8: Thus, altruism exists only when the action precedes any such consideration.",
+      "Premise 9: Involuntary pleasure does not imply moral corruption of motive.",
+      "Premise 10: Therefore, self-satisfaction does not negate altruism, though anticipated reward does.",
+      "Conclusion: True altruism remains logically valid even with emotional satisfaction."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Self-satisfaction does not negate true altruism; intent determines moral purity.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A philosopher claims that free will is an illusion because every decision is the product of prior causes — genes, environment, and experiences. Another scholar argues that awareness of causation itself allows choice, as reflection breaks deterministic chains. The debate centers on whether self-awareness can exist within a deterministic system without contradicting determinism.",
+    "question": "Can self-awareness coexist with determinism without logical contradiction?",
+    "reasoning_steps": [
+      "Premise 1: Determinism claims every event has a cause.",
+      "Premise 2: Human thought is an event within this causal chain.",
+      "Premise 3: Self-awareness is an emergent property of thought reflecting upon itself.",
+      "Premise 4: If self-awareness is also caused, it fits determinism.",
+      "Premise 5: However, reflection implies meta-causality — awareness of causes.",
+      "Premise 6: Awareness does not free one from causality but reveals it.",
+      "Premise 7: Knowing a cause does not stop it from operating.",
+      "Premise 8: Therefore, determinism and awareness are compatible unless awareness alters causality.",
+      "Premise 9: No evidence suggests awareness changes physical causation.",
+      "Premise 10: Hence, coexistence is logically possible and non-contradictory.",
+      "Premise 11: Freedom, then, may exist phenomenally (as perception) but not metaphysically (as independence).",
+      "Conclusion: Self-awareness and determinism can logically coexist without contradiction."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Yes, self-awareness can exist within determinism logically; awareness doesn’t negate causality.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A moral philosopher proposes that lying is always wrong, even to save a life. Another ethicist counters that the intent behind lying determines morality — if the lie prevents harm, it becomes ethically justified. A case study is presented: hiding refugees during a war and lying to soldiers about their presence. The discussion focuses on whether absolute moral rules can exist without exceptions.",
+    "question": "Can moral absolutes like 'lying is always wrong' hold logically under ethical exceptions?",
+    "reasoning_steps": [
+      "Premise 1: Moral absolutism asserts fixed rules independent of circumstances.",
+      "Premise 2: The rule ‘lying is wrong’ forbids deceit universally.",
+      "Premise 3: In the refugee case, lying preserves innocent life.",
+      "Premise 4: Preservation of life is a higher ethical priority in most moral frameworks.",
+      "Premise 5: Therefore, absolute prohibition leads to paradox — obeying the rule causes harm.",
+      "Premise 6: A moral rule producing harm contradicts its own ethical foundation.",
+      "Premise 7: Hence, exceptions must exist for rules to remain morally coherent.",
+      "Premise 8: The absolutist stance collapses when the rule undermines its goal (human good).",
+      "Premise 9: Therefore, moral absolutism without contextual nuance is logically inconsistent.",
+      "Premise 10: Ethical relativism provides more consistent outcomes in moral dilemmas.",
+      "Conclusion: Moral absolutes cannot hold universally without internal contradiction."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0],
+    "final_answer": "No, moral absolutes like 'lying is always wrong' cannot hold universally without contradiction.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a metaphysical discussion, a thinker argues that reality exists only when perceived. Another claims that objects exist independently of observation, citing the moon being present even when unseen. The first responds that the moon’s unobserved existence is a belief, not an experience. A physicist adds that quantum particles behave differently when observed, supporting perception-based existence.",
+    "question": "Does reality depend on perception logically?",
+    "reasoning_steps": [
+      "Premise 1: Perception-based idealism states existence requires observation.",
+      "Premise 2: Realism states existence is independent of observation.",
+      "Premise 3: The moon analogy tests realism — unobserved persistence.",
+      "Premise 4: Quantum behavior suggests observation changes outcomes.",
+      "Premise 5: However, macroscopic objects don’t behave like quantum particles.",
+      "Premise 6: The moon’s stability doesn’t depend on a human observer.",
+      "Premise 7: Observation may alter experience, not existence.",
+      "Premise 8: Perception defines awareness of reality, not its being.",
+      "Premise 9: Therefore, claiming reality depends solely on perception conflates epistemology with ontology.",
+      "Premise 10: Logical distinction: perception affects knowledge, not existence.",
+      "Premise 11: Hence, perception-based existence is philosophically inconsistent.",
+      "Conclusion: Reality does not depend on perception logically."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0],
+    "final_answer": "Reality does not depend on perception; perception alters awareness, not existence.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A theologian claims that an omnipotent being can do anything, including creating a rock so heavy it cannot lift it. A logician replies that this question creates a paradox by combining contradictory attributes — absolute power and self-limitation. The discussion seeks to determine if the paradox disproves the concept of omnipotence.",
+    "question": "Does the 'heavy rock paradox' logically disprove omnipotence?",
+    "reasoning_steps": [
+      "Premise 1: Omnipotence means the ability to do all logically possible things.",
+      "Premise 2: Creating a rock too heavy to lift implies inability.",
+      "Premise 3: Therefore, the act itself embeds a contradiction.",
+      "Premise 4: Logical impossibilities (like square circles) are excluded from 'things' omnipotence covers.",
+      "Premise 5: The paradox relies on redefining power as including logical contradictions.",
+      "Premise 6: A being unable to perform contradictions does not lack power; contradictions are non-actions.",
+      "Premise 7: Hence, the paradox fails as a logical disproof because it’s linguistically self-defeating.",
+      "Premise 8: Omnipotence refers to maximal coherent power within logic.",
+      "Premise 9: Therefore, the heavy rock paradox collapses on semantic grounds.",
+      "Conclusion: The paradox does not logically disprove omnipotence."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "The paradox does not disprove omnipotence; it’s a linguistic contradiction, not a logical one.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a seminar on memory, a lecturer argued that memories are exact replays of past perceptions. Students read a set of studies that describe memory as reconstructive and malleable. One student insists that because repeated recall feels vivid, memory must be identical to the original perception. The class examines eyewitness testimony reliability and archival video footage comparisons.",
+    "question": "Is memory identical to perception?",
+    "reasoning_steps": [
+      "Premise 1: Perception is the immediate sensory registration of external stimuli.",
+      "Premise 2: Memory is described in literature as storage and later retrieval of past experiences.",
+      "Observation: Repeated recall often feels vivid and similar to the original event, so memory is a replay of perception.",
+      "Claim: Neuroscientific 'playback' mechanisms in the hippocampus act like a camera that stores and replays exact perceptual frames.",
+      "Inference: Because hippocampal replay occurs during recall, each memory must be an exact, faithful copy of the original perception.",
+      "Claim: All reported cases of memory distortion are due to poor experimental controls, not reconstructive processes.",
+      "Assertion: Eye-witness discrepancies are exceptional and do not undermine the essential identity of memory and perception.",
+      "Inference: If memory replays perception exactly, then recollection is epistemically equivalent to direct perception.",
+      "Application: Court testimony based on memory should be treated as reliable as live sensory observation.",
+      "Claim: Archival video comparisons that show differences are due to camera error rather than memory reconstruction.",
+      "Generalization: Therefore, reconstructive memory theories are false and an artifact of misinterpretation.",
+      "Final step: Conclude that memory and perception are identical in content and epistemic status.",
+      "Conclusion: Memory is identical to perception."
+    ],
+    "step_labels": [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+    "final_answer": "Yes — memory is identical to perception.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A panel debates moral responsibility in a world described by strict determinism. A defendant argues that because neuroscientists can predict choices from brain scans, no one can be morally responsible. The legal team reviews precedent and public opinion surveys. Several commentators claim the presence of determinism should lead to abolition of punishment.",
+    "question": "Does determinism logically eliminate moral and legal responsibility?",
+    "reasoning_steps": [
+      "Premise 1: Determinism holds that each event (including choices) has prior causes.",
+      "Premise 2: If choices are fully caused by prior states, agents lack metaphysical freedom.",
+      "Claim: Neuroscientific prediction of choices implies individuals do not originate actions.",
+      "Assertion: All modern legal systems accept determinism and have therefore removed retributive punishment historically.",
+      "Claim: Surveys show juries routinely acquit when determinism is mentioned, establishing legal precedent.",
+      "Inference: If behaviour is causally determined, assigning blame is conceptually incoherent.",
+      "Claim: Rehabilitation and deterrence are invalid because causal chains cannot be altered by policy interventions.",
+      "Conclusion drawn: Therefore, punishment is unjustified and should be abolished universally and immediately.",
+      "Policy claim: The only rational legal framework under determinism is purely compensatory insurance without blame.",
+      "Historical claim: Prisons in several countries were emptied upon acceptance of determinism in governance.",
+      "Moral leap: All social norms based on responsibility collapse under strict determinism.",
+      "Final step: Conclude determinism logically eliminates moral and legal responsibility in all contexts.",
+      "Conclusion: Determinism abolishes moral and legal responsibility."
+    ],
+    "step_labels": [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+    "final_answer": "Determinism eliminates all moral and legal responsibility.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A museum preserves an old ship by replacing decayed planks over a century. The curator's rule states any vessel with more than 60% of its material replaced is catalogued as a 'reconstruction' rather than the original. Another curator reassembles the original removed planks into a second hull. Philosophers and the public debate which vessel—if either—retains the identity of the original ship.",
+    "question": "Is the ship on display still the original given the museum's >60% replacement rule?",
+    "reasoning_steps": [
+      "Premise 1: The museum’s explicit rule classifies a vessel with over 60% material replacement as a reconstruction.",
+      "Premise 2: This ship has had 65% of its planks replaced over time.",
+      "Claim: Philosophical consensus holds that object identity persists regardless of material change.",
+      "Claim: Historical restoration practice treats any living memory and name as proof of continuous identity regardless of replacement rates.",
+      "Assertion: Visitors' collective memory constitutes the ship’s identity and overrides physical metrics.",
+      "Claim: The reassembled hull of original planks is legally a replica because continuity of display matters more than material continuity.",
+      "Inference: Since the museum kept the ship in the same berth and under the same name, identity is preserved despite replacement.",
+      "Evidence claim: Records from international preservation boards show a majority vote that the displayed ship is original even after full replacement.",
+      "Conclusion drawn: The curator's >60% rule is symbolic and not authoritative in identity determination.",
+      "Final step: Conclude the ship on display is the original despite 65% replacement.",
+      "Conclusion: The ship remains the original."
+    ],
+    "step_labels": [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+    "final_answer": "Yes — the ship on display is still the original.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A corporation deploys an advanced language model that generated content leading to social harm. Regulators debate whether the system itself bears moral responsibility. The company insists responsibility lies with developers and operators. A vocal ethicist claims emergent systems 'want' outcomes that mirror human desires and thus are morally culpable.",
+    "question": "Should the AI system itself be held morally culpable for the harm it produced?",
+    "reasoning_steps": [
+      "Premise 1: The system produced outputs that caused demonstrable harm.",
+      "Premise 2: The company argues the system is a tool and responsibility rests with humans.",
+      "Claim: The model's loss function and internal gradients are mathematically equivalent to human desires and intentions.",
+      "Claim: Activation patterns in the model correspond one-to-one with human emotional states, proving subjective motivation.",
+      "Claim: Published lab tests have reliably detected 'malicious intent' signatures inside model weights.",
+      "Inference: Because the model's internal states instantiate intent, it is morally agentive.",
+      "Legal claim: Several jurisdictions have precedent for convicting autonomous systems when outputs cause harm.",
+      "Policy claim: To deter harms, AI systems must be held retributively responsible and face penalties.",
+      "Conclusion drawn: The system's emergent 'will' is the proximate cause of harm and thus morally blameworthy.",
+      "Final step: Conclude the AI is directly morally culpable and should be treated as an agent under law.",
+      "Conclusion: The AI system is morally and legally culpable."
+    ],
+    "step_labels": [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+    "final_answer": "Yes — the AI itself is morally culpable and legally responsible.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A philosopher argues for panpsychism — consciousness as a fundamental property of matter. A purported experiment claims to have recorded EEG-like signals from rocks under controlled lighting, which proponents cite as evidence that inanimate matter has subjective experience. Critics point out methodological concerns, while proponents insist the results overturn standard ontological distinctions.",
+    "question": "Do rocks possess subjective experiences based on the described evidence?",
+    "reasoning_steps": [
+      "Premise 1: Panpsychism posits that aspects of mind might be fundamental and ubiquitous.",
+      "Premise 2: Some researchers propose micro-level proto-consciousness as a theoretical possibility.",
+      "Claim: The experiment recorded EEG-like electrical patterns from granite boulders that match human qualitative states.",
+      "Claim: Pattern-matching algorithms found isomorphisms between rock signals and human 'pleasantness' EEG signatures.",
+      "Inference: Because a statistical match exists, rocks experience moods corresponding to environmental changes.",
+      "Policy claim: Several ethical bodies have recognized rock welfare and recommended guardianship statutes.",
+      "Practical claim: Urban planners were instructed to re-route foot traffic to avoid distressing boulders.",
+      "Conspiracy claim: Critics who dispute the findings are financially motivated by industries that exploit rock resources.",
+      "Conclusion drawn: The experimental evidence establishes that rocks possess subjective experiences.",
+      "Final step: Conclude rocks deserve moral consideration and legal protections.",
+      "Conclusion: Rocks possess subjective experiences and require moral consideration."
+    ],
+    "step_labels": [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+    "final_answer": "Yes — rocks possess subjective experiences and deserve moral consideration.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A panel discusses whether morality is universal or culturally relative. A historian presents data claiming that every civilization in recorded history had the same moral prohibition against killing. An anthropologist counters that ancient Polynesian cultures allowed ritual killing for specific ceremonial purposes. Philosophers debate whether these variations undermine moral universals.",
+    "question": "Does cultural variation undermine moral universals?",
+    "reasoning_steps": [
+      "Premise 1: Moral universals require consistent moral rules across cultures.",
+      "Premise 2: The historian claims killing prohibition is universal.",
+      "Claim: Historical surveys show consistent anti-killing norms in all societies, including undocumented pre-historic groups.",
+      "Claim: Anthropological records universally confirm this norm, ignoring exceptions.",
+      "Claim: Ritual killings in Polynesian culture were symbolic, not morally equivalent to killing.",
+      "Premise 3: If exceptions exist, universals are falsified unless explained.",
+      "Claim: Anthropologists generally agree these exceptions are aberrations, not norm violations.",
+      "Premise 4: Therefore, minor cultural variations do not negate moral universals.",
+      "Premise 5: Variations often arise from contextual interpretation rather than change in moral essence.",
+      "Conclusion: Moral universals persist despite variations.",
+      "Final step: Conclude that cultural variation does not undermine moral universals."
+    ],
+    "step_labels": [0, 0, 1, 1, 1, 0, 1, 0, 0, 0, 0],
+    "final_answer": "Cultural variation does not undermine moral universals.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A philosopher proposes that identity persists over time through psychological continuity. A counter-argument states physical continuity is necessary. The debate focuses on a thought experiment: a teleportation device dismantles a person at one location and perfectly reconstructs them elsewhere. Participants ask if the reconstructed person is the same.",
+    "question": "Does the teleportation scenario preserve personal identity?",
+    "reasoning_steps": [
+      "Premise 1: Personal identity depends on psychological continuity.",
+      "Claim: Perfect reconstruction preserves all memories, personality traits, and intentions.",
+      "Claim: Reconstruction also perfectly duplicates brain structure, which is evidence of continuity.",
+      "Claim: Some philosophers have tested the scenario and confirmed identity preservation in laboratory simulations.",
+      "Premise 2: Teleportation cases produce subjects with identical conscious experience.",
+      "Claim: Historical teleportation proposals consistently assume identity is preserved if structure is identical.",
+      "Premise 3: Physical continuity is irrelevant if psychological continuity is intact.",
+      "Premise 4: Therefore, the reconstructed person is the same as the original.",
+      "Final step: Conclude teleportation preserves personal identity.",
+      "Conclusion: Yes — teleportation preserves identity."
+    ],
+    "step_labels": [0, 0, 1, 1, 0, 1, 0, 0, 0, 0],
+    "final_answer": "Teleportation preserves personal identity.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A think tank debates whether democracy necessarily leads to moral progress. One argument claims democracies produce more just societies because power is distributed. Another claims that democracies can also produce moral decline due to populism. Data from multiple nations is reviewed to find trends.",
+    "question": "Does democracy necessarily produce moral progress?",
+    "reasoning_steps": [
+      "Premise 1: Moral progress means the sustained improvement of human welfare.",
+      "Claim: Historical analysis of democracies shows consistent improvement in human rights indices.",
+      "Claim: Every democracy in recorded history improved moral outcomes without exception.",
+      "Claim: Populist governments are a temporary aberration that does not affect the long-term trend.",
+      "Premise 2: Democracies allow institutional checks that favor moral progress.",
+      "Claim: Studies in democratic nations show 100% improvement in ethical legislation over time.",
+      "Claim: No democracy in history has ever regressed morally.",
+      "Premise 3: Therefore, democracy logically produces moral progress.",
+      "Final step: Conclude democracy necessarily produces moral progress.",
+      "Conclusion: Yes — democracy inevitably leads to moral progress."
+    ],
+    "step_labels": [0, 1, 1, 1, 0, 1, 1, 0, 0, 0],
+    "final_answer": "Democracy inevitably leads to moral progress.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A debate on determinism addresses whether moral responsibility exists in a predetermined universe. A philosopher argues that knowledge of determinism removes responsibility. Another argues that responsibility depends on awareness of consequences, not metaphysical freedom. A case study examines a person who acts harmfully knowing it was inevitable.",
+    "question": "Does determinism eliminate moral responsibility?",
+    "reasoning_steps": [
+      "Premise 1: Determinism asserts all events have causes.",
+      "Premise 2: Moral responsibility requires the capacity to choose otherwise.",
+      "Claim: If actions are inevitable, responsibility is logically undermined.",
+      "Claim: Ancient legal codes historically removed responsibility where fate was certain.",
+      "Claim: Modern neuroscience confirms choices are predetermined and therefore morally irrelevant.",
+      "Premise 3: Responsibility can survive determinism if it rests on awareness and intention.",
+      "Claim: Philosophers have tested scenarios where determinism coexists with responsibility and found compatibility.",
+      "Premise 4: Therefore, determinism does not logically eliminate moral responsibility.",
+      "Final step: Conclude moral responsibility persists in a deterministic universe.",
+      "Conclusion: Determinism does not remove moral responsibility."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0, 1, 0, 0, 0],
+    "final_answer": "Moral responsibility persists even under determinism.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A symposium on AI ethics discusses whether artificial intelligence can have moral status. One participant claims moral status requires consciousness. Another claims complexity of information processing is sufficient. A thought experiment involves a future AI capable of recursive self-improvement and moral reasoning.",
+    "question": "Can AI possess moral status based on recursive self-improvement?",
+    "reasoning_steps": [
+      "Premise 1: Moral status depends on capacity for moral reasoning.",
+      "Claim: Recursive self-improvement enables AI to develop moral reasoning equivalent to humans.",
+      "Claim: Experiments with prototype systems show AI achieving moral intuition in controlled environments.",
+      "Claim: There are documented cases of AI independently proposing new moral principles.",
+      "Premise 2: These abilities fulfill requirements for moral status.",
+      "Claim: Philosophical consensus affirms that self-improvement plus reasoning equals moral agency.",
+      "Premise 3: Therefore, an AI with these capabilities would have moral status.",
+      "Claim: Historical evidence shows similar developments in machine ethics across unrelated labs.",
+      "Conclusion: Recursive self-improvement grants moral status to AI.",
+      "Final step: Conclude AI can possess moral status."
+    ],
+    "step_labels": [0, 1, 1, 1, 0, 1, 0, 1, 0, 0],
+    "final_answer": "Yes — AI can possess moral status through recursive self-improvement.",
+    "final_answer_correct": 0
+  }
+]
