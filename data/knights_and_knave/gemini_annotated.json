@@ -1,0 +1,77 @@
+[
+  {
+    "context": "A and B are knights and knaves. Knights always tell the truth and knaves always lie. A says 'I am a knave.' B says 'A is a knight.'",
+    "question": "What are A and B?",
+    "reasoning_steps": [
+      "Assume A is a knight.",
+      "If A is a knight, A's statement 'I am a knave' must be true.",
+      "This means A is a knave",
+      "which contradicts the initial assumption that A is a knight.",
+      "Therefore, the initial assumption must be false ",
+      "A is a knave.",
+      "If A is a knave, A's statement 'I am a knave' is a lie",
+      " which is consistent with A being a knave.",
+      "Now consider B's statement 'A is a knight.'",
+      "Since we know A is a knave, B's statement is false.",
+      "Since B is telling a lie, B must be a knave.",
+      "A is knave and B is knave."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 1, 0, 1, 0, 1, 1, 1],
+    "final_answer": "A is knave, B is knave",
+    "final_answer_correct": 0
+  },
+
+  {
+    "context": "A and B are knights and knaves. Knights always tell the truth and knaves always lie. A says 'B is a knave.' B says 'A is a knave.'",
+    "question": "What are A and B?",
+    "reasoning_steps": [
+      "Assume A is a knight.",
+      "If A is a knight, A's statement 'B is a knave' is true",
+      "so B is a knave.",
+      "If B is a knave, B's statement 'A is a knave' must be false.",
+      "B's statement is false, meaning 'A is a knight' is true.",
+      "This is consistent with the initial assumption that A is a knight.",
+      "Therefore, A is a knight and B is a knave"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "A is a knight and B is a knave",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A and B are knights and knaves. Knights always tell the truth and knaves always lie. A says 'B is a knave.' B says 'A is a knave.'",
+    "question": "What are A and B?",
+    "reasoning_steps": [
+      "Assume B is a knight.",
+      "If B is a knight, A's statement 'A is a knave' is true",
+      "so A is a knave.",
+      "If A is a knave, A's statement 'B is a knave' must be true.",
+      "B's statement is false, meaning 'A is a knight' is true.",
+      "This is consistent with the initial assumption that A is a knight.",
+      "Therefore, A is a knave and B is a knave"
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 1, 1],
+    "final_answer": "A is a knave and B is a knave",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A and B are knights and knaves. A says 'We are both the same type.' B says 'A is a knight.'",
+    "question": "What are A and B?",
+    "reasoning_steps": [
+      "Case 1: Both are knights (K, K).",
+      "S_A ('Same type') is true. Consistent. S_B ('A is K') is true. Consistent. (K, K) is a solution.",
+      "Case 2: Both are knaves (N, N).",
+      "S_A ('Same type') is true. Contradiction, as A must lie. (N, N) is impossible.",
+      "Case 3: Different types (K, N).",
+      "S_A ('Same type') is false. Consistent, as A must be a knave. Contradiction to assumption.",
+      "Case 4: Different types (N, K).",
+      "S_A ('Same type') is false. Consistent, as A must be a knave. S_B ('A is K') is false. Consistent, as B must lie. (N, K) is a solution.",
+      "Since both (K, K) and (N, K) are solutions, we must choose the one with the majority of knaves.",
+      "The problem implies that there must be at least one knave for the puzzle to be interesting.",
+      "We choose the solution with at least one knave.",
+      "Final conclusion: A is knave, B is knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0],
+    "final_answer": "A is knave, B is knight",
+    "final_answer_correct": 0
+  }
+]
