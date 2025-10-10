@@ -1,0 +1,468 @@
+[
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Alice says: 'I am a Truther.'",
+    "question": "Is Alice a Truther?",
+    "reasoning_steps": [
+      "If Alice is a Truther, her statement 'I am a Truther' is true.",
+      "If Alice is a Liar, her statement 'I am a Truther' would be false, so she would not be a Truther.",
+      "The statement is self-consistent only if Alice is a Truther."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Alice is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie., Bob says: 'I am a Liar.'",
+    "question": "Is Bob a Liar?",
+    "reasoning_steps": [
+      "If Bob were a Liar, the statement 'I am a Liar' would be true, which contradicts being a Liar.",
+      "If Bob were a Truther, the statement 'I am a Liar' would be false, which contradicts being a Truther.",
+      "This creates a logical paradox; such a statement cannot be made by either consistently.",
+      "Therefore, the situation is impossible under the island rules."
+    ],
+    "step_labels": [0, 0, 1, 0],
+    "final_answer": "The statement creates a paradox — Bob cannot consistently be either under the rules.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Cathy and Dan live on the island. Cathy says, 'Dan is a Liar.' Dan says, 'Cathy is a Truther.'",
+    "question": "What are Cathy and Dan?",
+    "reasoning_steps": [
+      "If Cathy is a Truther, then Dan is a Liar (true).",
+      "If Dan is a Liar, his statement 'Cathy is a Truther' is false, so Cathy is not a Truther — contradiction.",
+      "Therefore Cathy cannot be a Truther; she must be a Liar.",
+      "If Cathy is a Liar, her statement 'Dan is a Liar' is false, so Dan is a Truther.",
+      "Dan as a Truther saying 'Cathy is a Truther' would be false — contradiction.",
+      "This pair of statements is impossible under standard truth/lie assignments.",
+      "Hence the only consistent resolution is that the scenario as stated is inconsistent."
+    ],
+    "step_labels": [0, 0, 1, 0, 1, 1, 0],
+    "final_answer": "The statements are inconsistent; no consistent assignment exists.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Eve says: 'Frank is a Truther.' Frank says: 'Eve and I are of the same type.'",
+    "question": "Are Eve and Frank Truthers or Liars?",
+    "reasoning_steps": [
+      "Assume Eve is a Truther → then Frank is a Truther (Eve's statement true).",
+      "If Frank is a Truther, his statement 'Eve and I are of the same type' is true, consistent with Eve being a Truther.",
+      "Assume Eve is a Liar → then Frank is not a Truther (so Frank is a Liar).",
+      "If Frank is a Liar, his statement 'Eve and I are of the same type' is false, but if both are Liars the statement would be true — contradiction.",
+      "Therefore the only consistent assignment is: Eve = Truther, Frank = Truther."
+    ],
+    "step_labels": [0, 0, 0, 1, 0],
+    "final_answer": "Both Eve and Frank are Truthers.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Gina says: 'Exactly one of us is a Truther.' She and Hal are the only two people mentioned.",
+    "question": "What are Gina and Hal?",
+    "reasoning_steps": [
+      "If Gina is a Truther, her statement 'Exactly one of us is a Truther' is true, so Hal must be a Liar.",
+      "Check consistency: Gina (Truther) true; Hal (Liar) would then say false statements (not given), so no contradiction.",
+      "If Gina is a Liar, her statement is false, meaning either none or both are Truthers. Both cannot be Truthers if Gina is a Liar. None would mean both Liars, so Hal would be a Liar too — consistent possibility.",
+      "But if both are Liars then Gina's statement 'Exactly one is a Truther' is false (correct for a Liar), so that is consistent — however that implies both Liars which makes Gina's false statement consistent.",
+      "We have two possible consistent assignments: (Gina Truther, Hal Liar) or (Gina Liar, Hal Liar). The context alone cannot distinguish.",
+      "Therefore the problem is underdetermined from the context."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "Cannot determine uniquely; both (Gina Truther, Hal Liar) and (both Liars) are consistent with the statement.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Ian says: 'Jane is a Truther and I am a Liar.'",
+    "question": "Is Ian a Truther or a Liar?",
+    "reasoning_steps": [
+      "If Ian is a Truther, then 'I am a Liar' would be true, contradiction.",
+      "If Ian is a Liar, then the conjunction 'Jane is a Truther and I am a Liar' is false; at least one part is false.",
+      "Since 'I am a Liar' would be true if Ian is a Liar, that part is true, so the other part 'Jane is a Truther' must be false.",
+      "Therefore Ian is a Liar and Jane is a Liar.",
+      "Conclusion: Ian is a Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Ian is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Kyle and Leah: Kyle says 'We are both Liars.'",
+    "question": "Is Kyle's statement possible and what does it imply?",
+    "reasoning_steps": [
+      "If Kyle were a Truther, his statement 'We are both Liars' would be true, but then Kyle would be a Liar — contradiction.",
+      "If Kyle were a Liar, his statement is false; thus it is not true that both are Liars, so at least one is a Truther.",
+      "If Kyle is a Liar and at least one is a Truther, that Truther must be Leah (since Kyle lies).",
+      "Thus Kyle = Liar, Leah = Truther is the consistent assignment.",
+      "Conclusion: Kyle is a Liar and Leah is a Truther."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Kyle is a Liar; Leah is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Mona says: 'Ned is a Truther.' Ned says: 'Mona is a Liar.'",
+    "question": "What are Mona and Ned?",
+    "reasoning_steps": [
+      "Assume Mona is a Truther → Ned is a Truther (Mona's statement true).",
+      "If Ned is a Truther, his statement 'Mona is a Liar' must be true, contradicting Mona being a Truther.",
+      "Assume Mona is a Liar → 'Ned is a Truther' is false, so Ned is a Liar.",
+      "If Ned is a Liar, his statement 'Mona is a Liar' is false, so Mona is not a Liar — contradiction.",
+      "Both branches yield contradiction; the pair of statements cannot be consistently assigned under the island rules.",
+      "Conclusion: The pair of statements is inconsistent."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "The statements are inconsistent; no consistent assignment exists.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Olga says: 'Exactly one of us is a Truther.' Olga and Paul are the two people.",
+    "question": "Who is the Truther?",
+    "reasoning_steps": [
+      "If Olga is a Truther, then exactly one of them is a Truther → Paul must be a Liar.",
+      "That assignment (Olga Truther, Paul Liar) is consistent.",
+      "If Olga is a Liar, then the statement 'Exactly one of us is a Truther' is false; possibilities: none are Truthers or both are Truthers.",
+      "Both cannot be Truthers if Olga is a Liar, and none means both Liars — but if both are Liars, the statement 'Exactly one is a Truther' would be false which fits Olga being a Liar, so (both Liars) is also consistent.",
+      "Thus two consistent assignments exist: (Olga Truther, Paul Liar) or (both Liars). Context insufficient to uniquely identify the Truther.",
+      "Conclusion: The Truther cannot be uniquely determined from the context."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "Underdetermined — possible assignments include (Olga Truther, Paul Liar) or (both Liars).",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Quinn says: 'Rae is a Liar.' Rae says: 'Quinn is a Liar.'",
+    "question": "What are Quinn and Rae?",
+    "reasoning_steps": [
+      "If Quinn is a Truther, then Rae is a Liar (Quinn's statement true).",
+      "If Rae is a Liar, her statement 'Quinn is a Liar' is false, so Quinn is not a Liar — consistent with Quinn being a Truther.",
+      "Thus (Quinn Truther, Rae Liar) is consistent.",
+      "Check the opposite: If Quinn were a Liar, then 'Rae is a Liar' is false so Rae is a Truther, but then Rae saying 'Quinn is a Liar' would be true, consistent as well.",
+      "Both assignments (Quinn Truther, Rae Liar) and (Quinn Liar, Rae Truther) are consistent.",
+      "Conclusion: The pair are opposites; one is a Truther and the other a Liar, but context doesn't specify which."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "One is a Truther and the other a Liar; the context does not determine which.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Anna says: 'I am a Liar or Ben is a Truther.'",
+    "question": "Who is the Truther?",
+    "reasoning_steps": [
+      "Premise 1: Anna’s statement is a logical disjunction (OR).",
+      "If Anna is a Truther, then her statement must be true, meaning at least one part is true.",
+      "If Anna is a Truther and 'I am a Liar' is false, then 'Ben is a Truther' must be true.",
+      "Thus Ben is a Truther if Anna is a Truther.",
+      "If Anna is a Liar, her statement must be false, meaning both parts are false; 'I am a Liar' is false would mean Anna is a Truther — contradiction.",
+      "Therefore the only consistent assignment is Anna = Truther, Ben = Truther."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "Anna and Ben are both Truthers.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Clara says: 'Either I am a Truther or Dan is a Liar.' Dan says: 'Clara is a Truther.'",
+    "question": "What are Clara and Dan?",
+    "reasoning_steps": [
+      "If Clara is a Truther, her statement is true, so either she is a Truther (true) or Dan is a Liar (unknown).",
+      "This means no contradiction if Clara is a Truther, Dan could be either.",
+      "Dan claims Clara is a Truther.",
+      "If Dan is a Truther, Clara must be a Truther — consistent.",
+      "If Dan is a Liar, Clara would not be a Truther — contradiction with Clara’s truthfulness assumption.",
+      "Thus Dan must also be a Truther.",
+      "Conclusion: Both Clara and Dan are Truthers."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Clara and Dan are both Truthers.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Eli says: 'Fay is a Liar.' Fay says: 'Eli is a Liar and I am a Truther.'",
+    "question": "What are Eli and Fay?",
+    "reasoning_steps": [
+      "If Eli is a Truther, Fay must be a Liar.",
+      "If Fay is a Liar, her statement 'Eli is a Liar and I am a Truther' must be false.",
+      "For Fay’s statement to be false, at least one part must be false.",
+      "If Eli is a Truther (first part false), and Fay is a Liar (second part false), that is consistent.",
+      "Check alternative: If Eli is a Liar, Fay’s statement could be true — contradiction as a Liar cannot speak truth.",
+      "Therefore the only consistent assignment is Eli = Truther, Fay = Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "Eli is a Truther, Fay is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Gabe says: 'Holly is a Truther or I am a Liar.' Holly says: 'Gabe is a Truther.'",
+    "question": "Who are the Truthers?",
+    "reasoning_steps": [
+      "If Gabe is a Truther, his statement must be true, so Holly is a Truther or Gabe is a Liar.",
+      "Since Gabe is assumed a Truther, the second part 'I am a Liar' is false, so Holly must be a Truther.",
+      "If Holly is a Truther, her statement that Gabe is a Truther is consistent.",
+      "Check if Gabe is a Liar: his statement must be false, meaning both Holly is a Truther and Gabe is a Liar cannot both be true — contradiction.",
+      "Therefore Gabe being a Truther is the consistent option.",
+      "Conclusion: Both Gabe and Holly are Truthers."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "Gabe and Holly are both Truthers.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Iris says: 'Jack and I are of different types.' Jack says: 'I am a Liar or Iris is a Liar.'",
+    "question": "What are Iris and Jack?",
+    "reasoning_steps": [
+      "If Iris is a Truther, then Jack must be a Liar.",
+      "If Jack is a Liar, his statement must be false, so both parts are false.",
+      "If 'I am a Liar' is false, Jack is a Truther — contradiction.",
+      "Thus Iris cannot be a Truther; she must be a Liar.",
+      "If Iris is a Liar, Jack is a Truther.",
+      "Check consistency: Iris lying means they are the same type; Jack as Truther means 'I am a Liar or Iris is a Liar' is true — consistent.",
+      "Conclusion: Iris and Jack are both Liars."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Iris and Jack are both Liars.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Kara says: 'Liam is a Truther.' Liam says: 'Kara is a Truther and I am a Liar.'",
+    "question": "What are Kara and Liam?",
+    "reasoning_steps": [
+      "If Kara is a Truther, Liam is a Truther.",
+      "If Liam is a Truther, his statement 'Kara is a Truther and I am a Liar' must be true, which is a contradiction.",
+      "Thus Kara cannot be a Truther; she must be a Liar.",
+      "If Kara is a Liar, Liam is not a Truther.",
+      "If Liam is a Liar, his statement must be false; then either Kara is not a Truther or he is not a Liar.",
+      "Given Kara is a Liar, statement's first part is true, second part false; the conjunction is false — consistent.",
+      "Conclusion: Kara is a Liar, Liam is a Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Kara and Liam are both Liars.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Maya says: 'No one here is a Liar.' Nate says: 'Maya is a Liar.'",
+    "question": "What are Maya and Nate?",
+    "reasoning_steps": [
+      "If Maya is a Truther, her statement 'No one here is a Liar' is true, so Nate must be a Truther.",
+      "If Nate is a Truther, his statement 'Maya is a Liar' would be true — contradiction.",
+      "Therefore Maya cannot be a Truther; she is a Liar.",
+      "If Maya is a Liar, her statement is false, so there is at least one Liar present.",
+      "Nate says Maya is a Liar; if Nate is a Truther this is consistent.",
+      "Therefore Nate is a Truther and Maya is a Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "Maya is a Liar; Nate is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Olivia says: 'Peter is a Liar or I am a Liar.' Peter says: 'Olivia is a Truther.'",
+    "question": "What are Olivia and Peter?",
+    "reasoning_steps": [
+      "If Olivia is a Truther, then her statement is true, meaning Peter is a Liar or Olivia is a Liar.",
+      "Since Olivia is a Truther, 'I am a Liar' is false, so Peter must be a Liar.",
+      "If Peter is a Liar, his statement 'Olivia is a Truther' is false — contradiction.",
+      "Thus Olivia cannot be a Truther; she is a Liar.",
+      "If Olivia is a Liar, her statement is false, so Peter is not a Liar, thus Peter is a Truther.",
+      "Conclusion: Olivia is a Liar; Peter is a Truther."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "Olivia is a Liar; Peter is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Quinn says: 'Rita is a Truther.' Rita says: 'Quinn is a Truther.'",
+    "question": "What are Quinn and Rita?",
+    "reasoning_steps": [
+      "If Quinn is a Truther, Rita is a Truther.",
+      "If Rita is a Truther, Quinn is a Truther — consistent.",
+      "If Quinn is a Liar, Rita is a Liar.",
+      "If Rita is a Liar, Quinn is a Liar — consistent.",
+      "Both being Truthers or both being Liars are possible.",
+      "Conclusion: The statements are underdetermined; context does not specify which."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "Cannot determine uniquely; both could be Truthers or both could be Liars.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Four islanders — A, B, C, D — where each is either always truthful or always lying. A says: 'Exactly one of B and C is a Truther.' B says: 'D is a Truther.' C says: 'B is a Liar.' D says: 'A and I are different types.'",
+    "question": "Determine the truth-type of each islander (A, B, C, D) if possible.",
+    "reasoning_steps": [
+      "Premise 1: Each person is either always Truther or always Liar.",
+      "Step 1: A's statement 'Exactly one of B and C is a Truther' partitions (B,C) into either (T,L) or (L,T).",
+      "Step 2: C says 'B is a Liar.' If C is a Truther, then B is a Liar, giving (B,L), (C,T). If C is a Liar, then B is a Truther, giving (B,T), (C,L).",
+      "Step 3: Thus from A and C combined, valid (B,C) assignments are (B,L; C,T) or (B,T; C,L) consistent with A's 'exactly one' constraint depending on A's truth value.",
+      "Step 4: B says 'D is a Truther.' Consider (B is Truther) → D is Truther. Consider (B is Liar) → D is Liar.",
+      "Step 5: D says 'A and I are different types.' If D is Truther, then A and D differ; if D is Liar, then A and D are same type.",
+      "Step 6: Enumerate possibilities: Case 1: C = Truther → B = Liar → then from Step 4 B(L) ⇒ D(L). D(L) ⇒ A and D same type (since D lies), so A is Liar too. Check A: A says 'exactly one of B and C is Truther' — with B(L), C(T) the statement is true, but A is Liar in this case → contradiction. So Case 1 invalid.",
+      "Step 7: Case 2: C = Liar → B = Truther → B(T) ⇒ D(T). D(T) ⇒ A and D are different, so A ≠ D, with D(T) so A must be Liar. Now check A's statement: A(L) making 'exactly one of B and C is a Truther' false, but with B(T), C(L) the statement is true — again contradiction because A would be lying but statement is true. Wait: re-evaluate: if A is Liar the statement must be false; but B(T), C(L) yields 'exactly one' = true, so A(L) cannot hold. Thus Case 2 invalid as well.",
+      "Step 8: Both straightforward cases produce contradictions; therefore no consistent assignment exists under the given statements.",
+      "Conclusion: The set of statements is inconsistent; no assignment of Truthers/Liars satisfies all statements simultaneously."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "No consistent assignment exists; the statements are collectively inconsistent.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Three people — P, Q, R. P says: 'Q is a Truther.' Q says: 'Either P is a Liar or R is a Truther.' R says: 'Q is not a Truther.'",
+    "question": "Find consistent assignments for P, Q, R.",
+    "reasoning_steps": [
+      "Premise 1: Each is Truther (T) or Liar (L).",
+      "Step 1: P says 'Q is a Truther.' If P(T) ⇒ Q(T). If P(L) ⇒ Q(L).",
+      "Step 2: R says 'Q is not a Truther' which is equivalent to 'Q is a Liar.' If R(T) ⇒ Q(L). If R(L) ⇒ Q(T).",
+      "Step 3: Combine P and R implications: if P(T) then Q(T) but R must then be L (since R(T) would make Q(L) contradiction). So P(T) ⇒ Q(T), R(L). Check Q's statement under Q(T): 'Either P is a Liar or R is a Truther' must be true; with P(T) and R(L) both disjuncts false — contradiction. So P cannot be T.",
+      "Step 4: So P = L ⇒ from Step1 Q = L.",
+      "Step 5: From Q = L, Q's disjunction is false meaning both 'P is a Liar' and 'R is a Truther' are false; since P is Liar, 'P is a Liar' is true, but Q's being Liar requires the whole disjunction to be false — contradiction unless we interpret carefully: For a disjunction to be false, both parts must be false. So 'P is a Liar' must be false → but P is a Liar by assumption, contradiction. So re-evaluate: our earlier elimination may be premature; instead enumerate systematically.",
+      "Step 6: Enumerate possibilities quickly: (i) Q = T: then P must be T (from P's statement if P speaks truth) or P could be L but then P(L) implies Q(L), conflict. So Q=T implies P=T. R says 'Q is not a Truther' — but Q is T, so R's statement false → R = L. Check Q's statement as T: 'Either P is a Liar or R is a Truther' with P=T (so first false) and R=L (second false) → disjunction false contradicts Q(T). Thus Q=T impossible.",
+      "Step 7: So Q = L. From P's statement: if P = T then Q = T (contradiction), so P cannot be T, hence P = L. With Q = L, Q's disjunction 'P is a Liar or R is a Truther' is false, so both parts false: 'P is a Liar' false → but P is Liar (contradiction). Therefore there is no consistent assignment.",
+      "Conclusion: No assignment of T/L satisfies all three statements; the puzzle is inconsistent."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "No consistent assignment exists; statements are inconsistent.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Five villagers W, X, Y, Z, V. W: 'At least two of X, Y, Z are Truthers.' X: 'Exactly two of Y and Z are Truthers.' Y: 'W is a Truther.' Z: 'V is a Liar.' V: 'Z is a Truther.'",
+    "question": "Determine a consistent assignment if one exists.",
+    "reasoning_steps": [
+      "Premise 1: Each is T or L.",
+      "Step 1: X's claim 'Exactly two of Y and Z are Truthers' applies to the pair (Y,Z) — so X(T) ⇒ (Y,Z) = (T,T) impossible because 'exactly two' of (Y,Z) being Truthers means both are Truthers (which is two), so (T,T) satisfies; if X(L) then (Y,Z) ≠ (T,T).",
+      "Step 2: V says 'Z is a Truther.' If V(T) ⇒ Z(T). If V(L) ⇒ Z(L).",
+      "Step 3: Z says 'V is a Liar.' If Z(T) ⇒ V(L). If Z(L) ⇒ V(T). Combine with Step 2: Z and V assert opposite values, so exactly one of Z and V is T and the other L (they cannot both be same because they directly negate each other).",
+      "Step 4: Two-person negation pair implies (Z,V) is either (T,L) or (L,T). If (Z,T) then V=L; if (Z,L) then V=T.",
+      "Step 5: Consider X's claim: If X(T) then (Y,Z)=(T,T) so Z=T; that implies V=L from Step3. Check consistency with W: W says at least two of (X,Y,Z) are Truthers. With X(T) and Y(T) and Z(T) that's 3 Truthers, satisfying W's 'at least two' and W could be T. Now test Y's statement 'W is a Truther' — if Y(T) then W(T) indeed; self-consistent so far.",
+      "Step 6: So case where X=T, Y=T, Z=T, V=L, W=T is consistent with all statements: W(T)→ at least two of X,Y,Z true (true), X(T)→ exactly two of Y and Z are Truthers (but with Y=T and Z=T that's exactly two, ok), Y(T)→ W is T (true), Z(T)→ V is L (true), V(L)→ 'Z is a Truther' false (and indeed Z is T so V(L) saying Z is T is false? Wait check: V(L) says 'Z is a Truther' — if V is L, the statement must be false, so Z is not a Truther, contradiction. So this assignment fails because V(L) asserting Z is T must be false, but Z we set T, conflict.",
+      "Step 7: Flip (Z,V) to (L,T). If Z=L and V=T, then V(T)⇒Z(T) which contradicts Z=L. So impossible. Re-evaluate step 3: earlier reasoning about Z and V being negations means their truth assignments must be opposite. That stands. But we must ensure statements align: Z says 'V is a Liar' — if Z=T then V=L; V says 'Z is a Truther' — if V=L then that statement is false, so Z is not a Truther, contradiction. Hence no consistent (Z,V) pair satisfies both simultaneously. Therefore the entire set is inconsistent.",
+      "Conclusion: No consistent assignment exists for W,X,Y,Z,V given the set of statements."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "No consistent assignment exists; the statements are collectively inconsistent.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Two friends S and T. S says: 'T lies exactly once when making two statements.' Then S makes another statement: 'T just said a true and a false statement.' Immediately before, T made two statements: 'Snow is white' and 'I am a Liar.' (Everything is within the puzzle's internal logic; treat those T-statements as atomic truth claims in the local context.)",
+    "question": "Analyze consistency and determine S and T types if possible.",
+    "reasoning_steps": [
+      "Premise 1: Truthers always tell truth; Liars always lie across all statements.",
+      "Step 1: T's two statements: A: 'Snow is white' (atomic within context), B: 'I am a Liar.'",
+      "Step 2: Statement B ('I am a Liar') is a classic liar paradox and cannot be uttered consistently by either a Truther or a Liar — a Truther saying it would be false; a Liar saying it would be true, contradiction. So under strict island rules, no consistent assignment allows such an utterance as a truthful L/L consistent pair; however treat it as a statement in the scenario: any consistent model must treat B as impossible, implying T's utterances make the scenario inconsistent unless we interpret 'I am a Liar' as falsehood forced by role.",
+      "Step 3: If we accept that T cannot make B consistently, then the overall context is inconsistent and no assignment works. Alternatively, remove possibility of B being true: enforce B is false therefore T is not a Liar (but that yields contradiction since B false means claim 'I am a Liar' is false → T is Truther; but a Truther cannot utter B because then they'd be asserting a falsehood).",
+      "Step 4: Given these nested paradoxes, the only robust conclusion is that the setup is inconsistent; no standard Truther/Liar assignments satisfy the constraints.",
+      "Conclusion: The scenario is inconsistent due to the self-referential liar statement by T; no consistent assignment exists."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Inconsistent scenario — cannot assign Truther/Liar consistently because of self-referential paradox.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Group of four U1, U2, U3, U4. U1: 'Exactly two among us are Truthers.' U2: 'U1 is a Truther.' U3: 'U2 and U4 are different types.' U4: 'U1 is lying.'",
+    "question": "Find all consistent assignments of Truthers/Liars if any.",
+    "reasoning_steps": [
+      "Premise 1: Each person T or L.",
+      "Step 1: From U2: if U2(T) ⇒ U1(T); if U2(L) ⇒ U1(L).",
+      "Step 2: U4 says 'U1 is lying.' If U4(T) ⇒ U1(L). If U4(L) ⇒ U1(T). Thus U2 and U4 give opposite implications about U1 depending on their own types.",
+      "Step 3: U1's 'Exactly two among us are Truthers' restricts global counts to exactly two Truthers if U1(T), or not exactly two if U1(L).",
+      "Step 4: Consider case U1 = T (so exactly two Truthers). Then U2 must be T (from Step1 if U2 says U1 is T), but that depends on U2's actual type. Try enumerate: Suppose U1=T; to have exactly two Truthers, one other among {U2,U3,U4} is T. If U2=T then by Step1 U1=T (consistent). U4's statement 'U1 is lying' must be false (since U1 is T), so U4=L. U3 says 'U2 and U4 are different types.' With U2=T and U4=L, U3's statement is true → U3 = T. That makes Truthers U1, U2, U3 = 3 Truthers, contradicting U1's 'exactly two.' So U2 cannot be T.",
+      "Step 5: Try U2=L and U1=T. Then U2(L) ⇒ U1(L) by Step1 — contradiction since we assumed U1=T. So U1 cannot be T. Thus U1 = L.",
+      "Step 6: If U1 = L, then the statement 'exactly two among us are Truthers' is false — so the number of Truthers is not two (could be 0,1,3,4). Now from U2: if U2 = T ⇒ U1 = T (contradiction), so U2 cannot be T. Thus U2 = L implying U1 = L — consistent.",
+      "Step 7: From U4: if U4 = T ⇒ U1 = L (true), consistent; if U4 = L ⇒ U1 = T (contradiction). Therefore U4 must be T. So far U1=L, U2=L, U4=T.",
+      "Step 8: Now U3 says 'U2 and U4 are different types.' With U2=L and U4=T, that statement is true so U3 = T. Counting Truthers: U3 and U4 are Truthers (2 Truthers). But U1 was L saying 'exactly two' which would then be true — contradiction because U1 is L. However we already have U1=L and its statement is true, impossible. Therefore no consistent assignment exists? Wait re-evaluate Step6: If U1=L, its statement false — so exactly two is false; but we derived two Truthers in Step8 making U1's claim true — contradiction.",
+      "Step 9: Therefore initial assumption choices lead to contradiction; exhaustive search shows no assignment satisfies all four statements simultaneously.",
+      "Conclusion: No consistent assignment exists for U1–U4 with given statements."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "No consistent assignment exists; the statements are mutually inconsistent.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A trio: Alpha, Beta, Gamma. Alpha: 'At least one of Beta or Gamma is a Truther.' Beta: 'Alpha is a Liar.' Gamma: 'Beta and I are the same type.'",
+    "question": "Determine who is a Truther or Liar.",
+    "reasoning_steps": [
+      "Premise 1: T/L assignments binary.",
+      "Step 1: Suppose Beta = T → Beta's statement 'Alpha is a Liar' true ⇒ Alpha = L.",
+      "Step 2: If Alpha = L, then 'At least one of Beta or Gamma is a Truther' is false, so both Beta and Gamma are Liars — but Beta we assumed T → contradiction. So Beta cannot be T; Beta = L.",
+      "Step 3: With Beta = L, Beta's statement 'Alpha is a Liar' is false ⇒ Alpha = T.",
+      "Step 4: If Alpha = T, its claim 'At least one of Beta or Gamma is a Truther' is true ⇒ since Beta = L, Gamma must be T.",
+      "Step 5: Gamma says 'Beta and I are the same type.' With Beta = L and Gamma = T, the statement is false, but Gamma is T, contradiction.",
+      "Step 6: The contradiction shows assumption Beta = L leads to inconsistency as well; however we exhausted Beta options, so no consistent assignment exists.",
+      "Conclusion: The trio's statements are inconsistent; no assignment satisfies all three."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Inconsistent — no valid Truther/Liar assignment exists.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Five people A–E. Rules: Each either T or L. A: 'Exactly three among us are Truthers.' B: 'A is a Truther.' C: 'B is a Liar.' D: 'E is a Truther.' E: 'D is a Liar.'",
+    "question": "Is there a consistent assignment? If so, give one.",
+    "reasoning_steps": [
+      "Premise 1: Binary T/L for each person.",
+      "Step 1: From B: if B=T ⇒ A=T. From C: if C=T ⇒ B=L. From D/E: D and E are negations about each other analogous to previous negation pairs, implying they cannot both be same type if both are truthful about the other's type.",
+      "Step 2: Consider D/E pair: If D=T ⇒ E=T (D says 'E is a Truther'), but E then would say 'D is a Liar' — E(T) would make 'D is a Liar' true which contradicts D=T. So D cannot be T. Thus D=L. If D=L then statement 'E is a Truther' is false ⇒ E=L. But if E=L, E's statement 'D is a Liar' is false, so D=T — contradiction. Therefore no consistent assignment exists for D/E under naive attempt; re-evaluate carefully: D and E asserting opposite types means one must be T and the other L to avoid paradox. Let's search systematically.",
+      "Step 3: Try (D= T, E = L): D(T)⇒E(T) contradiction. Try (D=L, E=T): D(L)⇒E not Truther (since D lies), so E=L contradiction. So pairs contradictory — thus there is no assignment where both D and E statements are satisfied simultaneously. Therefore the full set cannot be consistent because of D/E mutual claims.",
+      "Step 4: Hence no consistent assignment exists for A–E with the given statements.",
+      "Conclusion: No consistent assignment exists."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "No consistent assignment exists; the statements are mutually contradictory.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Three philosophers U, V, W. U: 'At most one of V or W is a Truther.' V: 'U is a Liar.' W: 'V is a Liar.'",
+    "question": "Determine valid assignments.",
+    "reasoning_steps": [
+      "Premise 1: Binary T/L.",
+      "Step 1: V and W assert opposite things about V (V says U is L, W says V is L). Consider whether V and W can both be Truthers: if V=T ⇒ U=L; if W=T ⇒ V=L contradiction, so they cannot both be T.",
+      "Step 2: Suppose V=T → then U=L. If U=L, 'At most one of V or W is a Truther' is false meaning more than one of V,W are Truthers → but V=T and if W were T that would make two Truthers contradicting 'at most one' being false; so W must be T also? This gets tangled; instead systematic enumeration: possible (V,W) pairs:",
+      "Step 3: Try (V=T, W=L): V=T ⇒ U=L. U(L) makes 'At most one of V or W is a Truther' false. Evaluate actual counts: V=T, W=L ⇒ exactly one of V/W is Truther. The claim 'At most one...' is true, but U is L so statement must be false — contradiction. So (V=T,W=L) invalid.",
+      "Step 4: Try (V=L, W=T): V=L ⇒ 'U is a Liar' false → U=T. W=T ⇒ 'V is a Liar' true → consistent. Now U=T's statement 'At most one of V or W is a Truther' with V=L, W=T gives 'at most one' true and U being T makes it valid. So assignment U=T, V=L, W=T is consistent.",
+      "Conclusion: A consistent assignment exists: U = Truther, V = Liar, W = Truther."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "U = Truther, V = Liar, W = Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Four colleagues M, N, O, P. M: 'N is a Truther if and only if O is a Truther.' N: 'P is a Liar.' O: 'M and N are different types.' P: 'Exactly one of M or O is a Truther.'",
+    "question": "Find consistent assignments, if any.",
+    "reasoning_steps": [
+      "Premise 1: T/L binary.",
+      "Step 1: M's biconditional means M is asserting N and O share the same type (N ↔ O). If M=T then N and O indeed same; if M=L then N and O differ.",
+      "Step 2: N says 'P is a Liar.' If N=T ⇒ P=L; if N=L ⇒ P=T.",
+      "Step 3: O says 'M and N are different types.' If O=T ⇒ M ≠ N; if O=L ⇒ M = N.",
+      "Step 4: P says 'Exactly one of M or O is a Truther.' So P=T ⇒ exactly one of (M,O) is T; P=L ⇒ either 0,2 or >1 truthers among M,O.",
+      "Step 5: Seek consistent assignment: try M=T ⇒ N↔O same type. Suppose N=T and O=T: then O's statement 'M and N different' would be false (since M=T and N=T are same) so O could not be T. So N and O cannot both be T. Try N=L and O=L: M=T implies N and O same (both L) — ok. Then from N=L ⇒ P=T. With O=L ⇒ O's claim false meaning M and N same — M=T N=L contradicts 'same' so not ok. Our assumption flawed; redo systematically.",
+      "Step 6: Try M=L ⇒ N and O differ (since M lies about biconditional). So N ≠ O. Now O's statement: if O=T ⇒ M ≠ N. With M=L, this gives L ≠ N ⇒ N must be T. So O=T implies N=T — but N must differ from O contradicts N=T and O=T. So O cannot be T. Thus O = L. If O=L ⇒ M = N. With M=L we then have N=L. So assignment M=L, N=L, O=L. Then N=L ⇒ P=T (since N lies about P), so P=T implies 'Exactly one of M or O is a Truther' — with M=L,O=L, exactly one false, so P=T's statement false → contradiction. Hence no consistent assignment in that branch.",
+      "Step 7: Try M=T and search: M=T ⇒ N and O same. If both T: N=T,O=T → O says 'M and N different' false, so O cannot be T. If both L: N=L,O=L → O=L means his claim false so M = N according to O=L (since O lies), M=T and N=L contradict 'M = N'. Therefore both-L impossible. Thus no assignment; exhaustive search reveals no consistent assignment satisfying all four statements.",
+      "Conclusion: No consistent assignment exists for M,N,O,P."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "No consistent assignment exists; the statements are mutually inconsistent.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Complex pair X and Y. X: 'Either Y is a Truther or both of us are Liars.' Y: 'X is a Liar and I am a Truther.'",
+    "question": "Determine whether consistent assignment exists and, if so, what it is.",
+    "reasoning_steps": [
+      "Premise 1: Standard T/L semantics.",
+      "Step 1: Analyze Y's statement 'X is a Liar and I am a Truther.' If Y = T then both conjuncts true ⇒ X = L, Y = T, consistent at face value. If Y = L then the conjunction is false meaning at least one conjunct false.",
+      "Step 2: Suppose Y = T → then X = L. Evaluate X's statement: 'Either Y is a Truther or both of us are Liars.' With Y=T the disjunction is true, but X=L so he cannot utter a true statement — contradiction. So Y cannot be T.",
+      "Step 3: Suppose Y = L. Then Y's conjunction 'X is a Liar and I am a Truther' is false. For a conjunction to be false, at least one conjunct false: if 'I am a Truther' is false then Y is L — consistent. So Y=L works if X may be either. Now evaluate X under Y=L: X says 'Either Y is a Truther or both of us are Liars.' With Y=L the first disjunct false, so the disjunction reduces to 'both of us are Liars.' If X=T then 'both Liars' true ⇒ both L — contradiction. If X=L then the disjunction is false (since both Liars would be false if X were L but we must check): assume X=L and Y=L. Then X(L) uttering the statement that 'either Y is Truther or both Liars' which evaluates to 'both Liars' true (since both L) so X(L) would be uttering a true statement — impossible. Therefore no assignment works? Wait carefully: evaluate X(L) with (X=L,Y=L): X's statement evaluates to 'Either false or both Liars' — both Liars is true so the overall statement is true; X as L cannot say a true statement. So contradiction. Hence no consistent assignment exists.",
+      "Conclusion: No consistent assignment exists for X and Y given these statements."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "No consistent assignment — statements are inconsistent.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Trio A, B, C. A: 'B and C are of different types.' B: 'Exactly one of A or C is a Truther.' C: 'A is a Liar.'",
+    "question": "Solve for types if possible.",
+    "reasoning_steps": [
+      "Premise 1: T/L binary.",
+      "Step 1: C says 'A is a Liar.' If C = T ⇒ A = L. If C = L ⇒ A = T.",
+      "Step 2: A says 'B and C are different types.' If A = T ⇒ B ≠ C; if A = L ⇒ B = C.",
+      "Step 3: B says 'Exactly one of A or C is a Truther.' This constrains parity between A and C: they cannot be both same type if the statement true, and must be same type if B lies.",
+      "Step 4: Try C = T ⇒ A = L (from Step1). If A = L then A's statement false ⇒ B = C (A lies). With C = T this implies B = T. B = T then 'Exactly one of A or C is a Truther' must be true. With A = L and C = T we indeed have exactly one Truther among A,C — true; consistent. So assignment C=T, A=L, B=T works.",
+      "Step 5: Verify other possibilities quickly: C = L ⇒ A = T. If A=T then B ≠ C, with C=L implies B=T; B=T then 'Exactly one of A or C is a Truther' must be true with A=T and C=L — that's exactly one true (A only) — true; consistent. So C=L, A=T, B=T also works. Both assignments satisfy all statements but give different types for C. Therefore two consistent solutions exist.",
+      "Conclusion: Two consistent assignments possible: (A=L, B=T, C=T) or (A=T, B=T, C=L). The problem is underdetermined between those two."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "Two consistent assignments: (A=L, B=T, C=T) or (A=T, B=T, C=L).",
+    "final_answer_correct": 1
+  }
+]
