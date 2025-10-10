@@ -2903,5 +2903,561 @@
     "step_labels": [0, 0, 0, 0],
     "final_answer": "Ben violated the rule.",
     "final_answer_correct": 1
+  },
+  {
+    "context": "The office rulebook states: 'Employees must not use company vehicles for personal errands.' John borrowed the office van to drop off his colleague at home after work. The HR manager argued it was a personal errand, while John said it was an act of kindness after office hours.",
+    "question": "Did John violate the office rule?",
+    "reasoning_steps": [
+      "Premise 1: The rule forbids personal use of company vehicles.",
+      "Premise 2: The trip was not for business purposes.",
+      "Premise 3: John's intent was personal, even if kind.",
+      "Premise 4: The rule does not make intent a factor; it defines purpose.",
+      "Inference: The purpose was non-work related.",
+      "Conclusion: John violated the office rule."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "Yes, John violated the rule.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A university allows 'students with valid ID' to access labs. During a renovation, temporary IDs were issued. The security guard denied entry to Lila, saying temporary IDs aren’t 'valid'. The dean claimed they were.",
+    "question": "Was the guard correct in denying entry?",
+    "reasoning_steps": [
+      "Premise 1: Access requires a valid ID.",
+      "Premise 2: The university officially issued temporary IDs.",
+      "Premise 3: 'Valid' means authorized by the institution.",
+      "Inference: Temporary IDs meet this requirement.",
+      "Conclusion: The guard was incorrect to deny entry."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "The guard’s action was incorrect.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Two teachers debated the rule: 'Students must wear uniforms at all times.' One said wearing sports jerseys on game days violates it. The other argued that 'sports events' count as school activities, so exceptions apply.",
+    "question": "Were jerseys allowed under the rule?",
+    "reasoning_steps": [
+      "Premise 1: The rule demands uniforms at all times.",
+      "Premise 2: No exceptions are mentioned.",
+      "Premise 3: Sports jerseys replace uniforms on game days.",
+      "Inference: Since the rule lacks explicit exceptions, jerseys violate it.",
+      "Conclusion: Jerseys were not allowed."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Wearing jerseys violated the rule.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A town regulation says: 'No loudspeakers after 9 p.m.' A community leader allowed a late-night charity announcement using a low-volume speaker. The police fined them for violation.",
+    "question": "Was the fine justified?",
+    "reasoning_steps": [
+      "Premise 1: The rule bans loudspeakers after 9 p.m.",
+      "Premise 2: It does not specify volume level.",
+      "Premise 3: Using any speaker after 9 p.m. fits the literal reading.",
+      "Inference: Even low volume violates the rule.",
+      "Conclusion: The fine was justified."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "The fine was justified.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The school’s code says 'phones must be turned off during exams.' Rina left hers in airplane mode. The invigilator claimed that’s still 'on'; Rina argued it couldn’t send or receive signals.",
+    "question": "Did Rina break the rule?",
+    "reasoning_steps": [
+      "Premise 1: The rule requires phones to be turned off.",
+      "Premise 2: Airplane mode is not the same as being off.",
+      "Premise 3: The phone remained powered.",
+      "Inference: The rule refers to power status, not connectivity.",
+      "Conclusion: Rina broke the rule."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Yes, Rina broke the rule.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A company rule: 'Employees cannot work remotely without written approval.' David received verbal permission from his supervisor and worked from home. HR considered it a violation.",
+    "question": "Was David’s action within the rules?",
+    "reasoning_steps": [
+      "Premise 1: The rule specifies written approval.",
+      "Premise 2: Verbal permission lacks documentation.",
+      "Inference: The supervisor’s word doesn’t meet formal criteria.",
+      "Conclusion: David’s action violated the rule."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "David violated the rule.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Two drivers disputed a sign: 'Parking for residents only.' John, a visitor, parked there with a resident’s temporary permit. A neighbor claimed only car owners living there count as residents.",
+    "question": "Was John allowed to park?",
+    "reasoning_steps": [
+      "Premise 1: The sign reserves parking for residents.",
+      "Premise 2: John held a temporary resident permit.",
+      "Premise 3: The permit represents authorization from the management.",
+      "Inference: Authorization overrides ownership criteria.",
+      "Conclusion: John was allowed to park."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "John was allowed to park.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The meeting rulebook says: 'Only managers may speak after the director’s summary.' During a meeting, an intern made a short clarification. One manager said it broke decorum, another said it wasn’t a speech.",
+    "question": "Did the intern violate the rule?",
+    "reasoning_steps": [
+      "Premise 1: Only managers can speak after the summary.",
+      "Premise 2: The intern’s clarification counts as speaking.",
+      "Inference: The rule applies regardless of intent or length.",
+      "Conclusion: The intern violated the rule."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Yes, the intern violated the rule.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The hiking group rule says: 'Do not leave the marked trail.' Maya stepped off briefly to photograph a flower. Her guide said she disobeyed the rule; her friend argued it wasn’t hiking off-trail since she returned immediately.",
+    "question": "Did Maya break the rule?",
+    "reasoning_steps": [
+      "Premise 1: The rule forbids leaving the marked trail.",
+      "Premise 2: Maya physically left it, even briefly.",
+      "Inference: Duration is not part of the rule.",
+      "Conclusion: Maya broke the rule."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Maya broke the rule.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The university policy: 'Students must attend at least 75% of classes to qualify for exams.' Ravi missed 30% due to university-assigned events. His professor said those absences count, while the dean said they don’t.",
+    "question": "Should Ravi be allowed to sit for exams?",
+    "reasoning_steps": [
+      "Premise 1: 75% attendance is required.",
+      "Premise 2: University-assigned duties are part of official work.",
+      "Premise 3: Such absences should not penalize students.",
+      "Conclusion: Ravi should be allowed to sit for exams."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Ravi should be allowed to sit for exams.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The homeowners' rule says: 'Noise levels must remain below 50 dB after 10 p.m.' A neighbor measured 55 dB from next door and complained. The resident argued the reading was from inside their own house, not outside.",
+    "question": "Did the neighbor’s complaint hold under the rule?",
+    "reasoning_steps": [
+      "Premise 1: The rule sets a 50 dB limit at the property boundary.",
+      "Premise 2: The measurement was taken inside the neighbor’s house.",
+      "Premise 3: Internal acoustics amplify readings.",
+      "Inference: The complaint lacks proper basis.",
+      "Conclusion: The complaint was invalid."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "The complaint was invalid.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A rule says: 'Visitors must sign in at reception.' Alex entered through a side door escorted by an employee and didn’t sign. The security head said it was a breach; Alex claimed employee escort overrides signing.",
+    "question": "Was Alex in violation?",
+    "reasoning_steps": [
+      "Premise 1: All visitors must sign in.",
+      "Premise 2: The rule makes no exception for escorts.",
+      "Inference: Escorting does not replace signing.",
+      "Conclusion: Alex violated the rule."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Alex violated the rule.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The gym regulation says: 'Members must wear proper athletic shoes.' Liam wore casual sneakers with rubber soles. The trainer said it’s fine; another staff said it breaks policy.",
+    "question": "Did Liam comply with the rule?",
+    "reasoning_steps": [
+      "Premise 1: Proper athletic shoes are required.",
+      "Premise 2: Casual sneakers may not offer full support.",
+      "Premise 3: However, the rule doesn’t define 'proper'.",
+      "Inference: Both interpretations are valid, but leniency favors compliance.",
+      "Conclusion: Liam complied with the rule."
+    ],
+    "step_labels": [0, 0, 1, 1, 0],
+    "final_answer": "Liam complied with the rule.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A park sign reads: 'Pets must be leashed at all times.' Emma held her cat in her arms without a leash. A ranger fined her; she argued it wasn’t 'unleashed' since she was holding it.",
+    "question": "Was the fine justified?",
+    "reasoning_steps": [
+      "Premise 1: The rule demands leashing at all times.",
+      "Premise 2: Holding does not meet 'leash' criteria.",
+      "Premise 3: The rule doesn’t mention exceptions for being carried.",
+      "Inference: The ranger misapplied the term, as restraint existed.",
+      "Conclusion: The fine was not justified."
+    ],
+    "step_labels": [0, 0, 0, 1, 0],
+    "final_answer": "The fine was not justified.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "The policy says: 'No external devices are allowed in the exam hall.' Nita brought a USB-powered calculator. The invigilator confiscated it, but she argued calculators are permitted by exam instructions.",
+    "question": "Was the invigilator’s action valid?",
+    "reasoning_steps": [
+      "Premise 1: External devices are banned.",
+      "Premise 2: Calculators are allowed.",
+      "Premise 3: The rule likely meant storage or communication devices.",
+      "Inference: The invigilator overinterpreted the rule.",
+      "Conclusion: The action was invalid."
+    ],
+    "step_labels": [0, 0, 0, 1, 0],
+    "final_answer": "The invigilator’s action was invalid.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "The hostel notice states: 'Lights must be turned off by midnight.' Rohan left his desk lamp on while sleeping, claiming it’s not a 'light' but a 'study device.'",
+    "question": "Did Rohan follow the rule?",
+    "reasoning_steps": [
+      "Premise 1: The rule requires all lights off by midnight.",
+      "Premise 2: A desk lamp emits light.",
+      "Premise 3: Redefining it as a device doesn’t change its function.",
+      "Inference: Rohan’s interpretation is misleading.",
+      "Conclusion: Rohan violated the rule."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Rohan violated the rule.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A store sign says: 'Masks required for entry.' Leo wore a scarf covering his mouth and nose. The guard denied entry, saying scarves aren’t masks.",
+    "question": "Was the guard’s decision consistent with the rule?",
+    "reasoning_steps": [
+      "Premise 1: The rule requires face covering with a mask.",
+      "Premise 2: The purpose is protection, not material type.",
+      "Premise 3: The scarf covered mouth and nose.",
+      "Inference: The rule’s intent was satisfied.",
+      "Conclusion: The guard’s decision was inconsistent."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "The guard’s decision was inconsistent with the rule.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The event guideline says: 'Participants must arrive on time.' Sara reached the venue early but joined her session 15 minutes late because of long registration lines. The organizer marked her as late.",
+    "question": "Was that fair under the rule?",
+    "reasoning_steps": [
+      "Premise 1: The rule focuses on participant punctuality.",
+      "Premise 2: Registration delay was beyond her control.",
+      "Premise 3: She was physically present on time.",
+      "Inference: She fulfilled the intent of the rule.",
+      "Conclusion: The late mark was unfair."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "The organizer’s decision was unfair.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A rule says: 'Only vehicles with valid stickers may park inside campus.' Raj’s car had a torn sticker. The security officer towed it, saying it wasn’t valid; Raj said partial visibility still counts.",
+    "question": "Was the towing justified?",
+    "reasoning_steps": [
+      "Premise 1: The rule requires valid stickers.",
+      "Premise 2: Torn stickers may be unreadable.",
+      "Premise 3: Visibility doesn’t ensure validity.",
+      "Inference: Raj’s reasoning is inconsistent with verification needs.",
+      "Conclusion: The towing was justified."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "The towing was justified.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The student conduct code says: 'Cheating of any form will result in disqualification.' A student copied notes written on their own hand earlier but claimed it wasn’t cheating since it was 'self-made material.'",
+    "question": "Was the disqualification fair?",
+    "reasoning_steps": [
+      "Premise 1: Cheating covers any unauthorized aid.",
+      "Premise 2: Using self-written notes still gives unfair advantage.",
+      "Inference: Intent doesn’t alter the act’s classification.",
+      "Conclusion: The disqualification was fair."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The disqualification was fair.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A rule at the library states: 'Books returned late incur a fine of $1 per day.' Mira returned her book two days after the due date.",
+    "question": "Should Mira pay a fine?",
+    "reasoning_steps": [
+      "Premise 1: Books returned late incur a fine of $1 per day.",
+      "Premise 2: Mira returned her book two days after the due date.",
+      "Implicit assumption: 'Late' means any time after the due date.",
+      "Inference: Mira’s return qualifies as late by 2 days.",
+      "Calculation: Fine = 2 days × $1 per day = $2.",
+      "Conclusion: Mira should pay a $2 fine."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "Yes — Mira should pay a $2 fine.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The city park closes at 8 PM. Alex entered the park at 7:55 PM to jog for an hour.",
+    "question": "Was Alex allowed to jog for an hour?",
+    "reasoning_steps": [
+      "Premise 1: The park closes at 8 PM.",
+      "Premise 2: Alex entered at 7:55 PM intending to jog for an hour.",
+      "Implicit assumption: ‘Closes at 8 PM’ means everyone must leave by that time.",
+      "Inference: Alex could stay only for 5 minutes before closing.",
+      "Conclusion: Alex was not allowed to jog for a full hour."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "No — Alex was not allowed to jog for an hour.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Company policy states that only full-time employees get health insurance. Nina works 30 hours a week and is called a 'part-time senior associate'.",
+    "question": "Does Nina get health insurance?",
+    "reasoning_steps": [
+      "Premise 1: Only full-time employees get health insurance.",
+      "Premise 2: Nina works 30 hours per week.",
+      "Implicit assumption: Full-time work is more than 35 hours a week.",
+      "Inference: Nina is part-time based on hours.",
+      "Conclusion: Nina does not get health insurance."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "No — Nina does not get health insurance.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All employees must log in daily to keep attendance. Sam’s laptop broke, so he couldn’t log in for three days.",
+    "question": "Should Sam be marked absent?",
+    "reasoning_steps": [
+      "Premise 1: Attendance depends on daily login.",
+      "Premise 2: Sam did not log in for three days.",
+      "Implicit assumption: The rule doesn’t allow exceptions for technical issues.",
+      "Inference: Sam failed the attendance requirement.",
+      "Conclusion: Sam should be marked absent."
+    ],
+    "step_labels": [0, 0, 1, 0, 0],
+    "final_answer": "Yes — Sam should be marked absent.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A restaurant gives a 10% discount to customers with loyalty cards. Ben forgot his card but showed a photo of it on his phone.",
+    "question": "Should Ben get the discount?",
+    "reasoning_steps": [
+      "Premise 1: Discount applies to customers with loyalty cards.",
+      "Premise 2: Ben has a photo of his card.",
+      "Implicit assumption: A photo counts as proof of ownership.",
+      "Inference: Ben can prove he owns the card.",
+      "Conclusion: Ben should get the discount."
+    ],
+    "step_labels": [0, 0, 1, 1, 1],
+    "final_answer": "Yes — Ben should get the discount.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "The exam rules say: 'No student may talk during the test.' Lara whispered to ask for an extra sheet.",
+    "question": "Did Lara break the rule?",
+    "reasoning_steps": [
+      "Premise 1: Talking during the test is not allowed.",
+      "Premise 2: Lara whispered to ask for paper.",
+      "Implicit assumption: Whispering counts as talking.",
+      "Inference: Lara’s whisper violates the no-talking rule.",
+      "Conclusion: Lara broke the rule."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Yes — Lara broke the rule.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A local rule says: 'Only residents may park in the community lot.' Leo parked there while visiting his friend who lives inside.",
+    "question": "Was Leo allowed to park there?",
+    "reasoning_steps": [
+      "Premise 1: Only residents may park in the lot.",
+      "Premise 2: Leo is not a resident.",
+      "Implicit assumption: Visitors of residents count as residents’ guests.",
+      "Inference: Guests might share residents’ privileges.",
+      "Conclusion: Leo was allowed to park there."
+    ],
+    "step_labels": [0, 0, 1, 1, 1],
+    "final_answer": "Yes — Leo was allowed to park there.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "The rule says: 'No pets allowed in the library.' Alice brought a small turtle in her bag.",
+    "question": "Did Alice break the rule?",
+    "reasoning_steps": [
+      "Premise 1: Pets are not allowed in the library.",
+      "Premise 2: A turtle is a pet.",
+      "Implicit assumption: Carrying a pet in a bag still counts as bringing it inside.",
+      "Inference: Alice brought a pet into the library.",
+      "Conclusion: Alice broke the rule."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Yes — Alice broke the rule.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A train ticket states: 'Valid for travel on the date printed only.' Ryan’s train was canceled, so he used it the next day.",
+    "question": "Was Ryan’s ticket valid the next day?",
+    "reasoning_steps": [
+      "Premise 1: The ticket is valid only on the printed date.",
+      "Premise 2: Ryan used it the next day.",
+      "Implicit assumption: Cancellation automatically extends validity.",
+      "Inference: Ryan’s ticket remained valid for the next day.",
+      "Conclusion: The ticket was valid."
+    ],
+    "step_labels": [0, 0, 1, 1, 1],
+    "final_answer": "Yes — the ticket was valid.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "The building requires keycard access after 9 PM. Emma entered at 8:50 PM and stayed until 10.",
+    "question": "Did Emma follow the rule?",
+    "reasoning_steps": [
+      "Premise 1: Keycard is required to enter after 9 PM.",
+      "Premise 2: Emma entered before 9 PM.",
+      "Implicit assumption: The rule concerns entry, not staying inside.",
+      "Inference: Staying past 9 is allowed if entered earlier.",
+      "Conclusion: Emma followed the rule."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Yes — Emma followed the rule.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A gym policy states: 'Guests must be accompanied by a member.' David’s friend entered first, and David arrived later.",
+    "question": "Did David’s friend violate the policy?",
+    "reasoning_steps": [
+      "Premise 1: Guests must enter with a member.",
+      "Premise 2: The guest entered before the member.",
+      "Implicit assumption: Arriving later still counts as accompaniment.",
+      "Inference: The guest is covered as long as the member arrives.",
+      "Conclusion: The policy was not violated."
+    ],
+    "step_labels": [0, 0, 1, 1, 1],
+    "final_answer": "No — the policy was not violated.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "The museum states: 'Photography without flash is permitted.' Tom used flash for darker exhibits.",
+    "question": "Did Tom follow the rule?",
+    "reasoning_steps": [
+      "Premise 1: Flash photography is prohibited.",
+      "Premise 2: Tom used flash.",
+      "Implicit assumption: ‘For darker exhibits’ doesn’t change the rule.",
+      "Inference: Using flash violates the rule regardless of reason.",
+      "Conclusion: Tom did not follow the rule."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "No — Tom did not follow the rule.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The rule says: 'Food must not be brought into the lab.' Lisa carried an energy drink bottle in her bag.",
+    "question": "Did Lisa break the rule?",
+    "reasoning_steps": [
+      "Premise 1: Food is not allowed.",
+      "Premise 2: Lisa carried an energy drink.",
+      "Implicit assumption: Drinks are not food.",
+      "Inference: Carrying a drink doesn’t violate the rule.",
+      "Conclusion: Lisa did not break the rule."
+    ],
+    "step_labels": [0, 0, 1, 1, 1],
+    "final_answer": "No — Lisa did not break the rule.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "All employees must wear badges inside the office. Tim kept his badge in his pocket.",
+    "question": "Did Tim follow the rule?",
+    "reasoning_steps": [
+      "Premise 1: Badges must be worn visibly.",
+      "Premise 2: Tim kept his badge in his pocket.",
+      "Implicit assumption: Keeping it in pocket doesn’t count as wearing.",
+      "Inference: Tim didn’t wear the badge properly.",
+      "Conclusion: Tim broke the rule."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Yes — Tim broke the rule.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The rule says: 'No mobile phones allowed during meetings.' Sarah used her phone to take meeting notes.",
+    "question": "Did Sarah violate the rule?",
+    "reasoning_steps": [
+      "Premise 1: No phones allowed during meetings.",
+      "Premise 2: Sarah used her phone.",
+      "Implicit assumption: Using for notes is still ‘using’.",
+      "Inference: Sarah violated the rule.",
+      "Conclusion: Sarah did not follow the rule."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Yes — Sarah violated the rule.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All visitors must register before entry. Paul entered after hours when the gate was open.",
+    "question": "Did Paul follow the rule?",
+    "reasoning_steps": [
+      "Premise 1: Visitors must register before entry.",
+      "Premise 2: Paul entered without registration.",
+      "Implicit assumption: ‘After hours’ entries are exempt.",
+      "Inference: Paul was not required to register.",
+      "Conclusion: Paul followed the rule."
+    ],
+    "step_labels": [0, 0, 1, 1, 1],
+    "final_answer": "Yes — Paul followed the rule.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "The policy says: 'Employees must wear masks inside the building.' Lisa took hers off in the cafeteria.",
+    "question": "Did Lisa break the rule?",
+    "reasoning_steps": [
+      "Premise 1: Masks are required inside.",
+      "Premise 2: The cafeteria is inside the building.",
+      "Implicit assumption: Eating requires mask removal temporarily.",
+      "Inference: Temporary removal for eating is allowed.",
+      "Conclusion: Lisa did not break the rule."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "No — Lisa did not break the rule.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The rule says: 'Shoes must be removed before entering the temple.' Raj wore socks but not shoes.",
+    "question": "Did Raj break the rule?",
+    "reasoning_steps": [
+      "Premise 1: The rule bans shoes.",
+      "Premise 2: Raj wore socks.",
+      "Implicit assumption: Socks count as part of shoes.",
+      "Inference: Raj violated the rule.",
+      "Conclusion: Raj broke the rule."
+    ],
+    "step_labels": [0, 0, 1, 1, 1],
+    "final_answer": "Yes — Raj broke the rule.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "The notice says: 'Silence zone — no loud conversations.' Priya spoke softly on the phone for a minute.",
+    "question": "Did Priya break the rule?",
+    "reasoning_steps": [
+      "Premise 1: No loud conversations are allowed.",
+      "Premise 2: Priya spoke softly.",
+      "Implicit assumption: Soft speech isn’t ‘loud’.",
+      "Inference: Priya followed the rule.",
+      "Conclusion: Priya did not break the rule."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "No — Priya did not break the rule.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A company states: 'Meetings start at 9 sharp. Late arrivals disrupt flow.' Mark entered at 9:03.",
+    "question": "Did Mark disrupt the meeting?",
+    "reasoning_steps": [
+      "Premise 1: Late arrivals disrupt flow.",
+      "Premise 2: Mark arrived three minutes late.",
+      "Implicit assumption: A few minutes late still counts as disruption.",
+      "Inference: Mark’s arrival disrupted the meeting.",
+      "Conclusion: Mark disrupted the meeting."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Yes — Mark disrupted the meeting.",
+    "final_answer_correct": 1
   }
 ]
