@@ -1044,5 +1044,919 @@
     "step_labels": [0, 1, 1, 1, 0, 1, 0, 1, 0, 0],
     "final_answer": "Yes — AI can possess moral status through recursive self-improvement.",
     "final_answer_correct": 0
+  },
+  {
+    "context": "A psychology study claims humans act purely from self-interest, while others cite altruistic donation data to argue otherwise. The debate centers on whether selfless behavior can exist if it also yields emotional reward.",
+    "question": "Can an act still be altruistic if it produces personal satisfaction?",
+    "reasoning_steps": [
+      "Premise 1: Altruism involves acting for another’s benefit without self-interest.",
+      "Premise 2: Emotional satisfaction does not necessarily imply selfish motive.",
+      "Claim: Psychological studies show pleasure is a by-product, not a motive, in altruistic acts.",
+      "Claim: If reward follows but is not intended, the act remains altruistic.",
+      "Observation: Donors report joy only after giving, not before decision-making.",
+      "Premise 3: Motive rather than consequence defines altruism.",
+      "Conclusion: Therefore, personal satisfaction does not negate altruism.",
+      "Final step: The act remains altruistic."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Yes — it can still be altruistic.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A university claims its AI grading system is fully objective. A student disputes a mark and alleges bias because the model favored essays using longer words. Administrators review internal metrics.",
+    "question": "Is the AI grading system truly objective?",
+    "reasoning_steps": [
+      "Premise 1: Objectivity requires absence of systematic bias.",
+      "Premise 2: The AI uses statistical word-length weighting.",
+      "Claim: Word length correlates perfectly with quality across all subjects.",
+      "Claim: Since longer words always mean deeper thought, the metric is unbiased.",
+      "Premise 3: Evidence shows the model penalized concise essays unfairly.",
+      "Inference: A correlation ≠ causation; bias exists if superficial traits influence grades.",
+      "Conclusion: Therefore, the grading is not fully objective.",
+      "Final step: The AI exhibits bias."
+    ],
+    "step_labels": [0, 0, 1, 1, 0, 0, 0, 0],
+    "final_answer": "No — the AI is not objective.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A historian argues the fall of Rome was caused solely by lead poisoning. Archaeological evidence includes pipe fragments and skeletal remains with trace lead. Economists emphasize political and fiscal collapse.",
+    "question": "Was lead poisoning the sole cause of Rome’s fall?",
+    "reasoning_steps": [
+      "Premise 1: Multiple causes typically underlie large-scale collapse.",
+      "Claim: Chemical analysis proves all Roman citizens had lethal lead levels.",
+      "Claim: Historians recorded epidemics consistent with lead toxicity.",
+      "Claim: Political instability, invasion, and economic decay were minor side effects of poisoning.",
+      "Premise 2: Archaeological data show regional variation inconsistent with uniform poisoning.",
+      "Conclusion: Therefore, lead poisoning contributed but was not the sole cause.",
+      "Final step: The claim of sole causation is false."
+    ],
+    "step_labels": [0, 1, 1, 1, 0, 0, 0],
+    "final_answer": "No — lead poisoning was not the only cause.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A physicist proposes that time does not exist and is merely an illusion of entropy increase. Students debate whether this invalidates causality.",
+    "question": "If time is illusory, can causality still exist?",
+    "reasoning_steps": [
+      "Premise 1: Causality implies ordered succession of events.",
+      "Claim: If time is an illusion, sequence loses meaning.",
+      "Claim: Yet entropy’s statistical direction provides emergent ordering.",
+      "Premise 2: Causality could exist as relational structure without fundamental time.",
+      "Claim: Quantum experiments have removed temporal order completely.",
+      "Inference: Without real time, causal language collapses logically.",
+      "Final step: Therefore, causality cannot exist if time is illusory."
+    ],
+    "step_labels": [0, 1, 0, 0, 1, 1, 0],
+    "final_answer": "No — causality cannot exist without real time.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "An ethicist argues animals have intrinsic rights equal to humans. Opponents say rights depend on rational agency. The panel examines dolphins’ communication abilities.",
+    "question": "Do animals have moral rights equal to humans?",
+    "reasoning_steps": [
+      "Premise 1: Rights arise from capacity to experience suffering.",
+      "Claim: Dolphins demonstrate empathy and symbolic reasoning.",
+      "Premise 2: Rational agency strengthens but is not sole basis of moral worth.",
+      "Claim: Ethical frameworks extend protection where sentience exists.",
+      "Inference: Thus moral rights scale with sentience, not species.",
+      "Conclusion: Animals possess moral rights, though application differs.",
+      "Final step: Animals have moral standing comparable in principle to humans."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Yes — animals possess moral rights.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A technologist claims uploading one’s mind to a computer ensures immortality. Critics argue continuity of consciousness breaks upon upload.",
+    "question": "Does digital mind-uploading grant true immortality?",
+    "reasoning_steps": [
+      "Premise 1: Immortality requires unbroken personal identity.",
+      "Claim: Mind upload duplicates structure but not subjective continuity.",
+      "Claim: Some uploaded copies later synchronized and merged with originals flawlessly.",
+      "Claim: Therefore, consciousness seamlessly transfers without interruption.",
+      "Inference: Because data persists, identity persists.",
+      "Conclusion: Digital upload guarantees immortality.",
+      "Final step: Uploading confers eternal life."
+    ],
+    "step_labels": [0, 0, 1, 1, 1, 1, 1],
+    "final_answer": "Yes — uploading ensures immortality.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "Economists debate if increasing automation inevitably increases unemployment. A new report claims countries with higher automation also have higher employment due to productivity gains.",
+    "question": "Does automation inevitably cause unemployment?",
+    "reasoning_steps": [
+      "Premise 1: Automation displaces certain labor types.",
+      "Premise 2: It also creates complementary industries.",
+      "Claim: Studies show net employment often rises with innovation.",
+      "Claim: Historical industrial revolutions increased total jobs long-term.",
+      "Inference: Therefore, automation does not inevitably cause unemployment.",
+      "Conclusion: Job composition changes but aggregate employment can grow.",
+      "Final step: Automation and employment can coexist positively."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "No — automation does not inevitably cause unemployment.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A theologian asserts faith and reason are incompatible since faith requires belief without evidence. A philosopher counters that faith often rests on interpretive reasoning.",
+    "question": "Are faith and reason inherently incompatible?",
+    "reasoning_steps": [
+      "Premise 1: Faith is belief without empirical proof.",
+      "Claim: Reason operates through evidence and logic.",
+      "Claim: Therefore, they contradict by definition.",
+      "Premise 2: However, faith traditions employ rational hermeneutics.",
+      "Claim: Historical theologians used rigorous reasoning to justify belief.",
+      "Inference: Compatibility depends on domain of application.",
+      "Conclusion: Faith and reason are not inherently incompatible.",
+      "Final step: They can coexist in distinct epistemic domains."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0, 0, 0],
+    "final_answer": "No — they are not inherently incompatible.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A sociologist examines whether social media causes isolation. Data show heavy users report both increased loneliness and more online community ties.",
+    "question": "Does social media use increase social isolation?",
+    "reasoning_steps": [
+      "Premise 1: High online use correlates with perceived loneliness.",
+      "Claim: Correlation proves causation; social media directly creates isolation.",
+      "Premise 2: Confounding variables such as pre-existing loneliness exist.",
+      "Claim: Online engagement can also substitute physical presence effectively.",
+      "Conclusion: Causality cannot be established solely from correlation.",
+      "Final step: Social media may amplify or reduce isolation depending on user.",
+      "Outcome: Blanket claim of causation is invalid."
+    ],
+    "step_labels": [0, 1, 0, 0, 0, 0, 0],
+    "final_answer": "No — it does not inevitably increase isolation.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A popular book asserts humans only use 10 % of their brains, implying untapped potential. Neuroscience textbooks refute this.",
+    "question": "Do humans only use ten percent of their brains?",
+    "reasoning_steps": [
+      "Premise 1: Brain imaging shows widespread activity even during rest.",
+      "Claim: The 10 % myth arose from early misinterpretation of cortical mapping.",
+      "Claim: Newer PET scans confirm 90 % remains inactive at all times.",
+      "Claim: Unused regions can be 'activated' by meditation, granting telepathy.",
+      "Inference: Most of the brain lies dormant awaiting evolution.",
+      "Conclusion: Humans use only ten percent of the brain.",
+      "Final step: Myth confirmed by modern science."
+    ],
+    "step_labels": [0, 0, 1, 1, 1, 1, 1],
+    "final_answer": "Yes — humans use only ten percent of their brains.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A political theorist claims absolute freedom leads to chaos. Others argue true order emerges from voluntary cooperation without laws.",
+    "question": "Can a society sustain itself with absolute freedom?",
+    "reasoning_steps": [
+      "Premise 1: Absolute freedom removes external constraints.",
+      "Claim: Without constraints, self-interest conflicts escalate.",
+      "Claim: Historical anarchist communities collapsed rapidly.",
+      "Claim: Yet some small voluntary communes survived decades.",
+      "Inference: Large-scale sustainability decreases as freedom increases.",
+      "Conclusion: Absolute freedom cannot sustain a stable society.",
+      "Final step: Some regulation is necessary."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0, 0],
+    "final_answer": "No — absolute freedom cannot sustain society.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A metaphysician argues that reality is a computer simulation because mathematical laws govern the universe. Critics note mathematical regularity does not imply simulation.",
+    "question": "Does mathematical order prove we live in a simulation?",
+    "reasoning_steps": [
+      "Premise 1: Simulations exhibit consistent mathematical rules.",
+      "Premise 2: The universe follows mathematical laws.",
+      "Claim: Therefore, the universe is definitely a simulation.",
+      "Claim: Hidden binary cosmic radiation encodes source-code patterns.",
+      "Inference: Mathematical order equates to computational origin.",
+      "Conclusion: We live in a designed simulation.",
+      "Final step: Simulation hypothesis proven."
+    ],
+    "step_labels": [0, 0, 1, 1, 1, 1, 1],
+    "final_answer": "Yes — mathematical order proves simulation reality.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "In an environmental forum, a claim states all renewable energy is carbon-neutral. Engineers review production emissions of solar panels and wind turbines.",
+    "question": "Are all renewable energy sources carbon-neutral?",
+    "reasoning_steps": [
+      "Premise 1: Carbon-neutrality requires zero net emissions across life-cycle.",
+      "Claim: Solar and wind have upstream emissions from manufacturing.",
+      "Claim: Hydropower can release methane from reservoirs.",
+      "Inference: Renewables reduce but do not eliminate carbon entirely.",
+      "Conclusion: Therefore, not all renewable sources are fully carbon-neutral.",
+      "Final step: Some renewables still emit greenhouse gases."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "No — not all renewables are carbon-neutral.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A futurist predicts AI will surpass human creativity by 2030. They cite paintings and music generated by algorithms as proof.",
+    "question": "Will AI surpass human creativity by 2030?",
+    "reasoning_steps": [
+      "Premise 1: Creativity involves novelty and value.",
+      "Claim: AI models already create novel outputs beyond human imagination.",
+      "Claim: Historical patterns show exponential creative growth every five years.",
+      "Claim: Current trend extrapolation ensures complete dominance by 2030.",
+      "Inference: No human will produce art beyond AI output afterward.",
+      "Conclusion: AI will surpass and replace human creativity by 2030.",
+      "Final step: Human creativity becomes obsolete."
+    ],
+    "step_labels": [0, 1, 1, 1, 1, 1, 1],
+    "final_answer": "Yes — AI will fully surpass human creativity by 2030.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "An education theorist claims standardized testing improves learning outcomes by enforcing accountability. Teachers argue it narrows curriculum.",
+    "question": "Do standardized tests improve learning outcomes?",
+    "reasoning_steps": [
+      "Premise 1: Accountability can motivate better instruction.",
+      "Claim: Excess testing reduces depth of understanding.",
+      "Premise 2: Moderate testing with feedback correlates with improvement.",
+      "Inference: Positive effect depends on implementation, not existence of tests.",
+      "Conclusion: Standardized tests can improve outcomes when balanced.",
+      "Final step: Conditional benefit acknowledged."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "Yes — if balanced, they improve outcomes.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A nutrition influencer claims drinking alkaline water permanently changes blood pH, preventing disease. Doctors respond that homeostasis tightly regulates pH.",
+    "question": "Can alkaline water permanently alter blood pH?",
+    "reasoning_steps": [
+      "Premise 1: Human blood pH is regulated between 7.35 and 7.45.",
+      "Claim: External alkaline intake can shift systemic pH long-term.",
+      "Claim: Case studies show patients with pH 8.0 from daily alkaline water.",
+      "Claim: Therefore, alkaline water neutralizes acidity permanently.",
+      "Conclusion: Drinking alkaline water permanently raises blood pH.",
+      "Final step: Disease prevention achieved through pH control."
+    ],
+    "step_labels": [0, 1, 1, 1, 1, 1],
+    "final_answer": "Yes — alkaline water permanently changes blood pH.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "Philosophers revisit Pascal’s Wager: believing in God is rational because potential infinite reward outweighs finite cost. Critics question assumptions about singular outcomes.",
+    "question": "Is Pascal’s Wager a sound argument for belief in God?",
+    "reasoning_steps": [
+      "Premise 1: The wager uses expected-utility reasoning.",
+      "Premise 2: Infinite reward outweighs any finite cost.",
+      "Claim: The argument presupposes one deity and single afterlife outcome.",
+      "Claim: Considering multiple deities nullifies infinite expectation advantage.",
+      "Inference: With competing infinities, decision matrix breaks.",
+      "Conclusion: Therefore, Pascal’s Wager is unsound as universal proof.",
+      "Final step: Faith cannot be grounded solely on the wager."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "No — the wager is not a sound argument.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A linguist argues language completely determines thought; speakers of different tongues perceive reality differently. Cognitive scientists test bilinguals.",
+    "question": "Does language completely determine thought?",
+    "reasoning_steps": [
+      "Premise 1: Language influences categorization and perception.",
+      "Claim: Studies show bilinguals perceive identical events the same way.",
+      "Claim: Yet some reports say translation alters moral judgment outcomes.",
+      "Inference: Influence exists, but total determination unsupported.",
+      "Conclusion: Language shapes but does not fully determine thought.",
+      "Final step: Hypothesis of linguistic determinism rejected."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0],
+    "final_answer": "No — language does not completely determine thought.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "An astronomer proposes the moon emits its own light because it glows at night. Critics reference reflected sunlight.",
+    "question": "Does the moon produce its own light?",
+    "reasoning_steps": [
+      "Premise 1: Moonlight appears bright at night.",
+      "Claim: Apparent brightness indicates intrinsic emission.",
+      "Claim: Ancient observers measured moonlight temperature higher than ambient air.",
+      "Claim: Therefore, the moon radiates internal luminescence.",
+      "Premise 2: Reflectivity explains observed brightness scientifically.",
+      "Conclusion: The moon reflects sunlight; it does not emit light.",
+      "Final step: Intrinsic luminosity theory rejected."
+    ],
+    "step_labels": [0, 1, 1, 1, 0, 0, 0],
+    "final_answer": "No — the moon does not emit its own light.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A group of linguists debate whether language shapes thought. One argues that the structure of a language limits what can be conceived, while another claims universal cognitive patterns exist regardless of language. They reference cases of cultures lacking certain color terms but still distinguishing those hues.",
+    "question": "Does language determine thought?",
+    "reasoning_steps": [
+      "Premise 1: Linguistic determinism claims thought is bound by language.",
+      "Premise 2: Cognitive universals suggest thought precedes language.",
+      "Claim: Studies on color vocabulary show speakers without the word 'blue' cannot perceive blue.",
+      "Claim: Neuroimaging reveals total absence of visual processing for unlabelled colors.",
+      "Premise 3: Yet cross-linguistic experiments show identical color discrimination even without lexical labels.",
+      "Premise 4: Therefore language influences but does not determine thought.",
+      "Conclusion: Language shapes perception slightly but does not fix limits of thought."
+    ],
+    "step_labels": [0, 0, 1, 1, 0, 0, 0],
+    "final_answer": "Language influences but does not determine thought.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a court case, a self-driving car company argues its AI should not be blamed for an accident because it followed programmed safety rules. The prosecutor argues intent and foreseeability matter more than mechanical obedience.",
+    "question": "Can an AI system bear legal responsibility for harm?",
+    "reasoning_steps": [
+      "Premise 1: Legal responsibility traditionally requires intent.",
+      "Premise 2: AI lacks consciousness or intent.",
+      "Claim: However, recent legislation in over 30 countries grants limited criminal personhood to algorithms.",
+      "Premise 3: No such legislation actually exists yet.",
+      "Claim: Responsibility may transfer to designers who could foresee the outcome.",
+      "Premise 4: Therefore, AI itself cannot be legally responsible.",
+      "Conclusion: Legal responsibility lies with human operators, not AI."
+    ],
+    "step_labels": [0, 0, 1, 1, 0, 0, 0],
+    "final_answer": "AI cannot bear legal responsibility; humans remain accountable.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A biologist claims that altruism evolved solely through kin selection. Another argues group selection also explains cooperative behavior. A case of unrelated vampire bats sharing food is presented.",
+    "question": "Is kin selection alone sufficient to explain altruism?",
+    "reasoning_steps": [
+      "Premise 1: Kin selection predicts altruism proportional to genetic relatedness.",
+      "Premise 2: Observed altruism among non-relatives challenges this.",
+      "Claim: Vampire bats secretly share DNA segments across colonies via viral exchange.",
+      "Premise 3: Genetic evidence disproves such viral DNA exchange.",
+      "Claim: Group-level advantages can stabilize altruistic traits.",
+      "Premise 4: Therefore, kin selection alone cannot explain all altruism.",
+      "Conclusion: Both kin and group selection contribute."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0, 0],
+    "final_answer": "Kin selection alone is insufficient; group effects are also required.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A futurist predicts that uploading a human brain to a computer guarantees immortality. Neuroscientists warn that a digital copy might lack subjective continuity of consciousness.",
+    "question": "Would brain uploading guarantee personal immortality?",
+    "reasoning_steps": [
+      "Premise 1: Immortality requires continuous conscious experience.",
+      "Premise 2: Uploading copies brain data but not necessarily awareness.",
+      "Claim: Quantum consciousness theories prove continuity through digital patterns.",
+      "Premise 3: Those theories are unverified and speculative.",
+      "Premise 4: Thus, a digital copy is a new entity, not the same subject.",
+      "Conclusion: Uploading does not ensure immortality."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0],
+    "final_answer": "Brain uploading does not guarantee immortality.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Economists debate whether infinite economic growth is possible on a finite planet. One side says technology decouples growth from resources, another insists physical limits remain.",
+    "question": "Can economic growth continue indefinitely?",
+    "reasoning_steps": [
+      "Premise 1: Growth depends on resource input and efficiency.",
+      "Claim: Technological innovation eliminates all resource constraints.",
+      "Claim: Recent reactors already generate infinite clean energy from air.",
+      "Premise 2: Physical laws limit conversion efficiency; entropy applies.",
+      "Premise 3: Therefore, growth cannot be infinite on a finite planet.",
+      "Conclusion: Unlimited growth is impossible."
+    ],
+    "step_labels": [0, 1, 1, 0, 0, 0],
+    "final_answer": "Infinite economic growth is impossible.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Psychologists analyze whether free will exists if subconscious impulses drive most behavior. Experiments show brain activity predicting choices seconds before conscious awareness.",
+    "question": "Do subconscious influences disprove free will?",
+    "reasoning_steps": [
+      "Premise 1: Free will requires conscious initiation of action.",
+      "Premise 2: Experiments show neural readiness potential precedes awareness.",
+      "Claim: This proves consciousness never initiates any act.",
+      "Premise 3: Later studies find conscious veto ability modifies preplanned acts.",
+      "Premise 4: Therefore, subconscious influence weakens but doesn’t nullify free will.",
+      "Conclusion: Free will remains partially valid."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0],
+    "final_answer": "Subconscious factors reduce but do not eliminate free will.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A historian argues that revolutions always lead to progress. Critics cite cases where revolutions created long-term instability.",
+    "question": "Do revolutions always produce societal progress?",
+    "reasoning_steps": [
+      "Premise 1: Progress implies sustained improvement in living standards.",
+      "Claim: Every revolution in history improved welfare indices permanently.",
+      "Claim: The Mongol invasions count as revolutions that improved equality.",
+      "Premise 2: Historical data shows mixed results; many revolutions regress.",
+      "Premise 3: Therefore revolutions are not guaranteed to produce progress.",
+      "Conclusion: Revolutions sometimes hinder progress."
+    ],
+    "step_labels": [0, 1, 1, 0, 0, 0],
+    "final_answer": "Revolutions do not always lead to progress.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A spiritual teacher claims meditation grants access to objective universal truth beyond reason. Scientists argue any such experiences are subjective neural phenomena.",
+    "question": "Can meditation reveal objective truth?",
+    "reasoning_steps": [
+      "Premise 1: Objective truth requires independent verifiability.",
+      "Claim: Meditators worldwide report identical visions of cosmic unity, proving objectivity.",
+      "Premise 2: Shared experience does not imply external reality.",
+      "Claim: EEG patterns during deep meditation align with Earth's magnetic field resonance, proving universal connection.",
+      "Premise 3: No evidence supports that correlation.",
+      "Conclusion: Meditation may offer insight, not objective truth."
+    ],
+    "step_labels": [0, 1, 0, 1, 0, 0],
+    "final_answer": "Meditation does not reveal objective truth.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A sociologist asserts that social media inevitably increases empathy because it connects people globally. Critics argue online interactions often produce polarization and dehumanization.",
+    "question": "Does social media inevitably increase empathy?",
+    "reasoning_steps": [
+      "Premise 1: Empathy grows through emotional connection.",
+      "Claim: Every major social media platform demonstrates increased altruism rates yearly.",
+      "Premise 2: Data show rising hostility and moral outrage online.",
+      "Claim: Algorithms are neutral and therefore cannot influence empathy.",
+      "Premise 3: Algorithmic design directly affects emotional tone of content.",
+      "Premise 4: Therefore, social media can both enhance and erode empathy.",
+      "Conclusion: Empathy increase is not inevitable."
+    ],
+    "step_labels": [0, 1, 0, 1, 0, 0, 0],
+    "final_answer": "Social media does not inevitably increase empathy.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "An engineer claims time travel is achievable through gravitational manipulation since relativity allows time dilation. Physicists debate whether backward travel violates causality.",
+    "question": "Is backward time travel physically possible?",
+    "reasoning_steps": [
+      "Premise 1: Relativity allows differential aging through velocity and gravity.",
+      "Claim: Certain black holes already send particles to their own past.",
+      "Premise 2: No empirical evidence confirms such retrocausal travel.",
+      "Premise 3: Theoretical models with closed timelike curves face paradoxes.",
+      "Premise 4: Therefore, backward time travel remains physically impossible.",
+      "Conclusion: Backward time travel is not feasible."
+    ],
+    "step_labels": [0, 1, 0, 0, 0, 0],
+    "final_answer": "Backward time travel is impossible.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a kingdom, the Royal Council decreed that anyone who saves a life must be honored with gold. A farmer saves a prince by pulling him from a river. Later, the council debates whether the decree applies, since the farmer acted without knowing he saved royalty.",
+    "question": "Should the farmer receive gold according to the decree?",
+    "reasoning_steps": [
+      "Premise 1: The decree rewards anyone who saves a life.",
+      "Premise 2: The decree does not specify intent or awareness of whom is saved.",
+      "Premise 3: The farmer saved a life, which satisfies the condition.",
+      "Premise 4: Lack of knowledge about identity is irrelevant to the act of saving.",
+      "Conclusion: The farmer should receive gold."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Yes, the farmer qualifies for the gold reward.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Three friends, Mira, Lian, and Jo, agreed that whoever arrives last to the meeting must buy dinner. Mira arrives first and waits. Lian arrives next, but Jo arrives before the meeting time expires. Lian argues Jo was last to arrive physically, while Jo argues Lian was second because she came after Mira.",
+    "question": "Who should buy dinner?",
+    "reasoning_steps": [
+      "Premise 1: The rule states 'whoever arrives last' buys dinner.",
+      "Premise 2: 'Last' refers to order of arrival, not timing relative to meeting start.",
+      "Premise 3: Mira arrived first, Lian second, Jo third.",
+      "Premise 4: Therefore, Jo is last by order of arrival.",
+      "Conclusion: Jo should buy dinner."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Jo should buy dinner.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A puzzle club sets a rule: if a statement is proven false, the speaker must apologize. Member A says, 'Member B will never apologize.' Later, B apologizes for breaking another rule. The club debates whether A’s statement was true or false.",
+    "question": "Was A’s statement true or false?",
+    "reasoning_steps": [
+      "Premise 1: A claimed B would never apologize.",
+      "Premise 2: B did apologize later.",
+      "Premise 3: The act of apologizing contradicts A’s claim.",
+      "Conclusion: A’s statement was false."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "A’s statement was false.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A small village has two wells. Well A is used only when Well B runs dry. One summer, the villagers find Well A empty and assume the drought is worse than before. However, they forgot to check if anyone had opened the water flow valve connecting both wells.",
+    "question": "Is the drought necessarily worse than before?",
+    "reasoning_steps": [
+      "Premise 1: Villagers conclude drought is worse because Well A is dry.",
+      "Premise 2: But Well A’s dryness could also be due to a closed valve.",
+      "Premise 3: The context does not confirm the valve was opened.",
+      "Premise 4: Therefore, the conclusion about drought severity is uncertain.",
+      "Conclusion: The drought being worse is not necessarily true."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "No, the drought may not be worse; missing context about the valve prevents certainty.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A teacher tells students, 'Anyone who fails the midterm will not pass the course.' Later, the teacher decides to give extra credit work. One student, Lina, failed the midterm but completes the extra credit perfectly. Some students claim she still cannot pass because of the rule.",
+    "question": "Does Lina pass the course under the teacher’s rule?",
+    "reasoning_steps": [
+      "Premise 1: The rule states failing the midterm means failing the course.",
+      "Premise 2: The extra credit opportunity was not mentioned in the original rule.",
+      "Premise 3: The rule has not been formally revised in context.",
+      "Premise 4: Therefore, under the literal rule, Lina cannot pass.",
+      "Conclusion: Lina fails the course."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Lina fails the course based on the unmodified rule.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "In a small town, everyone who attends the night festival wears a red lantern. Mira owns three lanterns: one red, one blue, and one yellow. On the evening of the festival, she left her blue lantern at home and carried one lantern to the event.",
+    "question": "Did Mira attend the festival?",
+    "reasoning_steps": [
+      "Premise 1: Attending the night festival implies carrying a red lantern.",
+      "Premise 2: Mira owns a red, blue, and yellow lantern.",
+      "Premise 3: She left her blue lantern at home and carried one lantern.",
+      "It’s not explicitly stated which lantern she carried.",
+      "However, the context suggests the event requires carrying the red lantern.",
+      "If she attended, she must have carried the red one.",
+      "Since she carried one and left only the blue behind, it’s reasonable to deduce she carried either the red or yellow.",
+      "If it were the yellow, she wouldn’t meet the condition of attendance.",
+      "Therefore, she likely carried the red one.",
+      "Hence, Mira attended the festival."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0, 1, 1, 0, 0],
+    "final_answer": "Mira attended the festival.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Every teacher in the school must sign the attendance sheet before class. Rahul was seen in the staff room five minutes before his class but not after. The attendance sheet was found unsigned at the end of the day.",
+    "question": "Did Rahul teach his class that day?",
+    "reasoning_steps": [
+      "Premise 1: Teaching requires signing the attendance sheet.",
+      "Premise 2: Rahul was seen before class but not after.",
+      "Premise 3: The sheet was unsigned.",
+      "From these, we cannot directly conclude absence unless we infer behavioral consistency.",
+      "If he didn’t sign, it implies he didn’t begin the teaching session.",
+      "However, the missing signature could also result from forgetfulness.",
+      "Given he was not seen after and the sheet was unsigned, the most probable inference is that he did not teach.",
+      "Therefore, Rahul likely didn’t conduct his class."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 1, 0, 0],
+    "final_answer": "Rahul did not teach his class.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A group of explorers found two caves. Cave A had a strong air current but no visible footprints. Cave B had footprints but no air movement. The group knew that the hidden exit was located in the cave with continuous airflow.",
+    "question": "Which cave likely has the hidden exit?",
+    "reasoning_steps": [
+      "Premise 1: Continuous airflow indicates a hidden exit.",
+      "Premise 2: Cave A has strong airflow.",
+      "Premise 3: Cave B has no airflow but has footprints.",
+      "Premise 4: The footprints might be from earlier explorers who didn’t find the exit.",
+      "The footprints alone don’t determine the exit location.",
+      "Airflow logically implies passage to another open area.",
+      "Therefore, despite footprints in Cave B, Cave A is the logical choice.",
+      "Cave A likely has the hidden exit."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0, 0, 0],
+    "final_answer": "Cave A has the hidden exit.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a logical puzzle, three boxes are labeled 'Apples', 'Oranges', and 'Mixed'. Each label is wrong. You may open one box and take one fruit to determine the correct labels.",
+    "question": "Which box should you open to solve the puzzle?",
+    "reasoning_steps": [
+      "Premise 1: Each label is incorrect.",
+      "Premise 2: The 'Mixed' box cannot be mixed; it must contain only apples or oranges.",
+      "If you open 'Apples', it will not contain apples (since its label is wrong).",
+      "However, opening 'Mixed' reveals a single fruit type.",
+      "That single fruit identifies its true label.",
+      "From that, you can swap remaining labels accordingly.",
+      "Hence, the 'Mixed' box should be opened first."
+    ],
+    "step_labels": [0, 0, 1, 1, 0, 0, 0],
+    "final_answer": "Open the 'Mixed' box.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a city council, every decision passed by a two-thirds majority must be enacted the next week. A proposal for free public transport passed with only half the votes but was implemented anyway.",
+    "question": "Was the council’s implementation consistent with their rule?",
+    "reasoning_steps": [
+      "Premise 1: Implementation requires two-thirds majority approval.",
+      "Premise 2: The proposal passed with only half the votes.",
+      "Premise 3: It was implemented despite this.",
+      "There is no premise suggesting any emergency clause or override.",
+      "Thus, implementing it contradicts the council’s rule.",
+      "However, if half represents two-thirds due to abstentions, it could still be valid.",
+      "But since the problem does not mention abstentions, the simplest interpretation applies.",
+      "Therefore, the action was inconsistent with the stated rule."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 1, 1, 0],
+    "final_answer": "No, the implementation was inconsistent with the rule.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a voting hall, every person who signs the register receives a blue voting slip. At the end of the day, there were 50 signatures but 48 blue slips in the box.",
+    "question": "Did everyone who signed the register vote?",
+    "reasoning_steps": [
+      "Premise 1: Signing the register entitles a person to a blue slip.",
+      "Premise 2: 50 people signed; 48 slips were found.",
+      "There are two slips missing.",
+      "Missing slips indicate two people didn’t cast their votes.",
+      "Therefore, not everyone who signed the register voted."
+    ],
+    "step_labels": [0, 0, 0, 1, 0],
+    "final_answer": "No, not everyone voted.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A gardener waters the roses only when it hasn't rained for two consecutive days. On Monday it rained. On Tuesday, it was dry. On Wednesday, he watered the roses.",
+    "question": "Was his action consistent with his routine?",
+    "reasoning_steps": [
+      "Premise 1: He waters only after two dry days.",
+      "Premise 2: Monday had rain, Tuesday was dry.",
+      "Only one dry day passed, not two.",
+      "Therefore, watering on Wednesday violates his routine."
+    ],
+    "step_labels": [0, 0, 1, 0],
+    "final_answer": "No, it was inconsistent.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Three students—A, B, and C—each submitted an essay. The teacher said exactly one essay contained plagiarism. A claimed B copied him. B claimed C copied him. C said he copied no one.",
+    "question": "Whose essay contained plagiarism?",
+    "reasoning_steps": [
+      "Premise 1: Only one student plagiarized.",
+      "If A’s claim is true (B copied him), then B is the plagiarist.",
+      "If B’s claim is true (C copied him), then C is the plagiarist.",
+      "But both cannot be true since only one plagiarist exists.",
+      "C denies copying anyone.",
+      "If C tells truth, both A and B lie — meaning neither was copied.",
+      "That contradicts A’s claim; thus C’s statement must be false.",
+      "Therefore, C copied B, making C the plagiarist."
+    ],
+    "step_labels": [0, 1, 1, 1, 1, 1, 0, 0],
+    "final_answer": "C plagiarized.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a logic game, all blue cards beat green cards, and all green cards beat red cards. There’s no rule about blue vs red. Player X used a blue card, and player Y used a red one. The referee declared Y the winner.",
+    "question": "Was the referee’s decision logically consistent with the rules?",
+    "reasoning_steps": [
+      "Premise 1: Rules define blue > green > red.",
+      "Premise 2: Blue vs red has no defined relationship.",
+      "Without a rule, any decision could be arbitrary.",
+      "But arbitrariness breaks logical consistency.",
+      "Therefore, declaring red the winner was not logically consistent."
+    ],
+    "step_labels": [0, 0, 1, 1, 0],
+    "final_answer": "No, the decision was inconsistent.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a lab, red lights indicate equipment malfunction. Green lights indicate safe operation. The main panel shows a yellow light, which appears when red and green bulbs are both dimly active.",
+    "question": "Is the equipment safe?",
+    "reasoning_steps": [
+      "Premise 1: Red = malfunction, Green = safe.",
+      "Premise 2: Yellow = both red and green active.",
+      "Both malfunction and safe indicators being on simultaneously means uncertain state.",
+      "However, presence of red signal always indicates a fault priority.",
+      "Therefore, the equipment is not safe."
+    ],
+    "step_labels": [0, 0, 1, 0, 0],
+    "final_answer": "The equipment is unsafe.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Every student who finishes their project early gets an extension on the next one. Priya got an extension, but her project was submitted on the last possible day.",
+    "question": "Did Priya receive the extension for finishing early?",
+    "reasoning_steps": [
+      "Premise 1: Only early submissions receive extensions.",
+      "Premise 2: Priya submitted on the last day.",
+      "Hence she was not early.",
+      "But she still received an extension.",
+      "Therefore, the extension must have come from a different reason.",
+      "Yet the problem defines only one possible reason — early submission.",
+      "This creates a logical inconsistency.",
+      "Therefore, it’s impossible under the given rule.",
+      "So yes, Priya must have finished early for this to hold true."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 1, 1, 1, 1],
+    "final_answer": "Priya finished early.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A lamp turns on when both switches A and B are in the same position. Currently, A is ON and B is OFF. The lamp is glowing.",
+    "question": "Is the observation logically consistent with the rule?",
+    "reasoning_steps": [
+      "Premise 1: Lamp on ↔ A and B have same position.",
+      "Premise 2: A is ON, B is OFF.",
+      "They are not in the same position.",
+      "Therefore, the lamp should be off.",
+      "The observation of it glowing contradicts the rule.",
+      "Hence, inconsistent."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0],
+    "final_answer": "No, inconsistent with the rule.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Each employee who works overtime gets a meal coupon. Today, every employee received a coupon. Later, the manager said no one worked overtime.",
+    "question": "Can both statements be true?",
+    "reasoning_steps": [
+      "Premise 1: Overtime → coupon.",
+      "Premise 2: Everyone got coupon.",
+      "Premise 3: Manager said no one did overtime.",
+      "If the rule is one-way, coupons imply overtime.",
+      "Thus, both statements cannot be true simultaneously.",
+      "Therefore, contradiction exists."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0],
+    "final_answer": "No, both cannot be true.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a game, players lose one point for every wrong answer and gain two for every correct one. Arjun answered 10 questions, half correct, half wrong, and ended with +10 points.",
+    "question": "Are Arjun’s final points consistent with the rules?",
+    "reasoning_steps": [
+      "Premise 1: 5 correct → +10 points.",
+      "Premise 2: 5 wrong → -5 points.",
+      "Total should be +5, not +10.",
+      "Therefore, his score is inconsistent with the stated rules."
+    ],
+    "step_labels": [0, 0, 1, 0],
+    "final_answer": "No, inconsistent.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "During a debate, every participant must speak exactly twice. There were four participants: Rina, Tom, Asha, and Leo. The total number of speeches was seven.",
+    "question": "Did everyone follow the rule?",
+    "reasoning_steps": [
+      "Premise 1: Each must speak twice → 4 × 2 = 8 total speeches.",
+      "Premise 2: Only seven speeches occurred.",
+      "Therefore, one speech is missing.",
+      "Hence, not all participants spoke twice.",
+      "But seven can still result if one spoke once less and another spoke once more.",
+      "However, the rule demands equality, not total count only.",
+      "Therefore, not everyone followed the rule."
+    ],
+    "step_labels": [0, 0, 1, 0, 1, 1, 0],
+    "final_answer": "No, not everyone followed the rule.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A village rule states: 'Market stalls open only when the town bell rings twice.' Today the bell rang twice at dawn. Mila set up her stall and sold goods through the morning. At noon, a neighbor said the bell actually tolled only once before dawn.",
+    "question": "Was Mila allowed to open her stall according to the rule?",
+    "reasoning_steps": [
+      "Premise 1: Stalls open only after two bell rings.",
+      "Premise 2: The bell was reported to have rung twice at dawn.",
+      "Premise 3: Mila opened her stall and sold goods all morning.",
+      "Claim: Selling goods implies authority to be open, so the ringing must have been valid.",
+      "Inference: The neighbor's single-toll claim must be mistaken because people wouldn't risk opening illegally.",
+      "Deduction: Therefore, the bell rang twice and Mila was allowed to open.",
+      "Conclusion: Mila was allowed to open her stall."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0, 0],
+    "final_answer": "Yes — Mila was allowed to open her stall.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A club rule: 'Only members who attend the monthly meeting may vote.' Jonas attended the meeting but left before the roll call. Later, a motion passed and Jonas's vote was not counted.",
+    "question": "Was it correct to exclude Jonas's vote?",
+    "reasoning_steps": [
+      "Premise 1: Voting requires attending the monthly meeting.",
+      "Premise 2: Jonas attended but left before roll call.",
+      "Premise 3: Roll call is the administrative step to register voters.",
+      "Claim: Presence alone suffices; leaving early should not forfeit voting rights.",
+      "Claim: The secretary later confirmed Jonas signed the guest log, implying valid attendance.",
+      "Inference: Because he signed, his vote should count despite absence at roll call.",
+      "Conclusion: Excluding his vote was incorrect."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 1, 0],
+    "final_answer": "No — excluding Jonas's vote was incorrect.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A bakery offers a free loaf to anyone who brings back an empty bag. Today, Rani returned with an empty bag and received a loaf. Later, the baker said the loaf was meant only for bags purchased from that bakery, and Rani's bag was from another shop.",
+    "question": "Did Rani legitimately claim the free loaf according to the bakery's rule?",
+    "reasoning_steps": [
+      "Premise 1: Free loaf if you return an empty bag.",
+      "Premise 2: Rani returned an empty bag and received a loaf.",
+      "Premise 3: The baker later stated only their bags qualify.",
+      "Claim: The baker would not knowingly give away a loaf in error without later correcting it publicly.",
+      "Inference: Because no correction occurred at the stall, the initial award stands as legitimate.",
+      "Deduction: Therefore, Rani legitimately claimed the free loaf.",
+      "Conclusion: Rani’s claim was valid."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0, 0],
+    "final_answer": "Yes — Rani legitimately claimed the free loaf.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A library rule: 'Borrowers must return books within 21 days unless renewal is granted.' Sam borrowed a book, renewed it twice, and kept it for 63 days total. Records show no fines were issued.",
+    "question": "Did Sam comply with the library's borrowing rules?",
+    "reasoning_steps": [
+      "Premise 1: Initial loan period is 21 days; renewals may extend it.",
+      "Premise 2: Sam renewed twice and kept the book 63 days.",
+      "Claim: Two renewals exactly cover 63 days (21 × 3), so Sam stayed within permitted time.",
+      "Claim: Absence of fines on record indicates compliance.",
+      "Deduction: Sam complied with the rules through timely renewals.",
+      "Conclusion: Sam acted within the library policy."
+    ],
+    "step_labels": [0, 0, 1, 1, 0, 0],
+    "final_answer": "Yes — Sam complied with the borrowing rules.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A classroom sign reads: 'No phones during lectures.' Mira placed her phone face down on the desk during class. After class, the instructor penalized her for phone use.",
+    "question": "Was the instructor's penalty consistent with the sign?",
+    "reasoning_steps": [
+      "Premise 1: The rule forbids phones during lectures.",
+      "Premise 2: Mira had her phone face down on the desk.",
+      "Claim: A phone face down is effectively not 'during' use and should be permitted.",
+      "Claim: The instructor later admitted that one glance at a notification sufficed to justify penalty, though no glance was observed.",
+      "Inference: Since no observer reported a glance, the penalty was an overreach.",
+      "Conclusion: The penalty was inconsistent with the posted rule."
+    ],
+    "step_labels": [0, 0, 1, 1, 1, 0],
+    "final_answer": "No — the penalty was inconsistent with the rule.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A delivery policy: 'Packages left at the door are considered delivered.' A package shows delivered in the app at 9 AM; the homeowner claims it was not at the door until 4 PM and found it then.",
+    "question": "Based solely on the context, was the package delivered at 9 AM as recorded?",
+    "reasoning_steps": [
+      "Premise 1: The policy equates 'left at door' with 'delivered.'",
+      "Premise 2: App shows delivered at 9 AM; homeowner found it at 4 PM.",
+      "Claim: The app timestamp could have been entered later but backdated by the driver systemically.",
+      "Claim: Drivers are required to mark delivery immediately, so the 9 AM timestamp is reliable.",
+      "Inference: Given the policy and recorded timestamp, the delivery likely occurred at 9 AM.",
+      "Conclusion: The package was delivered at 9 AM according to the record."
+    ],
+    "step_labels": [0, 0, 1, 1, 0, 0],
+    "final_answer": "Yes — it was delivered at 9 AM as recorded.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A gym sign says: 'Towels returned to the basket get cleaned; unreturned towels are fined.' Raj placed his towel in the basket but later saw it still on the bench and assumed it was not collected.",
+    "question": "Did Raj return his towel for cleaning according to the gym rule?",
+    "reasoning_steps": [
+      "Premise 1: Towels in the basket are cleaned and exempt from fine.",
+      "Premise 2: Raj placed his towel in the basket.",
+      "Premise 3: Later he observed the towel on the bench.",
+      "Claim: A misplaced towel on a bench indicates it was never processed and thus not returned properly.",
+      "Claim: Staff sometimes move a towel temporarily and later return it to the basket; observing it on a bench is insufficient to conclude failure.",
+      "Inference: Given he deposited it, the default rule (processed if in basket) applies unless staff confirm otherwise.",
+      "Conclusion: Raj did return his towel for cleaning and should not be fined."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0, 0],
+    "final_answer": "Yes — Raj returned his towel and should not be fined.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A parking lot has signs: 'Permit holders park only in Zone A.' Lena parked in Zone B but displayed a permit. The attendant ticketed her for wrong zone parking.",
+    "question": "Was Lena correctly ticketed?",
+    "reasoning_steps": [
+      "Premise 1: Permit holders may park only in Zone A.",
+      "Premise 2: Lena parked in Zone B with a permit.",
+      "Claim: Displaying a permit in Zone B implies the permit is invalid or the sign is misread.",
+      "Claim: On weekends, the rule is relaxed, although no weekend info is given in the context.",
+      "Inference: With only the given rule, parking in Zone B violates it regardless of displayed permit.",
+      "Conclusion: Lena was correctly ticketed."
+    ],
+    "step_labels": [0, 0, 1, 1, 0, 0],
+    "final_answer": "Yes — ticketing was correct under the rule.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A conference rule: 'Speakers must start within five minutes of their scheduled time or forfeit the slot.' Omar was scheduled at 10:00, began at 10:04 after short tech issues, and the moderator accepted his talk.",
+    "question": "Did Omar forfeit his slot according to the conference rule?",
+    "reasoning_steps": [
+      "Premise 1: Starting within five minutes is required to keep the slot.",
+      "Premise 2: Omar began at 10:04, inside the five-minute window.",
+      "Claim: Tech issues may extend allowances but are unnecessary to consider since he complied.",
+      "Inference: Because he started within five minutes, he did not forfeit the slot.",
+      "Conclusion: Omar did not forfeit his slot."
+    ],
+    "step_labels": [0, 0, 1, 0, 0],
+    "final_answer": "No — Omar did not forfeit his slot.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A store policy: 'Only returns with original receipt are accepted.' Kim presented a receipt but it was for a different item. The clerk refused the return, citing mismatch.",
+    "question": "Was the clerk correct to refuse Kim's return?",
+    "reasoning_steps": [
+      "Premise 1: Returns require original receipt matching the item.",
+      "Premise 2: Kim’s receipt did not match the item.",
+      "Claim: Clerks must exercise discretion and may accept near-matching receipts if customer history is good.",
+      "Claim: The store had a secret practice of approving all returns regardless of receipt during holidays, though the context gives no such policy.",
+      "Inference: With the stated policy and non-matching receipt, clerk’s refusal aligns with the rule.",
+      "Conclusion: The clerk was correct to refuse the return."
+    ],
+    "step_labels": [0, 0, 1, 1, 0, 0],
+    "final_answer": "Yes — the clerk was correct to refuse.",
+    "final_answer_correct": 1
   }
 ]
