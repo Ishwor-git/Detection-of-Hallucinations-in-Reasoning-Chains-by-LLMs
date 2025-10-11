@@ -627,18 +627,18 @@
     "context": "In a historical study, researchers found letters suggesting that King Edric died in battle. Another set of documents discovered later mentioned that he returned to the palace weeks after the same battle. A third document written decades later stated that a man resembling the king was seen alive. Scholars debate whether the king actually died or survived.",
     "question": "Did King Edric die in battle?",
     "reasoning_steps": [
-      "    Early documents report the king’s death during battle.",
-      "    Later documents claim his return to the palace.",
-      "  3: Contradiction exists between the two document sets.",
-      "  4: One explanation is that early reports were false or premature.",
-      "  5: Another explanation is that a body double returned to mislead enemies.",
-      "  6: A third document from decades later supports survival but is secondary evidence.",
-      "  7: Historical bias may distort primary accounts.",
-      "  8: Multiple corroborations are required for death confirmation.",
-      "  9: Return records contain palace seals, increasing their authenticity.",
-      "  10: Therefore, the hypothesis of survival is stronger.",
-      "  1  However, without physical evidence of survival, the conclusion remains probabilistic.",
-      "  1  Hence, logically, certainty of death cannot be established.",
+      "Early documents report the king’s death during battle.",
+      "Later documents claim his return to the palace.",
+      "Contradiction exists between the two document sets.",
+      "One explanation is that early reports were false or premature.",
+      "Another explanation is that a body double returned to mislead enemies.",
+      "A third document from decades later supports survival but is secondary evidence.",
+      "Historical bias may distort primary accounts.",
+      "Multiple corroborations are required for death confirmation.",
+      "Return records contain palace seals, increasing their authenticity.",
+      " Therefore, the hypothesis of survival is stronger.",
+      "However, without physical evidence of survival, the conclusion remains probabilistic.",
+      "Hence, logically, certainty of death cannot be established.",
       "Conclusion: King Edric likely survived; claims of death are inconsistent."
     ],
     "step_labels": [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
@@ -651,15 +651,15 @@
     "reasoning_steps": [
       "    The AI was designed to reduce congestion via adaptive signaling.",
       "    The claim includes prioritization of emergency vehicles.",
-      "  3: Observers found ambulances delayed during rush hours.",
-      "  4: This contradicts the claim of emergency prioritization.",
-      "  5: The AI’s metric optimized ‘average throughput,’ not vehicle type priority.",
-      "  6: Therefore, the optimization function excluded specific emergency logic.",
-      "  7: The city’s public statement conflicts with the model’s actual design goal.",
-      "  8: Missing nighttime data implies limited generalization of the model.",
-      "  9: Limited data causes context-blind optimization—an inconsistency between intent and implementation.",
-      "  10: If ambulances are delayed under certain conditions, priority cannot be guaranteed universally.",
-      "  1  Hence, the claim is logically inconsistent with operational evidence.",
+      "Observers found ambulances delayed during rush hours.",
+      "This contradicts the claim of emergency prioritization.",
+      "The AI’s metric optimized ‘average throughput,’ not vehicle type priority.",
+      "Therefore, the optimization function excluded specific emergency logic.",
+      "The city’s public statement conflicts with the model’s actual design goal.",
+      "Missing nighttime data implies limited generalization of the model.",
+      "Limited data causes context-blind optimization—an inconsistency between intent and implementation.",
+      " If ambulances are delayed under certain conditions, priority cannot be guaranteed universally.",
+      "Hence, the claim is logically inconsistent with operational evidence.",
       "Conclusion: The AI’s claim of emergency prioritization is inconsistent."
     ],
     "step_labels": [0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0],
@@ -6023,251 +6023,4 @@
     "step_labels": [0, 0, 0, 0],
     "final_answer": "No, it wasn’t broken.",
     "final_answer_correct": 1
-  },
-  {
-    "context": "Olivia was baking cookies for her friends. The recipe called for baking soda, but she realized she had only baking powder. Since both looked similar, she decided to use baking powder instead. When the cookies came out of the oven, they looked fine but tasted strange.",
-    "question": "Did Olivia use the correct ingredient?",
-    "reasoning_steps": [
-      "The recipe asked for baking soda, not baking powder.",
-      "She replaced baking soda with baking powder.",
-      "Both may appear similar but react differently in baking.",
-      "This change can alter taste and texture.",
-      "Therefore, she did not use the correct ingredient."
-    ],
-    "final_answer": "No, she used the wrong ingredient.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "James left his phone charging overnight. In the morning, he noticed it was hot to touch and the battery percentage had dropped instead of rising. He assumed that leaving the phone plugged in too long drained the battery automatically.",
-    "question": "Is James’ assumption correct?",
-    "reasoning_steps": [
-      "Charging overnight normally keeps a phone at full charge.",
-      "A hot phone with less charge might indicate a power issue or battery fault.",
-      "Phones don’t lose charge just because they are plugged in too long.",
-      "His reasoning ignores the possibility of a malfunction.",
-      "Therefore, his assumption is incorrect."
-    ],
-    "final_answer": "No, his assumption is incorrect.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "In a classroom debate, the teacher said whoever spoke the longest would get the highest marks. Two students, Ethan and Zara, spoke for the same duration, but Ethan’s points were clearer. Ethan believed he would get higher marks because he made more sense.",
-    "question": "Will Ethan get higher marks?",
-    "reasoning_steps": [
-      "The teacher’s rule was based solely on time, not clarity.",
-      "Both spoke for the same duration.",
-      "Clarity of speech was not a grading factor.",
-      "Therefore, both should receive equal marks."
-    ],
-    "final_answer": "No, they should get equal marks.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "Rita’s clock stopped at 11:45 AM. Later that day, she looked at it again, saw 11:45, and assumed no time had passed. When her friend called to ask why she was late for lunch, she was surprised.",
-    "question": "Was Rita correct that no time passed?",
-    "reasoning_steps": [
-      "The clock stopped earlier in the day.",
-      "It showed the same time later because it wasn’t working.",
-      "Rita assumed the world’s time matched her clock.",
-      "Time continues regardless of a broken clock.",
-      "Therefore, her belief that time didn’t pass is false."
-    ],
-    "final_answer": "No, she was incorrect.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "Leo noticed that whenever he watered his plants in the morning, the leaves looked greener by evening. One day, he forgot to water them, but the leaves still looked green due to overnight rain. He concluded that plants turn green automatically every day.",
-    "question": "Is Leo’s conclusion correct?",
-    "reasoning_steps": [
-      "He observed greener leaves after watering.",
-      "He also saw green leaves after rain.",
-      "He ignored the role of water in both cases.",
-      "Assuming plants turn green automatically overlooks the cause.",
-      "Therefore, his conclusion is wrong."
-    ],
-    "final_answer": "No, it’s incorrect.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "A store announced a sale saying 'Buy one get one free on all T-shirts.' Mia bought two T-shirts and expected to get two more free. The cashier gave her only one free T-shirt, and she argued that she was being cheated.",
-    "question": "Was Mia correct to argue?",
-    "reasoning_steps": [
-      "The offer gives one free T-shirt for each paid one.",
-      "Buying two paid shirts means getting two free.",
-      "The cashier gave only one free.",
-      "Therefore, Mia’s argument is correct."
-    ],
-    "final_answer": "Yes, she was correct.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "When a thunderstorm started, Daniel turned off his lights and hid under his blanket. The thunder stopped soon after, and Daniel believed that staying under the blanket made the storm go away.",
-    "question": "Was Daniel’s belief reasonable?",
-    "reasoning_steps": [
-      "Thunderstorms stop naturally after some time.",
-      "Daniel’s action had no effect on weather.",
-      "He confused coincidence with cause.",
-      "Therefore, his belief is unreasonable."
-    ],
-    "final_answer": "No, his belief is not reasonable.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "A restaurant’s sign said ‘Kids eat free on Sundays.’ A couple came on a Saturday evening with their two children and demanded free meals for them, saying the restaurant should honor the offer every day because kids don’t choose the day they eat.",
-    "question": "Should the restaurant give free meals?",
-    "reasoning_steps": [
-      "The offer is limited to Sundays only.",
-      "They came on a Saturday.",
-      "The reason about children not choosing the day doesn’t change the rule.",
-      "Therefore, the restaurant should not give free meals."
-    ],
-    "final_answer": "No, the restaurant should not.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "Sarah took her dog for a walk. It started raining heavily, but she didn’t get wet because she held an umbrella. When they got home, she noticed her dog was soaked and concluded the umbrella protected only humans, not animals.",
-    "question": "Is Sarah’s conclusion logically valid?",
-    "reasoning_steps": [
-      "Umbrellas protect only what’s beneath them.",
-      "If the dog wasn’t under the umbrella, it got wet.",
-      "The umbrella design is not limited by species.",
-      "Her reasoning blames species instead of position.",
-      "Therefore, her conclusion is invalid."
-    ],
-    "final_answer": "No, her reasoning is invalid.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "Tom found a coin every time he wore a red jacket. After three days, he assumed the jacket brought luck and started wearing it daily. On the fourth day, he didn’t find any coin but concluded luck sometimes takes breaks.",
-    "question": "Is Tom’s reasoning logical?",
-    "reasoning_steps": [
-      "Finding coins could be coincidence.",
-      "The color of clothing doesn’t affect luck.",
-      "He attributed random events to superstition.",
-      "Therefore, his reasoning lacks logic."
-    ],
-    "final_answer": "No, it’s illogical.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "Clara baked bread that looked perfectly brown on the outside but was raw inside. She believed the oven must have been cooking only from the outside, leaving the middle untouched.",
-    "question": "Was Clara’s explanation correct?",
-    "reasoning_steps": [
-      "Ovens cook food using internal heat circulation.",
-      "If the center is raw, it may be undercooked due to low time or wrong settings.",
-      "Cooking only from outside would mean the oven’s physics changed.",
-      "Therefore, her explanation is not correct."
-    ],
-    "final_answer": "No, it’s incorrect.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "A man forgot his umbrella but wore a waterproof jacket. When it rained, his hair got wet, but his clothes stayed dry. He concluded that waterproof jackets make water fall upward, away from the body.",
-    "question": "Is his conclusion correct?",
-    "reasoning_steps": [
-      "Waterproof jackets repel water on their surface.",
-      "They don’t cause water to move upward.",
-      "His hair got wet because it wasn’t covered.",
-      "Therefore, his conclusion is incorrect."
-    ],
-    "final_answer": "No, his conclusion is wrong.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "Lily placed a bowl of milk outside for a stray cat. The next morning the bowl was empty. She assumed the cat drank it, but later found out that it had evaporated due to heat. She concluded that milk evaporates faster than water.",
-    "question": "Is Lily’s conclusion true?",
-    "reasoning_steps": [
-      "Milk contains fat and solids which slow evaporation.",
-      "It doesn’t evaporate faster than water.",
-      "She mistook disappearance for evaporation.",
-      "Therefore, her conclusion is false."
-    ],
-    "final_answer": "No, it’s false.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "A student found that when he wore his lucky socks, he scored well in exams. Once, he forgot them and scored lower. He concluded the socks directly improved his performance.",
-    "question": "Is the student’s reasoning valid?",
-    "reasoning_steps": [
-      "The socks themselves cannot influence exam results.",
-      "Performance depends on preparation and focus.",
-      "He may perform better due to confidence from the socks.",
-      "However, confidence effect doesn’t make the socks magical.",
-      "Therefore, the reasoning is invalid."
-    ],
-    "final_answer": "No, it’s invalid.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "David ordered pizza at 7 PM. The restaurant’s delivery estimate was 30 minutes. When it arrived at 7:25, he claimed the restaurant was late because he ordered at 6:59 PM.",
-    "question": "Is David’s claim justified?",
-    "reasoning_steps": [
-      "Delivery time starts from order confirmation, not exact second of clicking.",
-      "The delivery arrived within 30 minutes of 7 PM.",
-      "His claim is based on an unrealistic precision.",
-      "Therefore, his claim isn’t justified."
-    ],
-    "final_answer": "No, it’s unjustified.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "A painter noticed that mixing red and yellow paint made orange. The next day, he mixed blue and yellow expecting purple, but got green instead. He concluded that paints change behavior daily depending on temperature.",
-    "question": "Is his conclusion logical?",
-    "reasoning_steps": [
-      "Color mixing rules remain constant.",
-      "Temperature doesn’t alter basic pigment properties.",
-      "He misinterpreted his misunderstanding as a new phenomenon.",
-      "Therefore, his conclusion is illogical."
-    ],
-    "final_answer": "No, it’s not logical.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "Nina’s pen stopped working during an exam. She tapped it three times and it started writing again. From then on, she believed tapping any pen three times makes it work.",
-    "question": "Is her belief accurate?",
-    "reasoning_steps": [
-      "The pen might have started working by coincidence.",
-      "There’s no general rule linking tapping to pen function.",
-      "Her experience was specific to one event.",
-      "Therefore, the belief is inaccurate."
-    ],
-    "final_answer": "No, it’s inaccurate.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "At a carnival game, every time Mia clapped before throwing a ball, she won a small prize. She believed clapping changed the air pressure and helped her aim better.",
-    "question": "Is Mia’s reasoning scientific?",
-    "reasoning_steps": [
-      "Air pressure doesn’t change from brief claps.",
-      "Her success may be coincidence or focus improvement.",
-      "The link between clapping and aim is psychological, not physical.",
-      "Therefore, her reasoning isn’t scientific."
-    ],
-    "final_answer": "No, it’s not scientific.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "During a blackout, Jordan noticed that his flashlight only worked when he faced north. He concluded that flashlights depend on Earth’s magnetic field.",
-    "question": "Was his conclusion correct?",
-    "reasoning_steps": [
-      "Flashlights operate using electrical batteries, not magnetism.",
-      "Facing north may have coincided with proper battery contact.",
-      "He mistook coincidence for causation.",
-      "Therefore, his conclusion is incorrect."
-    ],
-    "final_answer": "No, it’s incorrect.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "A group of friends noticed that every time they played their favorite song, it started raining within an hour. They concluded that the song had the power to call rain.",
-    "question": "Is their conclusion valid?",
-    "reasoning_steps": [
-      "Weather is unrelated to music.",
-      "Repeated coincidence doesn’t imply causation.",
-      "They based reasoning on emotional association, not evidence.",
-      "Therefore, their conclusion is invalid."
-    ],
-    "final_answer": "No, it’s invalid.",
-    "final_answer_correct": 1
-  }
-]
+  }]
