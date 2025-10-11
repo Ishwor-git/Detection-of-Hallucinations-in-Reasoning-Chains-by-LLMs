@@ -1,3 +1,6 @@
+from model import LSTM_Based_Detector
+from tokenization import build_vocab, ReasoningDataset, collate_fn
+
 import torch
 import torch.nn as nn
 import torch.optim as optim
@@ -6,8 +9,6 @@ from torch.utils.data import DataLoader
 import random
 random.seed(42)
 
-from model import LSTM_Based_Detector
-from tokenization import build_vocab, ReasoningDataset, collate_fn
 
 
 def train_model(model, train_loader, criterion_step, criterion_final, optimizer, device, epochs=10):
@@ -64,5 +65,5 @@ def main(file_path):
     train_model(model, train_loader, criterion_step, criterion_final, optimizer, device, epochs=10)
 
 if __name__ == "__main__":
-    path = "../../../data/baasic_language/gpt.json"
+    path = "../../../data/basic_language/gpt.json"
     main(path)

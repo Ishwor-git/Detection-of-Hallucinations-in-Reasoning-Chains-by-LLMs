@@ -49,7 +49,7 @@ class LSTM_Based_Detector(nn.Module):
         step_pooled = torch.mean(step_out, dim=1)  # (batch*num_steps, 2*hidden_dim)
 
         # Step label predictions
-        step_labels_logits = self.step_label_classifier(step_pooled)  # (batch*num_steps, classes)
+        step_labels_logits = self.step_classifier(step_pooled)  # (batch*num_steps, classes)
 
         # Reshape step embeddings back to sequence
         step_pooled = step_pooled.view(batch_size, num_steps, -1)  # (batch, num_steps, 2*hidden_dim)
@@ -60,7 +60,7 @@ class LSTM_Based_Detector(nn.Module):
         reasoning_pooled = torch.mean(reasoning_out, dim=1)  # (batch, 2*hidden_dim)
 
         # Concatenate reasoning and context-question representations
-        combined = torch.cat([reasoning_pooled, cq_pooled], dim=1)  # (batch, 4*hidden_dim + 2*hidden_dim)
+        combined = torch.cat([reasoning_pooled, cq_pooled, step_pooled.mean(dim=1)], dim=1)  # (batch, 4*hidden_dim + 2*hidden_dim)
 
         # Final answer prediction
         final_answer_prob = self.final_classifier(combined)  # (batch, 1) sigmoid activation
