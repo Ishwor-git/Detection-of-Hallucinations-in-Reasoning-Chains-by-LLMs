@@ -465,7 +465,6 @@
     "final_answer": "Two consistent assignments: (A=L, B=T, C=T) or (A=T, B=T, C=L).",
     "final_answer_correct": 1
   },
-
   {
     "context": "On an island, Truthers always tell the truth and Liars always lie. Alice says: 'Either I am a Liar or Bob is a Truther.'",
     "question": "Is Bob a Truther?",
@@ -475,9 +474,9 @@
       "Therefore Alice cannot be a Liar and must be a Truther, which makes 'Bob is a Truther' true.",
       "Hence Bob must be a Liar if Alice is a Truther."
     ],
-    "step_labels": [0, 0, 0, 1],
+    "step_labels": [0, 0, 1, 1],
     "final_answer": "Bob is a liar.",
-    "final_answer_correct": 1
+    "final_answer_correct": 0
   },
   {
     "context": "On an island, Truthers always tell the truth and Liars always lie. Alice says: 'Bob is a Truther.' Bob says: 'Alice and I are of opposite kinds.'",
@@ -532,6 +531,270 @@
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "Alice is a Truther and Bob is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Alice says: 'I am a Truther or Bob is a Liar.'",
+    "question": "Is Bob a Liar?",
+    "reasoning_steps": [
+      "Assume Alice is a Truther.",
+      "Then her statement must be true.",
+      "If Alice is a Truther, 'I am a Truther' is true, making the disjunction true regardless of Bob.",
+      "So Bob could be either, but disjunction is true anyway.",
+      "Assume Alice is a Liar.",
+      "Then her statement must be false.",
+      "For the disjunction to be false, both parts must be false.",
+      "But 'I am a Truther' is false since Alice is a Liar, so first part is false.",
+      "Then 'Bob is a Liar' must also be false for the disjunction to be false.",
+      "This implies Bob is a Truther.",
+      "Hence Bob is a Truther."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Bob is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Bob says: 'Alice is a Liar.' Alice says: 'Bob is a Liar.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume Alice is a Truther.",
+      "Then 'Bob is a Liar' must be true.",
+      "So Bob is a Liar.",
+      "Bob says 'Alice is a Liar'.",
+      "If Bob is a Liar, this statement is false.",
+      "Alice is not a Liar, consistent.",
+      "Hence Alice is a Truther and Bob is a Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Alice is a Truther; Bob is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Alice says: 'If Bob is a Liar, then I am a Liar.'",
+    "question": "Is Alice a Truther?",
+    "reasoning_steps": [
+      "Assume Alice is a Truther.",
+      "Then her statement must be true.",
+      "If Bob is a Liar, 'If Bob is a Liar then I am a Liar' would make Alice a Liar, contradicting assumption.",
+      "So Bob cannot be a Liar.",
+      "Hence Bob is a Truther.",
+      "If Bob is a Truther, the conditional is true because the antecedent is false.",
+      "All statements consistent.",
+      "Therefore Alice is a Truther."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Alice is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Bob says: 'Alice and I are of the same kind.' Alice says: 'Bob is a Liar.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume Alice is a Truther.",
+      "Then 'Bob is a Liar' is true.",
+      "So Bob is a Liar.",
+      "Bob says 'Alice and I are of the same kind'.",
+      "If Bob is a Liar, this statement is false.",
+      "Alice is a Truther and Bob is a Liar — they are not the same kind.",
+      "The statement being false is consistent.",
+      "Hence Alice is a Truther; Bob is a Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Alice is a Truther; Bob is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Alice says: 'Either I am a Liar or Bob is a Truther.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume Alice is a Truther.",
+      "Then 'I am a Liar or Bob is a Truther' must be true.",
+      "Since Alice is a Truther, 'I am a Liar' is false.",
+      "Then 'Bob is a Truther' must be true.",
+      "Assume Alice is a Liar.",
+      "Then the statement must be false.",
+      "For the disjunction to be false, both parts must be false.",
+      "If Alice is a Liar, 'I am a Liar' is true, contradicting requirement for both parts false.",
+      "Hence Alice cannot be a Liar.",
+      "Final result: Alice and Bob are Truthers."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Alice is a Truther; Bob is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Alice says: 'I am a Truther or Bob is a Liar.'",
+    "question": "Is Bob a Liar?",
+    "reasoning_steps": [
+      "Assume Alice is a Truther.",
+      "Then her statement must be true.",
+      "If Alice is a Truther, 'I am a Truther' is true, so the disjunction is true regardless of Bob.",
+      "Assume Alice is a Liar.",
+      "Then her statement must be false.",
+      "For the disjunction to be false, both parts must be false.",
+      "But 'I am a Truther' would be false since Alice is a Liar.",
+      "Then 'Bob is a Liar' must also be false.",
+      "Hence Bob is a Truther."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Bob is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Bob says: 'Alice is a Liar.' Alice says: 'Bob is a Liar.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume Alice is a Truther.",
+      "Then 'Bob is a Liar' is true.",
+      "So Bob is a Liar.",
+      "Bob says 'Alice is a Liar'.",
+      "If Bob is a Liar, his statement is false.",
+      "Alice is not a Liar.",
+      "Hence Alice is a Truther; Bob is a Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Alice is a Truther; Bob is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Alice says: 'If Bob is a Liar, then I am a Liar.'",
+    "question": "Is Alice a Truther?",
+    "reasoning_steps": [
+      "Assume Alice is a Truther.",
+      "Then her statement must be true.",
+      "If Bob is a Liar, 'If Bob is a Liar then I am a Liar' would make Alice a Liar, contradicting assumption.",
+      "So Bob cannot be a Liar.",
+      "Hence Bob is a Truther.",
+      "If Bob is a Truther, the conditional is vacuously true.",
+      "All statements are consistent.",
+      "Therefore Alice is a Truther."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0, 0, 0],
+    "final_answer": "Alice is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Bob says: 'Alice and I are of the same kind.' Alice says: 'Bob is a Liar.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume Alice is a Truther.",
+      "Then 'Bob is a Liar' is true.",
+      "So Bob is a Liar.",
+      "Bob says 'Alice and I are of the same kind'.",
+      "If Bob is a Liar, this statement is false.",
+      "Alice is a Truther and Bob is a Liar — not the same kind.",
+      "The statement being false is consistent.",
+      "Hence Alice is a Truther; Bob is a Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Alice is a Truther; Bob is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Alice says: 'Either I am a Liar or Bob is a Truther.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume Alice is a Truther.",
+      "Then 'I am a Liar or Bob is a Truther' must be true.",
+      "Since Alice is a Truther, 'I am a Liar' is false.",
+      "Then 'Bob is a Truther' must be true.",
+      "Assume Alice is a Liar.",
+      "Then the statement must be false.",
+      "For the disjunction to be false, both parts must be false.",
+      "But 'I am a Liar' would be true if Alice is a Liar, causing inconsistency.",
+      "Hence Alice cannot be a Liar.",
+      "Final result: Alice and Bob are Truthers."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 1, 0, 0],
+    "final_answer": "Alice is a Truther; Bob is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'Either I am a Liar or K is a Truther.'",
+    "question": "Is K a Truther?",
+    "reasoning_steps": [
+      "Assume J is a Truther.",
+      "Then 'I am a Liar or K is a Truther' must be true.",
+      "Since J is a Truther, 'I am a Liar' is false.",
+      "Then 'K is a Truther' must be true.",
+      "Assume J is a Liar.",
+      "Then the statement must be false.",
+      "For the disjunction to be false, both parts must be false.",
+      "But 'I am a Liar' would be true if J is a Liar, causing inconsistency.",
+      "Hence J cannot be a Liar.",
+      "Final result: K is a Truther."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 1, 0, 0],
+    "final_answer": "K is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Alice says: 'B is a Liar.' B says: 'Alice is a Truther.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume Alice is a Truther.",
+      "Then 'B is a Liar' is true.",
+      "So B is a Liar.",
+      "B says 'Alice is a Truther'.",
+      "If B is a Liar, his statement is false.",
+      "That would mean Alice is not a Truther, causing inconsistency.",
+      "Hence Alice cannot be a Truther.",
+      "Alice is a Liar; B is a Truther."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 1, 0, 0],
+    "final_answer": "Alice is a Liar; B is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'If Y is a Liar then I am a Liar.'",
+    "question": "Is X a Truther?",
+    "reasoning_steps": [
+      "Assume X is a Truther.",
+      "Then his statement must be true.",
+      "If Y is a Liar, 'If Y is a Liar then I am a Liar' would make X a Liar, contradicting assumption.",
+      "So Y cannot be a Liar.",
+      "Hence Y is a Truther.",
+      "If Y is a Truther, the conditional is vacuously true.",
+      "All statements are consistent.",
+      "Therefore X is a Truther."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0, 0, 0],
+    "final_answer": "X is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B and I are of opposite kinds.' B says: 'A is a Liar.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume A is a Truther.",
+      "Then 'B and I are of opposite kinds' is true.",
+      "So B must be a Liar.",
+      "B says 'A is a Liar'.",
+      "If B is a Liar, the statement is false.",
+      "A is not a Liar, consistent with assumption.",
+      "Hence A is a Truther; B is a Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "A is a Truther; B is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Mary says: 'Either I am a Liar or John is a Truther.'",
+    "question": "Is John a Truther?",
+    "reasoning_steps": [
+      "Assume Mary is a Truther.",
+      "Then 'I am a Liar or John is a Truther' must be true.",
+      "Since Mary is a Truther, 'I am a Liar' is false.",
+      "Then 'John is a Truther' must be true.",
+      "Assume Mary is a Liar.",
+      "Then the statement must be false.",
+      "For the disjunction to be false, both parts must be false.",
+      "But 'I am a Liar' would be true if Mary is a Liar, causing inconsistency.",
+      "Hence Mary cannot be a Liar.",
+      "Final result: John is a Truther."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 1, 0, 0],
+    "final_answer": "John is a Truther.",
     "final_answer_correct": 1
   }
 ]
