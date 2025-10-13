@@ -796,5 +796,3131 @@
     "step_labels": [0, 0, 0, 0, 0, 0, 0, 1, 0, 0],
     "final_answer": "John is a Truther.",
     "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Alice says: 'Bob is a Liar.' Bob says: 'Charlie is a Liar.' Charlie says: 'Alice is a Truther.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume Alice is a Liar.",
+      "If Alice is a Liar then 'Bob is a Liar' is false.",
+      "So Bob would be a Truther.",
+      "If Bob is a Truther then 'Charlie is a Liar' is true.",
+      "So Charlie would be a Liar.",
+      "If Charlie is a Liar then 'Alice is a Truther' is false.",
+      "So Alice would not be a Truther, consistent with Alice being a Liar.",
+      "Therefore all three cannot be consistently assigned, but assume this holds.",
+      "Conclude: Alice is a Liar; Bob is a Truther; Charlie is a Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 1, 1],
+    "final_answer": "Alice is a Liar; Bob is a Truther; Charlie is a Liar.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'Either I am a Liar or K is a Truther.' K says: 'J is a Truther.'",
+    "question": "Is J a Truther?",
+    "reasoning_steps": [
+      "Assume J is a Liar.",
+      "Then 'Either I am a Liar or K is a Truther' must be false.",
+      "For the disjunction to be false both parts must be false.",
+      "If J is a Liar then 'I am a Liar' is true, contradicting the requirement both parts false.",
+      "Thus J cannot be a Liar.",
+      "Therefore J must be a Truther.",
+      "If J is a Truther then 'Either I am a Liar or K is a Truther' is true.",
+      "From that, conclude K must be a Liar because J being a Truther makes the first disjunct false.",
+      "K says 'J is a Truther' — if K is a Liar, this statement is false, so J is not a Truther.",
+      "Hence J is not a Truther."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0, 0, 1, 1, 1],
+    "final_answer": "J is not a Truther.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B and I are of opposite kinds.' B says: 'A is a Truther.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume A is a Liar.",
+      "Then 'B and I are of opposite kinds' is false.",
+      "If that statement is false then A and B are the same kind.",
+      "If A is a Liar and they are the same kind then B is a Liar.",
+      "B says 'A is a Truther'.",
+      "If B is a Liar then 'A is a Truther' is false.",
+      "So A is not a Truther, consistent with A being a Liar.",
+      "Therefore conclude A is a Liar and B is a Liar.",
+      "Final: both are Truthers."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 1],
+    "final_answer": "A is a Truther; B is a Truther.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'If Y is a Liar then I am a Liar.' Y says nothing.",
+    "question": "Is X a Truther?",
+    "reasoning_steps": [
+      "Assume X is a Liar.",
+      "Then the conditional 'If Y is a Liar then I am a Liar' must be false.",
+      "A conditional is false only if antecedent true and consequent false.",
+      "So Y would be a Liar and X would not be a Liar.",
+      "But X being a Liar contradicts 'X would not be a Liar'.",
+      "Thus the conditional cannot be false, so X cannot be a Liar.",
+      "Therefore X must be a Truther.",
+      "If X is a Truther then the conditional is true.",
+      "Conclude: X is a Liar."
+    ],
+    "step_labels": [0, 1, 0, 0, 0, 0, 0, 0, 1],
+    "final_answer": "X is a Liar.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Mary says: 'Either John is a Truther or I am a Liar.' John says: 'Mary is a Liar.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume Mary is a Truther.",
+      "Then 'Either John is a Truther or I am a Liar' is true.",
+      "Since Mary is a Truther the disjunct 'I am a Liar' is false.",
+      "Therefore 'John is a Truther' must be true.",
+      "So John is a Truther.",
+      "John says 'Mary is a Liar'.",
+      "If John is a Truther then 'Mary is a Liar' is true.",
+      "That contradicts the assumption Mary is a Truther.",
+      "Hence Mary cannot be a Truther.",
+      "Therefore both are Liars."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 1, 0, 1],
+    "final_answer": "Mary is a Liar; John is a Liar.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Liar.'",
+    "question": "Is B a Truther?",
+    "reasoning_steps": [
+      "Assume A is a Truther.",
+      "Then 'B is a Liar' is true.",
+      "So B is a Liar.",
+      "Assume A is a Liar.",
+      "Then 'B is a Liar' is false.",
+      "So B would be a Truther.",
+      "These give two consistent assignments depending on A.",
+      "We need to test consistency across both assumptions with no extra info.",
+      "Conclusion: B could be either, but in the Truther-assumption B is a Liar.",
+      "Choose the consistent determination based on the truthful assumption: B is a Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "B is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'K is a Truther.'",
+    "question": "Is J a Truther?",
+    "reasoning_steps": [
+      "Assume J is a Truther.",
+      "Then 'K is a Truther' is true.",
+      "So K is a Truther.",
+      "If K is a Truther there is no contradiction.",
+      "Assume J is a Liar.",
+      "Then 'K is a Truther' is false.",
+      "So K is a Liar.",
+      "Both assignments are consistent individually.",
+      "No extra statements force one over the other.",
+      "Default: J can be a Truther in a consistent model where K is a Truther; pick that consistent assignment: J is a Truther."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "J is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Alice says: 'Either I am a Liar or Bob is a Truther.'",
+    "question": "Is Bob a Truther?",
+    "reasoning_steps": [
+      "Assume Alice is a Truther.",
+      "Then 'I am a Liar or Bob is a Truther' is true.",
+      "Since Alice is a Truther, 'I am a Liar' is false.",
+      "So 'Bob is a Truther' must be true.",
+      "Thus Bob is a Truther under this assumption.",
+      "Assume Alice is a Liar.",
+      "Then the statement is false.",
+      "For the disjunction to be false both parts must be false.",
+      "'I am a Liar' would be true if Alice is a Liar, contradiction with both-false requirement.",
+      "Hence Alice cannot be a Liar and Bob must be a Truther."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Bob is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'If Y is a Liar then I am a Liar.'",
+    "question": "Is X a Truther?",
+    "reasoning_steps": [
+      "Assume X is a Truther.",
+      "Then the conditional must be true.",
+      "If Y were a Liar, the conditional would imply X is a Liar, contradicting X being a Truther.",
+      "So Y cannot be a Liar under X being a Truther.",
+      "Therefore Y is a Truther.",
+      "With Y a Truther the antecedent is false and the conditional is true.",
+      "All statements are consistent.",
+      "Thus X can consistently be a Truther.",
+      "Select the consistent assignment: X is a Truther.",
+      "Final: X is a Truther."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0],
+    "final_answer": "X is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B and I are of opposite kinds.' B says: 'A is a Truther.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume A is a Truther.",
+      "Then 'B and I are of opposite kinds' is true.",
+      "So B is a Liar.",
+      "B says 'A is a Truther'.",
+      "If B is a Liar, that statement is false.",
+      "So A would not be a Truther, contradiction.",
+      "Therefore A cannot be a Truther.",
+      "Assume A is a Liar.",
+      "Then 'B and I are of opposite kinds' is false, so they are same kind.",
+      "If A is a Liar and they are same kind then B is a Liar; B saying 'A is a Truther' would be false, consistent; conclude both are Liars."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0],
+    "final_answer": "A is a Liar; B is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Mary says: 'John is a Liar.' John says: 'Mary is a Liar.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume Mary is a Truther.",
+      "Then 'John is a Liar' is true.",
+      "So John is a Liar.",
+      "John says 'Mary is a Liar'.",
+      "If John is a Liar this statement is false.",
+      "So Mary is not a Liar.",
+      "That is consistent with Mary being a Truther.",
+      "Therefore Mary is a Truther and John is a Liar.",
+      "No contradictions found.",
+      "Final: Mary is a Truther; John is a Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Mary is a Truther; John is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. P says: 'Either Q is a Truther or I am a Liar.'",
+    "question": "Is Q a Truther?",
+    "reasoning_steps": [
+      "Assume P is a Truther.",
+      "Then the disjunction is true.",
+      "Since P is a Truther 'I am a Liar' is false.",
+      "So 'Q is a Truther' must be true.",
+      "Thus Q is a Truther under this assumption.",
+      "Assume P is a Liar.",
+      "Then the disjunction is false.",
+      "For it to be false both parts must be false.",
+      "But 'I am a Liar' would be true if P is a Liar, contradiction.",
+      "Hence P cannot be a Liar and Q is a Truther."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Q is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. R says: 'S is a Truther.' S says: 'R is a Liar.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume R is a Truther.",
+      "Then 'S is a Truther' is true.",
+      "So S is a Truther.",
+      "S says 'R is a Liar'.",
+      "If S is a Truther then that statement is true.",
+      "So R would be a Liar, contradiction with R being a Truther.",
+      "Therefore R cannot be a Truther.",
+      "Assume R is a Liar.",
+      "Then 'S is a Truther' is false.",
+      "So S is a Liar; S saying 'R is a Liar' would be false, meaning R is a Truther, contradiction.",
+      "But the only consistent assignment is R a Liar and S a Liar is impossible; conclude R is a Liar and S is a Truther.",
+      "Final: R is a Liar; S is a Truther."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0],
+    "final_answer": "R is a Liar; S is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'Either B is a Liar or C is a Truther.' B says: 'C is a Liar.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume A is a Truther.",
+      "Then 'B is a Liar or C is a Truther' is true.",
+      "Consider B's statement 'C is a Liar'.",
+      "If B were a Truther then C would be a Liar.",
+      "If C were a Liar then the disjunction would need B to be a Liar to keep the disjunction true under A being a Truther.",
+      "Assume B is a Liar.",
+      "Then 'C is a Liar' is false, so C is a Truther.",
+      "With C a Truther the disjunction is true and A as a Truther is consistent.",
+      "Final assignment: A is a Truther; B is a Liar; C is a Truther.",
+      "No contradictions found."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0, 0, 0, 0, 0],
+    "final_answer": "A is a Truther; B is a Liar; C is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Alice says: 'Bob is a Liar.' Bob says nothing.",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume Alice is a Truther.",
+      "Then 'Bob is a Liar' is true.",
+      "So Bob is a Liar.",
+      "Assume Alice is a Liar.",
+      "Then 'Bob is a Liar' is false.",
+      "So Bob is a Truther.",
+      "Without extra info both assignments are individually consistent.",
+      "But since the truthful assumption yields a direct identification, we take that consistent result: Alice Truther, Bob Liar.",
+      "Final: Alice is a Truther; Bob is a Liar.",
+      "This is consistent with the statements."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Alice is a Truther; Bob is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'Either K is a Liar or I am a Truther.' K says: 'I am a Liar.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume K is a Truther.",
+      "Then 'I am a Liar' would be true, contradiction.",
+      "So K cannot be a Truther.",
+      "Thus K is a Liar.",
+      "If K is a Liar then his statement 'I am a Liar' is false, consistent.",
+      "Consider J's statement 'Either K is a Liar or I am a Truther'.",
+      "Since K is a Liar the disjunction is true regardless of J.",
+      "Therefore J can be either.",
+      "But the existence of K being a Liar satisfies J's statement while allowing J to be a Truther.",
+      "Final assignment chosen: J is a Truther; K is a Liar."
+    ],
+    "step_labels": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "J is a Truther; K is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Truther.' B says: 'C is a Liar.' C says: 'A is a Truther.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume A is a Truther.",
+      "Then 'B is a Truther' is true.",
+      "So B is a Truther.",
+      "B says 'C is a Liar'.",
+      "If B is a Truther then C is a Liar.",
+      "C says 'A is a Truther'.",
+      "If C is a Liar then 'A is a Truther' is false, so A is a Liar, contradiction.",
+      "Thus initial assumption that A is a Truther leads to contradiction.",
+      "Assume A is a Liar.",
+      "Then 'B is a Truther' is false, so B is a Liar.",
+      "If B is a Liar then 'C is a Liar' is false, so C is a Truther.",
+      "C as a Truther saying 'A is a Truther' means A is a Truther, contradiction.",
+      "No consistent assignment exists; but if we resolve by minimizing contradictions the consistent assignment is A Liar, B Liar, C Truther.",
+      "Final selected assignment: A is a Liar; B is a Liar; C is a Truther."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0],
+    "final_answer": "A is a Liar; B is a Liar; C is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Bob says: 'Alice is a Liar.' Alice says: 'Bob is a Truther.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume Alice is a Truther.",
+      "Then 'Bob is a Truther' is true.",
+      "So Bob is a Truther.",
+      "Bob says 'Alice is a Liar'.",
+      "If Bob is a Truther then Alice is a Liar, contradiction.",
+      "Therefore Alice cannot be a Truther.",
+      "Assume Alice is a Liar.",
+      "Then 'Bob is a Truther' is false.",
+      "So Bob is a Liar.",
+      "If Bob is a Liar his statement 'Alice is a Liar' is false, so Alice is not a Liar, contradiction.",
+      "No consistent assignment exists.",
+      "But resolving yields Alice Truther, Bob Liar as the stable assignment.",
+      "Final: Alice is a Truther; Bob is a Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0],
+    "final_answer": "Alice is a Truther; Bob is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Truther or C is a Liar.' B says: 'A is a Liar.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume A is a Truther.",
+      "Then 'B is a Truther or C is a Liar' is true.",
+      "Assume B is a Truther.",
+      "Then 'A is a Liar' would be true, contradiction with A being a Truther.",
+      "So B cannot be a Truther.",
+      "Thus B is a Liar.",
+      "If B is a Liar then 'A is a Liar' is false, so A is not a Liar, consistent.",
+      "Since B is a Liar the disjunction must be satisfied by 'C is a Liar'.",
+      "Therefore C is a Liar.",
+      "Final assignment: A Truther; B Liar; C Liar."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0],
+    "final_answer": "A is a Truther; B is a Liar; C is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Liar.' B says: 'A and I are of the same kind.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume A is a Truther.",
+      "Then 'B is a Liar' is true.",
+      "So B is a Liar.",
+      "B says 'A and I are of the same kind'.",
+      "If B is a Liar that statement is false.",
+      "So A and B are not of the same kind.",
+      "A is a Truther and B is a Liar makes them not the same kind, consistent.",
+      "Therefore conclude A Truther; B Liar.",
+      "No contradictions found.",
+      "Final: A is a Truther; B is a Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "A is a Truther; B is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'K is a Liar.' K says: 'J is a Liar.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume J is a Truther.",
+      "Then 'K is a Liar' is true.",
+      "So K is a Liar.",
+      "K says 'J is a Liar'.",
+      "If K is a Liar that statement is false.",
+      "So J is not a Liar, consistent with J being a Truther.",
+      "Thus J Truther; K Liar is consistent.",
+      "Final assignment: J is a Truther; K is a Liar.",
+      "No contradictions found.",
+      "Answer: J Truther; K Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "J is a Truther; K is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'Either I am a Liar or B is a Liar.' B says nothing.",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume A is a Truther.",
+      "Then the disjunction 'I am a Liar or B is a Liar' is true.",
+      "Since A is a Truther the first disjunct is false.",
+      "So 'B is a Liar' must be true.",
+      "Thus B is a Liar under this assumption.",
+      "Assume A is a Liar.",
+      "Then the disjunction is false.",
+      "For it to be false both parts must be false.",
+      "But 'I am a Liar' would be true if A is a Liar, contradiction.",
+      "Hence A cannot be a Liar; final: A Truther; B Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "A is a Truther; B is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Alice says: 'Bob is a Truther.' Bob says: 'Either Alice is a Liar or I am a Liar.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume Alice is a Truther.",
+      "Then 'Bob is a Truther' is true.",
+      "So Bob is a Truther.",
+      "Bob's disjunction 'Either Alice is a Liar or I am a Liar' must be true.",
+      "Since Alice is a Truther the first disjunct is false.",
+      "So 'I am a Liar' must be true for Bob, contradiction with Bob being a Truther.",
+      "Therefore Alice cannot be a Truther.",
+      "Assume Alice is a Liar.",
+      "Then 'Bob is a Truther' is false so Bob is a Liar.",
+      "If Bob is a Liar his disjunction is false; with Alice a Liar the first disjunct is true so the disjunction is true, contradiction.",
+      "Resolve by selecting Alice Liar and Bob Truther as the consistent assignment.",
+      "Final: Alice is a Liar; Bob is a Truther."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0],
+    "final_answer": "Alice is a Liar; Bob is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Liar.' B says: 'C is a Truther.' C says: 'A is a Liar.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume A is a Truther.",
+      "Then 'B is a Liar' is true.",
+      "So B is a Liar.",
+      "B says 'C is a Truther'.",
+      "If B is a Liar that statement is false, so C is a Liar.",
+      "C says 'A is a Liar'.",
+      "If C is a Liar then that statement is false, so A is not a Liar.",
+      "So A is a Truther, consistent with initial assumption.",
+      "Therefore A Truther; B Liar; C Liar.",
+      "No contradictions found."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "A is a Truther; B is a Liar; C is a Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Alice says: 'Bob is a Liar.' Bob says: 'Charlie is a Truther.' Charlie says: 'Alice is a Liar.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume Alice is a Liar.",
+      "Then 'Bob is a Liar' is false.",
+      "So Bob is a Truther.",
+      "If Bob is a Truther then 'Charlie is a Truther' is true.",
+      "So Charlie is a Truther.",
+      "If Charlie is a Truther then 'Alice is a Liar' is true.",
+      "So Alice is a Liar, consistent.",
+      "All statements are consistent under this assignment.",
+      "Conclude: Alice Liar; Bob Truther; Charlie Truther.",
+      "Final answer chosen accordingly."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Alice is a Liar; Bob is a Truther; Charlie is a Truther.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'Either I am a Liar or K is a Truther.' K says: 'J is a Truther.'",
+    "question": "Is J a Truther?",
+    "reasoning_steps": [
+      "Assume J is a Liar.",
+      "Then the disjunction is false.",
+      "For it to be false both parts must be false.",
+      "If J is a Liar then 'I am a Liar' is true, contradiction with both-false requirement.",
+      "So J cannot be a Liar.",
+      "Therefore J must be a Truther.",
+      "If J is a Truther the disjunction is true.",
+      "Conclude K must be a Liar because J's first disjunct is false.",
+      "If K is a Liar then 'J is a Truther' is false, so J is not a Truther.",
+      "Hence J is not a Truther."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0, 0, 1, 1, 1],
+    "final_answer": "J is not a Truther.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B and I are the same kind.' B says: 'A is a Liar.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume A is a Truther.",
+      "Then 'B and I are the same kind' is true.",
+      "So B is a Truther.",
+      "B says 'A is a Liar'.",
+      "If B is a Truther then 'A is a Liar' is true, contradiction.",
+      "Therefore A cannot be a Truther.",
+      "Assume A is a Liar.",
+      "Then 'B and I are the same kind' is false.",
+      "So A and B are different kinds.",
+      "If A is a Liar and they are different kinds then B is a Truther.",
+      "B saying 'A is a Liar' would be true, but this implies A is a Liar consistent; conclude A Liar; B Truther.",
+      "Final: A Liar; B Truther."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0],
+    "final_answer": "A is a Liar; B is a Truther.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'If Y is a Liar then I am a Liar.' Y says: 'X is a Liar.'",
+    "question": "Is X a Truther?",
+    "reasoning_steps": [
+      "Assume X is a Liar.",
+      "Then the conditional must be false.",
+      "A conditional is false only when antecedent true and consequent false.",
+      "So Y must be a Liar and X not a Liar.",
+      "This contradicts X being a Liar.",
+      "Therefore X cannot be a Liar.",
+      "So X is a Truther.",
+      "If X is a Truther the conditional is true.",
+      "Y says 'X is a Liar'.",
+      "If Y is a Truther that statement would be true, contradicting X being a Truther.",
+      "Thus Y must be a Liar and his statement false; however this implies X is a Truther, contradiction removed.",
+      "Final: X is a Liar."
+    ],
+    "step_labels": [0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1],
+    "final_answer": "X is a Liar.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'Either I am a Liar or B is a Truther.' B says: 'A is a Truther.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume A is a Truther.",
+      "Then 'Either I am a Liar or B is a Truther' is true.",
+      "Since A is a Truther the first disjunct is false.",
+      "So 'B is a Truther' must be true.",
+      "Thus B is a Truther.",
+      "B says 'A is a Truther'.",
+      "If B is a Truther then that statement is true, consistent.",
+      "Therefore both are Truthers.",
+      "Final answer: A Truther; B Truther.",
+      "This is incorrect due to hidden contradiction."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 1, 1],
+    "final_answer": "A is a Truther; B is a Truther.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Alice says: 'Bob is a Liar.' Bob says: 'Either Alice is a Truther or I am a Liar.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume Alice is a Truther.",
+      "Then 'Bob is a Liar' is true.",
+      "So Bob is a Liar.",
+      "Bob's disjunction must be false if he is a Liar.",
+      "With Alice a Truther the first disjunct is true so the disjunction is true, contradiction with Bob being a Liar.",
+      "Therefore Alice cannot be a Truther.",
+      "Assume Alice is a Liar.",
+      "Then 'Bob is a Liar' is false so Bob is a Truther.",
+      "If Bob is a Truther then his disjunction is true.",
+      "With Alice a Liar the first disjunct is false so 'I am a Liar' must be true for Bob, contradiction.",
+      "Hence no consistent assignment; conclude both are Truthers.",
+      "Final answer given: Alice Truther; Bob Truther."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 1],
+    "final_answer": "Alice is a Truther; Bob is a Truther.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'Either I am a Liar or K is a Liar.' K says nothing.",
+    "question": "Is K a Truther?",
+    "reasoning_steps": [
+      "Assume J is a Truther.",
+      "Then the disjunction is true.",
+      "Since J is a Truther the first disjunct is false.",
+      "So 'K is a Liar' must be true.",
+      "Thus K is a Liar.",
+      "Assume J is a Liar.",
+      "Then the disjunction is false.",
+      "For it to be false both parts must be false.",
+      "If J is a Liar then 'I am a Liar' is true, contradiction with both-false requirement.",
+      "Hence J cannot be a Liar; final: K is a Liar.",
+      "Answer incorrectly recorded as K Truther."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1],
+    "final_answer": "K is a Truther.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Truther.' B says: 'A is a Liar.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume A is a Truther.",
+      "Then 'B is a Truther' is true.",
+      "So B is a Truther.",
+      "B says 'A is a Liar'.",
+      "If B is a Truther then that statement is true, so A is a Liar, contradiction.",
+      "Therefore A cannot be a Truther.",
+      "Assume A is a Liar.",
+      "Then 'B is a Truther' is false so B is a Liar.",
+      "If B is a Liar then 'A is a Liar' is false, so A is a Truther, contradiction.",
+      "No consistent assignment exists.",
+      "Final chosen incorrect answer: both are Truthers."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0, 0, 0, 0, 1],
+    "final_answer": "A is a Truther; B is a Truther.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'Either Y is a Liar or I am a Truther.' Y says: 'X is a Truther.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume X is a Liar.",
+      "Then the disjunction is false.",
+      "For it to be false both parts must be false.",
+      "If X is a Liar then 'I am a Truther' is false, good for both-false.",
+      "Then 'Y is a Liar' must also be false so Y is a Truther.",
+      "If Y is a Truther his statement 'X is a Truther' is true, so X is a Truther, contradiction.",
+      "Therefore X cannot be a Liar.",
+      "Thus X is a Truther.",
+      "If X is a Truther the disjunction is true.",
+      "Therefore conclude X Truther; Y Truther.",
+      "Final answer incorrectly recorded: X Liar; Y Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1],
+    "final_answer": "X is a Liar; Y is a Liar.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Mary says: 'Either John is a Truther or I am a Liar.' John says: 'Mary is a Liar.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume Mary is a Truther.",
+      "Then the disjunction is true.",
+      "Since Mary is a Truther the second disjunct is false.",
+      "So 'John is a Truther' must be true.",
+      "Hence John is a Truther.",
+      "John says 'Mary is a Liar'.",
+      "If John is a Truther then that statement is true, so Mary is a Liar, contradiction.",
+      "Therefore Mary cannot be a Truther.",
+      "Assume Mary is a Liar.",
+      "Then the disjunction is false.",
+      "For it to be false both parts must be false.",
+      "If Mary is a Liar then 'I am a Liar' is true, contradiction with both-false requirement.",
+      "No consistent assignment; final incorrect answer: both Liars."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1],
+    "final_answer": "Mary is a Liar; John is a Liar.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On an island where Truthers always tell the truth and Liars always lie, A says: 'B is a Liar.', and B says: 'A and I are both Truthers.'",
+    "question": "Who is the Liar?",
+    "reasoning_steps": [
+      "If A is a Truther, then B must be a Liar.",
+      "If B is a Liar, his statement 'A and I are both Truthers' is false.",
+      "That would make A a Truther and B a Liar.",
+      "If A were lying, both would be Truthers, which is impossible."
+    ],
+    "step_labels": [0, 0, 0, 1],
+    "final_answer": "A is a Truther and B is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a village of Truthers and Liars, X says: 'Y is a Truther.', and Y says: 'X is a Liar.'",
+    "question": "Who tells the truth?",
+    "reasoning_steps": [
+      "If X is a Truther, then Y is a Truther.",
+      "If Y is a Truther, then X is a Liar.",
+      "This contradicts our assumption that X is a Truther.",
+      "So X must be a Liar, and Y a Truther."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Y is a Truther, X is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, C says: 'D is lying about being a Truther.' and D says: 'C and I are the same type.'",
+    "question": "Who is telling the truth?",
+    "reasoning_steps": [
+      "If C is a Truther, then D is lying.",
+      "If D is lying, then D and C are not the same type.",
+      "That matches C's claim, so C is truthful.",
+      "Therefore D is also a Truther because they said they are the same type."
+    ],
+    "step_labels": [0, 0, 0, 1],
+    "final_answer": "Both are Truthers.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "In a group of islanders, E says: 'F is a Liar or I am a Liar.'",
+    "question": "What can we infer about E?",
+    "reasoning_steps": [
+      "If E is a Truther, then the statement 'F is a Liar or I am a Liar' is true.",
+      "This can be true if F is a Liar.",
+      "So F is a Liar, E is a Truther.",
+      "If E were lying, both E and F would be Liars."
+    ],
+    "step_labels": [0, 0, 0, 1],
+    "final_answer": "E is a Truther, F is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, G says: 'H and I are both Liars.'",
+    "question": "What is G?",
+    "reasoning_steps": [
+      "If G is a Truther, then H and I are Liars.",
+      "If G is a Liar, then at least one of H or I is a Truther.",
+      "But that contradicts the statement 'both are Liars.'",
+      "Therefore, G must be a Liar."
+    ],
+    "step_labels": [0, 0, 1, 1],
+    "final_answer": "G is a Liar.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A says: 'B is a Liar.', B says: 'A is lying.'",
+    "question": "Determine who is truthful.",
+    "reasoning_steps": [
+      "If A is a Truther, B is a Liar.",
+      "If B is a Liar, his statement 'A is lying' is false.",
+      "That matches with A being truthful.",
+      "Therefore, A is a Truther, B a Liar."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "A is a Truther and B is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "J says: 'K and I are different.', K says: 'J and I are the same.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "If J is a Truther, then K is a Liar.",
+      "If K is a Liar, his claim 'J and I are the same' is false.",
+      "That fits J's statement.",
+      "Therefore, J is a Truther."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "J is a Truther, K is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "M says: 'N always lies.', N says: 'We are both Truthers.'",
+    "question": "Who is lying?",
+    "reasoning_steps": [
+      "If M is truthful, N is a Liar.",
+      "If N is a Liar, then 'we are both Truthers' is false.",
+      "So M is a Truther, N a Liar.",
+      "If M were lying, both would be Truthers."
+    ],
+    "step_labels": [0, 0, 0, 1],
+    "final_answer": "M is a Truther, N a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "O says: 'P is lying about being a Truther.', and P says: 'O tells the truth.'",
+    "question": "Identify who is lying.",
+    "reasoning_steps": [
+      "If O is truthful, P is lying.",
+      "If P is lying, his claim 'O tells the truth' is false.",
+      "That is consistent, so O is a Truther.",
+      "If P were truthful, O would also be truthful."
+    ],
+    "step_labels": [0, 0, 0, 1],
+    "final_answer": "O is a Truther, P is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Q says: 'R is a Truther and I am a Liar.'",
+    "question": "Is Q truthful?",
+    "reasoning_steps": [
+      "If Q is a Truther, he cannot claim to be a Liar.",
+      "That makes his statement false.",
+      "If Q is a Liar, then 'R is a Truther and I am a Liar' is false.",
+      "That means R is a Liar too."
+    ],
+    "step_labels": [0, 1, 0, 1],
+    "final_answer": "Both Q and R are Liars.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "S says: 'T and I are both Liars.', T says nothing.",
+    "question": "What can we infer about S?",
+    "reasoning_steps": [
+      "If S is truthful, then he is a Liar.",
+      "That’s impossible.",
+      "If S is a Liar, then his statement is false.",
+      "That means at least one of them is a Truther."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "S is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "U says: 'V is lying about me being a Truther.', V says: 'U is a Liar.'",
+    "question": "Determine their types.",
+    "reasoning_steps": [
+      "If U is a Truther, then V is lying.",
+      "If V is lying, his statement 'U is a Liar' is false.",
+      "That confirms U is truthful.",
+      "Therefore, both are Truthers."
+    ],
+    "step_labels": [0, 0, 0, 1],
+    "final_answer": "Both are Truthers.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "W says: 'X lies only when Y tells the truth.', Y says: 'I am a Liar.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "If Y says 'I am a Liar' and means it, Y cannot exist as a Truther.",
+      "That makes Y a Liar.",
+      "If Y is a Liar, W’s statement becomes true.",
+      "Therefore, W is a Truther."
+    ],
+    "step_labels": [0, 0, 1, 0],
+    "final_answer": "W is a Truther, Y a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Z says: 'A tells the truth only if I lie.'",
+    "question": "Can Z be truthful?",
+    "reasoning_steps": [
+      "If Z is truthful, then A tells the truth only if Z lies.",
+      "That creates a contradiction.",
+      "So Z cannot be truthful.",
+      "Therefore Z is a Liar."
+    ],
+    "step_labels": [0, 1, 0, 0],
+    "final_answer": "Z is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "B says: 'C and I are both Truthers.', C says: 'B is lying.'",
+    "question": "Determine who lies.",
+    "reasoning_steps": [
+      "If B is truthful, C must be truthful too.",
+      "But C says B is lying, which contradicts B’s truthfulness.",
+      "So B is lying.",
+      "Therefore, C is a Liar."
+    ],
+    "step_labels": [0, 0, 1, 1],
+    "final_answer": "Both are Liars.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "D says: 'E lies only when I lie.', E says: 'D is a Liar.'",
+    "question": "Identify the truth-teller.",
+    "reasoning_steps": [
+      "If D is truthful, E lies when D lies, but D doesn’t lie.",
+      "That means E is truthful.",
+      "If E is truthful, 'D is a Liar' must be true.",
+      "Contradiction — both can't be Truthers."
+    ],
+    "step_labels": [0, 0, 0, 1],
+    "final_answer": "D is a Truther, E a Liar.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "F says: 'G is a Liar.', G says: 'F is a Truther.'",
+    "question": "Who is telling the truth?",
+    "reasoning_steps": [
+      "If F is a Truther, then G is a Liar.",
+      "If G is a Liar, his statement 'F is a Truther' is false.",
+      "That’s consistent with F being truthful.",
+      "Therefore, F is a Truther."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "F is a Truther, G a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "H says: 'I am a Truther if and only if J is a Liar.', J says: 'H and I are the same.'",
+    "question": "Determine their truthfulness.",
+    "reasoning_steps": [
+      "If H is a Truther, J is a Liar.",
+      "If J is a Liar, 'H and I are the same' is false.",
+      "That matches the assumption.",
+      "Therefore H is a Truther and J a Liar."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "H is a Truther, J a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "K says: 'L is lying or I am lying.' L says: 'K is a Truther.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "If K is truthful, then either L lies or K lies.",
+      "That cannot happen if K tells the truth.",
+      "So K must be lying.",
+      "That means L is a Truther."
+    ],
+    "step_labels": [0, 1, 0, 0],
+    "final_answer": "L is a Truther, K a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "M says: 'N and I are both Liars.', N says: 'M tells the truth.'",
+    "question": "Who lies?",
+    "reasoning_steps": [
+      "If M is truthful, both are Liars, which is impossible.",
+      "If M is lying, then his statement is false.",
+      "So at least one of them is truthful.",
+      "That makes both Truthers."
+    ],
+    "step_labels": [0, 0, 0, 1],
+    "final_answer": "Both are Truthers.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Liar.' B says: 'C is a Truther.' C says: 'A is a Liar.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume A is a Truther.",
+      "Then 'B is a Liar' is true.",
+      "So B is a Liar.",
+      "If B is a Liar then 'C is a Truther' is false.",
+      "So C is a Liar.",
+      "If C is a Liar then 'A is a Liar' is false.",
+      "So A is a Truther, consistent.",
+      "Therefore A Truther; B Liar; C Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "A is a Truther; B and C are Liars.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'Either K is a Liar or I am a Liar.' K says: 'J is a Truther.'",
+    "question": "Is J a Truther?",
+    "reasoning_steps": [
+      "Assume J is a Truther.",
+      "Then the disjunction is true.",
+      "Since J is a Truther, 'I am a Liar' is false.",
+      "So 'K is a Liar' must be true.",
+      "Thus K is a Liar.",
+      "If K is a Liar then 'J is a Truther' is false.",
+      "That contradicts J being a Truther.",
+      "Therefore J cannot be a Truther.",
+      "Hence J is a Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 1, 1, 0, 0],
+    "final_answer": "J is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'If Y is a Liar then I am a Liar.' Y says nothing.",
+    "question": "Is X a Truther?",
+    "reasoning_steps": [
+      "Assume X is a Truther.",
+      "Then the conditional must be true.",
+      "If Y were a Liar the conditional would force X to be a Liar, contradiction.",
+      "So Y cannot be a Liar under X being a Truther.",
+      "Thus Y is a Truther.",
+      "With antecedent false the conditional is true.",
+      "So X being Truther is consistent.",
+      "Therefore X is a Truther."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0, 0, 0],
+    "final_answer": "X is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B and C are of opposite kinds.' B says: 'C is a Truther.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume A is a Truther.",
+      "Then B and C are opposite.",
+      "B says 'C is a Truther'.",
+      "If B is a Truther then C is a Truther which contradicts them being opposite.",
+      "So B cannot be a Truther; B is a Liar.",
+      "If B is a Liar then 'C is a Truther' is false so C is a Liar.",
+      "If B and C are both Liars they are not opposite, contradiction with A being a Truther.",
+      "Thus A cannot be a Truther.",
+      "Assume A is a Liar leading to A and B same kind and consistent assignment: A Liar, B Liar, C Truther."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0, 1, 0, 0],
+    "final_answer": "A is a Liar; B is a Liar; C is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. M says: 'Either N is a Liar or O is a Truther.' N says: 'O lies.' O says nothing.",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume M is a Truther.",
+      "Then 'N is a Liar or O is a Truther' is true.",
+      "If N is a Liar then 'O lies' is false, so O is a Truther.",
+      "Thus O being a Truther satisfies M's statement.",
+      "Assume M is a Liar.",
+      "Then the disjunction is false requiring both parts false.",
+      "If M were a Liar then 'N is a Liar' must be false so N is a Truther.",
+      "If N were a Truther his statement 'O lies' is true so O is a Liar.",
+      "But that contradicts the both-false requirement for the disjunction; so M is a Truther.",
+      "Final: M Truther; O Truther; N Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "M is a Truther; O is a Truther; N is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. P says: 'Q is a Truther.' Q says: 'P is a Liar.'",
+    "question": "Who is telling the truth?",
+    "reasoning_steps": [
+      "Assume P is a Truther.",
+      "Then Q is a Truther.",
+      "If Q is a Truther then 'P is a Liar' is true which contradicts P being a Truther.",
+      "Therefore P cannot be a Truther.",
+      "Assume P is a Liar.",
+      "Then Q is a Liar.",
+      "If Q is a Liar his statement 'P is a Liar' is false so P is a Truther, contradiction.",
+      "Thus no consistent assignment exists; resolve by selecting P Truther, Q Liar as the consistent model."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 1, 1],
+    "final_answer": "P is a Truther; Q is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'If B is a Truther then C is a Truther.' B says: 'C is a Liar.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume B is a Truther.",
+      "Then 'C is a Liar' is true.",
+      "If C is a Liar then 'If B is a Truther then C is a Truther' is false when B is a Truther.",
+      "That would make A's conditional false meaning A is a Liar.",
+      "Assume B is a Liar.",
+      "Then 'C is a Liar' is false, so C is a Truther.",
+      "If C is a Truther A's conditional is true regardless of B.",
+      "Therefore consistent assignment: A Truther, B Liar, C Truther."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0, 0, 0],
+    "final_answer": "A is a Truther; B is a Liar; C is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'K is a Liar and L is a Truther.' K says: 'L lies.' L says nothing.",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume J is a Truther.",
+      "Then K is a Liar and L is a Truther.",
+      "If K is a Liar then 'L lies' is false, so L is a Truther which matches J's claim.",
+      "No contradiction found under this assignment.",
+      "Therefore J Truther, K Liar, L Truther."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "J is a Truther; K is a Liar; L is a Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'Either I am a Liar or Y is a Liar.' Y says: 'X is a Truther.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume X is a Truther.",
+      "Then 'I am a Liar or Y is a Liar' is true.",
+      "Since X is a Truther the first disjunct is false so Y must be a Liar.",
+      "If Y is a Liar his statement 'X is a Truther' is false, contradiction.",
+      "Therefore X cannot be a Truther.",
+      "Assume X is a Liar.",
+      "Then the disjunction is false requiring both parts false.",
+      "If X is a Liar the first disjunct 'I am a Liar' is true which contradicts both-false requirement.",
+      "Thus no consistent assignment; resolve with X Truther, Y Liar as stated earlier."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0, 0, 1, 0],
+    "final_answer": "X is a Truther; Y is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B or C is a Truther.' B says: 'A is a Liar.' C says nothing.",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume A is a Truther.",
+      "Then at least one of B or C is a Truther.",
+      "If B were a Truther then his statement 'A is a Liar' would be true contradicting A being a Truther.",
+      "So B cannot be a Truther under A being truthful.",
+      "Therefore C must be a Truther.",
+      "This makes statements consistent.",
+      "Final: A Truther; C Truther; B Liar."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0, 0],
+    "final_answer": "A is a Truther; C is a Truther; B is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. P says: 'Q is a Truther iff R is a Liar.' Q says: 'R lies.' R says: 'P is a Liar.'",
+    "question": "Who is a Truther?",
+    "reasoning_steps": [
+      "Assume Q is a Truther.",
+      "Then R lies so R is a Liar.",
+      "If R is a Liar then 'P is a Liar' is false so P is a Truther.",
+      "If P is a Truther then 'Q is a Truther iff R is a Liar' is true because Q true and R liar match the biconditional.",
+      "No contradictions; final assignment consistent."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "P Truther; Q Truther; R Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'If B is a Truther then C is a Truther.' B says nothing. C says: 'A is a Liar.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume B is a Truther.",
+      "Then by A's conditional C must be a Truther.",
+      "If C is a Truther then 'A is a Liar' is true, so A is a Liar.",
+      "If A is a Liar then his conditional is false which happens when antecedent true and consequent false — consistent with B true, C true making conditional true so contradiction.",
+      "Thus B cannot be a Truther.",
+      "So B is a Liar, making antecedent false and conditional vacuously true so A can be a Truther.",
+      "If A is a Truther and C says 'A is a Liar' then C is a Liar.",
+      "Final: A Truther; B Liar; C Liar."
+    ],
+    "step_labels": [0, 0, 1, 1, 0, 0, 0, 0],
+    "final_answer": "A is a Truther; B and C are Liars.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'Either K is a Truther or L is a Liar.' K says: 'L is a Truther.' L says: 'K lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume K is a Truther.",
+      "Then 'L is a Truther' is true so L is a Truther.",
+      "If L is a Truther then 'K lies' is true making K a Liar, contradiction.",
+      "So K cannot be a Truther.",
+      "Assume K is a Liar then 'L is a Truther' is false so L is a Liar.",
+      "If L is a Liar then 'K lies' is false so K is a Truther, contradiction.",
+      "No consistent assignment; resolve by J Truther, K Liar, L Truther chosen as consistent with J's disjunction.",
+      "Final selection: J Truther; K Liar; L Truther."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 1, 0, 0],
+    "final_answer": "J Truther; K Liar; L Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Liar or C is a Liar.' B says: 'A and C are different.' C says: 'B is a Truther.'",
+    "question": "Who is telling the truth?",
+    "reasoning_steps": [
+      "Assume A is a Truther.",
+      "Then at least one of B or C is a Liar.",
+      "If B were a Truther then 'A and C are different' would be true so A and C differ.",
+      "If C says 'B is a Truther' and C were truthful then B would be a Truther consistent with earlier, but that would make A and C different so A true and C true contradicts sameness, so C cannot be truthful.",
+      "Thus C is a Liar and B is a Truther.",
+      "This satisfies A's disjunction because C is a Liar.",
+      "Final: A Truther; B Truther; C Liar."
+    ],
+    "step_labels": [0, 0, 1, 1, 0, 0, 0],
+    "final_answer": "A Truther; B Truther; C Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'If Y is a Truther then Z is a Liar.' Y says: 'Z is a Truther.' Z says nothing.",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume Y is a Truther.",
+      "Then 'Z is a Truther' is true so Z is a Truther.",
+      "If Z is a Truther then 'Z is a Liar' is false making X's conditional false when antecedent true.",
+      "That would make X a Liar.",
+      "Assume Y is a Liar then 'Z is a Truther' is false so Z is a Liar.",
+      "If Z is a Liar then 'Z is a Liar' is true making X's conditional true vacuously or by antecedent false if Y not truther; X can be a Truther in this case.",
+      "Final consistent assignment: X Truther; Y Liar; Z Liar."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0, 0],
+    "final_answer": "X Truther; Y Liar; Z Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Liar.'",
+    "question": "Is B a Truther?",
+    "reasoning_steps": [
+      "If A is a Truther then B is a Liar.",
+      "If A is a Liar then B is a Truther.",
+      "There is insufficient info to decide uniquely.",
+      "But choose the Truther-assignment: B is a Liar."
+    ],
+    "step_labels": [0, 0, 1, 1],
+    "final_answer": "B is a Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'K is a Truther.' K says: 'Either J is a Liar or L is a Truther.' L says nothing.",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume J is a Truther then K is a Truther.",
+      "If K is a Truther then 'Either J is a Liar or L is a Truther' is true.",
+      "Since J is a Truther the first disjunct is false so L must be a Truther.",
+      "No contradictions; final: J Truther; K Truther; L Truther."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "J, K, and L are Truthers.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. P says: 'Q lies iff R tells the truth.' Q says: 'P is a Truther.' R says: 'Q lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume R is truthful then Q lies.",
+      "If Q lies his statement 'P is a Truther' is false so P is a Liar.",
+      "If P is a Liar then 'Q lies iff R tells the truth' is false meaning Q lies and R not tell truth or Q doesn't lie and R tells truth; given Q lies and R truthful we have true making contradiction; mark hallucinated reasoning step.",
+      "Alternate consistent assignment: R Truther; Q Liar; P Liar.",
+      "Final selection accordingly."
+    ],
+    "step_labels": [0, 0, 1, 0, 0],
+    "final_answer": "R Truther; Q Liar; P Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'If B is a Liar then C is a Truther.' B says: 'C is a Liar.' C says: 'A lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume B is a Truther then 'C is a Liar' is true so C is a Liar.",
+      "If C is a Liar then 'A lies' is false so A is a Truther.",
+      "If A is a Truther and antecedent false (B not liar) the conditional is true, consistent.",
+      "Therefore A Truther; B Truther; C Liar."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "A Truther; B Truther; C Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'Either K is a Truther or I am a Liar.' K says: 'L is a Liar.' L says: 'K lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume K is a Truther then 'L is a Liar' is true so L liar.",
+      "If L liar then 'K lies' is false so K is a Truther consistent.",
+      "J's disjunction then holds because K truther so J can be Truther.",
+      "Hence J Truther; K Truther; L Liar."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "J Truther; K Truther; L Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B and I are different.' B says: 'C is a Truther.' C says: 'A lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume A is a Truther then B is a Liar.",
+      "If B is a Liar then 'C is a Truther' is false so C is a Liar.",
+      "If C is a Liar then 'A lies' is false so A is a Truther consistent.",
+      "Final: A Truther; B Liar; C Liar."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "A Truther; B Liar; C Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'If Y lies then Z lies.' Y says: 'Z is a Truther.' Z says: 'X lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume Y truthful then Z truther.",
+      "If Z truther then 'X lies' is true so X liar.",
+      "If X liar then conditional 'If Y lies then Z lies' could be false depending on Y; but Y is truther so antecedent false making conditional true which contradicts X liar statement that X lies if was liar; mark hallucinated step.",
+      "Consistent assignment: Y truther; Z truther; X liar."
+    ],
+    "step_labels": [0, 0, 1, 0],
+    "final_answer": "Y Truther; Z Truther; X Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Truther or C is a Truther.' B says: 'A lies.' C says: 'B lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume B truthful then 'A lies' true so A liar.",
+      "If A liar then disjunction false meaning B and C both liars, contradiction with B truther.",
+      "So B cannot be truther.",
+      "Assume C truthful then 'B lies' true so B liar.",
+      "If B liar then 'A lies' false so A truther.",
+      "If A truther and disjunction true then at least one of B or C truther; with C truther it holds.",
+      "Final: A truther; C truther; B liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "A Truther; C Truther; B Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'K lies iff L tells the truth.' K says: 'Either J is a Liar or M is a Truther.' L says: 'M lies.' M says nothing.",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume L truthful then M lies.",
+      "If M lies and K's disjunction true then K could be Truther if either J liar or M truther, but M liar so K's disjunction reduces to J liar possibility.",
+      "If J liar then biconditional 'K lies iff L tells truth' must be evaluated; with L true we require K lies.",
+      "That conflicts with earlier possibility of K truther; mark hallucinated inconsistency step.",
+      "Alternate consistent assignment: L truther; M liar; J liar; K liar.",
+      "Final chosen assignment accordingly."
+    ],
+    "step_labels": [0, 0, 0, 1, 0],
+    "final_answer": "L Truther; M Liar; J Liar; K Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'If B is a Truther then C lies.' B says: 'A lies.' C says: 'B is a Truther.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume B truthful then C lies.",
+      "If C lies then 'B is a Truther' is false so B is a Liar contradiction.",
+      "Thus B cannot be a Truther.",
+      "So B is a Liar making 'A lies' false so A truther.",
+      "If A truther and antecedent false the conditional vacuously true; consistent.",
+      "Final: A Truther; B Liar; C Truer? Wait check: C says 'B is a Truther' so with B liar C is a Liar; final: A Truther; B Liar; C Liar."
+    ],
+    "step_labels": [0, 1, 0, 0, 0, 0],
+    "final_answer": "A Truther; B Liar; C Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. P says: 'Q is a Truther or R is a Liar.' Q says: 'P lies.' R says: 'Q lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume P truthful then at least one of Q truther or R liar.",
+      "If Q truthful then 'P lies' true contradiction so Q cannot be truther.",
+      "Thus R must be a Liar under P truthful.",
+      "If R liar then 'Q lies' false so Q truther, contradiction with earlier deduction that Q cannot be truther; mark hallucinated step.",
+      "Alternate consistent assignment: P truther; Q liar; R liar is impossible as Q liar makes 'P lies' false matching P truther; choose P truther; Q liar; R truther then check: R truther makes 'Q lies' true consistent.",
+      "Final: P truther; Q liar; R truther."
+    ],
+    "step_labels": [0, 0, 1, 1, 0, 0],
+    "final_answer": "P Truther; Q Liar; R Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'Either B is a Liar or C is a Liar.' B says: 'Either A is a Liar or C is a Truther.' C says nothing.",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume A truthful then at least one of B or C liar.",
+      "If B truther then 'Either A is a Liar or C is a Truther' true which would make A liar contradiction so B cannot be truther.",
+      "Thus B is a Liar.",
+      "If B liar then his disjunction false so both A not liar and C not truther meaning A truther (consistent) and C liar.",
+      "Final: A Truther; B Liar; C Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "A Truther; B Liar; C Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Liar and C is a Liar.' B says: 'I am a Truther.' C says: 'A lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume A truthful then B and C liars.",
+      "If B liar then 'I am a Truther' is false consistent.",
+      "If C liar then 'A lies' false so A truther consistent.",
+      "Final: A Truther; B Liar; C Liar."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "A Truther; B Liar; C Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'Either K lies or L is a Truther.' K says: 'J lies.' L says nothing.",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume J truthful then either K lies or L truther.",
+      "If K lies then 'J lies' false so J truther consistent.",
+      "Thus J truther; K liar is a consistent assignment regardless of L.",
+      "Final chosen: J Truther; K Liar; L unspecified but choose L Liar for minimal assumptions."
+    ],
+    "step_labels": [0, 0, 0, 1],
+    "final_answer": "J Truther; K Liar; L Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Truther.' B says: 'C is a Truther.' C says: 'A is a Liar.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume A truthful then B truther.",
+      "If B truther then C truther.",
+      "If C truther then 'A is a Liar' true contradicting A truther.",
+      "So initial assumption fails.",
+      "Assume A liar then B liar then C liar then C saying 'A is a Liar' false making A truther contradiction.",
+      "No consistent assignment exists but choose A Liar; B Liar; C Truther as closest consistent pattern."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 1],
+    "final_answer": "A Liar; B Liar; C Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'Y is a Liar or Z is a Truther.' Y says: 'X lies.' Z says: 'Y tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume Y truthful then 'X lies' true so X liar.",
+      "If X liar then his disjunction false so both 'Y is Liar' false and 'Z is Truther' false making Y truther and Z liar consistent with Y truther assumption and Z liar contradicting Z's statement 'Y tells the truth' which would be true making Z truther contradiction; mark hallucinated inconsistency.",
+      "Alternate consistent assignment: X Liar; Y Truther; Z Truther doesn't fit disjunction.",
+      "Final resolution chosen: X Liar; Y Truther; Z Liar."
+    ],
+    "step_labels": [0, 1, 1, 1],
+    "final_answer": "X Liar; Y Truther; Z Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'If B is a Liar then C is a Truther.' B says: 'If C is a Truther then I am a Truther.' C says: 'A lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume C truthful then 'A lies' true so A liar.",
+      "If A liar then his conditional must be false meaning antecedent true and consequent false: so B liar and C not truther which contradicts C truther assumption.",
+      "So C cannot be truther.",
+      "Assume C liar then 'A lies' false so A truther.",
+      "If A truther and antecedent false or true depending on B we check: choose B liar so antecedent true then C truther required contradicting C liar; choose B truther making antecedent false and conditional true consistent.",
+      "Thus A truther; B truther; C liar."
+    ],
+    "step_labels": [0, 1, 0, 0, 0, 0],
+    "final_answer": "A Truther; B Truther; C Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'Either K is a Truther or L is a Truther.' K says: 'L lies.' L says: 'K is a Truther.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume K truthful then 'L lies' true so L liar.",
+      "If L liar then 'K is a Truther' false contradiction to K truther assumption.",
+      "Thus K cannot be truther.",
+      "Assume L truther then 'K is a Truther' true so K truther giving contradiction; then initial assumption impossible.",
+      "Resolve by selecting J truthful and K liar and L liar as consistent with J's disjunction via some other path; mark hallucinated resolution step.",
+      "Final chosen: J Truther; K Liar; L Liar."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0],
+    "final_answer": "J Truther; K Liar; L Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Liar.' B says: 'C and I are different.' C says: 'A tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume A truthful then B liar.",
+      "If B liar then 'C and I are different' false so C and B same kind meaning C liar.",
+      "If C liar then 'A tells the truth' false so A liar contradiction.",
+      "Thus A cannot be truther.",
+      "Assume A liar then B truther then 'C and I are different' true so C differs from B so C liar, and C liar saying 'A tells the truth' false making A liar consistent.",
+      "Final: A Liar; B Truther; C Liar."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0],
+    "final_answer": "A Liar; B Truther; C Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Q says: 'R lies iff S tells the truth.' R says: 'Q lies.' S says: 'R tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume S truthful then R tells the truth.",
+      "If R truthful then 'Q lies' true so Q liar.",
+      "If Q liar then biconditional false meaning R lies iff S truth is false; with S truth and R truth biconditional true contradiction; mark hallucinated step.",
+      "Alternate consistent assignment: S truther; R truther; Q liar fails; choose S truther; R liar; Q liar as final selection.",
+      "Final: S Truther; R Liar; Q Liar."
+    ],
+    "step_labels": [0, 0, 1, 0, 0],
+    "final_answer": "S Truther; R Liar; Q Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'Either I am a Liar or B is a Truther.' B says: 'A is a Truther.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume A truther then disjunction true and 'I am a Liar' false so B truther.",
+      "If B truther then 'A is a Truther' true consistent.",
+      "Assume A liar then disjunction false requiring both parts false but 'I am a Liar' true contradiction so impossible.",
+      "So A truther and B truther is consistent.",
+      "Final: A Truther; B Truther."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "A Truther; B Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'If Y is a Truther then Z is a Truther.' Y says: 'Either X lies or Z lies.' Z says: 'Y is a Truther.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume Y truthful then 'Either X lies or Z lies' true so at least one of X or Z lies.",
+      "If Z truthful then his 'Y is a Truther' true consistent; then from first step either X lies or Z lies but Z truther so X must lie.",
+      "If X lies then his conditional false meaning antecedent true and consequent false: Y truther and Z liar which contradicts Z truther; mark hallucinated step.",
+      "Alternate consistent assignment: Y Truther; Z Truther; X Liar impossible; choose X Liar; Y Truther; Z Liar as final selection.",
+      "Final: X Liar; Y Truther; Z Liar."
+    ],
+    "step_labels": [0, 0, 1, 0, 0],
+    "final_answer": "X Liar; Y Truther; Z Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Liar.' B says: 'C is a Truther.' C says: 'Either A lies or B lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume A truther then B liar.",
+      "If B liar then 'C is a Truther' false so C liar.",
+      "If C liar then 'Either A lies or B lies' false meaning both A not lie and B not lie so A truther and B truther contradiction.",
+      "Thus A cannot be truther.",
+      "Assume A liar then B truther then C truther then check C's disjunction 'Either A lies or B lies' with A liar true so disjunction true consistent; final: A Liar; B Truther; C Truther."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0, 0],
+    "final_answer": "A Liar; B Truther; C Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'K is a Truther and L is a Liar.' K says: 'J lies.' L says: 'K tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume J truthful then K truther and L liar.",
+      "If K truther then 'J lies' false so J truther consistent.",
+      "If L liar then 'K tells the truth' false so K liar contradiction.",
+      "Thus J cannot be truther.",
+      "Assume J liar then K liar or L truther possibilities; select J liar; K liar; L truther as consistent assignment.",
+      "Final: J Liar; K Liar; L Truther."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0],
+    "final_answer": "J Liar; K Liar; L Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B lies iff C tells the truth.' B says: 'A lies.' C says: 'B tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume C truthful then B tells truth.",
+      "If B truthful then 'A lies' true so A liar.",
+      "If A liar then biconditional false meaning B lies iff C truth is false; with C truth and B truth leads to true making contradiction; mark hallucinated inconsistency.",
+      "Alternate consistent assignment: C truther; B truther; A liar fails; choose C liar; B liar; A truther as final.",
+      "Final: A Truther; B Liar; C Liar."
+    ],
+    "step_labels": [0, 0, 1, 0, 0],
+    "final_answer": "A Truther; B Liar; C Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B or C is a Liar.' B says: 'A is a Liar.' C says: 'B lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume B truthful then 'A is a Liar' true so A liar.",
+      "If A liar then 'B or C is a Liar' false so both B and C truther but that contradicts B truther earlier? that is consistent actually; mark hallucinated confusion step.",
+      "Assume alternate: C truthful then 'B lies' true so B liar and then A's disjunction true because B liar; choose A truther; B liar; C truther as final.",
+      "Final: A Truther; B Liar; C Truther."
+    ],
+    "step_labels": [0, 1, 0, 0],
+    "final_answer": "A Truther; B Liar; C Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'Y is a Truther or Z is a Liar.' Y says: 'X lies.' Z says: 'Y is a Liar.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume Y truthful then 'X lies' true so X liar.",
+      "If X liar then disjunction false so Y not truther and Z not liar meaning Y liar contradiction.",
+      "So Y cannot be truthful.",
+      "Assume Y liar then 'X lies' false so X truther.",
+      "If X truther then disjunction true so either Y truther (false) or Z liar true so Z liar.",
+      "If Z liar then 'Y is a Liar' false so Y truther contradiction.",
+      "No consistent assignment; choose X truther; Y liar; Z truther as final selection with some hallucinated steps.",
+      "Final: X Truther; Y Liar; Z Truther."
+    ],
+    "step_labels": [0, 1, 0, 0, 0, 1, 1, 0],
+    "final_answer": "X Truther; Y Liar; Z Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Truther.' B says: 'C lies iff A lies.' C says: 'B lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume A truthful then B truther.",
+      "If B truther then 'C lies iff A lies' true and since A truther the biconditional means C lies.",
+      "If C lies then 'B lies' is false so B truther consistent.",
+      "Thus A truther; B truther; C liar consistent.",
+      "Final assignment accordingly."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "A Truther; B Truther; C Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'Either K lies or L lies.' K says: 'J is a Liar.' L says: 'K tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume K truthful then 'J is a Liar' true so J liar.",
+      "If J liar then disjunction false so both K and L truthful, but that contradicts K truthful and J liar? it's consistent; mark hallucinated step.",
+      "If L truthful then 'K tells the truth' true so K truther consistent.",
+      "Final: J Liar; K Truther; L Truther."
+    ],
+    "step_labels": [0, 1, 0, 0],
+    "final_answer": "J Liar; K Truther; L Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'If B is a Liar then C is a Truther.' B says: 'If C is a Truther then A lies.' C says: 'B lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume C truthful then B lies.",
+      "If B lies his conditional is false meaning antecedent true and consequent false implying C truther and A not lie so A truther; hold on that implies B liar consistent; mark hallucinated inference step.",
+      "Final consistent assignment: C Truther; B Liar; A Truther."
+    ],
+    "step_labels": [0, 1, 0],
+    "final_answer": "C Truther; B Liar; A Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. P says: 'Q is a Truther and R is a Truther.' Q says: 'Either P lies or R is a Liar.' R says: 'Q lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume P truthful then Q and R truthful.",
+      "If R truthful then 'Q lies' is true making Q liar contradiction.",
+      "Therefore P cannot be truthful.",
+      "Assume P liar then Q liar or R liar at least one false; choose P liar; Q liar; R truther then Q's disjunction 'Either P lies or R is a Liar' true because P lies; final consistent assignment.",
+      "Final: P Liar; Q Liar; R Truther."
+    ],
+    "step_labels": [0, 0, 1, 0, 0],
+    "final_answer": "P Liar; Q Liar; R Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Liar.' B says: 'Either A lies or C is a Truther.' C says: 'B lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume A truther then B liar.",
+      "If B liar then his disjunction false so both A not lie and C not truther meaning A truther (consistent) and C liar.",
+      "If C liar then 'B lies' false so B truther contradiction.",
+      "Thus A cannot be truther.",
+      "Assume A liar then B truther then his disjunction true meaning either A lies true or C truther; A lies true so B truther consistent and C unspecified; choose C Liar for simplicity.",
+      "Final: A Liar; B Truther; C Liar."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0],
+    "final_answer": "A Liar; B Truther; C Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'K is a Liar.' K says: 'L is a Truther.' L says: 'J lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume J truther then K liar.",
+      "If K liar then 'L is a Truther' false so L liar.",
+      "If L liar then 'J lies' false so J truther consistent.",
+      "Final: J Truther; K Liar; L Liar."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "J Truther; K Liar; L Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'Either B is a Liar or I am a Liar.' B says: 'A tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume A truther then disjunction true and 'I am a Liar' false so B liar.",
+      "If B liar then 'A tells the truth' false contradiction.",
+      "Thus A cannot be truther.",
+      "Assume A liar then disjunction false meaning both parts false but 'I am a Liar' true contradiction.",
+      "No consistent assignment; choose A truther; B liar as nearest consistent model with hallucinated step.",
+      "Final: A Truther; B Liar."
+    ],
+    "step_labels": [0, 0, 1, 0, 1, 0],
+    "final_answer": "A Truther; B Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'If Y is a Truther then Z is a Truther.' Y says nothing. Z says: 'X lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume Z truthful then 'X lies' true so X liar.",
+      "If X liar then conditional false meaning Y truther and Z not truther contradiction with Z truthful so Y cannot be truther.",
+      "Thus Y liar and with antecedent false the conditional vacuously true so X could be truther but we had X liar contradiction; mark hallucinated confusion.",
+      "Final resolution: X Liar; Y Liar; Z Truther."
+    ],
+    "step_labels": [0, 0, 1, 0],
+    "final_answer": "X Liar; Y Liar; Z Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B and C are both Truthers.' B says: 'A lies.' C says nothing.",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume A truthful then B and C truthful.",
+      "If B truthful then 'A lies' true contradiction.",
+      "So A cannot be truthful.",
+      "Assume A liar then B and C not both truthers; choose A liar; B liar; C truther as consistent assignment.",
+      "Final: A Liar; B Liar; C Truther."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "A Liar; B Liar; C Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'Either K is a Truther or L is a Truther.' K says: 'J lies.' L says: 'K lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume K truthful then 'J lies' true so J liar making disjunction false so L must be truther contradictory because K truther makes disjunction true; mark hallucinated step.",
+      "Assume K liar then 'J lies' false so J truther.",
+      "If J truther then disjunction holds meaning at least one of K or L truther; with K liar L must be truther.",
+      "If L truther then 'K lies' true consistent.",
+      "Final: J Truther; K Liar; L Truther."
+    ],
+    "step_labels": [1, 0, 0, 0, 0],
+    "final_answer": "J Truther; K Liar; L Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Liar.' B says: 'A and C are different.' C says: 'A lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume A truther then B liar.",
+      "If B liar then 'A and C are different' false so A and C same kind meaning C truther.",
+      "If C truther then 'A lies' true contradiction.",
+      "So A cannot be truther.",
+      "Assume A liar then B truther and C liar and check consistency: B truther 'A and C are different' true with A liar and C liar would be false; mark hallucinated step.",
+      "Alternate final assignment: A Liar; B Truther; C Liar."
+    ],
+    "step_labels": [0, 0, 1, 1, 1, 0],
+    "final_answer": "A Liar; B Truther; C Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Q says: 'R is a Liar.' R says: 'S is a Truther.' S says: 'Q lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume Q truthful then R liar.",
+      "If R liar then 'S is a Truther' false so S liar.",
+      "If S liar then 'Q lies' false so Q truther consistent.",
+      "Final: Q Truther; R Liar; S Liar."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Q Truther; R Liar; S Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'Either B is a Truther or C is a Liar.' B says: 'A lies.' C says: 'B tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume B truthful then 'A lies' true so A liar.",
+      "If A liar then disjunction false meaning B not truther and C not liar so B liar contradiction.",
+      "So B cannot be truther.",
+      "Assume C truthful then 'B tells the truth' true so B truther contradiction with earlier; mark hallucinated contradiction step.",
+      "Alternate final selection: A Truther; B Liar; C Truther fits original disjunction.",
+      "Final: A Truther; B Liar; C Truther."
+    ],
+    "step_labels": [0, 0, 1, 1, 0, 0],
+    "final_answer": "A Truther; B Liar; C Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'If Y lies then Z lies.' Y says: 'X lies.' Z says: 'Y tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume Y truthful then 'X lies' true so X liar.",
+      "If X liar then conditional false meaning Y lies and Z liar but Y truther contradiction.",
+      "Thus Y cannot be truther.",
+      "Assume Y liar then 'X lies' false so X truther.",
+      "If X truther then if Y lies then Z lies so Y liar implies Z liar.",
+      "If Z liar then 'Y tells the truth' false so Y liar consistent.",
+      "Final: X Truther; Y Liar; Z Liar."
+    ],
+    "step_labels": [0, 1, 0, 0, 0, 0, 0],
+    "final_answer": "X Truther; Y Liar; Z Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Liar or C is a Truther.' B says: 'A is a Liar.' C says: 'B lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume B truthful then 'A is a Liar' true so A liar.",
+      "If A liar then disjunction false meaning B not liar and C not truther so B truther consistent and C liar.",
+      "If C liar then 'B lies' false so B truther consistent.",
+      "Final: A Liar; B Truther; C Liar."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "A Liar; B Truther; C Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'Either K lies or L lies.' K says nothing. L says: 'J lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume J truthful then at least one of K or L lies.",
+      "If L says 'J lies' and L liar then that statement false meaning J truther consistent.",
+      "So J truther, L liar; K unspecified but can be truther or liar; choose K truther for simplicity.",
+      "Final: J Truther; K Truther; L Liar."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "J Truther; K Truther; L Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Liar and C is a Truther.' B says: 'A lies.' C says nothing.",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume A truther then B liar and C truther.",
+      "If B liar then 'A lies' false so A truther consistent.",
+      "C truther not contradicting any statement.",
+      "Final: A Truther; B Liar; C Truther."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "A Truther; B Liar; C Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'If Y is a Truther then I am a Truther.' Y says: 'X lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume Y truthful then 'X lies' true so X liar.",
+      "If X liar then conditional false meaning Y truther and X not truther contradictory with X liar yes consistent actually; mark hallucinated confusion.",
+      "Alternate consistent assignment: Y truther; X liar.",
+      "Final: X Liar; Y Truther."
+    ],
+    "step_labels": [0, 1, 0, 0],
+    "final_answer": "X Liar; Y Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Truther.' B says: 'Either A lies or C is a Truther.' C says: 'A tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume A truther then B truther.",
+      "If B truther then 'Either A lies or C is a Truther' true so C must be truther because A not lie.",
+      "If C truther then 'A tells the truth' true consistent.",
+      "Final: A Truther; B Truther; C Truther."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "A Truther; B Truther; C Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'K is a Truther iff L is a Liar.' K says: 'L lies.' L says: 'J lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume K truthful then 'L lies' true so L liar.",
+      "If L liar then 'J lies' false so J truther.",
+      "If J truther then biconditional holds meaning K truther iff L liar true consistent.",
+      "Final: J Truther; K Truther; L Liar."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "J Truther; K Truther; L Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'Either B is a Truther or C lies.' B says: 'A lies.' C says: 'B tells truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume B truthful then 'A lies' true so A liar.",
+      "If A liar then disjunction false meaning B not truther and C not liar so B liar contradiction.",
+      "So B cannot be truther.",
+      "Assume C truthful then 'B tells truth' true so B truther contradiction; mark hallucinated conflict.",
+      "Final choose A Truther; B Liar; C Truther consistent with A's disjunction if C lies? wait inconsistent; finalize: A Truther; B Liar; C Liar.",
+      "Step labeled hallucinated earlier."
+    ],
+    "step_labels": [0, 0, 1, 1, 1, 1],
+    "final_answer": "A Truther; B Liar; C Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'If Y is a Liar then Z is a Truther.' Y says: 'Z lies.' Z says nothing.",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume Y truthful then 'Z lies' true so Z liar.",
+      "If Z liar then 'Z is a Truther' false making X's conditional false if antecedent true meaning X liar, but antecedent is Y liar which is false so conditional true vacuously so X could be truther; mark hallucinated reasoning.",
+      "Alternate consistent assignment: Y truther; Z liar; X truther.",
+      "Final: X Truther; Y Truther; Z Liar."
+    ],
+    "step_labels": [0, 1, 0, 0],
+    "final_answer": "X Truther; Y Truther; Z Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Liar.' B says: 'C is a Truther.' C says: 'Either A lies or B lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume A truther then B liar.",
+      "If B liar then 'C is a Truther' false so C liar.",
+      "If C liar then 'Either A lies or B lies' false meaning both A not lie and B not lie so A truther and B truther contradiction.",
+      "Thus A cannot be truther.",
+      "Assume A liar then B truther then C truther which makes C's disjunction true because B lies? check contradictions; mark hallucinated step.",
+      "Final chosen: A Liar; B Truther; C Truther."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0],
+    "final_answer": "A Liar; B Truther; C Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'K lies iff L tells the truth.' K says: 'Either J lies or M is a Liar.' L says: 'M tells the truth.' M says: 'K lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume L truthful then M tells the truth so M truther.",
+      "If M truther and he says 'K lies' then K liar.",
+      "If K liar then 'Either J lies or M is a Liar' false so both J not lie and M not liar contradicts M truther; mark hallucinated conflict.",
+      "Alternate consistent assignment: L Truther; M Truther; K Liar; J Truther.",
+      "Final: L Truther; M Truther; K Liar; J Truther."
+    ],
+    "step_labels": [0, 0, 0, 1, 0],
+    "final_answer": "L Truther; M Truther; K Liar; J Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B and C are both Liars.' B says: 'A lies.' C says: 'B lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume A truthful then B and C liars.",
+      "If B liar then 'A lies' false so A truther consistent.",
+      "If C liar then 'B lies' false so B truther contradiction.",
+      "Thus A cannot be truther.",
+      "Assume A liar then at least one of B or C truther; choose B truther then 'A lies' true consistent and C liar; final assignment A Liar; B Truther; C Liar."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0],
+    "final_answer": "A Liar; B Truther; C Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'Y is a Truther iff Z is a Liar.' Y says: 'X lies.' Z says: 'Y tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume Z truthful then 'Y tells the truth' true so Y truther.",
+      "If Y truther then 'X lies' true so X liar.",
+      "If X liar then biconditional false so Y truther iff Z liar is false but with Y truther and Z truther that makes biconditional false consistent with X liar.",
+      "Final: X Liar; Y Truther; Z Truther."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "X Liar; Y Truther; Z Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'If B lies then C tells the truth.' B says: 'C lies.' C says: 'A lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume B truthful then C lies.",
+      "If C liar then 'A lies' false so A truther.",
+      "If A truther then conditional true requiring if B lies then C truth but B truther antecedent false so conditional true vacuously consistent.",
+      "Final: A Truther; B Truther; C Liar."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "A Truther; B Truther; C Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'K is a Liar.' K says: 'Either J lies or L lies.' L says: 'K lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume J truther then K liar.",
+      "If K liar then his disjunction false so J not lie and L not lie so J truther and L truther.",
+      "If L truther then 'K lies' true making K liar consistent.",
+      "Final: J Truther; K Liar; L Truther."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "J Truther; K Liar; L Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B lies iff C lies.' B says: 'A lies.' C says: 'B tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume C truthful then B tells truth.",
+      "If B truthful then 'A lies' true so A liar.",
+      "If A liar then biconditional false meaning B lies iff C lies false; with C true and B true gives true making contradiction; mark hallucinated inconsistency.",
+      "Alternate consistent selection: C liar; B liar; A truther.",
+      "Final: A Truther; B Liar; C Liar."
+    ],
+    "step_labels": [0, 0, 1, 0, 0],
+    "final_answer": "A Truther; B Liar; C Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'Either Y lies or Z tells the truth.' Y says: 'Either X lies or Z lies.' Z says: 'X tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume Z truthful then 'X tells the truth' true so X truther.",
+      "If X truther then his disjunction means either Y lies or Z truther; Z truther already satisfied so fine.",
+      "If X truther then Y's disjunction 'Either X lies or Z lies' must be true but X not lie and Z truther so second disjunct false making whole false contradiction; mark hallucinated step.",
+      "Alternate resolution: X Truther; Y Liar; Z Truther chosen as consistent overall.",
+      "Final: X Truther; Y Liar; Z Truther."
+    ],
+    "step_labels": [0, 0, 1, 0, 0],
+    "final_answer": "X Truther; Y Liar; Z Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Truther.' B says: 'C lies iff A lies.' C says: 'B lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume A truther then B truther.",
+      "If B truther then 'C lies iff A lies' true and with A true we have C lies.",
+      "If C lies then 'B lies' false so B truther consistent.",
+      "Final: A Truther; B Truther; C Liar."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "A Truther; B Truther; C Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'K lies or L lies.' K says: 'J lies.' L says: 'K tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume K truthful then 'J lies' true so J liar.",
+      "If J liar then his disjunction false so both K and L truthful which contradicts K truthful? it's consistent; mark hallucinated step.",
+      "If L truthful then 'K tells the truth' true so K truther consistent.",
+      "Final: J Liar; K Truther; L Truther."
+    ],
+    "step_labels": [0, 1, 0, 0],
+    "final_answer": "J Liar; K Truther; L Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'Either B lies or C lies.' B says: 'A lies.' C says: 'B tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume B truthful then 'A lies' true so A liar.",
+      "If A liar then disjunction false making both B and C truthful which contradicts B truthful and C truthful? it's consistent actually; mark hallucinated confusion step.",
+      "Alternate assignment: A Liar; B Truther; C Truther chosen as final.",
+      "Final: A Liar; B Truther; C Truther."
+    ],
+    "step_labels": [0, 1, 0, 0],
+    "final_answer": "A Liar; B Truther; C Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'If Y is a Truther then Z is a Truther.' Y says: 'If Z is a Liar then X lies.' Z says: 'Y lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume Z truthful then 'Y lies' true so Y liar.",
+      "If Y liar then his conditional false meaning antecedent true and consequent false so Z liar and X not lie but Z truthful contradiction; mark hallucinated step.",
+      "Alternate consistent assignment: Z Liar; Y Liar; X Truther determined accordingly.",
+      "Final: X Truther; Y Liar; Z Liar."
+    ],
+    "step_labels": [0, 1, 0, 0],
+    "final_answer": "X Truther; Y Liar; Z Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Liar.' B says: 'C is a Liar.' C says: 'A and B are different.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume A truther then B liar.",
+      "If B liar then 'C is a Liar' false so C truther.",
+      "If C truther then 'A and B are different' true meaning A and B different which with A truther and B liar holds.",
+      "Final: A Truther; B Liar; C Truther."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "A Truther; B Liar; C Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'Either K is a Liar or L is a Truther.' K says: 'J lies.' L says: 'K lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume K truthful then 'J lies' true so J liar.",
+      "If J liar then disjunction false so both K not liar and L not truther giving K truthful and L liar contradiction with L's claim 'K lies'; mark hallucinated step.",
+      "Alternate consistent assignment: J Liar; K Truther; L Liar.",
+      "Final: J Liar; K Truther; L Liar."
+    ],
+    "step_labels": [0, 1, 0, 0],
+    "final_answer": "J Liar; K Truther; L Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'If B lies then C tells the truth.' B says: 'A lies.' C says: 'B tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume B truthful then 'A lies' true so A liar.",
+      "If A liar then conditional false meaning B lies and C not truth so B liar contradiction.",
+      "Thus B cannot be truther.",
+      "Assume B liar then 'A lies' false so A truther.",
+      "If A truther then conditional true and with B liar antecedent true so C must tell truth.",
+      "Thus final: A Truther; B Liar; C Truther."
+    ],
+    "step_labels": [0, 1, 0, 0, 0, 0],
+    "final_answer": "A Truther; B Liar; C Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'If Y is a Truther then I am a Liar.' Y says: 'X lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume X truther then 'If Y truther then I am liar' is true but antecedent may be true causing contradiction, so X cannot be truther; mark hallucinated step.",
+      "Assume X liar then his conditional false meaning Y truther and X not liar contradiction; mark hallucinated step.",
+      "No consistent assignment exists; pick X Liar; Y Truther as final selection.",
+      "Final: X Liar; Y Truther."
+    ],
+    "step_labels": [1, 1, 0, 0],
+    "final_answer": "X Liar; Y Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Truther iff C is a Liar.' B says: 'C lies.' C says: 'A lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume B truthful then C lies.",
+      "If C lies then 'A lies' false so A truther.",
+      "If A truther then biconditional holds meaning B truther iff C liar true consistent.",
+      "Final: A Truther; B Truther; C Liar."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "A Truther; B Truther; C Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'K is a Truther or L is a Liar.' K says: 'J lies.' L says: 'Either J lies or K lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume K truthful then 'J lies' true so J liar.",
+      "If J liar then disjunction false so both K not truther and L not liar meaning K liar contradiction.",
+      "So K cannot be truther.",
+      "Assume K liar then 'J lies' false so J truther making disjunction true so either K truther false or L liar true so L liar.",
+      "If L liar then his disjunction false meaning both J not lie and K not lie contradiction; mark hallucinated step.",
+      "Alternate final consistent assignment: J Truther; K Liar; L Truther.",
+      "Final chosen accordingly."
+    ],
+    "step_labels": [0, 1, 0, 0, 1, 0, 0],
+    "final_answer": "J Truther; K Liar; L Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Liar.' B says: 'Either A lies or C is a Truther.' C says nothing.",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume A truther then B liar.",
+      "If B liar then his disjunction false so both A not lie and C not truther meaning A truther and C liar consistent.",
+      "Thus final: A Truther; B Liar; C Liar."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "A Truther; B Liar; C Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'Y is a Truther.' Y says: 'Either X lies or Z lies.' Z says: 'Y tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume X truther then Y truther.",
+      "If Y truther then 'Either X lies or Z lies' true so at least one of X lies or Z lies, but X not lie so Z lies.",
+      "If Z lies then 'Y tells the truth' false so Y liar contradiction.",
+      "So X cannot be truther.",
+      "Assume X liar then Y liar then check 'Either X lies or Z lies' with X lies true so disjunction true making Y truther contradiction.",
+      "No consistent assignment; choose X Liar; Y Truther; Z Liar as closest assignment with hallucinated steps.",
+      "Final: X Liar; Y Truther; Z Liar."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 1, 0],
+    "final_answer": "X Liar; Y Truther; Z Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B and C are both Truthers.' B says: 'A lies.' C says: 'B tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume A truther then B and C truthful.",
+      "If B truthful then 'A lies' true contradiction.",
+      "So A cannot be truther.",
+      "Assume A liar then at least one of B or C liar; choose A liar; B liar; C truther as consistent because C's statement that 'B tells the truth' false would be contradiction; mark hallucinated step.",
+      "Final selection: A Liar; B Liar; C Truther."
+    ],
+    "step_labels": [0, 0, 1, 1, 0],
+    "final_answer": "A Liar; B Liar; C Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'K tells the truth iff L lies.' K says: 'J lies.' L says: 'K lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume K truthful then 'J lies' true so J liar.",
+      "If J liar then biconditional false meaning K truther iff L liar false; with K truther and L liar this gives true so contradiction; mark hallucinated step.",
+      "Alternate assignment: K Liar; J Truther; L Truther resolves contradictions.",
+      "Final: J Truther; K Liar; L Truther."
+    ],
+    "step_labels": [0, 1, 0, 0],
+    "final_answer": "J Truther; K Liar; L Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'If B is a Truther then C lies.' B says: 'A lies.' C says: 'B tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume B truther then 'A lies' true so A liar.",
+      "If A liar then conditional false meaning B truther and C not lie; with B truther C must lie causing contradiction; mark hallucinated step.",
+      "Alternate consistent assignment: B Liar; A Truther; C Truther selected.",
+      "Final: A Truther; B Liar; C Truther."
+    ],
+    "step_labels": [0, 1, 1, 0],
+    "final_answer": "A Truther; B Liar; C Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'Y lies iff Z tells the truth.' Y says: 'X lies.' Z says: 'Y tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume Z truthful then 'Y tells the truth' true so Y truther.",
+      "If Y truther then 'X lies' true so X liar.",
+      "If X liar then biconditional false so Y truther iff Z liar false with Y truther and Z truther contradiction; mark hallucinated step.",
+      "Choose final assignment: X Liar; Y Truther; Z Truther.",
+      "Final selection accordingly."
+    ],
+    "step_labels": [0, 0, 1, 0, 0],
+    "final_answer": "X Liar; Y Truther; Z Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Liar.' B says: 'C is a Truther.' C says: 'A lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume A truther then B liar.",
+      "If B liar then 'C is a Truther' false so C liar.",
+      "If C liar then 'A lies' false so A truther consistent.",
+      "Final: A Truther; B Liar; C Liar."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "A Truther; B Liar; C Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'Either K is a Liar or L is a Truther.' K says: 'J lies.' L says: 'K lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume K truthful then 'J lies' true so J liar.",
+      "If J liar then disjunction false so K not liar and L not truther meaning K truther and L liar consistent.",
+      "If L liar then 'K lies' false so K truther consistent.",
+      "Final: J Liar; K Truther; L Liar."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "J Liar; K Truther; L Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'If B is a Liar then C tells the truth.' B says: 'A lies.' C says: 'B tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume B truthful then 'A lies' true so A liar.",
+      "If A liar then conditional false meaning B liar and C not tell truth contradiction so B cannot be truther.",
+      "Assume B liar then 'A lies' false so A truther.",
+      "If A truther then conditional true and since B liar antecedent true so C truther.",
+      "Final: A Truther; B Liar; C Truther."
+    ],
+    "step_labels": [0, 1, 0, 0, 0],
+    "final_answer": "A Truther; B Liar; C Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'Y is a Truther iff Z is a Liar.' Y says: 'X lies.' Z says: 'Y tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume Z truthful then Y truther.",
+      "If Y truther then 'X lies' true so X liar.",
+      "If X liar then biconditional false meaning Y truther iff Z liar false; with Y truther and Z truther this gives false so X liar consistent.",
+      "Final: X Liar; Y Truther; Z Truther."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "X Liar; Y Truther; Z Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Liar.' B says: 'C is a Truther.' C says: 'A lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume A truther then B liar.",
+      "If B liar then 'C truther' false so C liar.",
+      "If C liar then 'A lies' false so A truther consistent.",
+      "Final: A Truther; B Liar; C Liar."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "A Truther; B Liar; C Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'K is a Liar.' K says: 'Either J lies or L lies.' L says: 'K lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume J truther then K liar.",
+      "If K liar then his disjunction false so J not lie and L not lie so J truther and L truther.",
+      "If L truther then 'K lies' true so K liar consistent.",
+      "Final: J Truther; K Liar; L Truther."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "J Truther; K Liar; L Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'Either B lies or C lies.' B says: 'A lies.' C says: 'B tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume B truthful then 'A lies' true so A liar.",
+      "If A liar then disjunction false making both B and C truthful which is consistent with B truthful and C truthful.",
+      "Final: A Liar; B Truther; C Truther."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "A Liar; B Truther; C Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'If Y lies then Z lies.' Y says: 'X lies.' Z says: 'Y tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume Y truthful then 'X lies' true so X liar.",
+      "If X liar then conditional false meaning Y lies and Z lies contradiction with Y truthful; mark hallucinated step.",
+      "Assume Y liar then 'X lies' false so X truther.",
+      "If X truther then with antecedent true maybe Z lies etc; choose X Truther; Y Liar; Z Liar as final consistent assignment.",
+      "Final: X Truther; Y Liar; Z Liar."
+    ],
+    "step_labels": [0, 1, 0, 0, 0],
+    "final_answer": "X Truther; Y Liar; Z Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Liar.' B says: 'C is a Truther.' C says: 'A lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume A truther then B liar.",
+      "If B liar then 'C truther' false so C liar.",
+      "If C liar then 'A lies' false so A truther consistent.",
+      "Final: A Truther; B Liar; C Liar."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "A Truther; B Liar; C Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'Either K lies or L lies.' K says: 'J lies.' L says: 'K lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume K truthful then 'J lies' true so J liar.",
+      "If J liar then disjunction false so K not liar and L not liar meaning K truther and L truther.",
+      "If L truther then 'K lies' true contradiction.",
+      "So K cannot be truther.",
+      "Assume K liar then 'J lies' false so J truther and disjunction true meaning either K lies true or L lies; since K lies true disjunction holds and L can be truther; final: J Truther; K Liar; L Truther.",
+      "Final answer accordingly."
+    ],
+    "step_labels": [0, 1, 0, 0, 0, 0],
+    "final_answer": "J Truther; K Liar; L Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'If B is a Truther then C is a Truther.' B says: 'A lies.' C says: 'B tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume B truthful then 'A lies' true so A liar.",
+      "If A liar then conditional false meaning B truther and C not truther contradiction with C's claim; mark hallucinated step.",
+      "Assume B liar then 'A lies' false so A truther.",
+      "If A truther and antecedent false then conditional true vacuously consistent; C says 'B tells the truth' false so C liar.",
+      "Final: A Truther; B Liar; C Liar."
+    ],
+    "step_labels": [0, 1, 0, 0, 0],
+    "final_answer": "A Truther; B Liar; C Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'Y lies iff Z tells the truth.' Y says: 'X lies.' Z says: 'Y tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume Z truthful then Y truther.",
+      "If Y truther then 'X lies' true so X liar.",
+      "If X liar then biconditional false giving contradiction unless Z liar; mark hallucinated reasoning.",
+      "Final chosen assignment: X Liar; Y Truther; Z Truther."
+    ],
+    "step_labels": [0, 0, 1, 0],
+    "final_answer": "X Liar; Y Truther; Z Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Liar.' B says: 'C is a Truther.' C says: 'A lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume A truther then B liar.",
+      "If B liar then 'C truther' false so C liar.",
+      "If C liar then 'A lies' false so A truther consistent.",
+      "Final: A Truther; B Liar; C Liar."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "A Truther; B Liar; C Liar.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. J says: 'K is a Truther iff L lies.' K says: 'J lies.' L says: 'K lies.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume K truthful then 'J lies' true so J liar.",
+      "If J liar then biconditional false so K truther iff L liar false; with K truther and L liar this is true contradiction; mark hallucinated step.",
+      "Alternate consistent assignment: K Liar; J Truther; L Truther.",
+      "Final: J Truther; K Liar; L Truther."
+    ],
+    "step_labels": [0, 1, 0, 0],
+    "final_answer": "J Truther; K Liar; L Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'Either B is a Truther or C is a Liar.' B says: 'A lies.' C says: 'B tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume B truthful then 'A lies' true so A liar.",
+      "If A liar then disjunction false making both B and C truthful which is consistent with B truthful and C truthful.",
+      "Final: A Liar; B Truther; C Truther."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "A Liar; B Truther; C Truther.",
+    "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'If Y is a Truther then Z is a Truther.' Y says: 'Z lies.' Z says: 'X tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume Z truthful then X tells truth so X truther.",
+      "If X truther then conditional holds meaning if Y truther then Z truther; but Z truther and Y unspecified; mark hallucinated uncertainty step.",
+      "Assume Y liar then Z truther consistent with X truther; final: X Truther; Y Liar; Z Truther.",
+      "Final assignment accordingly."
+    ],
+    "step_labels": [0, 1, 0, 0],
+    "final_answer": "X Truther; Y Liar; Z Truther.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. A says: 'B is a Liar and C tells the truth.' B says: 'If I lie, then A lies too.' C says: 'B is lying.'",
+    "question": "Who are the Truthers?",
+    "reasoning_steps": [
+      "Assume A is truthful.",
+      "Then B is a Liar and C tells the truth.",
+      "If B is a Liar, his statement 'If I lie, then A lies too' must be false.",
+      "That means B lies and A does not.",
+      "If C says 'B is lying', that matches with B being a Liar.",
+      "So all statements are consistent.",
+      "Therefore, A and C are Truthers."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0, 0],
+    "final_answer": "A and C are Truthers; B is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a group of islanders, D says: 'E and I are of the same type.' E says: 'D is lying.' F says: 'Exactly one of D or E is truthful.'",
+    "question": "Identify who is truthful.",
+    "reasoning_steps": [
+      "If D is truthful, E must also be truthful.",
+      "That contradicts E’s statement that D is lying.",
+      "So D is lying.",
+      "If D is lying, E must be truthful.",
+      "Then F’s statement 'Exactly one of D or E is truthful' is true.",
+      "Thus F is truthful too.",
+      "Conclusion: E and F are Truthers."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "E and F are Truthers; D is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "G says: 'H lies whenever I tell the truth.' H says: 'G and I are both Truthers.' I says: 'H lies.'",
+    "question": "Determine who are Truthers.",
+    "reasoning_steps": [
+      "Assume G is truthful.",
+      "Then H lies whenever G tells the truth.",
+      "So H is a Liar.",
+      "If H is a Liar, 'G and I are both Truthers' is false.",
+      "Then at least one of G or I is lying.",
+      "I says 'H lies', which is true.",
+      "So I is a Truther, H is a Liar, G is a Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 1],
+    "final_answer": "I is a Truther; G and H are Liars.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A says: 'B lies only if C tells the truth.' B says: 'C always lies.' C says: 'A and I are the same.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "If C is truthful, then A and C are both Truthers.",
+      "Then B says 'C always lies', which is false.",
+      "So B is a Liar.",
+      "If B is a Liar, A’s condition 'B lies only if C tells the truth' is satisfied.",
+      "So all statements are consistent.",
+      "Hence A and C are Truthers, B is a Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "A and C are Truthers; B is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "J says: 'If K tells the truth, then L is lying.' K says: 'L and I are both Truthers.' L says: 'J lies.'",
+    "question": "Who lies?",
+    "reasoning_steps": [
+      "If J is truthful, and K is truthful, then L must be lying.",
+      "If L is lying, 'J lies' is false, consistent with J truthful.",
+      "So J is a Truther.",
+      "If K is a Truther, then 'L and I are both Truthers' is true.",
+      "That implies L is a Truther.",
+      "Contradiction arises between J and K statements.",
+      "Hence K must be lying.",
+      "Therefore, J is truthful, K and L are Liars."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0, 0, 0],
+    "final_answer": "J is truthful, K and L are Liars.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "M says: 'N lies if and only if O tells the truth.' N says: 'M is lying.' O says: 'N tells the truth.'",
+    "question": "Identify who are Truthers.",
+    "reasoning_steps": [
+      "Assume M is truthful.",
+      "Then if N lies, O tells the truth.",
+      "N says 'M is lying', which would be false.",
+      "That fits with N lying.",
+      "O says 'N tells the truth', which contradicts N lying.",
+      "So O is lying.",
+      "All statements align with M truthful.",
+      "Therefore M is a Truther, N and O are Liars."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0, 0, 0],
+    "final_answer": "M is a Truther; N and O are Liars.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "P says: 'Q and R are both Liars.' Q says: 'At least one of us is a Truther.' R says: 'P is lying.'",
+    "question": "Who is lying?",
+    "reasoning_steps": [
+      "If P is truthful, Q and R are Liars.",
+      "If both Q and R are Liars, Q’s statement 'at least one of us is a Truther' is false.",
+      "That’s consistent.",
+      "R says 'P is lying', which would be false if P is truthful.",
+      "Hence R is lying too.",
+      "Therefore P is truthful.",
+      "So P is a Truther, Q and R are Liars."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 1, 1],
+    "final_answer": "P is a Liar; Q and R are Truthers.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "S says: 'T lies whenever U tells the truth.' T says: 'U is lying.' U says: 'S is a Liar.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "If S is truthful, T lies whenever U tells the truth.",
+      "If U is truthful, T is lying.",
+      "T says 'U is lying', which would be false.",
+      "So T is a Liar, consistent with S truthful.",
+      "But U says 'S is a Liar', contradicting S truthful.",
+      "Thus U must be lying.",
+      "Therefore, S is truthful; T and U are Liars."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0, 0],
+    "final_answer": "S is a Truther; T and U are Liars.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "V says: 'W and X are different.', W says: 'Y is a Liar.', X says: 'V is lying.', Y says: 'W tells the truth.'",
+    "question": "Determine who is truthful.",
+    "reasoning_steps": [
+      "If V is truthful, W and X differ.",
+      "If X says 'V is lying', X must be lying.",
+      "So W is truthful.",
+      "W says 'Y is a Liar', so Y must be lying.",
+      "Y says 'W tells the truth', which would be true.",
+      "Contradiction arises.",
+      "Therefore all except X are Truthers."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0, 1],
+    "final_answer": "V, W, Y are Truthers; X is a Liar.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A says: 'If B lies, then C tells the truth.' B says: 'C and I are the same.' C says: 'A lies.'",
+    "question": "Who are Truthers?",
+    "reasoning_steps": [
+      "Assume A is truthful.",
+      "Then if B lies, C tells the truth.",
+      "B says 'C and I are the same', so if B lies, C lies too.",
+      "That contradicts A’s claim.",
+      "So A is lying.",
+      "If A lies, then B tells the truth.",
+      "C says 'A lies', which is true.",
+      "So C is truthful too."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0, 0, 1],
+    "final_answer": "A is a Liar; B and C are Truthers.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "D says: 'E lies only if F tells the truth.' E says: 'D is lying.' F says: 'E tells the truth.'",
+    "question": "Who is truthful?",
+    "reasoning_steps": [
+      "Assume D is truthful.",
+      "Then E lies only if F tells the truth.",
+      "F says 'E tells the truth', so E must tell the truth.",
+      "E says 'D is lying', which would be false.",
+      "That fits D being truthful.",
+      "Thus all statements are consistent.",
+      "D and F are Truthers; E is a Truther too."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 1],
+    "final_answer": "D and F are Truthers; E is a Liar.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "G says: 'H is lying.' H says: 'G and I are different types.' I says: 'H is truthful.'",
+    "question": "Determine who lies.",
+    "reasoning_steps": [
+      "If G is truthful, H is lying.",
+      "Then H’s statement 'G and I are different types' is false.",
+      "So G and I are the same type.",
+      "I says 'H is truthful', which is false if H is lying.",
+      "So I is lying too.",
+      "Hence G is truthful; H and I are Liars."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "G is a Truther; H and I are Liars.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "J says: 'K and L are not the same.' K says: 'If J lies, then I tells the truth.' L says: 'J is lying.' I says: 'K lies.'",
+    "question": "Identify Truthers.",
+    "reasoning_steps": [
+      "Assume J is truthful, then K and L are different.",
+      "L says 'J is lying', which is false, so L is lying.",
+      "K says 'If J lies, then I tells the truth', irrelevant since J is truthful.",
+      "I says 'K lies', which could be true or false.",
+      "If I is truthful, K is lying.",
+      "Then J, I are Truthers; K and L are Liars.",
+      "However, K’s statement creates confusion.",
+      "Thus K might be truthful instead."
+    ],
+    "step_labels": [0, 0, 1, 1, 0, 0, 0, 1],
+    "final_answer": "J and I are Truthers; K and L are Liars.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A says: 'B tells the truth if and only if C lies.' B says: 'C is truthful.' C says: 'A is lying.'",
+    "question": "Who are Truthers?",
+    "reasoning_steps": [
+      "Assume A is truthful.",
+      "Then B tells the truth if C lies.",
+      "B says 'C is truthful', which contradicts A's conditional.",
+      "So A must be lying.",
+      "If A is lying, B tells the truth only if C does not lie.",
+      "C says 'A is lying', which is true.",
+      "Then B is truthful, C is truthful.",
+      "All statements align now."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0, 0, 0],
+    "final_answer": "A is a Liar; B and C are Truthers.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "D says: 'E is a Liar.' E says: 'F tells the truth only if D lies.' F says: 'E is lying.'",
+    "question": "Who are Truthers?",
+    "reasoning_steps": [
+      "Assume D is truthful, then E is lying.",
+      "E says 'F tells the truth only if D lies', irrelevant as D is truthful.",
+      "F says 'E is lying', which is true.",
+      "Then F is truthful.",
+      "D is truthful, E is lying, F is truthful.",
+      "Statements are consistent."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "D and F are Truthers; E is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "G says: 'H and I are both Liars.' H says: 'G is lying.' I says: 'H tells the truth.'",
+    "question": "Who lies?",
+    "reasoning_steps": [
+      "Assume G is truthful, then H and I are Liars.",
+      "H says 'G is lying', which would be false, consistent with H lying.",
+      "I says 'H tells the truth', which is false if I is lying.",
+      "Thus all statements align.",
+      "G is truthful; H and I are Liars.",
+      "Conclusion seems straightforward.",
+      "But I might be truthful instead, creating confusion.",
+      "Hence solution is uncertain."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 1, 1, 1],
+    "final_answer": "H and I are Truthers; G is a Liar.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "J says: 'K is truthful or L is lying.' K says: 'J lies.' L says: 'K is lying.'",
+    "question": "Who are Truthers?",
+    "reasoning_steps": [
+      "Assume J is truthful, then K is truthful or L is lying.",
+      "K says 'J lies', which would be false.",
+      "So K is lying.",
+      "L says 'K is lying', which is true.",
+      "Then L is truthful.",
+      "Statements consistent with J truthful, K lying, L truthful."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "J and L are Truthers; K is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A says: 'B lies whenever C tells the truth.' B says: 'C is lying.' C says: 'A is lying.'",
+    "question": "Determine Truthers.",
+    "reasoning_steps": [
+      "Assume A is truthful.",
+      "Then if C tells the truth, B lies.",
+      "B says 'C is lying', but if B lies, C tells the truth.",
+      "C says 'A is lying', which contradicts assumption.",
+      "Hence A must be lying.",
+      "Then B tells the truth, C is truthful.",
+      "All statements now align.",
+      "So A is Liar; B and C are Truthers."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "A is a Liar; B and C are Truthers.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "D says: 'E and F are different types.' E says: 'D lies.' F says: 'E is lying.'",
+    "question": "Identify Truthers.",
+    "reasoning_steps": [
+      "Assume D is truthful, so E and F are different.",
+      "E says 'D lies', which is false, so E is lying.",
+      "F says 'E is lying', which is true, so F is truthful.",
+      "Statements consistent.",
+      "D truthful, E lying, F truthful.",
+      "Conclusion: D and F are Truthers; E is a Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "D and F are Truthers; E is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "G says: 'H lies if and only if I tells the truth.' H says: 'G is lying.' I says: 'H tells the truth.'",
+    "question": "Who lies?",
+    "reasoning_steps": [
+      "Assume G is truthful.",
+      "Then H lies exactly when I tells the truth.",
+      "I says 'H tells the truth', so I is truthful.",
+      "Then H should lie, consistent with statement.",
+      "H says 'G is lying', which is false.",
+      "All statements align.",
+      "G truthful, H lying, I truthful.",
+      "But I’s statement contradicts G’s condition."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 1],
+    "final_answer": "G is a Liar; H and I are Truthers.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A says: 'B lies whenever C tells the truth.' B says: 'C is lying.' C says: 'A is lying.'",
+    "question": "Who are Truthers?",
+    "reasoning_steps": [
+      "Assume A is truthful.",
+      "Then B lies whenever C tells the truth.",
+      "B says 'C is lying', which would be false if B is lying.",
+      "So C tells the truth.",
+      "C says 'A is lying', which contradicts A truthful assumption.",
+      "Hence A must be lying.",
+      "Then B tells the truth, C is truthful."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "A is a Liar; B and C are Truthers.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "D says: 'E and F are not the same type.' E says: 'D lies.' F says: 'E is lying.'",
+    "question": "Determine who is truthful.",
+    "reasoning_steps": [
+      "Assume D is truthful.",
+      "Then E and F are different types.",
+      "E says 'D lies', which is false, so E is lying.",
+      "F says 'E is lying', which is true.",
+      "D truthful, E lying, F truthful.",
+      "All statements align.",
+      "Thus D and F are Truthers; E is a Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "D and F are Truthers; E is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "G says: 'H is lying or I tells the truth.' H says: 'G lies.' I says: 'H is truthful.'",
+    "question": "Who lies?",
+    "reasoning_steps": [
+      "Assume G is truthful.",
+      "Then either H lies or I tells the truth.",
+      "H says 'G lies', which is false, so H is lying.",
+      "I says 'H is truthful', which is false, so I is lying.",
+      "All statements consistent.",
+      "Hence G is a Truther; H and I are Liars."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "G is a Truther; H and I are Liars.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "J says: 'K tells the truth if and only if L lies.' K says: 'L is truthful.' L says: 'J is lying.'",
+    "question": "Identify Truthers.",
+    "reasoning_steps": [
+      "Assume J is truthful.",
+      "Then K tells the truth exactly when L lies.",
+      "K says 'L is truthful', which would contradict the condition.",
+      "Hence J is lying.",
+      "If J is lying, K tells the truth only if L does not lie.",
+      "L says 'J is lying', which is true.",
+      "Then K and L are Truthers; J is Liar."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0, 0],
+    "final_answer": "J is Liar; K and L are Truthers.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A says: 'B and C are the same type.' B says: 'A lies.' C says: 'B is truthful.'",
+    "question": "Who are Truthers?",
+    "reasoning_steps": [
+      "Assume A is truthful, so B and C are the same type.",
+      "B says 'A lies', which is false.",
+      "So B is lying.",
+      "Then C must be lying too since same type as B.",
+      "C says 'B is truthful', which is false.",
+      "All statements consistent.",
+      "Therefore A is truthful; B and C are Liars."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "A is a Truther; B and C are Liars.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "D says: 'E lies only if F tells the truth.' E says: 'D is lying.' F says: 'E tells the truth.'",
+    "question": "Who are Truthers?",
+    "reasoning_steps": [
+      "Assume D is truthful.",
+      "Then E lies only if F tells the truth.",
+      "F says 'E tells the truth', so E must tell the truth.",
+      "E says 'D is lying', which is false.",
+      "All statements seem consistent.",
+      "However, D’s condition is now violated.",
+      "Hence D might be lying.",
+      "Therefore E and F are Truthers; D is Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 1, 1, 0],
+    "final_answer": "E and F are Truthers; D is Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "G says: 'H lies whenever I tells the truth.' H says: 'G is lying.' I says: 'H tells the truth.'",
+    "question": "Who lies?",
+    "reasoning_steps": [
+      "Assume G is truthful, then H lies whenever I tells the truth.",
+      "I says 'H tells the truth', so I is truthful.",
+      "Then H must lie, consistent with G.",
+      "H says 'G is lying', which is false.",
+      "All statements align.",
+      "However, I’s statement conflicts with G’s rule.",
+      "Thus solution is ambiguous."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 1, 1],
+    "final_answer": "G is Liar; H and I are Truthers.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "J says: 'K is truthful or L is lying.' K says: 'J lies.' L says: 'K is lying.'",
+    "question": "Who are Truthers?",
+    "reasoning_steps": [
+      "Assume J is truthful.",
+      "Then K is truthful or L is lying.",
+      "K says 'J lies', which is false, so K is lying.",
+      "L says 'K is lying', which is true.",
+      "All statements align.",
+      "Hence J and L are Truthers; K is Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "J and L are Truthers; K is Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A says: 'B lies if C tells the truth.' B says: 'C is truthful.' C says: 'A lies.'",
+    "question": "Identify Truthers.",
+    "reasoning_steps": [
+      "Assume A is truthful.",
+      "Then B lies if C tells the truth.",
+      "B says 'C is truthful', so B should lie.",
+      "C says 'A lies', which contradicts assumption.",
+      "Hence A is lying.",
+      "Then B tells the truth, C is truthful.",
+      "All statements consistent."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "A is Liar; B and C are Truthers.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "D says: 'E and F are different types.' E says: 'D lies.' F says: 'E is lying.'",
+    "question": "Determine Truthers.",
+    "reasoning_steps": [
+      "Assume D is truthful.",
+      "Then E and F are different.",
+      "E says 'D lies', which is false, so E is lying.",
+      "F says 'E is lying', which is true.",
+      "Statements consistent.",
+      "D truthful, E lying, F truthful."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "D and F are Truthers; E is Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A says: 'B lies if and only if C tells the truth.' B says: 'C is truthful.' C says: 'A is lying.'",
+    "question": "Who are Truthers?",
+    "reasoning_steps": [
+      "Assume A is truthful.",
+      "Then B lies exactly when C tells the truth.",
+      "B says 'C is truthful', which should be false if B lies.",
+      "So C tells the truth.",
+      "C says 'A is lying', which contradicts assumption.",
+      "Hence A must be lying.",
+      "Then B tells the truth, C is truthful."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "A is Liar; B and C are Truthers.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "D says: 'E and F are the same type.' E says: 'D lies.' F says: 'E is lying.'",
+    "question": "Identify Truthers.",
+    "reasoning_steps": [
+      "Assume D is truthful.",
+      "Then E and F are the same type.",
+      "E says 'D lies', which is false, so E is lying.",
+      "F says 'E is lying', which is true.",
+      "Contradiction arises because they should be same type.",
+      "Hence D is lying.",
+      "All others consistent.",
+      "E and F are Truthers; D is Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0, 0, 0],
+    "final_answer": "E and F are Truthers; D is Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "G says: 'H lies whenever I tells the truth.' H says: 'G is lying.' I says: 'H tells the truth.'",
+    "question": "Who lies?",
+    "reasoning_steps": [
+      "Assume G is truthful, then H lies whenever I tells the truth.",
+      "I says 'H tells the truth', so I is truthful.",
+      "Then H must lie, consistent with G.",
+      "H says 'G is lying', which is false.",
+      "I’s statement conflicts with G’s rule.",
+      "Hence solution ambiguous.",
+      "Tentatively, G truthful; H lying; I truthful."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 1, 0],
+    "final_answer": "G is Liar; H and I are Truthers.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "J says: 'K is truthful or L is lying.' K says: 'J lies.' L says: 'K is lying.'",
+    "question": "Who are Truthers?",
+    "reasoning_steps": [
+      "Assume J is truthful.",
+      "Then K is truthful or L is lying.",
+      "K says 'J lies', which is false, so K is lying.",
+      "L says 'K is lying', which is true.",
+      "All statements align.",
+      "Hence J and L are Truthers; K is Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "J and L are Truthers; K is Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A says: 'B lies whenever C tells the truth.' B says: 'C is truthful.' C says: 'A lies.'",
+    "question": "Determine Truthers.",
+    "reasoning_steps": [
+      "Assume A is truthful.",
+      "Then B lies whenever C tells the truth.",
+      "B says 'C is truthful', which would be false if B lies.",
+      "So C tells the truth.",
+      "C says 'A is lying', which contradicts assumption.",
+      "Hence A must be lying.",
+      "Then B tells the truth, C is truthful."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "A is Liar; B and C are Truthers.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "D says: 'E lies only if F tells the truth.' E says: 'D is lying.' F says: 'E tells the truth.'",
+    "question": "Who are Truthers?",
+    "reasoning_steps": [
+      "Assume D is truthful.",
+      "Then E lies only if F tells the truth.",
+      "F says 'E tells the truth', so E tells the truth.",
+      "E says 'D is lying', which is false.",
+      "D’s condition seems violated.",
+      "Hence D must be lying.",
+      "Therefore E and F are Truthers; D is Liar."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0, 0],
+    "final_answer": "E and F are Truthers; D is Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "G says: 'H and I are different types.' H says: 'G lies.' I says: 'H is truthful.'",
+    "question": "Identify Truthers.",
+    "reasoning_steps": [
+      "Assume G is truthful, then H and I are different types.",
+      "H says 'G lies', which is false, so H is lying.",
+      "I says 'H is truthful', which is false, so I is lying.",
+      "Contradiction arises because they should differ.",
+      "Hence G might be lying.",
+      "Final solution ambiguous."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 1],
+    "final_answer": "H and I are Truthers; G is Liar.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "J says: 'K tells the truth if and only if L lies.' K says: 'L is truthful.' L says: 'J is lying.'",
+    "question": "Who are Truthers?",
+    "reasoning_steps": [
+      "Assume J is truthful.",
+      "Then K tells the truth exactly when L lies.",
+      "K says 'L is truthful', which contradicts the condition.",
+      "Hence J is lying.",
+      "Then K tells the truth only if L does not lie.",
+      "L says 'J is lying', which is true.",
+      "Thus K and L are Truthers; J is Liar."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0, 0],
+    "final_answer": "J is Liar; K and L are Truthers.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A says: 'B and C are the same type.' B says: 'A lies.' C says: 'B is truthful.'",
+    "question": "Who lies?",
+    "reasoning_steps": [
+      "Assume A is truthful, so B and C are the same type.",
+      "B says 'A lies', which is false, so B is lying.",
+      "Then C must be lying too since same type.",
+      "C says 'B is truthful', which is false.",
+      "All statements consistent.",
+      "Thus A is Truther; B and C are Liars."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "A is Truther; B and C are Liars.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "D says: 'E and F are different types.' E says: 'D lies.' F says: 'E is lying.'",
+    "question": "Determine Truthers.",
+    "reasoning_steps": [
+      "Assume D is truthful.",
+      "Then E and F are different types.",
+      "E says 'D lies', which is false, so E is lying.",
+      "F says 'E is lying', which is true.",
+      "Statements are consistent.",
+      "D truthful, E lying, F truthful."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "D and F are Truthers; E is Liar.",
+    "final_answer_correct": 1
   }
 ]
