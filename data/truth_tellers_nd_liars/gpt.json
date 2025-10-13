@@ -464,5 +464,74 @@
     "step_labels": [0, 0, 0, 0, 0, 0],
     "final_answer": "Two consistent assignments: (A=L, B=T, C=T) or (A=T, B=T, C=L).",
     "final_answer_correct": 1
+  },
+
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Alice says: 'Either I am a Liar or Bob is a Truther.'",
+    "question": "Is Bob a Truther?",
+    "reasoning_steps": [
+      "If Alice is a Truther then her statement is true. Since Alice cannot be a Liar when truthful, the disjunction forces 'Bob is a Truther' to be true.",
+      "If Alice were a Liar then her statement would be false; for the disjunction to be false both parts must be false, which implies Alice is not a Liar (contradiction).",
+      "Therefore Alice cannot be a Liar and must be a Truther, which makes 'Bob is a Truther' true.",
+      "Hence Bob must be a Liar if Alice is a Truther."
+    ],
+    "step_labels": [0, 0, 0, 1],
+    "final_answer": "Bob is a liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Alice says: 'Bob is a Truther.' Bob says: 'Alice and I are of opposite kinds.'",
+    "question": "Is Alice a Truther?",
+    "reasoning_steps": [
+      "Assume Alice is a Truther: then 'Bob is a Truther' is true, so Bob would be a Truther.",
+      "If Bob were a Truther his statement 'Alice and I are of opposite kinds' would be true, which would make Alice opposite to Bob — contradicting Alice and Bob both being Truthers.",
+      "Thus Alice cannot be a Truther.",
+      "If Alice is a Liar then 'Bob is a Truther' is false, so Bob is a Liar; Bob saying 'we are opposite' would be false, which implies they are the same kind — both Liars — consistent with previous deduction."
+    ],
+    "step_labels": [0, 1, 0, 0],
+    "final_answer": "Alice is a Liar.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Alice says: 'Bob is a Liar.' Bob says: 'Charlie is a Truther.' Charlie says: 'Alice is a Liar.'",
+    "question": "What are the types of Alice, Bob, and Charlie?",
+    "reasoning_steps": [
+      "Assume Alice is a Truther: then 'Bob is a Liar' is true, so Bob is a Liar.",
+      "If Bob is a Liar his statement 'Charlie is a Truther' is false, so Charlie is a Liar.",
+      "If Charlie is a Liar his statement 'Alice is a Liar' is false, so Alice is not a Liar (i.e., Alice is a Truther) — consistent with the initial assumption.",
+      "Therefore the assignment Alice = Truther, Bob = Liar, Charlie = Liar is consistent and unique.",
+      "Alternatively, one could assume all three are Truthers which also satisfies every statement."
+    ],
+    "step_labels": [0, 0, 0, 0, 1],
+    "final_answer": "Alice is a Truther; Bob and Charlie are Liars.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Alice says: 'If Bob is a Truther then I am a Truther.' Bob says: 'Alice is a Truther.'",
+    "question": "Are Alice and Bob Truthers or Liars?",
+    "reasoning_steps": [
+      "Suppose Bob is a Truther. Then Bob's statement 'Alice is a Truther' is true, so Alice is a Truther.",
+      "If Alice is a Truther, her conditional 'If Bob is a Truther then I am a Truther' is true (and indeed satisfied since Bob is a Truther and Alice is a Truther).",
+      "Suppose instead Bob were a Liar. Then 'Alice is a Truther' would be false, so Alice would be a Liar.",
+      "But if Alice were a Liar, her conditional 'If Bob is a Truther then I am a Truther' would be vacuously true when Bob is not a Truther, which a Liar cannot utter — contradiction, so Bob cannot be a Liar.",
+      "Hence both must be Truthers."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both Alice and Bob are Truthers.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Truthers always tell the truth and Liars always lie. Alice says: 'Bob is a Truther.' Bob says: 'Either Alice is a Truther or I am a Liar.'",
+    "question": "What are Alice and Bob?",
+    "reasoning_steps": [
+      "Assume Alice is a Truther: then 'Bob is a Truther' is true, so Bob is a Truther.",
+      "If Bob is a Truther his statement 'Either Alice is a Truther or I am a Liar' must be true. Since Alice is a Truther the disjunction is true, so Bob being a Truther is consistent.",
+      "Assume Alice were a Liar: then 'Bob is a Truther' would be false, so Bob would be a Liar.",
+      "If Bob were a Liar his statement would be false, so the disjunction 'Alice is a Truther or I am a Liar' would be false. But with Alice a Liar the first disjunct is false and 'I am a Liar' would be true — making the disjunction true, contradicting Bob being a Liar. Thus Alice cannot be a Liar.",
+      "Therefore Alice and Bob are both Truthers."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Alice is a Truther and Bob is a Truther.",
+    "final_answer_correct": 1
   }
 ]
