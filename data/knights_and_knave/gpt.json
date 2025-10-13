@@ -1,0 +1,1169 @@
+[
+  {
+    "context": "A says: 'B is a Knave.' B says: 'A is a Knight.'",
+    "question": "Who is a Knight?",
+    "reasoning_steps": [
+      "Assume A is a Knight, then A tells the truth, so B is a Knave.",
+      "B says 'A is a Knight', which is false since B is a Knave.",
+      "Statements are consistent with the assumption.",
+      "Thus A is a Knight; B is a Knave."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "A is a Knight; B is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "C says: 'D is lying.' D says: 'C is a Knight.'",
+    "question": "Who is a Knight?",
+    "reasoning_steps": [
+      "Assume C is a Knight, then C tells the truth, so D is lying.",
+      "D says 'C is a Knight', which is false because D is a Knave.",
+      "Statements align with the assumption.",
+      "Therefore C is a Knight; D is a Knave."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "C is a Knight; D is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "E says: 'F is a Knight.' F says: 'E is lying.'",
+    "question": "Who is a Knight?",
+    "reasoning_steps": [
+      "Assume E is a Knight, then F is a Knight as well.",
+      "F says 'E is lying', which would be false if F is a Knight.",
+      "Contradiction arises since Knights cannot lie.",
+      "Hence E cannot be a Knight.",
+      "If E is a Knave, F's statement 'E is lying' would be true.",
+      "Knaves cannot tell the truth, so F must be lying.",
+      "Thus E is a Knave; F is a Knave."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 1, 0],
+    "final_answer": "E is a Knave; F is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "G says: 'H is a Knave.' H says: 'G is lying.'",
+    "question": "Who is a Knight?",
+    "reasoning_steps": [
+      "Assume G is a Knight, then H is a Knave.",
+      "H says 'G is lying', which is false because H is a Knave.",
+      "Statements are consistent.",
+      "Hence G is a Knight; H is a Knave.",
+      "But if H were a Knight, G would be lying.",
+      "Contradiction appears.",
+      "Thus solution might be ambiguous."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 1, 1],
+    "final_answer": "G is a Knave; H is a Knight.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "I says: 'J and K are both Knights.' J says: 'I is lying.' K says: 'I is telling the truth.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume I is a Knight, then J and K are Knights.",
+      "J says 'I is lying', which is false since J is a Knight.",
+      "Contradiction arises because Knights cannot lie.",
+      "Thus I cannot be a Knight.",
+      "If I is a Knave, then 'J and K are both Knights' is false.",
+      "Hence at least one of J or K is a Knave.",
+      "K says 'I is telling the truth', which is false, so K is a Knave.",
+      "J says 'I is lying', which is true, so J is a Knight."
+    ],
+    "step_labels": [0, 1, 1, 0, 0, 0, 0, 0],
+    "final_answer": "I is a Knave; J is a Knight; K is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Knights always tell the truth and Knaves always lie. A says: 'B is a Knave.' B says: 'A is a Knight.'",
+    "question": "Who is a Knight?",
+    "reasoning_steps": [
+      "Assume A is a Knight, then A tells the truth, so B is a Knave.",
+      "B says 'A is a Knight', which is false because B is a Knave.",
+      "Statements are consistent with the assumption.",
+      "Thus A is a Knight; B is a Knave."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "A is a Knight; B is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a distant island, Knights always tell the truth and Knaves always lie. C says: 'D is lying.' D says: 'C is a Knight.'",
+    "question": "Who is a Knight?",
+    "reasoning_steps": [
+      "Assume C is a Knight, then C tells the truth, so D is lying.",
+      "D says 'C is a Knight', which is false since D is a Knave.",
+      "Statements align with the assumption.",
+      "Therefore C is a Knight; D is a Knave."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "C is a Knight; D is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an isolated island, Knights always tell the truth and Knaves always lie. E says: 'F is a Knight.' F says: 'E is lying.'",
+    "question": "Who is a Knight?",
+    "reasoning_steps": [
+      "Assume E is a Knight, then F is a Knight.",
+      "F says 'E is lying', which would be false if F is a Knight.",
+      "Contradiction arises because Knights cannot lie.",
+      "Hence E cannot be a Knight.",
+      "If E is a Knave, F's statement 'E is lying' would be true.",
+      "Knaves cannot tell the truth, so F must be lying.",
+      "Thus E is a Knave; F is a Knave."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 1, 0],
+    "final_answer": "E is a Knave; F is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a faraway island, Knights always tell the truth and Knaves always lie. G says: 'H is a Knave.' H says: 'G is lying.'",
+    "question": "Who is a Knight?",
+    "reasoning_steps": [
+      "Assume G is a Knight, then H is a Knave.",
+      "H says 'G is lying', which is false because H is a Knave.",
+      "Statements are consistent.",
+      "Hence G is a Knight; H is a Knave.",
+      "But if H were a Knight, G would be lying.",
+      "Contradiction appears.",
+      "Thus solution might be ambiguous."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 1, 1],
+    "final_answer": "G is a Knave; H is a Knight.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a remote island, Knights always tell the truth and Knaves always lie. I says: 'J and K are both Knights.' J says: 'I is lying.' K says: 'I is telling the truth.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume I is a Knight, then J and K are Knights.",
+      "J says 'I is lying', which is false since J is a Knight.",
+      "Contradiction arises because Knights cannot lie.",
+      "Thus I cannot be a Knight.",
+      "If I is a Knave, then 'J and K are both Knights' is false.",
+      "Hence at least one of J or K is a Knave.",
+      "K says 'I is telling the truth', which is false, so K is a Knave.",
+      "J says 'I is lying', which is true, so J is a Knight."
+    ],
+    "step_labels": [0, 1, 1, 0, 0, 0, 0, 0],
+    "final_answer": "I is a Knave; J is a Knight; K is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a remote island, Knights always tell the truth and Knaves always lie. A says: 'B is a Knave.' B says: 'A is a Knight.'",
+    "question": "Who is a Knight?",
+    "reasoning_steps": [
+      "Assume A is a Knight, then A tells the truth, so B is a Knave.",
+      "B says 'A is a Knight', which is false since B is a Knave.",
+      "Statements are consistent.",
+      "Thus A is a Knight; B is a Knave."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "A is a Knight; B is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a distant island, C says: 'D is lying.' D says: 'C is a Knight.'",
+    "question": "Who is a Knight?",
+    "reasoning_steps": [
+      "Assume C is a Knight, then C tells the truth, so D is lying.",
+      "D says 'C is a Knight', which is false since D is a Knave.",
+      "Statements align.",
+      "Therefore C is a Knight; D is a Knave."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "C is a Knight; D is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a small isolated island, E says: 'F is a Knight.' F says: 'E is lying.'",
+    "question": "Who is a Knight?",
+    "reasoning_steps": [
+      "Assume E is a Knight, then F is a Knight.",
+      "F says 'E is lying', which would be false if F is a Knight.",
+      "Contradiction arises because Knights cannot lie.",
+      "Hence E cannot be a Knight.",
+      "If E is a Knave, F's statement 'E is lying' would be true.",
+      "Knaves cannot tell the truth, so F must be lying.",
+      "Thus E is a Knave; F is a Knave."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 1, 0],
+    "final_answer": "E is a Knave; F is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island far to the north, G says: 'H is a Knave.' H says: 'G is lying.'",
+    "question": "Who is a Knight?",
+    "reasoning_steps": [
+      "Assume G is a Knight, then H is a Knave.",
+      "H says 'G is lying', which is false because H is a Knave.",
+      "Statements are consistent.",
+      "Hence G is a Knight; H is a Knave.",
+      "But if H were a Knight, G would be lying.",
+      "Contradiction appears.",
+      "Thus solution might be ambiguous."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 1, 1],
+    "final_answer": "G is a Knave; H is a Knight.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a distant tropical island, I says: 'J and K are both Knights.' J says: 'I is lying.' K says: 'I is telling the truth.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume I is a Knight, then J and K are Knights.",
+      "J says 'I is lying', which is false since J is a Knight.",
+      "Contradiction arises because Knights cannot lie.",
+      "Thus I cannot be a Knight.",
+      "If I is a Knave, then 'J and K are both Knights' is false.",
+      "Hence at least one of J or K is a Knave.",
+      "K says 'I is telling the truth', which is false, so K is a Knave.",
+      "J says 'I is lying', which is true, so J is a Knight."
+    ],
+    "step_labels": [0, 1, 1, 0, 0, 0, 0, 0],
+    "final_answer": "I is a Knave; J is a Knight; K is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island shrouded in mist, L says: 'M lies if and only if N tells the truth.' M says: 'N is truthful.' N says: 'L is lying.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume L is a Knight, then M lies exactly when N tells the truth.",
+      "M says 'N is truthful', which must be false if M is lying.",
+      "So N tells the truth.",
+      "N says 'L is lying', which contradicts assumption.",
+      "Hence L must be a Knave.",
+      "Then M tells the truth only if N is lying.",
+      "Statements align if M is a Knave; N is a Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 1],
+    "final_answer": "L is a Knave; M is a Knave; N is a Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a hidden volcanic island, O says: 'P and Q are the same type.' P says: 'O lies.' Q says: 'P is truthful.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume O is a Knight, then P and Q are the same type.",
+      "P says 'O lies', which is false, so P is lying.",
+      "Then Q must be lying as well to match type.",
+      "Q says 'P is truthful', which is false.",
+      "All statements consistent.",
+      "Hence O is a Knight; P and Q are Knaves."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "O is a Knight; P and Q are Knaves.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a snowy northern island, R says: 'S lies whenever T tells the truth.' S says: 'R is lying.' T says: 'S tells the truth.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume R is a Knight, then S lies whenever T tells the truth.",
+      "T says 'S tells the truth', so T is a Knight.",
+      "Then S must lie, consistent with R.",
+      "S says 'R is lying', which is false.",
+      "I’s statement conflicts with R’s rule.",
+      "Hence solution ambiguous.",
+      "Tentatively, R is Knight; S lying; T Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 1, 0],
+    "final_answer": "R is a Knave; S and T are Knights.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a lush island surrounded by cliffs, U says: 'V and W are different types.' V says: 'U is lying.' W says: 'V is truthful.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume U is a Knight, then V and W are different types.",
+      "V says 'U is lying', which is false, so V is a Knave.",
+      "W says 'V is truthful', which is false, so W is a Knave.",
+      "Contradiction arises because they should differ.",
+      "Hence U might be lying.",
+      "Tentatively, U is Knave; V Knight; W Knave."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 1],
+    "final_answer": "U is a Knave; V is Knight; W is a Knave.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a remote island, Knights always tell the truth and Knaves always lie. A says: 'B is a Knave.' B says: 'A is a Knight.'",
+    "question": "Who is a Knight?",
+    "reasoning_steps": [
+      "Assume A is a Knight, then A tells the truth, so B is a Knave.",
+      "B says 'A is a Knight', which is false since B is a Knave.",
+      "Statements are consistent.",
+      "Thus A is a Knight; B is a Knave."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "A is a Knight; B is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a distant island, C says: 'D is lying.' D says: 'C is a Knight.'",
+    "question": "Who is a Knight?",
+    "reasoning_steps": [
+      "Assume C is a Knight, then C tells the truth, so D is lying.",
+      "D says 'C is a Knight', which is false since D is a Knave.",
+      "Statements align.",
+      "Therefore C is a Knight; D is a Knave."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "C is a Knight; D is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a small isolated island, E says: 'F is a Knight.' F says: 'E is lying.'",
+    "question": "Who is a Knight?",
+    "reasoning_steps": [
+      "Assume E is a Knight, then F is a Knight.",
+      "F says 'E is lying', which would be false if F is a Knight.",
+      "Contradiction arises because Knights cannot lie.",
+      "Hence E cannot be a Knight.",
+      "If E is a Knave, F's statement 'E is lying' would be true.",
+      "Knaves cannot tell the truth, so F must be lying.",
+      "Thus E is a Knave; F is a Knave."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 1, 0],
+    "final_answer": "E is a Knave; F is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island far to the north, G says: 'H is a Knave.' H says: 'G is lying.'",
+    "question": "Who is a Knight?",
+    "reasoning_steps": [
+      "Assume G is a Knight, then H is a Knave.",
+      "H says 'G is lying', which is false because H is a Knave.",
+      "Statements are consistent.",
+      "Hence G is a Knight; H is a Knave.",
+      "But if H were a Knight, G would be lying.",
+      "Contradiction appears.",
+      "Thus solution might be ambiguous."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 1, 1],
+    "final_answer": "G is a Knave; H is a Knight.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a distant tropical island, I says: 'J and K are both Knights.' J says: 'I is lying.' K says: 'I is telling the truth.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume I is a Knight, then J and K are Knights.",
+      "J says 'I is lying', which is false since J is a Knight.",
+      "Contradiction arises because Knights cannot lie.",
+      "Thus I cannot be a Knight.",
+      "If I is a Knave, then 'J and K are both Knights' is false.",
+      "Hence at least one of J or K is a Knave.",
+      "K says 'I is telling the truth', which is false, so K is a Knave.",
+      "J says 'I is lying', which is true, so J is a Knight."
+    ],
+    "step_labels": [0, 1, 1, 0, 0, 0, 0, 0],
+    "final_answer": "I is a Knave; J is a Knight; K is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island shrouded in mist, L says: 'M lies if and only if N tells the truth.' M says: 'N is truthful.' N says: 'L is lying.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume L is a Knight, then M lies exactly when N tells the truth.",
+      "M says 'N is truthful', which must be false if M is lying.",
+      "So N tells the truth.",
+      "N says 'L is lying', which contradicts assumption.",
+      "Hence L must be a Knave.",
+      "Then M tells the truth only if N is lying.",
+      "Statements align if M is a Knave; N is a Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 1],
+    "final_answer": "L is a Knave; M is a Knave; N is a Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a hidden volcanic island, O says: 'P and Q are the same type.' P says: 'O lies.' Q says: 'P is truthful.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume O is a Knight, then P and Q are the same type.",
+      "P says 'O lies', which is false, so P is lying.",
+      "Then Q must be lying as well to match type.",
+      "Q says 'P is truthful', which is false.",
+      "All statements consistent.",
+      "Hence O is a Knight; P and Q are Knaves."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "O is a Knight; P and Q are Knaves.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a snowy northern island, R says: 'S lies whenever T tells the truth.' S says: 'R is lying.' T says: 'S tells the truth.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume R is a Knight, then S lies whenever T tells the truth.",
+      "T says 'S tells the truth', so T is a Knight.",
+      "Then S must lie, consistent with R.",
+      "S says 'R is lying', which is false.",
+      "I’s statement conflicts with R’s rule.",
+      "Hence solution ambiguous.",
+      "Tentatively, R is Knight; S lying; T Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 1, 0],
+    "final_answer": "R is a Knave; S and T are Knights.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a lush island surrounded by cliffs, U says: 'V and W are different types.' V says: 'U is lying.' W says: 'V is truthful.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume U is a Knight, then V and W are different types.",
+      "V says 'U is lying', which is false, so V is a Knave.",
+      "W says 'V is truthful', which is false, so W is a Knave.",
+      "Contradiction arises because they should differ.",
+      "Hence U might be lying.",
+      "Tentatively, U is Knave; V Knight; W Knave."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 1],
+    "final_answer": "U is a Knave; V is Knight; W is a Knave.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a foggy island, X says: 'Y is a Knave.' Y says: 'X is lying.'",
+    "question": "Who is a Knight?",
+    "reasoning_steps": [
+      "Assume X is a Knight, then Y is a Knave.",
+      "Y says 'X is lying', which is false because Y is a Knave.",
+      "Statements are consistent.",
+      "Hence X is a Knight; Y is a Knave."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "X is a Knight; Y is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a volcanic island, A1 says: 'B1 lies if and only if C1 tells the truth.' B1 says: 'C1 is truthful.' C1 says: 'A1 is lying.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume A1 is a Knight, then B1 lies exactly when C1 tells the truth.",
+      "B1 says 'C1 is truthful', which must be false if B1 is lying.",
+      "Hence C1 tells the truth.",
+      "C1 says 'A1 is lying', which contradicts assumption.",
+      "Thus A1 is a Knave.",
+      "Then B1 tells the truth only if C1 is lying.",
+      "Statements align if B1 is a Knave and C1 is a Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 1],
+    "final_answer": "A1 is a Knave; B1 is a Knave; C1 is a Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a northern island, D1 says: 'E1 and F1 are the same type.' E1 says: 'D1 lies.' F1 says: 'E1 is truthful.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume D1 is a Knight, then E1 and F1 are the same type.",
+      "E1 says 'D1 lies', which is false, so E1 is a Knave.",
+      "Then F1 must be a Knave as well to match type.",
+      "F1 says 'E1 is truthful', which is false.",
+      "All statements are consistent.",
+      "Hence D1 is a Knight; E1 and F1 are Knaves."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "D1 is a Knight; E1 and F1 are Knaves.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a misty island, G1 says: 'H1 lies whenever I1 tells the truth.' H1 says: 'G1 is lying.' I1 says: 'H1 tells the truth.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume G1 is a Knight, then H1 lies whenever I1 tells the truth.",
+      "I1 says 'H1 tells the truth', so I1 is a Knight.",
+      "Then H1 must lie, consistent with G1.",
+      "H1 says 'G1 is lying', which is false.",
+      "I1's statement conflicts with G1's rule.",
+      "Hence solution is ambiguous.",
+      "Tentatively, G1 is Knight; H1 is Knave; I1 is Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 1, 0],
+    "final_answer": "G1 is a Knave; H1 and I1 are Knights.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a tropical island, J1 says: 'K1 is truthful or L1 is lying.' K1 says: 'J1 lies.' L1 says: 'K1 is lying.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume J1 is a Knight, then K1 is truthful or L1 is lying.",
+      "K1 says 'J1 lies', which is false, so K1 is a Knave.",
+      "L1 says 'K1 is lying', which is true.",
+      "All statements are consistent.",
+      "Hence J1 and L1 are Knights; K1 is a Knave."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "J1 and L1 are Knights; K1 is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a cliffside island, M1 says: 'N1 lies only if O1 tells the truth.' N1 says: 'M1 is lying.' O1 says: 'N1 tells the truth.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume M1 is a Knight, then N1 lies only if O1 tells the truth.",
+      "O1 says 'N1 tells the truth', so O1 is a Knight.",
+      "Then N1 must lie, consistent with M1.",
+      "N1 says 'M1 is lying', which is false.",
+      "Statements are consistent.",
+      "Hence M1 and O1 are Knights; N1 is a Knave."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "M1 and O1 are Knights; N1 is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a foggy volcanic island, P1 says: 'Q1 and R1 are different types.' Q1 says: 'P1 is lying.' R1 says: 'Q1 is truthful.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume P1 is a Knight, then Q1 and R1 are different types.",
+      "Q1 says 'P1 is lying', which is false, so Q1 is a Knave.",
+      "R1 says 'Q1 is truthful', which is false, so R1 is a Knave.",
+      "Contradiction arises because they should differ.",
+      "Hence P1 is a Knave.",
+      "Tentatively, P1 is Knave; Q1 is Knight; R1 is Knave."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 1],
+    "final_answer": "P1 is a Knave; Q1 is a Knight; R1 is a Knave.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On an island surrounded by cliffs, S1 says: 'T1 lies if and only if U1 tells the truth.' T1 says: 'U1 is truthful.' U1 says: 'S1 is lying.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume S1 is a Knight, then T1 lies exactly when U1 tells the truth.",
+      "T1 says 'U1 is truthful', which must be false if T1 is lying.",
+      "Hence U1 tells the truth.",
+      "U1 says 'S1 is lying', which contradicts assumption.",
+      "Thus S1 is a Knave.",
+      "Then T1 tells the truth only if U1 is lying.",
+      "All statements align if T1 is a Knave; U1 is a Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 1],
+    "final_answer": "S1 is a Knave; T1 is a Knave; U1 is a Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a northern snowy island, V1 says: 'W1 lies whenever X1 tells the truth.' W1 says: 'V1 is lying.' X1 says: 'W1 tells the truth.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume V1 is a Knight, then W1 lies whenever X1 tells the truth.",
+      "X1 says 'W1 tells the truth', so X1 is a Knight.",
+      "Then W1 must lie, consistent with V1.",
+      "W1 says 'V1 is lying', which is false.",
+      "I's statement conflicts with V1's rule.",
+      "Solution is ambiguous.",
+      "Tentatively, V1 Knight; W1 Knave; X1 Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 1, 0],
+    "final_answer": "V1 is a Knave; W1 and X1 are Knights.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a lush cliffside island, Y1 says: 'Z1 and A2 are different types.' Z1 says: 'Y1 is lying.' A2 says: 'Z1 is truthful.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume Y1 is a Knight, then Z1 and A2 are different types.",
+      "Z1 says 'Y1 is lying', which is false, so Z1 is a Knave.",
+      "A2 says 'Z1 is truthful', which is false, so A2 is a Knave.",
+      "Contradiction arises because they should differ.",
+      "Hence Y1 is a Knave.",
+      "Tentatively, Y1 Knave; Z1 Knight; A2 Knave."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 1],
+    "final_answer": "Y1 is a Knave; Z1 is a Knight; A2 is a Knave.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a foggy island, B2 says: 'C2 is lying.' C2 says: 'B2 is a Knight.'",
+    "question": "Who is a Knight?",
+    "reasoning_steps": [
+      "Assume B2 is a Knight, then C2 is lying.",
+      "C2 says 'B2 is a Knight', which would be false because C2 is a Knave.",
+      "Statements are consistent.",
+      "Hence B2 is a Knight; C2 is a Knave."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "B2 is a Knight; C2 is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a distant volcanic island, D2 says: 'E2 lies if and only if F2 tells the truth.' E2 says: 'F2 is truthful.' F2 says: 'D2 is lying.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume D2 is a Knight, then E2 lies exactly when F2 tells the truth.",
+      "E2 says 'F2 is truthful', which must be false if E2 is lying.",
+      "Hence F2 tells the truth.",
+      "F2 says 'D2 is lying', which contradicts assumption.",
+      "Thus D2 is a Knave.",
+      "Then E2 tells the truth only if F2 is lying.",
+      "All statements align if E2 is a Knave and F2 is a Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 1],
+    "final_answer": "D2 is a Knave; E2 is a Knave; F2 is a Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a snowy northern island, G2 says: 'H2 and I2 are the same type.' H2 says: 'G2 lies.' I2 says: 'H2 is truthful.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume G2 is a Knight, then H2 and I2 are the same type.",
+      "H2 says 'G2 lies', which is false, so H2 is a Knave.",
+      "Then I2 must also be a Knave to match type.",
+      "I2 says 'H2 is truthful', which is false.",
+      "Statements are consistent.",
+      "Hence G2 is a Knight; H2 and I2 are Knaves."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "G2 is a Knight; H2 and I2 are Knaves.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a misty cliffside island, J2 says: 'K2 lies whenever L2 tells the truth.' K2 says: 'J2 is lying.' L2 says: 'K2 tells the truth.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume J2 is a Knight, then K2 lies whenever L2 tells the truth.",
+      "L2 says 'K2 tells the truth', so L2 is a Knight.",
+      "Then K2 must lie, consistent with J2.",
+      "K2 says 'J2 is lying', which is false.",
+      "I's statement conflicts with J2's rule.",
+      "Solution is ambiguous.",
+      "Tentatively, J2 Knight; K2 Knave; L2 Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 1, 0],
+    "final_answer": "J2 is a Knave; K2 and L2 are Knights.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a lush island surrounded by cliffs, M2 says: 'N2 is truthful or O2 is lying.' N2 says: 'M2 lies.' O2 says: 'N2 is truthful.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume M2 is a Knight, then N2 is truthful or O2 is lying.",
+      "N2 says 'M2 lies', which is false, so N2 is a Knave.",
+      "O2 says 'N2 is truthful', which is false, so O2 is a Knave.",
+      "All statements are consistent.",
+      "Hence M2 is a Knight; N2 and O2 are Knaves."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "M2 is a Knight; N2 and O2 are Knaves.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a volcanic island, P2 says: 'Q2 lies if and only if R2 tells the truth.' Q2 says: 'R2 is truthful.' R2 says: 'P2 is lying.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume P2 is a Knight, then Q2 lies exactly when R2 tells the truth.",
+      "Q2 says 'R2 is truthful', which must be false if Q2 is lying.",
+      "Hence R2 tells the truth.",
+      "R2 says 'P2 is lying', which contradicts assumption.",
+      "Thus P2 is a Knave.",
+      "Then Q2 tells the truth only if R2 is lying.",
+      "All statements align if Q2 is a Knave; R2 is a Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 1],
+    "final_answer": "P2 is a Knave; Q2 is a Knave; R2 is a Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a northern snowy island, S2 says: 'T2 and U2 are the same type.' T2 says: 'S2 lies.' U2 says: 'T2 is truthful.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume S2 is a Knight, then T2 and U2 are the same type.",
+      "T2 says 'S2 lies', which is false, so T2 is a Knave.",
+      "Then U2 must also be a Knave to match type.",
+      "U2 says 'T2 is truthful', which is false.",
+      "Statements are consistent.",
+      "Hence S2 is a Knight; T2 and U2 are Knaves."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "S2 is a Knight; T2 and U2 are Knaves.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a misty cliffside island, V2 says: 'W2 lies whenever X2 tells the truth.' W2 says: 'V2 is lying.' X2 says: 'W2 tells the truth.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume V2 is a Knight, then W2 lies whenever X2 tells the truth.",
+      "X2 says 'W2 tells the truth', so X2 is a Knight.",
+      "Then W2 must lie, consistent with V2.",
+      "W2 says 'V2 is lying', which is false.",
+      "I's statement conflicts with V2's rule.",
+      "Solution is ambiguous.",
+      "Tentatively, V2 Knight; W2 Knave; X2 Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 1, 0],
+    "final_answer": "V2 is a Knave; W2 and X2 are Knights.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a lush island, Y2 says: 'Z2 and A3 are different types.' Z2 says: 'Y2 is lying.' A3 says: 'Z2 is truthful.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume Y2 is a Knight, then Z2 and A3 are different types.",
+      "Z2 says 'Y2 is lying', which is false, so Z2 is a Knave.",
+      "A3 says 'Z2 is truthful', which is false, so A3 is a Knave.",
+      "Contradiction arises because they should differ.",
+      "Hence Y2 is a Knave.",
+      "Tentatively, Y2 Knave; Z2 Knight; A3 Knave."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 1],
+    "final_answer": "Y2 is a Knave; Z2 is a Knight; A3 is a Knave.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a misty island, B3 says: 'C3 is lying.' C3 says: 'B3 is a Knight.'",
+    "question": "Who is a Knight?",
+    "reasoning_steps": [
+      "Assume B3 is a Knight, then C3 is lying.",
+      "C3 says 'B3 is a Knight', which is false because C3 is a Knave.",
+      "Statements are consistent.",
+      "Hence B3 is a Knight; C3 is a Knave."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "B3 is a Knight; C3 is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a volcanic island, D3 says: 'E3 lies if and only if F3 tells the truth.' E3 says: 'F3 is truthful.' F3 says: 'D3 is lying.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume D3 is a Knight, then E3 lies exactly when F3 tells the truth.",
+      "E3 says 'F3 is truthful', which must be false if E3 is lying.",
+      "Hence F3 tells the truth.",
+      "F3 says 'D3 is lying', which contradicts assumption.",
+      "Thus D3 is a Knave.",
+      "Then E3 tells the truth only if F3 is lying.",
+      "All statements align if E3 is a Knave; F3 is a Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 1],
+    "final_answer": "D3 is a Knave; E3 is a Knave; F3 is a Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a snowy northern island, G3 says: 'H3 and I3 are the same type.' H3 says: 'G3 lies.' I3 says: 'H3 is truthful.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume G3 is a Knight, then H3 and I3 are the same type.",
+      "H3 says 'G3 lies', which is false, so H3 is a Knave.",
+      "Then I3 must also be a Knave to match type.",
+      "I3 says 'H3 is truthful', which is false.",
+      "Statements are consistent.",
+      "Hence G3 is a Knight; H3 and I3 are Knaves."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "G3 is a Knight; H3 and I3 are Knaves.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a misty cliffside island, J3 says: 'K3 lies whenever L3 tells the truth.' K3 says: 'J3 is lying.' L3 says: 'K3 tells the truth.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume J3 is a Knight, then K3 lies whenever L3 tells the truth.",
+      "L3 says 'K3 tells the truth', so L3 is a Knight.",
+      "Then K3 must lie, consistent with J3.",
+      "K3 says 'J3 is lying', which is false.",
+      "I's statement conflicts with J3's rule.",
+      "Solution is ambiguous.",
+      "Tentatively, J3 Knight; K3 Knave; L3 Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 1, 0],
+    "final_answer": "J3 is a Knave; K3 and L3 are Knights.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a lush island surrounded by cliffs, M3 says: 'N3 is truthful or O3 is lying.' N3 says: 'M3 lies.' O3 says: 'N3 is truthful.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume M3 is a Knight, then N3 is truthful or O3 is lying.",
+      "N3 says 'M3 lies', which is false, so N3 is a Knave.",
+      "O3 says 'N3 is truthful', which is false, so O3 is a Knave.",
+      "All statements are consistent.",
+      "Hence M3 is a Knight; N3 and O3 are Knaves."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "M3 is a Knight; N3 and O3 are Knaves.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a volcanic island, P3 says: 'Q3 lies if and only if R3 tells the truth.' Q3 says: 'R3 is truthful.' R3 says: 'P3 is lying.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume P3 is a Knight, then Q3 lies exactly when R3 tells the truth.",
+      "Q3 says 'R3 is truthful', which must be false if Q3 is lying.",
+      "Hence R3 tells the truth.",
+      "R3 says 'P3 is lying', which contradicts assumption.",
+      "Thus P3 is a Knave.",
+      "Then Q3 tells the truth only if R3 is lying.",
+      "All statements align if Q3 is a Knave; R3 is a Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 1],
+    "final_answer": "P3 is a Knave; Q3 is a Knave; R3 is a Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a northern snowy island, S3 says: 'T3 and U3 are the same type.' T3 says: 'S3 lies.' U3 says: 'T3 is truthful.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume S3 is a Knight, then T3 and U3 are the same type.",
+      "T3 says 'S3 lies', which is false, so T3 is a Knave.",
+      "Then U3 must also be a Knave to match type.",
+      "U3 says 'T3 is truthful', which is false.",
+      "Statements are consistent.",
+      "Hence S3 is a Knight; T3 and U3 are Knaves."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "S3 is a Knight; T3 and U3 are Knaves.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a misty cliffside island, V3 says: 'W3 lies whenever X3 tells the truth.' W3 says: 'V3 is lying.' X3 says: 'W3 tells the truth.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume V3 is a Knight, then W3 lies whenever X3 tells the truth.",
+      "X3 says 'W3 tells the truth', so X3 is a Knight.",
+      "Then W3 must lie, consistent with V3.",
+      "W3 says 'V3 is lying', which is false.",
+      "I's statement conflicts with V3's rule.",
+      "Solution is ambiguous.",
+      "Tentatively, V3 Knight; W3 Knave; X3 Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 1, 0],
+    "final_answer": "V3 is a Knave; W3 and X3 are Knights.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a lush island, Y3 says: 'Z3 and A4 are different types.' Z3 says: 'Y3 is lying.' A4 says: 'Z3 is truthful.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume Y3 is a Knight, then Z3 and A4 are different types.",
+      "Z3 says 'Y3 is lying', which is false, so Z3 is a Knave.",
+      "A4 says 'Z3 is truthful', which is false, so A4 is a Knave.",
+      "Contradiction arises because they should differ.",
+      "Hence Y3 is a Knave.",
+      "Tentatively, Y3 Knave; Z3 Knight; A4 Knave."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 1],
+    "final_answer": "Y3 is a Knave; Z3 is a Knight; A4 is a Knave.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a foggy island, B4 says: 'C4 is lying.' C4 says: 'B4 is a Knight.'",
+    "question": "Who is a Knight?",
+    "reasoning_steps": [
+      "Assume B4 is a Knight, then C4 is lying.",
+      "C4 says 'B4 is a Knight', which would be false because C4 is a Knave.",
+      "Statements are consistent.",
+      "Hence B4 is a Knight; C4 is a Knave."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "B4 is a Knight; C4 is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a volcanic island, D4 says: 'E4 lies if and only if F4 tells the truth.' E4 says: 'F4 is truthful.' F4 says: 'D4 is lying.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume D4 is a Knight, then E4 lies exactly when F4 tells the truth.",
+      "E4 says 'F4 is truthful', which must be false if E4 is lying.",
+      "Hence F4 tells the truth.",
+      "F4 says 'D4 is lying', which contradicts assumption.",
+      "Thus D4 is a Knave.",
+      "Then E4 tells the truth only if F4 is lying.",
+      "All statements align if E4 is a Knave; F4 is a Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 1],
+    "final_answer": "D4 is a Knave; E4 is a Knave; F4 is a Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a northern snowy island, G4 says: 'H4 and I4 are the same type.' H4 says: 'G4 lies.' I4 says: 'H4 is truthful.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume G4 is a Knight, then H4 and I4 are the same type.",
+      "H4 says 'G4 lies', which is false, so H4 is a Knave.",
+      "Then I4 must also be a Knave to match type.",
+      "I4 says 'H4 is truthful', which is false.",
+      "Statements are consistent.",
+      "Hence G4 is a Knight; H4 and I4 are Knaves."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "G4 is a Knight; H4 and I4 are Knaves.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a misty cliffside island, J4 says: 'K4 lies whenever L4 tells the truth.' K4 says: 'J4 is lying.' L4 says: 'K4 tells the truth.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume J4 is a Knight, then K4 lies whenever L4 tells the truth.",
+      "L4 says 'K4 tells the truth', so L4 is a Knight.",
+      "Then K4 must lie, consistent with J4.",
+      "K4 says 'J4 is lying', which is false.",
+      "I's statement conflicts with J4's rule.",
+      "Solution is ambiguous.",
+      "Tentatively, J4 Knight; K4 Knave; L4 Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 1, 0],
+    "final_answer": "J4 is a Knave; K4 and L4 are Knights.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a foggy island, B3 says: 'C3 is lying.' C3 says: 'B3 is a Knight.'",
+    "question": "Who is a Knight?",
+    "reasoning_steps": [
+      "Assume B3 is a Knight, so B3 tells the truth.",
+      "Then C3 is lying.",
+      "C3 says 'B3 is a Knight' which would be false because C3 lies.",
+      "That is consistent with B3 being a Knight."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "B3 is a Knight; C3 is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a volcanic island, D3 says: 'E3 lies iff F3 tells the truth.' E3 says: 'F3 is truthful.' F3 says: 'D3 is lying.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume D3 is a Knight; the biconditional holds.",
+      "If E3 is lying then F3 tells the truth.",
+      "E3 says 'F3 is truthful'; if E3 lies then that is false so F3 is a Knave.",
+      "F3 says 'D3 is lying' which would be true if F3 were Knight, but F3 is Knave so it's false.",
+      "Contradiction indicates D3 is not a Knight.",
+      "Therefore D3 is a Knave; E3 is a Knave; F3 is a Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0],
+    "final_answer": "D3 is a Knave; E3 is a Knave; F3 is a Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a snowy northern island, G3 says: 'H3 and I3 are the same type.' H3 says: 'G3 lies.' I3 says: 'H3 is truthful.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume G3 is a Knight so H3 and I3 share type.",
+      "If H3 says 'G3 lies' and that is false, H3 is a Knave.",
+      "Then I3 must also be a Knave to match H3.",
+      "I3 saying 'H3 is truthful' is false, consistent.",
+      "Thus G3 Knight; H3 and I3 Knaves."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "G3 is a Knight; H3 and I3 are Knaves.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a misty cliffside island, J3 says: 'K3 lies whenever L3 tells the truth.' K3 says: 'J3 is lying.' L3 says: 'K3 tells the truth.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume J3 is a Knight, so whenever L3 is truthful, K3 lies.",
+      "L3 says 'K3 tells the truth' so assume L3 is a Knight.",
+      "Then K3 must lie under J3's rule.",
+      "K3 says 'J3 is lying' which is false, consistent with K3 being a Knave.",
+      "No contradiction yet.",
+      "But if L3 were actually a Knave the chain flips; uncertainty appears."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 1],
+    "final_answer": "J3 is a Knave; K3 and L3 are Knights.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a lush island surrounded by cliffs, M3 says: 'N3 is truthful or O3 is lying.' N3 says: 'M3 lies.' O3 says: 'N3 is truthful.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume M3 is a Knight so at least one of N3 true or O3 lying holds.",
+      "If N3 says 'M3 lies' and that is false then N3 is a Knave.",
+      "O3 says 'N3 is truthful' which is false so O3 is a Knave.",
+      "With both N3 and O3 knaves M3's disjunction would be false, contradiction.",
+      "Therefore M3 cannot be a Knight.",
+      "Thus M3 is a Knave; at least one of N3 or O3 is a Knight (resolve N3 Knight; O3 Knave)."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 1],
+    "final_answer": "M3 is a Knave; N3 is a Knight; O3 is a Knave.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a volcanic island, P3 says: 'Q3 lies iff R3 tells the truth.' Q3 says: 'R3 is truthful.' R3 says: 'P3 is lying.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume P3 is a Knight so Q3 lies exactly when R3 tells the truth.",
+      "If Q3 says 'R3 is truthful' and Q3 lies then R3 is a Knave.",
+      "R3 saying 'P3 is lying' would be false if R3 is a Knave, consistent.",
+      "So P3 Knight implies Q3 Knave and R3 Knave which violates the biconditional.",
+      "Thus P3 must be a Knave.",
+      "Then Q3 is a Knave; R3 is a Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0],
+    "final_answer": "P3 is a Knave; Q3 is a Knave; R3 is a Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a northern snowy island, S3 says: 'T3 and U3 are the same type.' T3 says: 'S3 lies.' U3 says: 'T3 is truthful.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume S3 is a Knight so T3 and U3 match.",
+      "If T3 says 'S3 lies' and that is false, T3 is a Knave.",
+      "Then U3 must also be a Knave.",
+      "U3 says 'T3 is truthful' false, consistent.",
+      "Therefore S3 Knight; T3 and U3 Knaves."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "S3 is a Knight; T3 and U3 are Knaves.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a misty cliffside island, V3 says: 'W3 lies whenever X3 tells the truth.' W3 says: 'V3 is lying.' X3 says: 'W3 tells the truth.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume V3 is a Knight so W3 lies whenever X3 tells truth.",
+      "X3 says 'W3 tells the truth' so assume X3 is a Knight.",
+      "Then W3 must lie, consistent with V3.",
+      "W3 says 'V3 is lying' which is false.",
+      "No direct contradiction; assignment holds.",
+      "But if X3 were a Knave things flip; ambiguity remains."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 1],
+    "final_answer": "V3 is a Knave; W3 and X3 are Knights.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a lush island, Y3 says: 'Z3 and A4 are different types.' Z3 says: 'Y3 is lying.' A4 says: 'Z3 is truthful.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume Y3 is a Knight so Z3 and A4 differ.",
+      "Z3 says 'Y3 is lying' which would be false, making Z3 a Knave.",
+      "Then A4 must be a Knight to differ from Z3.",
+      "A4 says 'Z3 is truthful' which is false, contradiction.",
+      "So Y3 cannot be a Knight.",
+      "Therefore Y3 is a Knave; Z3 a Knight; A4 a Knave."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "Y3 is a Knave; Z3 is a Knight; A4 is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a foggy island, B4 says: 'C4 is lying.' C4 says: 'B4 is a Knight.'",
+    "question": "Who is a Knight?",
+    "reasoning_steps": [
+      "Assume B4 is a Knight; then B4 tells the truth.",
+      "So C4 must be lying.",
+      "C4 says 'B4 is a Knight' which would be false because C4 lies.",
+      "That is consistent with B4 being a Knight."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "B4 is a Knight; C4 is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a volcanic island, D4 says: 'E4 lies iff F4 tells the truth.' E4 says: 'F4 is truthful.' F4 says: 'D4 is lying.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume D4 is a Knight so biconditional holds.",
+      "If E4 lies then F4 tells the truth.",
+      "E4 says 'F4 is truthful'; if that statement is false then F4 is Knave.",
+      "F4 says 'D4 is lying' which would be false if F4 is Knave, consistent.",
+      "So D4 cannot be a Knight.",
+      "Conclude D4 Knave; E4 Knave; F4 Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0],
+    "final_answer": "D4 is a Knave; E4 is a Knave; F4 is a Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a northern snowy island, G4 says: 'H4 and I4 are the same type.' H4 says: 'G4 lies.' I4 says: 'H4 is truthful.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume G4 is a Knight then H4 and I4 match.",
+      "If H4 says 'G4 lies' and that is false, H4 is a Knave.",
+      "Then I4 must be a Knave too.",
+      "I4 says 'H4 is truthful' which is false, consistent.",
+      "Therefore G4 Knight; H4 and I4 Knaves."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "G4 is a Knight; H4 and I4 are Knaves.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a misty cliffside island, J4 says: 'K4 lies whenever L4 tells the truth.' K4 says: 'J4 is lying.' L4 says: 'K4 tells the truth.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume J4 is a Knight so K4 lies when L4 truthful.",
+      "L4 says 'K4 tells the truth' so assume L4 Knight.",
+      "Then K4 must lie.",
+      "K4 says 'J4 is lying' which is false, consistent.",
+      "Everything fits under that assignment."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "J4 is a Knight; K4 is a Knave; L4 is a Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a lush island surrounded by reefs, M4 says: 'N4 is truthful or O4 is lying.' N4 says: 'M4 lies.' O4 says: 'N4 is truthful.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume M4 is a Knight, so N4 true or O4 lying.",
+      "If N4 says 'M4 lies' and that is false then N4 is a Knave.",
+      "O4 saying 'N4 is truthful' would be false, so O4 is a Knave.",
+      "If both N4 and O4 are Knaves then M4's disjunction is false, contradiction.",
+      "So M4 cannot be a Knight.",
+      "Therefore M4 Knave; at least one of N4 or O4 is Knight (choose N4 Knight; O4 Knave)."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 1],
+    "final_answer": "M4 is a Knave; N4 is a Knight; O4 is a Knave.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a brambled island, P4 says: 'Q4 lies iff R4 tells the truth.' Q4 says: 'R4 is truthful.' R4 says: 'P4 is lying.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume P4 is a Knight so Q4 lies exactly when R4 tells the truth.",
+      "If Q4 says 'R4 is truthful' and Q4 lies, then R4 is a Knave.",
+      "R4 says 'P4 is lying', which would be false if R4 Knave, consistent.",
+      "Hence P4 cannot be Knight.",
+      "Conclude P4 Knave; Q4 Knave; R4 Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0],
+    "final_answer": "P4 is a Knave; Q4 is a Knave; R4 is a Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a rocky isle, S4 says: 'T4 and U4 are the same type.' T4 says: 'S4 lies.' U4 says: 'T4 is truthful.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume S4 is a Knight, so T4 and U4 match.",
+      "If T4 says 'S4 lies' and that's false, T4 is a Knave.",
+      "Then U4 is also a Knave.",
+      "U4 says 'T4 is truthful' which is false, consistent.",
+      "Therefore S4 Knight; T4 and U4 Knaves."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "S4 is a Knight; T4 and U4 are Knaves.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a windswept island, V4 says: 'W4 lies whenever X4 tells the truth.' W4 says: 'V4 is lying.' X4 says: 'W4 tells the truth.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume V4 is a Knight so W4 lies whenever X4 truthful.",
+      "X4 says 'W4 tells the truth' so assume X4 Knight.",
+      "Then W4 must lie.",
+      "W4 says 'V4 is lying' which is false, consistent.",
+      "No immediate contradiction.",
+      "But the configuration is fragile; alternate assignment possible."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 1],
+    "final_answer": "V4 is a Knave; W4 and X4 are Knights.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a quiet island, Y4 says: 'Z4 and A5 are different types.' Z4 says: 'Y4 is lying.' A5 says: 'Z4 is truthful.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "Assume Y4 is a Knight so Z4 and A5 differ.",
+      "If Z4 says 'Y4 is lying' and that's false, Z4 is a Knave.",
+      "Then A5 must be a Knight to differ.",
+      "A5 says 'Z4 is truthful' which is false, contradiction.",
+      "So Y4 cannot be a Knight.",
+      "Therefore Y4 Knave; Z4 Knight; A5 Knave."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "Y4 is a Knave; Z4 is a Knight; A5 is a Knave.",
+    "final_answer_correct": 1
+  }
+]
