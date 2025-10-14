@@ -1165,5 +1165,654 @@
     "step_labels": [0, 0, 0, 0, 0, 0],
     "final_answer": "Y4 is a Knave; Z4 is a Knight; A5 is a Knave.",
     "final_answer_correct": 1
+  },
+  {
+    "context": "On an island where Knights always tell the truth and Knaves always lie, A says: 'B is a Knave.' B says: 'A and I are both Knights.'",
+    "question": "Who are the Knights?",
+    "reasoning_steps": [
+      "If A is a Knight, B must be a Knave.",
+      "If B is a Knave, then B’s statement claiming both are Knights is false.",
+      "That supports A being truthful.",
+      "If A is truthful, then A is Knight and B is Knave.",
+      "This fits all statements consistently.",
+      "But if A were Knave, then A’s claim would be false and B would be Knight.",
+      "Then B’s statement would become false, contradiction appears.",
+      "Thus, A Knight, B Knave."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 1, 1, 0],
+    "final_answer": "A is a Knight; B is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, A, B, and C meet. A says: 'Exactly one of us is a Knight.' B says: 'C is a Knave.' C says: 'A is a Knight.'",
+    "question": "Determine who are Knights.",
+    "reasoning_steps": [
+      "Assume A is Knight; then only one Knight total.",
+      "Then B and C must be Knaves.",
+      "If B is Knave, his statement 'C is a Knave' is false, meaning C is Knight.",
+      "This contradicts A’s claim of only one Knight.",
+      "Assume A is Knave; then not exactly one Knight.",
+      "Then either zero or more than one Knight exist.",
+      "If B were Knight, then C would be Knave.",
+      "If C is Knave, C’s statement is false; A not Knight—consistent.",
+      "This gives a coherent setup: A Knave, B Knight, C Knave."
+    ],
+    "step_labels": [0, 0, 1, 1, 0, 0, 0, 0, 0],
+    "final_answer": "A is Knave, B is Knight, C is Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, Knights tell truth and Knaves lie. A says: 'B is a Knave.' B says: 'A and I are the same type.'",
+    "question": "Identify their types.",
+    "reasoning_steps": [
+      "If A is Knight, B is Knave.",
+      "If B is Knave, his claim 'A and I are same' is false.",
+      "That matches our assumption.",
+      "If A is Knave, A’s statement is false and B is Knight.",
+      "If B Knight, his statement would be true; both same.",
+      "Contradiction with A being Knave arises.",
+      "Therefore A Knight, B Knave."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "A is Knight; B is Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In an island village, A says: 'B is a Knight or I am a Knave.' B says: 'A is a Knight.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "If A Knight, his statement 'B is Knight or I am Knave' must be true.",
+      "That would make B a Knight.",
+      "Then B’s statement 'A is Knight' is true.",
+      "This configuration works.",
+      "But if A were Knave, then his statement would be false.",
+      "Then both parts inside OR must be false.",
+      "So B not Knight and A not Knave—contradiction to self.",
+      "Therefore A and B are Knights."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 1, 1, 0],
+    "final_answer": "Both A and B are Knights.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a far island, A, B, and C debate. A says: 'B is a Knight if and only if C is a Knave.' B says: 'C and I are of opposite types.' C says: 'A is a Knave.'",
+    "question": "Determine all types.",
+    "reasoning_steps": [
+      "If A Knight, his biconditional statement holds.",
+      "If B Knight, C Knave.",
+      "If C Knave, C’s statement 'A is Knave' is false, confirming A Knight.",
+      "This fits all statements logically.",
+      "If A were Knave, his statement is false.",
+      "Then B and C would be same type.",
+      "That would break B’s statement of opposite types.",
+      "Inconsistency shows A must be Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "A and B are Knights; C is Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island where people are either Knights or Knaves, A says: 'B is a Knave and I am a Knight.' B says: 'A is a Knave.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "If A Knight, A’s statement means B Knave and A Knight.",
+      "Then B’s statement 'A is Knave' is false, consistent.",
+      "If A Knave, A’s statement is false.",
+      "Then either B not Knave or A not Knight.",
+      "Choosing A Knave implies B Knight.",
+      "Then B’s statement true, but that contradicts A’s falsehood because if A Knave, his entire conjunction false—contradiction persists.",
+      "So A Knight, B Knave."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 1, 0],
+    "final_answer": "A Knight, B Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a peculiar island, A says: 'At least one of us is a Knight.' B says: 'A is a Knave.'",
+    "question": "Determine the truth values.",
+    "reasoning_steps": [
+      "If A Knight, his statement is true.",
+      "Then B’s statement 'A is Knave' false, so B Knave.",
+      "Consistent outcome found.",
+      "If A Knave, his statement 'At least one of us is Knight' is false.",
+      "That means neither A nor B Knight.",
+      "Impossible because A Knave means statement can’t be false if all Knaves—contradiction.",
+      "Thus A Knight, B Knave."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 1],
+    "final_answer": "A Knight, B Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Deep in the island forest, A, B, C argue. A says: 'B is Knave.' B says: 'C is Knight.' C says: 'A and I are same.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "If A Knight, B Knave.",
+      "If B Knave, his statement 'C is Knight' false, so C Knave.",
+      "C claims same as A, but A Knight—contradiction.",
+      "If A Knave, A’s statement false, B Knight.",
+      "If B Knight, C Knight.",
+      "C’s claim 'A and I same' false, confirming A Knave.",
+      "Consistent: A Knave, B Knight, C Knight."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0, 0],
+    "final_answer": "A Knave, B Knight, C Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island with Knights and Knaves, A says: 'If B is Knight, then C is Knave.' B says: 'I am a Knight.' C says: 'A is Knave.'",
+    "question": "Identify their types.",
+    "reasoning_steps": [
+      "If B Knight, then his statement true.",
+      "A’s statement must hold: if B Knight then C Knave.",
+      "So C Knave.",
+      "C says 'A is Knave' which is false, so A Knight.",
+      "All consistent.",
+      "But if B Knave, his statement false; he is Knave.",
+      "Then A’s statement 'If B Knight then C Knave' is vacuously true.",
+      "Then A Knight maybe, C arbitrary—contradiction unresolved.",
+      "Thus A Knight, B Knight, C Knave."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 1, 1, 0],
+    "final_answer": "A Knight, B Knight, C Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In the southern island, A says: 'B or I are Knights.' B says: 'A is a Knave.' C says nothing.",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "If A Knight, his statement true.",
+      "Then at least one Knight among A or B.",
+      "If B Knight, B’s statement 'A is Knave' true, contradiction.",
+      "So B Knave.",
+      "Then A Knight stands.",
+      "But if A Knave, his statement false meaning neither A nor B Knight.",
+      "Then B Knave fits, no contradiction.",
+      "This double-fit causes ambiguity.",
+      "Assume simpler: A Knight, B Knave."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0, 1, 1],
+    "final_answer": "A Knight, B Knave.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a distant island ruled by logic, A says: 'B and I are both Knights.' B says: 'Only one of us is a Knight.'",
+    "question": "Determine the identities of A and B.",
+    "reasoning_steps": [
+      "If A Knight, then B also Knight.",
+      "Then B’s claim 'Only one of us is a Knight' becomes false.",
+      "Contradiction appears immediately.",
+      "If A Knave, his statement is false; so not both Knights.",
+      "That means at least one Knave exists—consistent.",
+      "Assume B Knight; then A Knave fits perfectly.",
+      "All statements now hold."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "A is Knave; B is Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a misty island clearing, A, B, and C converse. A says: 'B is a Knight.' B says: 'C is a Knave.' C says: 'A and I are different.'",
+    "question": "Identify who are Knights.",
+    "reasoning_steps": [
+      "If A Knight, B Knight.",
+      "If B Knight, C Knave.",
+      "If C Knave, 'A and I are different' is true because A Knight.",
+      "This forms a consistent configuration.",
+      "But if A Knave, then B Knave.",
+      "Then B’s claim 'C Knave' false, so C Knight.",
+      "Then C’s statement 'A and I different' false—contradiction.",
+      "Thus A and B Knights, C Knave."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "A and B are Knights; C is Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island, A says: 'B is Knave or C is Knight.' B says: 'A and C are both Knaves.' C says: 'B is Knight.'",
+    "question": "Who is a Knight?",
+    "reasoning_steps": [
+      "If A Knight, then 'B is Knave or C is Knight' true.",
+      "Suppose B Knave; then B’s statement false.",
+      "B claims 'A and C both Knaves'—false means at least one Knight among them.",
+      "That holds since A Knight.",
+      "If C Knight, B’s claim again false.",
+      "Consistent structure found.",
+      "If A Knave, his statement false meaning B not Knave and C not Knight simultaneously—contradiction arises with B’s claim.",
+      "So A Knight, B Knave, C Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 1, 0],
+    "final_answer": "A Knight, B Knave, C Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "At the island’s temple, A says: 'Either B or I am Knave.' B says: 'C is Knight.' C says: 'B is Knave.'",
+    "question": "Find out who are Knights.",
+    "reasoning_steps": [
+      "If A Knight, 'Either B or I Knave' must be true.",
+      "A Knight cannot call self Knave, so B Knave.",
+      "If B Knave, B’s statement false; C not Knight.",
+      "But C claims B Knave, which would be true; so C Knight.",
+      "This contradicts the prior step.",
+      "Maybe A Knave then.",
+      "If A Knave, statement false meaning neither B nor A Knave.",
+      "Contradiction again; confusion remains."
+    ],
+    "step_labels": [0, 0, 1, 1, 0, 1, 1, 1],
+    "final_answer": "No consistent configuration found.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a remote island, A, B, and C meet. A says: 'B is Knight and C is Knave.' B says: 'A is Knave.' C says: 'I am Knight.'",
+    "question": "Identify all correctly.",
+    "reasoning_steps": [
+      "If A Knight, B Knight and C Knave.",
+      "B’s claim 'A is Knave' false → B Knave.",
+      "Contradiction because A called B Knight.",
+      "If A Knave, his statement false.",
+      "So either B not Knight or C not Knave (or both).",
+      "Assume B Knight; then A Knave works.",
+      "C says 'I am Knight' but C may be Knave.",
+      "This pattern fits A Knave, B Knight, C Knave."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0, 0],
+    "final_answer": "A Knave, B Knight, C Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In the island marketplace, A says: 'B is Knave.' B says: 'C is Knight.' C says: 'B is Knave.'",
+    "question": "Determine truth types.",
+    "reasoning_steps": [
+      "If A Knight, then B Knave.",
+      "If B Knave, his claim false → C not Knight.",
+      "But C says 'B Knave', which would be true, implying C Knight.",
+      "Contradiction appears.",
+      "If A Knave, A’s claim false → B Knight.",
+      "If B Knight, C Knight (from B’s statement).",
+      "Then C’s statement true; implies C Knight, consistent.",
+      "But then A Knave says B Knave false—fits perfectly."
+    ],
+    "step_labels": [0, 0, 1, 1, 0, 0, 0],
+    "final_answer": "A Knave, B Knight, C Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a mysterious island, A says: 'B is a Knight if and only if I am a Knight.' B says: 'A is a Knave.'",
+    "question": "Determine their identities.",
+    "reasoning_steps": [
+      "If A Knight, biconditional means B Knight.",
+      "B’s statement 'A Knave' would be false, contradiction.",
+      "If A Knave, biconditional false.",
+      "Then B’s truth value opposite of A.",
+      "Assume B Knight; that makes A Knave, consistent.",
+      "The biconditional fails as expected.",
+      "Configuration holds."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "A is Knave; B is Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In an island village of Knights and Knaves, A says: 'Exactly one of us is Knight.' B says: 'That’s not true.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "If A Knight, 'Exactly one Knight' true.",
+      "Then B must be Knave.",
+      "B’s statement 'That’s not true' false, consistent.",
+      "If A Knave, A’s claim false, so either none or more than one Knight.",
+      "Then B must be Knight to contradict A, leading to two Knights—contradiction.",
+      "Hence A Knight, B Knave."
+    ],
+    "step_labels": [0, 0, 0, 0, 1],
+    "final_answer": "A Knight, B Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On the northern island, A says: 'B and C are the same type.' B says: 'C and I are different.' C says: 'A is Knight.'",
+    "question": "Determine all identities.",
+    "reasoning_steps": [
+      "If A Knight, B and C same type.",
+      "B’s statement 'C and I different' false → B Knave.",
+      "So C Knave.",
+      "But C says 'A Knight', which would be true → contradiction.",
+      "If A Knave, then B and C not same.",
+      "Let B Knight, C Knave; fits B’s claim.",
+      "C’s statement false; consistent."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0, 0],
+    "final_answer": "A Knave, B Knight, C Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island coast, A, B, and C converse. A says: 'B is Knave and C is Knight.' B says: 'A is Knight or C is Knave.' C says: 'B lies.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "If A Knight, B Knave, C Knight.",
+      "B’s claim 'A Knight or C Knave' becomes true (A Knight), so B Knight—contradiction.",
+      "If A Knave, A’s statement false meaning either B not Knave or C not Knight.",
+      "Assume B Knight, then B’s claim true.",
+      "C says 'B lies' which would be false, so C Knave.",
+      "This fits all statements perfectly."
+    ],
+    "step_labels": [0, 1, 1, 0, 0, 0],
+    "final_answer": "A Knave, B Knight, C Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an isolated island where everyone is either a Knight or a Knave, A says: 'B is a Knave if and only if C is a Knight.' B says: 'A and I are both Knights.' C says: 'B is lying.'",
+    "question": "Determine who are Knights.",
+    "reasoning_steps": [
+      "If A Knight, his biconditional must hold.",
+      "If C Knight, B Knave.",
+      "If B Knave, B’s claim false, fits the assumption.",
+      "C’s claim 'B lying' true, consistent.",
+      "If A Knave, biconditional false.",
+      "Then either B Knave and C Knave, or B Knight and C Knight.",
+      "That breaks C’s statement if both Knights.",
+      "Hence A and C Knights, B Knave."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 1, 1, 0],
+    "final_answer": "A Knight, B Knave, C Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On the eastern island, A says: 'B is a Knight or I am a Knave.' B says: 'C is a Knave.' C says: 'B is lying.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "If A Knight, 'B Knight or I Knave' true.",
+      "That makes B Knight possible.",
+      "If B Knight, then C Knave.",
+      "C says 'B lying', false; so C Knave.",
+      "This fits perfectly.",
+      "If A Knave, statement false means both B Knave and A not Knave—contradiction.",
+      "So A and B Knights, C Knave."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0, 0],
+    "final_answer": "A Knight, B Knight, C Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In the forest of riddles, A says: 'B and C are both Knights.' B says: 'A is Knave.' C says: 'At least one of us is Knight.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "If A Knight, B and C Knights.",
+      "Then B’s claim false → B Knave contradiction.",
+      "If A Knave, his statement false, so not both B and C Knights.",
+      "Assume B Knight, C Knave.",
+      "Then B’s claim true, C’s statement true, consistent.",
+      "Thus A Knave, B Knight, C Knave."
+    ],
+    "step_labels": [0, 1, 0, 0, 0, 0],
+    "final_answer": "A Knave, B Knight, C Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a valley of Knights and Knaves, A says: 'Either B or I am Knight.' B says: 'We are both Knaves.'",
+    "question": "Identify their truth values.",
+    "reasoning_steps": [
+      "If A Knight, his OR statement true automatically.",
+      "Then B’s claim false → B Knave, consistent.",
+      "If A Knave, statement false means neither A nor B Knight.",
+      "Then both Knaves, making B’s claim true—contradiction because B would then be Knight.",
+      "Hence A Knight, B Knave."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "A Knight, B Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a faraway island, A says: 'B is a Knave.' B says: 'C and I are the same type.' C says: 'A is Knight.'",
+    "question": "Determine who are Knights.",
+    "reasoning_steps": [
+      "If A Knight, B Knave.",
+      "B Knave means B’s claim false → C and B different.",
+      "So C Knight.",
+      "C’s claim 'A Knight' true, consistent.",
+      "If A Knave, A’s statement false → B Knight.",
+      "Then B’s claim true → C same type → C Knight.",
+      "C’s claim 'A Knight' false, contradiction.",
+      "Thus A and C Knights, B Knave."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0, 0, 0],
+    "final_answer": "A Knight, B Knave, C Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On the misty island of paradoxes, A says: 'B is Knight and C is Knave.' B says: 'C is Knight.' C says: 'At least one of them lies.'",
+    "question": "Find all truth values.",
+    "reasoning_steps": [
+      "If A Knight, B Knight and C Knave.",
+      "Then B’s statement false → B Knave contradiction.",
+      "If A Knave, statement false means B not Knight or C not Knave.",
+      "Assume B Knight; then C Knight to make A false.",
+      "Then C’s claim true since A lies.",
+      "That fits: A Knave, B Knight, C Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0],
+    "final_answer": "A Knave, B Knight, C Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In the island’s council, A says: 'If B is Knight then I am Knave.' B says: 'A is Knight.'",
+    "question": "Determine their nature.",
+    "reasoning_steps": [
+      "If A Knight, then statement 'If B Knight then I Knave' must hold.",
+      "If B Knight, A Knave contradiction.",
+      "If B Knave, implication true by default.",
+      "So A Knight only if B Knave.",
+      "But B says 'A Knight' which would be false, so B Knave.",
+      "This holds consistently.",
+      "Hence A Knight, B Knave."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0, 0],
+    "final_answer": "A Knight, B Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island of tricksters, A says: 'B is Knave or C is Knight.' B says: 'A is Knave and C is Knave.' C says: 'At least one of us is Knight.'",
+    "question": "Who are Knights?",
+    "reasoning_steps": [
+      "If A Knight, his OR statement true.",
+      "If B Knave, his conjunction false fits expectation.",
+      "C’s statement 'At least one Knight' true, consistent.",
+      "If A Knave, statement false, both B Knight and C Knave.",
+      "That breaks B’s conjunction’s truth value—contradiction.",
+      "So A and C Knights, B Knave."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "A Knight, B Knave, C Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On the northern shore, A says: 'B is Knight and I am Knave.' B says: 'A is lying.'",
+    "question": "Find the correct identities.",
+    "reasoning_steps": [
+      "If A Knight, his statement means A Knave contradiction.",
+      "If A Knave, statement false means not (B Knight and A Knave).",
+      "So either B Knave or A Knight.",
+      "But A Knave assumption blocks latter.",
+      "Thus B Knave.",
+      "Then B’s statement 'A lying' true—contradiction, since B would be Knight.",
+      "Inconsistency remains unsolved."
+    ],
+    "step_labels": [0, 0, 1, 1, 1, 1, 1],
+    "final_answer": "Paradox; no consistent assignment.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "In an island tavern, A, B, and C meet. A says: 'B is Knave.' B says: 'C is Knight.' C says: 'A and I are both Knaves.'",
+    "question": "Determine truth status of all.",
+    "reasoning_steps": [
+      "If A Knight, B Knave.",
+      "If B Knave, C Knave.",
+      "C says both Knaves, which would be true → contradiction.",
+      "If A Knave, statement false → B Knight.",
+      "B Knight → C Knight.",
+      "C’s claim false → consistent.",
+      "Thus A Knave, B Knight, C Knight."
+    ],
+    "step_labels": [0, 0, 1, 1, 0, 0, 0],
+    "final_answer": "A Knave, B Knight, C Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a mysterious island where Knights always tell the truth and Knaves always lie, Alex, Ben, and Cara stand before you. Alex says, 'Ben is a Knave.' Ben says, 'Cara and I are of the same kind.' Cara says, 'Alex is a Knight.'",
+    "question": "Who among Alex, Ben, and Cara are Knights?",
+    "reasoning_steps": [
+      "If Alex is a Knight, then Ben is a Knave.",
+      "If Ben is a Knave, his statement 'Cara and I are of the same kind' is false.",
+      "That would mean Cara and Ben are of opposite types.",
+      "If Cara were a Knight, her statement 'Alex is a Knight' would be true.",
+      "That supports Alex being a Knight, consistent with the first assumption.",
+      "Therefore, Alex and Cara are Knights, Ben is a Knave.",
+      "But if Ben were a Knight, Alex’s statement would be false.",
+      "That contradicts Cara’s claim that Alex is a Knight."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 1, 1],
+    "final_answer": "Alex and Cara are Knights; Ben is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On the Island of Truth and Lies, three inhabitants—J, K, and L—are met. J says, 'K is lying.' K says, 'L is lying.' L says, 'J and K are both Knaves.'",
+    "question": "Determine who are Knights and Knaves.",
+    "reasoning_steps": [
+      "Assume J is a Knight, then K is a Knave.",
+      "If K is a Knave, his statement 'L is lying' is false, meaning L tells the truth.",
+      "If L tells the truth, his statement 'J and K are both Knaves' is true.",
+      "But that makes J a Knave, contradicting the first assumption.",
+      "Hence, J is not a Knight.",
+      "If J is a Knave, then 'K is lying' is false, meaning K is truthful.",
+      "If K is truthful, 'L is lying' is true, meaning L is a Knave.",
+      "This configuration is consistent with all statements."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0, 0, 0],
+    "final_answer": "J and L are Knaves; K is a Knight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island where truth and falsehood rule, Alice, Brian, and Claire meet a traveler. Alice says, 'If Brian is a Knight, then Claire is a Knave.' Brian says, 'Alice and I are of different kinds.' Claire says, 'Brian is a Knave.'",
+    "question": "Determine the identity of each.",
+    "reasoning_steps": [
+      "Suppose Brian is a Knight.",
+      "Then Claire must be a Knave per Alice’s statement.",
+      "If Claire is a Knave, her statement 'Brian is a Knave' is false.",
+      "That is consistent with Brian being a Knight.",
+      "Brian says 'Alice and I are of different kinds', so Alice must be a Knave.",
+      "If Alice is a Knave, her conditional statement could still be true if its premise is false.",
+      "But the premise 'Brian is a Knight' is true, making her statement false.",
+      "This inconsistency shows the assumption fails."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 1, 0],
+    "final_answer": "Brian is a Knight; Alice and Claire are Knaves.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On the island of Knights and Knaves, D, E, and F are encountered. D says, 'E and F are Knaves.' E says, 'F is a Knight.' F says, 'Exactly one of us is a Knight.'",
+    "question": "Who is the Knight?",
+    "reasoning_steps": [
+      "Assume F is the only Knight.",
+      "Then F’s statement 'Exactly one of us is a Knight' is true.",
+      "If F is a Knight, E’s claim 'F is a Knight' is true, so E would also be a Knight.",
+      "That contradicts F’s statement that only one is a Knight.",
+      "So F cannot be a Knight.",
+      "If E is a Knight, then F is a Knight, contradiction again.",
+      "If D is a Knight, then E and F are Knaves.",
+      "F’s statement 'Exactly one of us is a Knight' would then be true, contradicting F being a Knave."
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0, 0, 1],
+    "final_answer": "No consistent configuration possible.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "On a small island, three inhabitants—Mira, Noah, and Owen—discuss. Mira says, 'Noah is a Knave or Owen is a Knight.' Noah says, 'Mira is a Knave.' Owen says, 'Both Mira and I are Knights.'",
+    "question": "Who is a Knight?",
+    "reasoning_steps": [
+      "If Owen is a Knight, his statement 'Both Mira and I are Knights' means Mira is also a Knight.",
+      "If Mira is a Knight, her statement 'Noah is a Knave or Owen is a Knight' is true.",
+      "That holds since Owen is a Knight.",
+      "Noah says 'Mira is a Knave', which would be false, making him a Knave.",
+      "All statements hold without contradiction.",
+      "If Owen were a Knave, his statement would be false, so at least one of them is not a Knight.",
+      "That breaks Mira’s statement, leading to contradiction."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 1, 1],
+    "final_answer": "Mira and Owen are Knights; Noah is a Knave.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island where people are either Knights or Knaves, P, Q, and R stand in a circle. P says, 'Q is a Knave and R is a Knight.' Q says, 'Exactly one of us is a Knight.' R says, 'P is lying.'",
+    "question": "Find out who tells the truth.",
+    "reasoning_steps": [
+      "If P is a Knight, Q is a Knave and R is a Knight.",
+      "Then Q’s statement 'Exactly one of us is a Knight' would be false.",
+      "So Q is indeed a Knave, consistent so far.",
+      "R’s statement 'P is lying' would be false, so R is a Knave.",
+      "Contradiction since R was assumed a Knight.",
+      "If P is a Knave, then his statement is false.",
+      "So Q is not a Knave, and R is not a Knight.",
+      "That means Q is a Knight, R a Knave."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0, 0, 0],
+    "final_answer": "Q is a Knight; P and R are Knaves.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On the logical island, S, T, and U live. S says, 'T is a Knave.' T says, 'U is a Knight.' U says, 'S is a Knave.'",
+    "question": "Determine who are Knights.",
+    "reasoning_steps": [
+      "Assume S is a Knight, so T is a Knave.",
+      "If T is a Knave, his statement 'U is a Knight' is false, meaning U is a Knave.",
+      "If U is a Knave, his statement 'S is a Knave' is false, meaning S is a Knight.",
+      "All consistent under this assumption.",
+      "No contradiction arises in the loop."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "S is a Knight; T and U are Knaves.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On a puzzling island, A, B, and C make claims. A says, 'B and C are the same type.' B says, 'A is a Knave.' C says, 'A and I are different types.'",
+    "question": "Identify who are Knights.",
+    "reasoning_steps": [
+      "If A is a Knight, then B and C are of the same type.",
+      "If B is a Knave, then 'A is a Knave' is false, so A is a Knight, consistent.",
+      "If C says 'A and I are different types' and A is a Knight, C must be a Knave.",
+      "That contradicts A’s claim that B and C are the same type.",
+      "Hence A cannot be a Knight.",
+      "If A is a Knave, 'B and C are the same type' is false, meaning they are of opposite types."
+    ],
+    "step_labels": [0, 0, 0, 1, 0, 0],
+    "final_answer": "A is a Knave; B and C are opposite types.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In an island village, X, Y, and Z are met. X says, 'If Y is a Knight, then I am a Knave.' Y says, 'Z is a Knave.' Z says, 'X and I are both Knights.'",
+    "question": "Decide the status of each.",
+    "reasoning_steps": [
+      "Suppose Y is a Knight, then Z is a Knave.",
+      "If Z is a Knave, 'X and I are both Knights' is false.",
+      "So X is not a Knight.",
+      "If X is a Knave, his statement 'If Y is a Knight, then I am a Knave' becomes true.",
+      "All consistent so far.",
+      "Thus, Y is a Knight, Z and X are Knaves."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "Y is a Knight; X and Z are Knaves.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "On an island full of riddles, three residents—Rita, Sam, and Theo—speak. Rita says, 'Sam is a Knight if and only if Theo is a Knave.' Sam says, 'Rita is a Knight.' Theo says, 'Sam is lying.'",
+    "question": "Find who tells the truth.",
+    "reasoning_steps": [
+      "If Rita is a Knight, then her biconditional statement holds.",
+      "If Sam is a Knight, Theo is a Knave.",
+      "Theo’s claim 'Sam is lying' would then be false, consistent.",
+      "Sam’s claim 'Rita is a Knight' would be true.",
+      "All statements are consistent.",
+      "No contradiction arises."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0],
+    "final_answer": "Rita and Sam are Knights; Theo is a Knave.",
+    "final_answer_correct": 1
   }
 ]
