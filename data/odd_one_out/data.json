@@ -1,0 +1,341 @@
+[{
+    "id": "puzzle_033",
+    "context": "Identify the odd one out in a group of animals.",
+    "question": "Which of the following is the odd one out? Lion, Tiger, Cheetah, Wolf",
+    "reasoning_steps": [
+      "Lion, Tiger, and Cheetah are felines (wild cats).",
+      "Wolf is a canine.",
+      "Hence, Wolf is different from the others."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Wolf",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_034",
+    "context": "Identify the item that does not belong in a group of plants and fruits.",
+    "question": "Rose, Tulip, Lotus, Apple",
+    "reasoning_steps": [
+      "Rose, Tulip, and Lotus are flowers.",
+      "Apple is a fruit.",
+      "Thus, Apple does not belong to the group."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Apple",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_035",
+    "context": "Identify the odd number among primes.",
+    "question": "7, 13, 21, 17",
+    "reasoning_steps": [
+      "7, 13, and 17 are prime numbers.",
+      "21 is not a prime number.",
+      "Therefore, 21 is the odd one out."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "21",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_036",
+    "context": "Identify the item that does not belong among eating utensils.",
+    "question": "Spoon, Fork, Knife, Plate",
+    "reasoning_steps": [
+      "Spoon, Fork, and Knife are used to pick or cut food.",
+      "Plate is used to hold food.",
+      "Hence, Plate does not belong."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Plate",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_037",
+    "context": "Identify the odd person out among scientists and a playwright.",
+    "question": "Einstein, Newton, Tesla, Shakespeare",
+    "reasoning_steps": [
+      "Einstein, Newton, and Tesla are scientists.",
+      "Shakespeare is a playwright/author.",
+      "Shakespeare does not belong to the scientific group."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Shakespeare",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_038",
+    "context": "Identify the shape that differs in dimension.",
+    "question": "Square, Rectangle, Cube, Circle",
+    "reasoning_steps": [
+      "Square, Rectangle, and Circle are 2D shapes.",
+      "Cube is a 3D shape.",
+      "Thus, Cube is different from the others."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Cube",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_039",
+    "context": "Identify the item that is not a planet.",
+    "question": "Mercury, Moon, Venus, Earth",
+    "reasoning_steps": [
+      "Mercury, Venus, and Earth are planets.",
+      "Moon is a natural satellite.",
+      "Moon is different from the others."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Moon",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_040",
+    "context": "Identify the item that is not an abstract quality.",
+    "question": "Justice, Honesty, Iron, Courage",
+    "reasoning_steps": [
+      "Justice, Honesty, and Courage are abstract qualities.",
+      "Iron is a tangible material.",
+      "Iron is the odd one out."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Iron",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_041",
+    "context": "Identify the activity that is not physical.",
+    "question": "Running, Swimming, Skating, Reading",
+    "reasoning_steps": [
+      "Running, Swimming, and Skating are physical activities.",
+      "Reading is not a physical activity.",
+      "Hence, Reading is different from the others."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Reading",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_042",
+    "context": "Identify the pair where the first item is not used directly for the second action.",
+    "question": "Pen : Write, Knife : Cut, Spoon : Eat, Book : Read",
+    "reasoning_steps": [
+      "Pen is used to write, Knife to cut, Book to read.",
+      "Spoon is used for eating but not to 'eat' directly.",
+      "Thus, Spoon : Eat is different from the other pairs."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Spoon : Eat",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_043",
+    "context": "Identify the animal that is not commonly domesticated or farmed.",
+    "question": "Chicken, Snake, Cow, Tiger",
+    "reasoning_steps": [
+      "Chicken, Cow, and Tiger can be domesticated or farmed.",
+      "Snake is wild and not typically domesticated.",
+      "Snake is the odd one out."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Snake",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_044",
+    "context": "Identify the pair that is not a related financial concept.",
+    "question": "Assets : Liabilities, Debit : Credit, Income : Expenditure, Advantage : Profit",
+    "reasoning_steps": [
+      "Assets & Liabilities, Debit & Credit, Income & Expenditure are financial opposites or related pairs.",
+      "Advantage & Profit are not directly opposing or related in the same way.",
+      "Hence, Advantage : Profit is different."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Advantage : Profit",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_045",
+    "context": "Identify the letter group which does not follow the alphabetical pattern.",
+    "question": "MTF, SLE, RKD, UNG",
+    "reasoning_steps": [
+      "All groups except SLE follow a systematic letter shift pattern.",
+      "SLE does not follow the sequence.",
+      "Therefore, SLE is the odd group."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "SLE",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_046",
+    "context": "Identify the item that is not a musical instrument.",
+    "question": "Sarangi, Telephone, Saxophone, Xylophone",
+    "reasoning_steps": [
+      "Sarangi, Saxophone, and Xylophone are musical instruments.",
+      "Telephone is a communication device.",
+      "Telephone does not belong."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Telephone",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_047",
+    "context": "Identify the organic material not produced by animals.",
+    "question": "Wool, Feather, Hair, Grass",
+    "reasoning_steps": [
+      "Wool, Feather, and Hair are produced by animals.",
+      "Grass is a plant.",
+      "Grass is different from the others."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Grass",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_048",
+    "context": "Identify the element that is not a pure chemical element.",
+    "question": "Hydrogen, Oxygen, Carbon, Brass",
+    "reasoning_steps": [
+      "Hydrogen, Oxygen, and Carbon are chemical elements.",
+      "Brass is an alloy.",
+      "Brass does not belong."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Brass",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_049",
+    "context": "Identify the country that is not landlocked.",
+    "question": "Myanmar, Bangladesh, Bhutan, Thailand",
+    "reasoning_steps": [
+      "Myanmar, Bangladesh, Bhutan are landlocked countries.",
+      "Thailand has a coastline.",
+      "Thailand is different from the others."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Thailand",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_050",
+    "context": "Identify the number that is not prime.",
+    "question": "19, 23, 29, 39",
+    "reasoning_steps": [
+      "19, 23, 29 are prime numbers.",
+      "39 is not a prime number.",
+      "39 is the odd one out."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "39",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_051",
+    "context": "Identify the pair that is not correctly classified with living organisms.",
+    "question": "Gold – Chemical, Carrot – Vegetable, Rose – Flower, Apple – Fruit",
+    "reasoning_steps": [
+      "Carrot, Rose, and Apple are living organisms classified in their respective categories.",
+      "Gold is a metal, not a living organism.",
+      "Gold – Chemical is different."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Gold – Chemical",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_052",
+    "context": "Identify the person not associated with mathematics.",
+    "question": "Fibonacci, Pascal, Newton, Pythagoras",
+    "reasoning_steps": [
+      "Fibonacci, Pascal, and Pythagoras are known for mathematical concepts.",
+      "Newton is primarily known for physics.",
+      "Newton does not belong to the mathematical group."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Newton",
+    "final_answer_correct": 1
+  }
+]
