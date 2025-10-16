@@ -1,0 +1,212 @@
+[
+  {
+    "id": "puzzle_102",
+    "context": "In the novel 'To Kill a Mockingbird' by Harper Lee, the story follows Scout Finch and highlights deep-seated racial prejudices in a small Southern town.",
+    "question": "What is the central theme of 'To Kill a Mockingbird'?",
+    "options": {
+      "A": "Cooking recipes",
+      "B": "Adventure and exploration",
+      "C": "Racial injustice and discrimination",
+      "D": "Time travel escapades"
+    },
+    "reasoning_steps": [
+      "The story explicitly mentions racial injustice and discrimination.",
+      "It highlights societal prejudices and biases."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "C",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_103",
+    "context": "'The Shawshank Redemption' follows Andy Dufresne in a maximum-security prison, emphasizing his journey and ultimate redemption through friendship.",
+    "question": "What is the primary theme of 'The Shawshank Redemption'?",
+    "options": {
+      "A": "Gardening techniques",
+      "B": "Fear and isolation",
+      "C": "Hope and redemption",
+      "D": "Financial success"
+    },
+    "reasoning_steps": [
+      "The narrative focuses on hope and redemption.",
+      "Andy maintains hope despite being imprisoned and eventually finds freedom."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "C",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_104",
+    "context": "In Shakespeare's 'Hamlet,' the protagonist seeks to avenge his father's murder, exploring moral and psychological complexities of revenge.",
+    "question": "What is the primary theme explored in 'Hamlet'?",
+    "options": {
+      "A": "Love and marriage",
+      "B": "Time travel adventures",
+      "C": "Revenge",
+      "D": "Magic and sorcery"
+    },
+    "reasoning_steps": [
+      "Hamlet's quest to avenge his father's murder is central.",
+      "The play revolves around moral and psychological consequences of revenge."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "C",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_105",
+    "context": "Maya Angelou's poem 'Still I Rise' celebrates the human spirit's ability to overcome adversity and discrimination.",
+    "question": "What is the central theme of 'Still I Rise'?",
+    "options": {
+      "A": "Space exploration",
+      "B": "Resilience and strength",
+      "C": "Cooking and recipes",
+      "D": "Scientific discoveries"
+    },
+    "reasoning_steps": [
+      "The poem highlights resilience in facing challenges.",
+      "It emphasizes the strength to rise above discrimination and adversity."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "B",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_106",
+    "context": "George Orwell's '1984' is set in a dystopian society with totalitarian rule and pervasive surveillance over citizens.",
+    "question": "What is the central theme explored in '1984'?",
+    "options": {
+      "A": "Happiness and contentment",
+      "B": "Totalitarianism and surveillance",
+      "C": "Travel and adventure",
+      "D": "Fashion trends"
+    },
+    "reasoning_steps": [
+      "The story describes a society with total government control.",
+      "Surveillance and oppression are dominant throughout the narrative."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "B",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_107",
+    "context": "Shirley Jackson's 'The Lottery' criticizes blind conformity in a small town's tradition of a deadly annual lottery.",
+    "question": "What is the primary theme criticized in 'The Lottery'?",
+    "options": {
+      "A": "Environmental conservation",
+      "B": "Blind conformity and tradition",
+      "C": "Financial planning",
+      "D": "Political activism"
+    },
+    "reasoning_steps": [
+      "The story shows the dangers of following tradition unquestioningly.",
+      "The narrative emphasizes blind conformity in society."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "B",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_108",
+    "context": "Martin Luther King Jr.'s 'I Have a Dream' speech articulates his vision for a racially integrated and just America.",
+    "question": "What is the central theme of Martin Luther King Jr.'s 'I Have a Dream' speech?",
+    "options": {
+      "A": "Sports and athletics",
+      "B": "Civil rights and racial equality",
+      "C": "Culinary arts",
+      "D": "Modern technology"
+    },
+    "reasoning_steps": [
+      "The speech emphasizes civil rights for all races.",
+      "It promotes equality and justice in society."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "B",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_109",
+    "context": "F. Scott Fitzgerald's 'The Great Gatsby' explores the pursuit of wealth and the corruption of the American Dream through the character of Jay Gatsby.",
+    "question": "What is the central theme of 'The Great Gatsby'?",
+    "options": {
+      "A": "Space exploration",
+      "B": "The American Dream and its corruption",
+      "C": "World history",
+      "D": "Scientific inventions"
+    },
+    "reasoning_steps": [
+      "The narrative focuses on the pursuit of wealth and success.",
+      "It highlights the corrupting influence of the American Dream."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "B",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_110",
+    "context": "E.B. White's 'Charlotte's Web' follows the friendship between a spider named Charlotte and a pig named Wilbur, exploring the circle of life.",
+    "question": "What is the central theme of 'Charlotte's Web'?",
+    "options": {
+      "A": "Adventure and exploration",
+      "B": "Friendship and the circle of life",
+      "C": "Advanced mathematics",
+      "D": "Social media trends"
+    },
+    "reasoning_steps": [
+      "The story emphasizes friendship between characters.",
+      "It also explores life cycles and interdependence."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "B",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_111",
+    "context": "Logical detection involves recognizing patterns, making connections, and identifying recurring ideas within various forms of communication.",
+    "question": "What does logical detection primarily involve?",
+    "options": {
+      "A": "Solving crossword puzzles",
+      "B": "Cooking gourmet meals",
+      "C": "Identifying patterns and recurring ideas",
+      "D": "Playing musical instruments"
+    },
+    "reasoning_steps": [
+      "Logical detection is about recognizing patterns and recurring ideas.",
+      "It requires making connections across different forms of communication."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "C",
+    "final_answer_correct": 1
+  }
+]

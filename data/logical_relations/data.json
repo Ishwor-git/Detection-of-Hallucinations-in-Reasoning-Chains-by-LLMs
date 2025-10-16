@@ -1,0 +1,313 @@
+[
+  {
+    "id": "puzzle_053",
+    "context": "Federal Reserve System is to USA as RBI is to ?",
+    "question": "Federal Reserve System : USA :: RBI : ?",
+    "reasoning_steps": [
+      "Federal Reserve System is the central bank of the USA.",
+      "RBI is the central bank of India.",
+      "Hence, RBI corresponds to India."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "India",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_054",
+    "context": "Joey is to Kangaroo as Calf is to ?",
+    "question": "Joey : Kangaroo :: Calf : ?",
+    "reasoning_steps": [
+      "A young Kangaroo is called Joey.",
+      "A young one of Cattle is called Calf.",
+      "Hence, Calf corresponds to Cattle."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Cattle",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_055",
+    "context": "Cork makes Pop sound as Coins make ?",
+    "question": "Cork : Pop :: Coins : ?",
+    "reasoning_steps": [
+      "Pop is the sound made by Cork.",
+      "Tinkle is the sound made by Coins.",
+      "Hence, Coins corresponds to Tinkle."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Tinkle",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_056",
+    "context": "Octopus belongs to Mollusca, Earthworm belongs to ?",
+    "question": "Octopus : Mollusca :: Earthworm : ?",
+    "reasoning_steps": [
+      "Octopus belongs to Mollusca.",
+      "Earthworm belongs to Annelida.",
+      "Hence, Earthworm corresponds to Annelida."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Annelida",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_057",
+    "context": "Capital cities relation",
+    "question": "Goa : Panaji :: Gujarat : ?",
+    "reasoning_steps": [
+      "Panaji is the capital of Goa.",
+      "Gandhinagar is the capital of Gujarat.",
+      "Hence, Gujarat corresponds to Gandhinagar."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Gandhinagar",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_058",
+    "context": "Countries bordering India",
+    "question": "Nepal, Bhutan, Myanmar :: ?",
+    "reasoning_steps": [
+      "Nepal, Bhutan, Myanmar, and Pakistan touch India's boundaries.",
+      "Hence, Pakistan is similar to the given countries."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Pakistan",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_059",
+    "context": "Four-wheel vehicle companies",
+    "question": "Toyota, Honda, BMW :: ?",
+    "reasoning_steps": [
+      "Toyota, Honda, BMW, and Mercedes are four-wheel vehicle companies.",
+      "Hence, Mercedes corresponds to the group."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Mercedes",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_060",
+    "context": "Subjects and their category",
+    "question": "Chemistry, Physics, Biology :: ?",
+    "reasoning_steps": [
+      "Chemistry, Physics, Biology are part of Science.",
+      "Hence, the corresponding category is Science."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Science",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_061",
+    "context": "Capitals of countries",
+    "question": "New Delhi, Tokyo, Dhaka :: ?",
+    "reasoning_steps": [
+      "New Delhi, Tokyo, Dhaka, and Kathmandu are capitals of countries.",
+      "Hence, Kathmandu corresponds to the group."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Kathmandu",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_062",
+    "context": "Types of outs in cricket",
+    "question": "LBW, Bowled, Caught :: ?",
+    "reasoning_steps": [
+      "LBW, Bowled, Caught, and Runout are types of outs in cricket.",
+      "Hence, Runout corresponds to the group."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Runout",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_063",
+    "context": "Continents",
+    "question": "Australia, America, Antarctica :: ?",
+    "reasoning_steps": [
+      "Australia, America, Antarctica, and Europe are continents.",
+      "Hence, Europe corresponds to the group."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Europe",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_064",
+    "context": "Warning and Danger relationship",
+    "question": "Warning : Danger :: Mystery : ?",
+    "reasoning_steps": [
+      "Warning helps prevent danger.",
+      "Clue helps solve mysteries.",
+      "Hence, Mystery corresponds to Clue."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Clue",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_065",
+    "context": "Sports and their venues",
+    "question": "Badminton : Court :: Cricket : ?",
+    "reasoning_steps": [
+      "Badminton is played in Court.",
+      "Cricket is played in Stadium.",
+      "Hence, Cricket corresponds to Stadium."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Stadium",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_066",
+    "context": "Fields of study",
+    "question": "Language : Semantics :: Skull : ?",
+    "reasoning_steps": [
+      "Semantics is the study of Language.",
+      "Craniology is the study of Skull.",
+      "Hence, Skull corresponds to Craniology."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Craniology",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_067",
+    "context": "Elements and groups in periodic table",
+    "question": "Bromine : Halogen :: Krypton : ?",
+    "reasoning_steps": [
+      "Bromine belongs to Halogen group.",
+      "Krypton belongs to Inert Gas (Noble Gas) group.",
+      "Hence, Krypton corresponds to Inert Gas."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Inert Gas",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_068",
+    "context": "Famous monuments and cities",
+    "question": "Taj Mahal : Agra :: Victoria Memorial : ?",
+    "reasoning_steps": [
+      "Taj Mahal is in Agra.",
+      "Victoria Memorial is in Kolkata.",
+      "Hence, Victoria Memorial corresponds to Kolkata."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Kolkata",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_069",
+    "context": "Chapters in subjects",
+    "question": "Algebra : Maths :: Optics : ?",
+    "reasoning_steps": [
+      "Algebra is a chapter in Maths.",
+      "Optics is a chapter in Physics.",
+      "Hence, Optics corresponds to Physics."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Physics",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_070",
+    "context": "Branches of science",
+    "question": "Ichthyology : Fishes :: Pedology : ?",
+    "reasoning_steps": [
+      "Ichthyology is the study of Fishes.",
+      "Pedology is the study of Soil.",
+      "Hence, Pedology corresponds to Soil."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Soil",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_071",
+    "context": "Quantity and its unit",
+    "question": "Temperature : Degree :: Time : ?",
+    "reasoning_steps": [
+      "Temperature is measured in Degree.",
+      "Time is measured in Second.",
+      "Hence, Time corresponds to Second."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Second",
+    "final_answer_correct": 1
+  }
+]
