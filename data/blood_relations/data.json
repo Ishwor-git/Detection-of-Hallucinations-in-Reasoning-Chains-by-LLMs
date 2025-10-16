@@ -1,0 +1,211 @@
+[ {
+    "id": "puzzle_112",
+    "context": "A woman introduces a man as the son of the brother of her mother.",
+    "question": "How is the man related to the woman?",
+    "options": {
+      "a": "Brother",
+      "b": "Uncle",
+      "c": "Nephew",
+      "d": "Cousin"
+    },
+    "reasoning_steps": [
+      "Woman's mother's brother is her maternal uncle.",
+      "The man is the son of her maternal uncle."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "d",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_113",
+    "context": "A is the brother of B, C is the sister of B, and B is the father of D.",
+    "question": "How is D related to A?",
+    "options": {
+      "a": "Nephew/Niece",
+      "b": "Niece",
+      "c": "Nephew",
+      "d": "Cousin"
+    },
+    "reasoning_steps": [
+      "A is B's brother; C is B's sister; all are siblings.",
+      "B is D's father, so D is nephew/niece to A."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "a",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_114",
+    "context": "A is the mother of B, B is the son of C, and C is the brother of D.",
+    "question": "How is D related to A?",
+    "options": {
+      "a": "Brother-in-law",
+      "b": "Uncle",
+      "c": "Nephew",
+      "d": "Cousin"
+    },
+    "reasoning_steps": [
+      "B is child of A; B is also child of C, so C is A's spouse or relative.",
+      "C is brother of D, making D A's brother-in-law."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "a",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_115",
+    "context": "A is the sister of B, B is the daughter of C, and C is the wife of D.",
+    "question": "How is D related to A?",
+    "options": {
+      "a": "Father",
+      "b": "Uncle",
+      "c": "Grand Father",
+      "d": "Cousin"
+    },
+    "reasoning_steps": [
+      "A and B are siblings; B is daughter of C.",
+      "C is wife of D; D is father of A and B."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "a",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_116",
+    "context": "A is the husband of B, B is the mother of C, and C is the wife of D.",
+    "question": "How is A related to D?",
+    "options": {
+      "a": "Father-in-law",
+      "b": "Grandfather",
+      "c": "Nephew",
+      "d": "Cousin"
+    },
+    "reasoning_steps": [
+      "A is husband of B; B is mother of C; C is wife of D.",
+      "Therefore, A is D's father-in-law."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "a",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_117",
+    "context": "A is the brother of B, B is the son of C, and C is the daughter of D.",
+    "question": "How is D related to A?",
+    "options": {
+      "a": "Uncle",
+      "b": "Grandfather",
+      "c": "Nephew",
+      "d": "Cousin"
+    },
+    "reasoning_steps": [
+      "A and B are siblings; B is son of C; C is daughter of D.",
+      "Thus, D is grandfather of A."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "b",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_118",
+    "context": "A is the sister of B, B is the daughter of C, C is the wife of D, and D is the brother of E.",
+    "question": "How is E related to A?",
+    "options": {
+      "a": "Uncle",
+      "b": "Grandfather",
+      "c": "Nephew",
+      "d": "Cousin"
+    },
+    "reasoning_steps": [
+      "A and B are siblings; B is daughter of C; C is wife of D.",
+      "D is brother of E; hence, E is paternal uncle/aunt of A."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "a",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_119",
+    "context": "A is the brother of B, B is the son of C, C is the daughter of D, and D is the wife of E.",
+    "question": "How is E related to B?",
+    "options": {
+      "a": "Uncle",
+      "b": "Grandfather",
+      "c": "Mother",
+      "d": "Grandmother"
+    },
+    "reasoning_steps": [
+      "A and B are siblings; B is son of C; C is daughter of D.",
+      "D is wife of E, making E the maternal grandfather of B."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "b",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_120",
+    "context": "A is the sister of B, B is the daughter of C, C is the wife of D, and D is the brother of E.",
+    "question": "How is E related to C?",
+    "options": {
+      "a": "Brother-in-law",
+      "b": "Grandfather",
+      "c": "Nephew",
+      "d": "Cousin"
+    },
+    "reasoning_steps": [
+      "A and B are siblings; B is daughter of C; C is wife of D.",
+      "D is brother of E, making E brother-in-law of C."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "a",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_121",
+    "context": "A girl said, 'He is the only son of my mother’s mother.'",
+    "question": "How is the girl related to the boy?",
+    "options": {
+      "a": "Mother",
+      "b": "Aunt",
+      "c": "Niece",
+      "d": "Cousin"
+    },
+    "reasoning_steps": [
+      "Son of my mother's mother is my maternal uncle.",
+      "Hence, the girl is niece of the boy."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "c",
+    "final_answer_correct": 1
+  }
+]

@@ -1,0 +1,500 @@
+[{
+    "id": "puzzle_003",
+    "context": "Series: 2, 5, 12.5, ?, 78.125, 195.3125",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe ratios between consecutive terms to identify a multiplicative pattern.",
+      "5 / 2 = 2.5 and 12.5 / 5 = 2.5, so terms are multiplied by 2.5 each step.",
+      "Compute the fourth term by multiplying the third term 12.5 by 2.5: 12.5 × 2.5 = 31.25.",
+      "Verify next terms: 31.25 × 2.5 = 78.125 and 78.125 × 2.5 = 195.3125, which match the series."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The missing number is 31.25.",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_004",
+    "context": "Series: 50, 45, 40, 35, 30, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check differences between consecutive terms to see if an arithmetic pattern exists.",
+      "45 − 50 = −5, 40 − 45 = −5, 35 − 40 = −5, 30 − 35 = −5; the sequence decreases by 5 each time.",
+      "Apply the same difference to the last term: 30 − 5 = 25."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The missing number is 25.",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_005",
+    "context": "Series: -10, -8, 6, 40, 102, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe increments and test whether they match a formula: differences are 2, 14, 34, 62.",
+      "Note that differences correspond to n² − 2 for even n: 2² − 2 = 2, 4² − 2 = 14, 6² − 2 = 34, 8² − 2 = 62.",
+      "Therefore the next increment should be 10² − 2 = 98.",
+      "Add the increment to the last known term: 102 + 98 = 200."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The missing number is 200.",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_006",
+    "context": "Series: 25, 49, 121, 169, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize each term as a perfect square: 25 = 5², 49 = 7², 121 = 11², 169 = 13².",
+      "Observe the base sequence of squares: 5, 7, 11, 13 — these are primes (skipping some primes but following a given pattern).",
+      "The next base given is 17, so next term = 17² = 289."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The missing number is 289.",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_007",
+    "context": "Series: 1, 30, 5, 26, 9, 22, 13, 18, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Notice the series alternates between two interleaved subsequences at odd and even positions.",
+      "Odd-position subsequence: 1, 5, 9, 13, ... which increases by +4 each time.",
+      "Even-position subsequence: 30, 26, 22, 18, ... which decreases by −4 each time.",
+      "The next term after 13,18 comes from the odd-position subsequence: 13 + 4 = 17."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The missing number is 17.",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_008",
+    "context": "Series: 4, 18, ?, 100, 180, 294, 448",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Test whether terms fit a polynomial pattern; observe 4 = 2³−2², 18 = 3³−3², 100 = 5³−5², etc.",
+      "Conclude the nth term formula is n³ − n² for consecutive integers n starting at 2: for n=2→4, n=3→18, n=4→48, n=5→100.",
+      "Compute the missing third term corresponding to n = 4: 4³ − 4² = 64 − 16 = 48.",
+      "Verify subsequent terms: 5³ − 5² = 100, 6³ − 6² = 180, 7³ − 7² = 294, 8³ − 8² = 448."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The missing number is 48.",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_009",
+    "context": "Series: 11, 12, 15, 20, 27, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Look at the differences: 12−11=1, 15−12=3, 20−15=5, 27−20=7 — these are consecutive odd numbers.",
+      "The next odd number in the sequence is 9.",
+      "Add 9 to the last term: 27 + 9 = 36."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The missing number is 36.",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_010",
+    "context": "Series: 14, 25, 47, 91, 179, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Compute differences: 25−14=11, 47−25=22, 91−47=44, 179−91=88 — each difference doubles.",
+      "Next difference should be 88 × 2 = 176.",
+      "Add 176 to the last term: 179 + 176 = 355."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The missing number is 355.",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_011",
+    "context": "Series: 4, 6, 9, 14, 21, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Examine differences: 2, 3, 5, 7 — these are successive primes.",
+      "The next prime after 7 is 11.",
+      "Add 11 to the last term: 21 + 11 = 32."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The missing number is 32.",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_012",
+    "context": "Series: 3, 4, 7, 8, 11, 12, ?, ?",
+    "question": "Find the next two numbers in the series.",
+    "reasoning_steps": [
+      "Identify two interleaved subsequences: odd positions 3,7,11,... and even positions 4,8,12,... each increasing by +4.",
+      "Continue the odd-position subsequence: 11 + 4 = 15.",
+      "Continue the even-position subsequence: 12 + 4 = 16."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The next two numbers are 15 and 16.",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_013",
+    "context": "Series: 2, 3, 12, 37, 86, 166, 288",
+    "question": "Which term is incorrect in the series?",
+    "reasoning_steps": [
+      "Test whether each term equals the previous term plus the square of successive odd numbers: +1², +3², +5², +7², +9², +11².",
+      "2 + 1² = 3 (correct).",
+      "3 + 3² = 12 (correct).",
+      "12 + 5² = 37 (correct).",
+      "37 + 7² = 86 (correct).",
+      "86 + 9² = 86 + 81 = 167, but the series lists 166, so 166 is incorrect.",
+      "Confirm 167 + 11² = 167 + 121 = 288 matches the subsequent term."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The incorrect term is 166 (it should be 167).",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_014",
+    "context": "Series analogy: 81 : 101 :: 121 : ?",
+    "question": "Find the number analogous to 101 for 121.",
+    "reasoning_steps": [
+      "Note that 81 = 9² and 101 = (9 + 1)² + 1 = 100 + 1.",
+      "Apply the same transform to 121 = 11²: compute (11 + 1)² + 1.",
+      "(11 + 1)² + 1 = 12² + 1 = 144 + 1 = 145."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The missing number is 145.",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_015",
+    "context": "Series analogy: 11 : 121 :: 15 : ?",
+    "question": "Find the number analogous to 121 for 15.",
+    "reasoning_steps": [
+      "Recognize mapping n : n² (square mapping).",
+      "Square 15: 15² = 225."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "The missing number is 225.",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_016",
+    "context": "Series: 2, 4, 8, 10, 14, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe alternating increments: +2, +4, +2, +4, ...",
+      "Apply the next increment (+2) to the last term: 14 + 2 = 16."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "The missing number is 16.",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_017",
+    "context": "Series: 1, 8, 9, 64, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe alternating pattern between squares and cubes of consecutive integers: 1², 2³, 3², 4³, 5², ...",
+      "Next term should be 5² = 25."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "The missing number is 25.",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_018",
+    "context": "Series: 6, 11, 18, 27, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check whether terms fit n² + 2: 2²+2=6, 3²+2=11, 4²+2=18, 5²+2=27.",
+      "Next term corresponds to n = 6: 6² + 2 = 36 + 2 = 38."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "The missing number is 38.",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_019",
+    "context": "Series: 3, 4.5, 9, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe multiplicative pattern with increasing multipliers: ×1.5, ×2, ×2.5, ...",
+      "3 × 1.5 = 4.5, 4.5 × 2 = 9, so next is 9 × 2.5 = 22.5."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "The missing number is 22.5.",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_020",
+    "context": "Series: 3, 5, 7, 9, 11, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "This is an arithmetic progression with common difference +2.",
+      "Add 2 to the last term: 11 + 2 = 13."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "The missing number is 13.",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_021",
+    "context": "Series: 1, 7, 37, 187, 937, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Test for recurrence: 1→7, 7→37, 37→187, 187→937 suggests ×5 + 2 each step.",
+      "Verify: 1×5+2=7, 7×5+2=37, 37×5+2=187, 187×5+2=937.",
+      "Apply the rule to 937: 937×5+2 = 4685 + 2 = 4687."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The missing number is 4687.",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_022",
+    "context": "Series: 1, 5, 19, 81, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe transformation between successive terms: 1→5 uses ×2 + 3, 5→19 uses ×3 + 4, 19→81 uses ×4 + 5.",
+      "Pattern: multiply by n and add (n+1) where n increments each step (n = 2, 3, 4, ...).",
+      "Apply the next step with n = 5: 81 × 5 + 6 = 405 + 6 = 411."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The missing number is 411.",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_023",
+    "context": "Symbols and letters arranged in a series with operations defined.",
+    "question": "If the symbols followed by consonants interchange their positions within the group, then which element is third from the right end?",
+    "reasoning_steps": [
+      "After performing the given operation, we rearrange the symbols and consonants as specified.",
+      "Identify the third element from the right end in the rearranged sequence."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "#",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_024",
+    "context": "Symbols and letters arranged in a series with operations defined.",
+    "question": "Based on the given arrangement which of the following groups should be next? BC7 R5$ 6M&?",
+    "reasoning_steps": [
+      "Observe the existing series and identify the pattern in groups of three elements.",
+      "Determine which group logically follows according to the established pattern."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "SPU",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_025",
+    "context": "Symbols and letters arranged in a series with operations defined.",
+    "question": "Which of the following is second to the left of the twelfth from the right end if all the symbols are dropped?",
+    "reasoning_steps": [
+      "Drop all symbols from the series to get the letter/number sequence.",
+      "Identify the twelfth element from the right end.",
+      "Select the element that is second to the left of this element."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "C",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_026",
+    "context": "Symbols and letters arranged in a series with operations defined.",
+    "question": "If the numbers which are preceded by letters interchanged their positions and those letters were changed to the next letter in the alphabetical series, then which of the following elements are the fourth from the left end and the eleventh from the right end?",
+    "reasoning_steps": [
+      "Perform the specified operation of swapping numbers and incrementing letters.",
+      "Identify the fourth element from the left and the eleventh from the right in the new sequence."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "D and 6",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_027",
+    "context": "Symbols and letters arranged in a series with operations defined.",
+    "question": "How many letters are there which are preceded by a symbol and followed by a number within the group?",
+    "reasoning_steps": [
+      "Examine each letter in the series to see if it has a symbol before and a number after.",
+      "Count the total letters meeting this condition."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Two",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_028",
+    "context": "Series with letters, digits, and symbols.",
+    "question": "If all the digits are dropped, which of the following is third to the right of the eleventh from the right end?",
+    "reasoning_steps": [
+      "Remove all digits from the sequence.",
+      "Identify the eleventh element from the right end.",
+      "Determine the element that is third to the right of this element."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Z",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_029",
+    "context": "Series with letters, digits, and symbols.",
+    "question": "What is the 7th element to the left of the element that is 9th from the right end?",
+    "reasoning_steps": [
+      "Identify the 9th element from the right end.",
+      "Count 7 elements to the left from this position."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "&",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_030",
+    "context": "Series with letters, digits, and symbols.",
+    "question": "How many digits are there which are preceded by a symbol and followed by a letter?",
+    "reasoning_steps": [
+      "Examine each digit in the sequence to check if it is preceded by a symbol and followed by a letter.",
+      "Count the number of digits satisfying this condition."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "1",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_031",
+    "context": "Series with letters, digits, and symbols.",
+    "question": "If all the symbols are removed then what will be the element which is 9th from the left?",
+    "reasoning_steps": [
+      "Remove all symbols from the series.",
+      "Identify the 9th element from the left in the resulting sequence."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "9",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_032",
+    "context": "Series with letters, digits, and symbols.",
+    "question": "If all the digits are arranged in decreasing order from the left, how many digits will have their positions unchanged?",
+    "reasoning_steps": [
+      "Rearrange all digits in decreasing order from left to right.",
+      "Compare new positions with original positions to see which digits remain unchanged.",
+      "Count these digits."
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "2",
+    "final_answer_correct": 1
+    }
+]

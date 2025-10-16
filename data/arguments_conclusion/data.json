@@ -1,0 +1,925 @@
+[
+  {
+    "id": "puzzle_082",
+    "context": "The local government has imposed a ban on plastic bags to reduce environmental pollution.",
+    "question": "Which course(s) of action should be taken?",
+    "reasoning_steps": [
+      "Course of Action 1: Encourage use of paper/cloth bags — practical and eco-friendly, aligns with government initiative",
+      "Course of Action 2: Provide subsidies to plastic manufacturers — helps transition to sustainable alternatives and avoids sudden business disruption"
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_083",
+    "context": "Private airlines have increased their fare by almost 50%.",
+    "question": "Which course(s) of action should be taken?",
+    "reasoning_steps": [
+      "Course of Action 1: Advising people to travel only by buses/trains — not feasible for urgent travel",
+      "Course of Action 2: Regulate airfares — justified to prevent exploitation"
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Only 2 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_084",
+    "context": "The number of people using public transportation in the city has decreased drastically since the introduction of high parking fees in the downtown area.",
+    "question": "Which course(s) of action should be taken?",
+    "reasoning_steps": [
+      "Course of Action 1: Lower parking fees — indirectly affects public transport usage, less effective",
+      "Course of Action 2: Reduce public transportation fares — directly encourages more usage"
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Only 2 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_085",
+    "context": "Due to increasing pollution, the government has announced that it will ban the use of all single-use plastic products from next month.",
+    "question": "Which course(s) of action should be taken?",
+    "reasoning_steps": [
+      "Course of Action 1: Awareness campaign — educates public, encourages eco-friendly products",
+      "Course of Action 2: Provide subsidies to eco-friendly product manufacturers — supports production transition"
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_086",
+    "context": "The construction of a new airport near a residential area has been causing noise pollution and disturbances to the local residents.",
+    "question": "Which course(s) of action should be taken?",
+    "reasoning_steps": [
+      "Course of Action 1: Organize protests — does not constructively reduce noise",
+      "Course of Action 2: Airport authorities implement noise reduction measures — directly addresses problem"
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Only 2 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_087",
+    "context": "A new factory being built near a school is emitting harmful pollutants affecting students' health.",
+    "question": "Which course(s) of action should be taken?",
+    "reasoning_steps": [
+      "Course of Action 1: Parents boycott school — harms education without solving pollution",
+      "Course of Action 2: Factory installs emission control systems and conducts pollution checks — practical solution"
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Only 2 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_088",
+    "context": "Heavy traffic congestion near a major hospital is delaying ambulance services.",
+    "question": "Which course(s) of action should be taken?",
+    "reasoning_steps": [
+      "Course of Action 1: Build helicopter pad — impractical and limited in use",
+      "Course of Action 2: Create dedicated ambulance lanes and improve traffic management — directly solves the problem"
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Only 2 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_089",
+    "context": "A popular hiking trail has become dangerous due to erosion and lack of maintenance.",
+    "question": "Which course(s) of action should be taken?",
+    "reasoning_steps": [
+      "Course of Action 1: Close the trail permanently — too extreme, removes public access",
+      "Course of Action 2: Repair the trail and install safety railings — maintains access and ensures safety"
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Only 2 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_090",
+    "context": "Street dogs in a neighborhood have become aggressive, biting several residents.",
+    "question": "Which course(s) of action should be taken?",
+    "reasoning_steps": [
+      "Course of Action 1: Poison street dogs — cruel and illegal",
+      "Course of Action 2: Implement sterilization and vaccination program — humane and effective"
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Only 2 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_091",
+    "context": "A public swimming pool has become contaminated, causing skin infections.",
+    "question": "Which course(s) of action should be taken?",
+    "reasoning_steps": [
+      "Course of Action 1: Close the pool until proper sanitation — prioritizes public health",
+      "Course of Action 2: Warn visitors to swim at their own risk — irresponsible and unsafe"
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Only 1 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_092",
+    "context": "Some dogs are very friendly and can be trained to help people.",
+    "question": "Which conclusions follow?",
+    "reasoning_steps": [
+      "Conclusion I: All dogs are friendly — overgeneralizes the statement, not supported",
+      "Conclusion II: Some dogs are capable of helping people — directly supported"
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Conclusion I is False, Conclusion II is True",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_093",
+    "context": "All employees in a company are required to take a lunch break.",
+    "question": "Which conclusions follow?",
+    "reasoning_steps": [
+      "Conclusion I: No employees can work during lunch breaks — not supported",
+      "Conclusion II: Every employee must take a lunch break — directly supported"
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Conclusion I is False, Conclusion II is True",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_094",
+    "context": "The factory reduced production hours, leading to fewer defective products.",
+    "question": "Which conclusions follow?",
+    "reasoning_steps": [
+      "Conclusion I: The reduction in production hours caused fewer defective products — supported",
+      "Conclusion II: Fewer defective products were a result of reduced production hours — supported"
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Both Conclusions are True",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_095",
+    "context": "A new law was passed to increase penalties for speeding.",
+    "question": "Which conclusions follow?",
+    "reasoning_steps": [
+      "Conclusion I: The number of speeding incidents will decrease immediately — not guaranteed, too strong",
+      "Conclusion II: Speeding fines will be higher under the new law — directly supported"
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Conclusion I is False, Conclusion II is True",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_096",
+    "context": "Most students in the class passed the exam.",
+    "question": "Which conclusions follow?",
+    "reasoning_steps": [
+      "Conclusion I: All students passed — overgeneralizes, false",
+      "Conclusion II: Some students did not pass — true, as 'most' implies not all"
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Conclusion I is False, Conclusion II is True",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_097",
+    "context": "All apples are fruits. Some fruits are sweet.",
+    "question": "Which conclusions follow?",
+    "reasoning_steps": [
+      "Conclusion I: Some apples are sweet — cannot be determined",
+      "Conclusion II: All apples are sweet — cannot be determined"
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Neither Conclusion I nor Conclusion II follows",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_098",
+    "context": "All roses are flowers. Some flowers are red.",
+    "question": "Which conclusions follow?",
+    "reasoning_steps": [
+      "Conclusion I: Some roses are red — cannot be determined",
+      "Conclusion II: All flowers are roses — false"
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Neither Conclusion I nor Conclusion II follows",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_099",
+    "context": "Eating too much junk food can lead to obesity.",
+    "question": "Which conclusions follow?",
+    "reasoning_steps": [
+      "Conclusion I: Obesity is caused by eating junk food — false, too strong",
+      "Conclusion II: Eating junk food increases the risk of obesity — true, directly supported"
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Conclusion I is False, Conclusion II is True",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_100",
+    "context": "All cats are animals. Some animals are black.",
+    "question": "Which conclusions follow?",
+    "reasoning_steps": [
+      "Conclusion I: Some cats are black — cannot be determined",
+      "Conclusion II: All animals are cats — false"
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Neither Conclusion I nor Conclusion II follows",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_101",
+    "context": "All pencils are tools. Some tools are sharp.",
+    "question": "Which conclusions follow?",
+    "reasoning_steps": [
+      "Conclusion I: Some pencils are sharp — cannot be determined",
+      "Conclusion II: All tools are pencils — false"
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Neither Conclusion I nor Conclusion II follows",
+    "final_answer_correct": 1
+  },
+  
+  
+  {
+    "id": "puzzle_126",
+    "context": "Should there be a ban on plastic bags to reduce environmental pollution?",
+    "question": "Which argument is strong?",
+    "options": {
+      "a": "Only Argument I is strong",
+      "b": "Only Argument II is strong",
+      "c": "Both I and II are strong",
+      "d": "Neither I nor II is strong"
+    },
+    "reasoning_steps": [
+      "Argument I: Addresses environmental harm caused by plastic bags => strong.",
+      "Argument II: Highlights convenience and cost but ignores long-term environmental impact => not strong."
+    ],
+    "step_labels": [
+      1,
+      0
+    ],
+    "final_answer": "a",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_127",
+    "context": "Should schools switch to digital textbooks instead of printed ones?",
+    "question": "Which argument is strong?",
+    "options": {
+      "a": "Only Argument I is strong",
+      "b": "Only Argument II is strong",
+      "c": "Both I and II are strong",
+      "d": "Neither I nor II is strong"
+    },
+    "reasoning_steps": [
+      "Argument I: Digital textbooks are cost-effective and eco-friendly => strong.",
+      "Argument II: Concerns about eye strain and accessibility => strong."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "c",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_128",
+    "context": "Should the government impose a tax on sugary drinks to combat obesity?",
+    "question": "Which argument is strong?",
+    "options": {
+      "a": "Only Argument I is strong",
+      "b": "Only Argument II is strong",
+      "c": "Both I and II are strong",
+      "d": "Neither I nor II is strong"
+    },
+    "reasoning_steps": [
+      "Argument I: Taxing sugary drinks reduces consumption => strong.",
+      "Argument II: Focus on education and awareness => strong."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "c",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_129",
+    "context": "Should animals be used for scientific testing?",
+    "question": "Which argument is strong?",
+    "options": {
+      "a": "Only Argument I is strong",
+      "b": "Only Argument II is strong",
+      "c": "Either I or II is strong",
+      "d": "Both I and II are strong"
+    },
+    "reasoning_steps": [
+      "Argument I: Supports medical advancements => strong from utilitarian perspective.",
+      "Argument II: Raises ethical concerns about animal harm => strong from ethical perspective."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "c",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_130",
+    "context": "Should voting be made compulsory in all democratic countries?",
+    "question": "Which argument is strong?",
+    "options": {
+      "a": "Only Argument I is strong",
+      "b": "Only Argument II is strong",
+      "c": "Either I or II is strong",
+      "d": "Both I and II are strong"
+    },
+    "reasoning_steps": [
+      "Argument I: Ensures democratic participation => strong.",
+      "Argument II: Violates freedom of choice => strong from individual rights perspective."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "c",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_131",
+    "context": "Should junk food advertising to children be banned?",
+    "question": "Which argument is strong?",
+    "options": {
+      "a": "Only Argument I is strong",
+      "b": "Only Argument II is strong",
+      "c": "Both I and II are strong",
+      "d": "Neither I nor II is strong"
+    },
+    "reasoning_steps": [
+      "Argument I: Marketing promotes unhealthy habits => strong.",
+      "Argument II: Education empowers children to make choices => strong."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "c",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_132",
+    "context": "Should governments provide free healthcare to all citizens?",
+    "question": "Which argument is strong?",
+    "options": {
+      "a": "Only Argument I is strong",
+      "b": "Only Argument II is strong",
+      "c": "Either I or II is strong",
+      "d": "Both I and II are strong"
+    },
+    "reasoning_steps": [
+      "Argument I: Healthcare is a basic right => strong.",
+      "Argument II: Resource overuse and fiscal burden => strong."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "c",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_133",
+    "context": "Should social media platforms be held accountable for spreading misinformation?",
+    "question": "Which argument is strong?",
+    "options": {
+      "a": "Only Argument I is strong",
+      "b": "Only Argument II is strong",
+      "c": "Both I and II are strong",
+      "d": "Neither I nor II is strong"
+    },
+    "reasoning_steps": [
+      "Argument I: Social media should manage content => strong.",
+      "Argument II: Claiming neutrality doesn't address misinformation => weak."
+    ],
+    "step_labels": [
+      1,
+      0
+    ],
+    "final_answer": "a",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_134",
+    "context": "Should the legal drinking age be lowered to 18?",
+    "question": "Which argument is strong?",
+    "options": {
+      "a": "Only Argument I is strong",
+      "b": "Only Argument II is strong",
+      "c": "Both I and II are strong",
+      "d": "Neither I nor II is strong"
+    },
+    "reasoning_steps": [
+      "Argument I: Legal adulthood rights => less directly relevant.",
+      "Argument II: Health risks and safety => strong."
+    ],
+    "step_labels": [
+      0,
+      1
+    ],
+    "final_answer": "b",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_135",
+    "context": "Should public transportation be free for all citizens?",
+    "question": "Which argument is strong?",
+    "options": {
+      "a": "Only Argument I is strong",
+      "b": "Only Argument II is strong",
+      "c": "Both I and II are strong",
+      "d": "Neither I nor II is strong"
+    },
+    "reasoning_steps": [
+      "Argument I: Reduces traffic, pollution, and promotes equality => strong.",
+      "Argument II: Financial burden and reduced service quality => strong."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "c",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_136",
+    "context": "All dogs are mammals. Some mammals are cats.",
+    "question": "Which conclusions follow?",
+    "options": {
+      "a": "Only conclusion I follows",
+      "b": "Only conclusion II follows",
+      "c": "Either I or II follows",
+      "d": "Neither I nor II follows",
+      "e": "Both I and II follow"
+    },
+    "reasoning_steps": [
+      "Premises establish dogs are mammals, some mammals are cats.",
+      "No direct relation between dogs and cats is given."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "d",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_137",
+    "context": "All roses are flowers. Some flowers are tulips.",
+    "question": "Which conclusions follow?",
+    "options": {
+      "a": "Only conclusion I follows",
+      "b": "Only conclusion II follows",
+      "c": "Either I or II follows",
+      "d": "Neither I nor II follows",
+      "e": "Both I and II follow"
+    },
+    "reasoning_steps": [
+      "Premises link roses to flowers and flowers to tulips.",
+      "No direct connection between roses and tulips is established."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "d",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_138",
+    "context": "No reptiles are mammals. Some mammals are primates.",
+    "question": "Which conclusions follow?",
+    "options": {
+      "a": "Only conclusion I follows",
+      "b": "Only conclusion II follows",
+      "c": "Either I or II follows",
+      "d": "Neither I nor II follows",
+      "e": "Both I and II follow"
+    },
+    "reasoning_steps": [
+      "No reptiles are mammals, some mammals are primates.",
+      "No info about reptiles and primates; no info about mammals being reptiles."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "d",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_139",
+    "context": "All politicians are public speakers. Some public speakers are lawyers.",
+    "question": "Which conclusions follow?",
+    "options": {
+      "a": "Only conclusion I follows",
+      "b": "Only conclusion II follows",
+      "c": "Either I or II follows",
+      "d": "Neither I nor II follows",
+      "e": "Both I and II follow"
+    },
+    "reasoning_steps": [
+      "All politicians are public speakers; some public speakers are lawyers.",
+      "No direct connection between politicians and lawyers."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "d",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_140",
+    "context": "If it rains, the ground gets wet. The ground is wet.",
+    "question": "Which conclusions follow?",
+    "options": {
+      "a": "Only conclusion I follows",
+      "b": "Only conclusion II follows",
+      "c": "Either I or II follows",
+      "d": "Neither I nor II follows",
+      "e": "Both I and II follow"
+    },
+    "reasoning_steps": [
+      "Ground is wet implies it rained (conditional relationship).",
+      "Both conclusions restate or follow logically from the premise."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "e",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_141",
+    "context": "All birds can fly. Penguins are birds.",
+    "question": "Which conclusions follow?",
+    "options": {
+      "a": "Only conclusion I follows",
+      "b": "Only conclusion II follows",
+      "c": "Either I or II follows",
+      "d": "Neither I nor II follows",
+      "e": "Both I and II follow"
+    },
+    "reasoning_steps": [
+      "All birds can fly (premise), penguins are birds.",
+      "Conclusion about flying penguins is questionable (real-world exception), other conclusion about swimming is unsupported."
+    ],
+    "step_labels": [
+      1,
+      0
+    ],
+    "final_answer": "a",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_142",
+    "context": "If it is daytime, it is light outside. It is light outside.",
+    "question": "Which conclusions follow?",
+    "options": {
+      "a": "Only conclusion I follows",
+      "b": "Only conclusion II follows",
+      "c": "Either I or II follows",
+      "d": "Neither I nor II follows",
+      "e": "Both I and II follow"
+    },
+    "reasoning_steps": [
+      "Light outside implies it is daytime (based on premise).",
+      "Both conclusions restate the conditional relationship."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "e",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_143",
+    "context": "All squares are rectangles. Some rectangles are not circles.",
+    "question": "Which conclusions follow?",
+    "options": {
+      "a": "Only conclusion I follows",
+      "b": "Only conclusion II follows",
+      "c": "Either I or II follows",
+      "d": "Neither I nor II follows",
+      "e": "Both I and II follow"
+    },
+    "reasoning_steps": [
+      "No direct link between squares and circles.",
+      "Premises insufficient to deduce any conclusion."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "d",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_144",
+    "context": "All doctors are educated. Some educated people are engineers.",
+    "question": "Which conclusions follow?",
+    "options": {
+      "a": "Only conclusion I follows",
+      "b": "Only conclusion II follows",
+      "c": "Either I or II follows",
+      "d": "Neither I nor II follows",
+      "e": "Both I and II follow"
+    },
+    "reasoning_steps": [
+      "No info linking engineers and doctors directly.",
+      "Premises do not imply all educated are doctors."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "d",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_145",
+    "context": "If it is cold, people wear jackets. People are wearing jackets.",
+    "question": "Which conclusions follow?",
+    "options": {
+      "a": "Only conclusion I follows",
+      "b": "Only conclusion II follows",
+      "c": "Either I or II follows",
+      "d": "Neither I nor II follows",
+      "e": "Both I and II follow"
+    },
+    "reasoning_steps": [
+      "Wearing jackets implies it is cold (premise).",
+      "Both conclusions follow logically from conditional relationship."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "e",
+    "final_answer_correct": 1
+  },
+  
+  {
+    "id": "puzzle_166",
+    "context": "It is desirable to put the child in school at the age of 3.5 years or so.",
+    "question": "Which assumptions are justified?",
+    "assumptions": [
+      "At this age they are ready to learn.",
+      "The schools do not admit children after 4 years of age."
+    ],
+    "reasoning_steps": [
+      "Assumption I is valid because children at 3.5 years are considered ready for learning.",
+      "Assumption II is not valid because not all schools have a strict age cutoff."
+    ],
+    "step_labels": [
+      1,
+      0
+    ],
+    "final_answer": "Only assumption I is valid",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_167",
+    "context": "Shivam wrote to his brother at Delhi to collect personally the application form for the research degree in Microbiology from the University.",
+    "question": "Which assumptions are justified?",
+    "assumptions": [
+      "The University will not accept the application forms from anyone other than the prospective student.",
+      "Shivam's brother may receive the letter well before the last date of collecting application forms."
+    ],
+    "reasoning_steps": [
+      "Assumption I is valid because Shivam may be concerned about strict collection rules.",
+      "Assumption II is valid because Shivam expects timely collection before the deadline."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "Both assumptions are valid",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_168",
+    "context": "Watching films have become easy for people.",
+    "question": "Which assumptions are justified?",
+    "assumptions": [
+      "Films are the only media of entertainment.",
+      "People do not enjoy films."
+    ],
+    "reasoning_steps": [
+      "Assumption I is not implicit; the statement only says films are easier to watch, not the only entertainment.",
+      "Assumption II is not implicit; enjoyment of films is not contradicted."
+    ],
+    "step_labels": [
+      0,
+      0
+    ],
+    "final_answer": "Neither assumption I nor II is implicit",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_169",
+    "context": "Vitamin D tablets improve bones.",
+    "question": "Which assumptions are justified?",
+    "assumptions": [
+      "People like strong bones.",
+      "Health becomes dull in the absence of healthy bones."
+    ],
+    "reasoning_steps": [
+      "Assumption I is valid as strong bones contribute to health and quality of life.",
+      "Assumption II is valid because healthy bones are important for overall well-being."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "Both assumptions are valid",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_170",
+    "context": "The government has increased the taxes on cigarettes to reduce smoking rates.",
+    "question": "Which assumptions are justified?",
+    "assumptions": [
+      "Increasing taxes is an effective way to reduce smoking rates.",
+      "People will stop smoking altogether due to increased taxes."
+    ],
+    "reasoning_steps": [
+      "Assumption I is implicit because the government expects taxes to reduce smoking.",
+      "Assumption II is not implicit because complete cessation is not guaranteed."
+    ],
+    "step_labels": [
+      1,
+      0
+    ],
+    "final_answer": "Only assumption I is implicit",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_171",
+    "context": "Schools have made sports compulsory to improve students' physical health.",
+    "question": "Which assumptions are justified?",
+    "assumptions": [
+      "Sports help in enhancing physical fitness.",
+      "All students will now become professional athletes."
+    ],
+    "reasoning_steps": [
+      "Assumption I is valid as sports improve fitness.",
+      "Assumption II is incorrect because compulsory sports does not aim to make all students professional athletes."
+    ],
+    "step_labels": [
+      1,
+      0
+    ],
+    "final_answer": "Assumption I is correct, Assumption II is incorrect",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_172",
+    "context": "The library has removed all printed books and switched to e-books.",
+    "question": "Which assumptions are justified?",
+    "assumptions": [
+      "E-books are cheaper than printed books.",
+      "Readers can adapt to digital books."
+    ],
+    "reasoning_steps": [
+      "Assumption I is not necessarily true; e-books are not always cheaper.",
+      "Assumption II is valid; library expects readers can adapt."
+    ],
+    "step_labels": [
+      0,
+      1
+    ],
+    "final_answer": "Only assumption II is correct",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_173",
+    "context": "The IT company has banned social media websites on office computers.",
+    "question": "Which assumptions are justified?",
+    "assumptions": [
+      "Social media reduces employee productivity.",
+      "Employees were spending excessive time on these sites."
+    ],
+    "reasoning_steps": [
+      "Assumption I is correct; social media is linked to productivity loss.",
+      "Assumption II is correct; the ban implies excessive usage was observed."
+    ],
+    "step_labels": [
+      1,
+      1
+    ],
+    "final_answer": "Both assumptions are correct",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_174",
+    "context": "A city introduced free Wi-Fi in public parks.",
+    "question": "Which assumptions are justified?",
+    "assumptions": [
+      "People visit parks primarily to use the internet.",
+      "The Wi-Fi will be misused for illegal activities."
+    ],
+    "reasoning_steps": [
+      "Assumption I is incorrect; parks are visited for recreation, not just internet.",
+      "Assumption II is possible; free Wi-Fi can sometimes be misused."
+    ],
+    "step_labels": [
+      0,
+      1
+    ],
+    "final_answer": "Assumption I is incorrect, Assumption II is possible",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_175",
+    "context": "A school replaced all textbooks with tablets.",
+    "question": "Which assumptions are justified?",
+    "assumptions": [
+      "Tablets are indestructible.",
+      "Students can learn effectively through digital content."
+    ],
+    "reasoning_steps": [
+      "Assumption I is incorrect; tablets can be damaged.",
+      "Assumption II is correct; replacement implies belief in effective digital learning."
+    ],
+    "step_labels": [
+      0,
+      1
+    ],
+    "final_answer": "Assumption I is incorrect, Assumption II is correct",
+    "final_answer_correct": 1
+  }
+]
