@@ -9,12 +9,7 @@
       "Transitive comparison implies Lucas > Jack",
       "Third statement 'Jack > Lucas' contradicts the first two statements"
     ],
-    "step_labels": [
-      0,
-      0,
-      0,
-      0
-    ],
+    "step_labels": [0, 0, 0, 0],
     "final_answer": "False",
     "final_answer_correct": 1
   },
@@ -28,12 +23,7 @@
       "Transitive comparison implies Clara > Ben",
       "Third statement 'Ben > Clara' contradicts the first two statements"
     ],
-    "step_labels": [
-      0,
-      0,
-      0,
-      0
-    ],
+    "step_labels": [0, 0, 0, 0],
     "final_answer": "False",
     "final_answer_correct": 1
   },
@@ -47,12 +37,7 @@
       "Transitive comparison implies Maria > Peter",
       "Third statement 'Maria > Peter' is consistent with the first two statements"
     ],
-    "step_labels": [
-      0,
-      0,
-      0,
-      0
-    ],
+    "step_labels": [0, 0, 0, 0],
     "final_answer": "True",
     "final_answer_correct": 1
   },
@@ -66,12 +51,7 @@
       "Transitive comparison implies Sophia > Emily",
       "Third statement 'Emily > Sophia' contradicts the first two statements"
     ],
-    "step_labels": [
-      0,
-      0,
-      0,
-      0
-    ],
+    "step_labels": [0, 0, 0, 0],
     "final_answer": "False",
     "final_answer_correct": 1
   },
@@ -85,12 +65,7 @@
       "Transitive comparison implies Oliver > Alex",
       "Third statement 'Alex > Oliver' contradicts the first two statements"
     ],
-    "step_labels": [
-      0,
-      0,
-      0,
-      0
-    ],
+    "step_labels": [0, 0, 0, 0],
     "final_answer": "False",
     "final_answer_correct": 1
   },
@@ -103,11 +78,7 @@
       "Liam > Ethan (since Ethan is worse than Liam)",
       "Third statement 'Max > Ethan' is possible but cannot be concluded definitively"
     ],
-    "step_labels": [
-      0,
-      0,
-      0
-    ],
+    "step_labels": [0, 0, 0],
     "final_answer": "Uncertain",
     "final_answer_correct": 1
   },
@@ -120,11 +91,7 @@
       "Nina < Eve",
       "Third statement 'Alan > Nina' is possible but cannot be concluded definitively"
     ],
-    "step_labels": [
-      0,
-      0,
-      0
-    ],
+    "step_labels": [0, 0, 0],
     "final_answer": "Uncertain",
     "final_answer_correct": 1
   },
@@ -138,12 +105,7 @@
       "Transitive comparison implies Grace > Zoe",
       "Third statement 'Zoe > Grace' contradicts the first two statements"
     ],
-    "step_labels": [
-      0,
-      0,
-      0,
-      0
-    ],
+    "step_labels": [0, 0, 0, 0],
     "final_answer": "False",
     "final_answer_correct": 1
   },
@@ -156,11 +118,7 @@
       "Jacob > Ethan (since Ethan is weaker than Jacob)",
       "Third statement 'Lucas > Ethan' is possible but cannot be concluded definitively"
     ],
-    "step_labels": [
-      0,
-      0,
-      0
-    ],
+    "step_labels": [0, 0, 0],
     "final_answer": "Uncertain",
     "final_answer_correct": 1
   },
@@ -174,12 +132,7 @@
       "Transitive comparison implies Anna > Maria",
       "Third statement 'Maria > Anna' contradicts the first two statements"
     ],
-    "step_labels": [
-      0,
-      0,
-      0,
-      0
-    ],
+    "step_labels": [0, 0, 0, 0],
     "final_answer": "False",
     "final_answer_correct": 1
   }
