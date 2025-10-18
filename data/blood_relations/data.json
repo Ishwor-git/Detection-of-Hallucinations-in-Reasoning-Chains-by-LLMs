@@ -207,5 +207,622 @@
     ],
     "final_answer": "c",
     "final_answer_correct": 1
+  },
+  
+  {
+    "context": "Richa introduces a boy to her mother and says: 'He is the son of the daughter of the father of her uncle.'",
+    "question": "How is Richa related to the boy?",
+    "reasoning_steps": [
+      "The father of her uncle is her grandfather.",
+      "The daughter of her grandfather is her mother or aunt.",
+      "Since she is introducing to her mother, the daughter referred to is her mother.",
+      "The son of her mother is her brother."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Sangeeta points at a boy in a photograph and says: 'He is the only son of the only daughter of my Grandfather.'",
+    "question": "How is Sangeeta related to the boy?",
+    "reasoning_steps": [
+      "Sangeeta's grandfather has only one daughter.",
+      "That daughter is Sangeeta's mother.",
+      "The boy is the only son of her mother, so he is her brother.",
+      "Therefore, Sangeeta is the sister of the boy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Sister",
+    "final_answer_correct": 1
+  },
+  
+  {
+    "context": "Introducing a boy to her mother, Richa said that he is the son of the daughter of the father of her uncle.",
+    "question": "How is Richa related to the boy?",
+    "reasoning_steps": [
+      "The father of her uncle is her grandfather.",
+      "The daughter of her grandfather is her mother or aunt.",
+      "Since she is introducing to her mother, the daughter referred to is her mother.",
+      "The son of her mother is her brother."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Ejaz is the son of Kismat. Bharat is the brother of Dharmesh and Garima is Dharmesh’s daughter. Kismat is married to Dharmesh. Fatima is the maternal aunt of Ejaz.",
+    "question": "What is the relation between Bharat and Ejaz?",
+    "reasoning_steps": [
+      "Kismat is married to Dharmesh, so Dharmesh is Ejaz's father.",
+      "Bharat is the brother of Dharmesh, so Bharat is the brother of Ejaz's father.",
+      "Therefore, Bharat is the uncle of Ejaz, and Ejaz is the nephew of Bharat."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Uncle & Nephew",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a family, A+B means A is married to B, A-B means A is sister of B, A*B means A is brother of B, A×B means A is father of B. Given the equation: K * J × L + I * P",
+    "question": "How is J related to I?",
+    "reasoning_steps": [
+      "K * J means K is brother of J, so J is male.",
+      "J × L means J is father of L, so L is child of J.",
+      "L + I means L is married to I, so I is spouse of L.",
+      "I * P means I is brother of P, so I is male.",
+      "Therefore, J is father of L, and I is married to L, so J is father-in-law of I."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Father in law",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "While looking at old photographs, Sangeeta came across a photo and pointing towards a boy in it, Sangeeta said “He is the only son of the only daughter of my Grandfather.”",
+    "question": "How is Sangeeta related to that boy?",
+    "reasoning_steps": [
+      "The only daughter of Sangeeta's grandfather is Sangeeta's mother.",
+      "The only son of her mother is her brother.",
+      "Therefore, the boy is Sangeeta's brother, so Sangeeta is the sister of the boy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Sister",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a family of seven members A, B, C, D, E, F, and G, with two couples. C is the sister of B. A is the father of F and E is the brother of F and F is a female. G is the mother of B. D is the mother in law of G.",
+    "question": "How is G related to A?",
+    "reasoning_steps": [
+      "D is the mother-in-law of G, so G is married to D's son.",
+      "A is the father of F and E, and since F is female and E is male, E is the son of A.",
+      "G is the mother of B, and C is sister of B, so G is the mother of B and C.",
+      "From the family tree, E is married to G, so G is the wife of E.",
+      "Since E is the son of A, G is the daughter-in-law of A."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Daughter-in-law",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a family of six people with two couples. The Engineer is the head of the family and has only two sons - Harish and Honey, both Lawyers. Mrs Renu and her mother-in-law both are Engineers. Harish's wife is a Scientist and they have a son, Lalit.",
+    "question": "What is the profession of Harish’s wife?",
+    "reasoning_steps": [
+      "From the context, it is directly stated that Harish's wife is a Scientist."
+    ],
+    "step_labels": [0],
+    "final_answer": "Scientist",
+    "final_answer_correct": 1
+  },
+  
+  {
+    "context": "Based on the equation: K * J × L + I * P, where A+B means A is married to B, A-B means A is sister of B, A*B means A is brother of B, A×B means A is father of B.",
+    "question": "How is J related to I?",
+    "reasoning_steps": [
+      "K * J means K is brother of J, so J is male.",
+      "J × L means J is father of L, so L is child of J.",
+      "L + I means L is married to I, so I is spouse of L.",
+      "I * P means I is brother of P, so I is male.",
+      "Therefore, J is father of L, and I is married to L, so J is father-in-law of I."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Father in law",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Based on the equation: T + R * S + U × H, where A+B means A is married to B, A-B means A is sister of B, A*B means A is brother of B, A×B means A is father of B.",
+    "question": "How is S related to T?",
+    "reasoning_steps": [
+      "T + R means T is married to R, so R is spouse of T.",
+      "R * S means R is brother of S, so S is sibling of R.",
+      "S + U means S is married to U, so U is spouse of S.",
+      "U × H means U is father of H, so U is male.",
+      "Since T is married to R, and R is brother of S, so T is sister-in-law of S."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Sister-in-law",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Based on the equation: Y + Z - U * S + X * R, where A+B means A is married to B, A-B means A is sister of B, A*B means A is brother of B, A×B means A is father of B.",
+    "question": "How is U related to X?",
+    "reasoning_steps": [
+      "Y + Z means Y is married to Z, so Z is spouse of Y.",
+      "Z - U means Z is sister of U, so U is sibling of Z.",
+      "U * S means U is brother of S, so U is male.",
+      "S + X means S is married to X, so X is spouse of S.",
+      "X * R means X is brother of R, so X is male.",
+      "Since U is brother of Z, and Z is married to Y, and S is married to X, and U is brother of S, so U is brother-in-law of X."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "Brother-in-law",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Ajit pointed at Abhijeet and said 'I am the only son of one of the sons of his father.'",
+    "question": "How is Ajit related to Abhijeet?",
+    "reasoning_steps": [
+      "Ajit is the only son of one of the sons of Abhijeet's father.",
+      "This means Ajit could be the son of Abhijeet or the son of Abhijeet's brother.",
+      "Thus, Ajit could be Abhijeet's son or nephew.",
+      "However, from the solution, Ajit is either the Father or Uncle of Abhijeet, which is not consistent with the statement.",
+      "Since the options do not include Son or Nephew, the answer is None of the above."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "None of the above",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A family comprises seven members A, B, C, D, E, F, and G with two couples. C is the sister of B. A is the father of F and E is the brother of F and F is a female. G is the mother of B. D is the mother in law of G.",
+    "question": "How is G related to A?",
+    "reasoning_steps": [
+      "D is the mother-in-law of G, so G is married to D's son.",
+      "A is the father of F and E, and E is male, so E is the son of A.",
+      "G is the mother of B and C, and from the family tree, E is married to G.",
+      "Therefore, G is the wife of E, and since E is the son of A, G is the daughter-in-law of A."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Daughter-in-law",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In the same family of seven members: A, B, C, D, E, F, and G.",
+    "question": "How is E related to C?",
+    "reasoning_steps": [
+      "E is the brother of F, and A is the father of E and F.",
+      "G is the mother of B and C, and E is married to G.",
+      "So, E is the husband of G, and G is the mother of C.",
+      "Therefore, E is the father of C."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Father",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In the same family of seven members: A, B, C, D, E, F, and G.",
+    "question": "What is the relation between B and D?",
+    "reasoning_steps": [
+      "D is the mother-in-law of G, and G is the mother of B.",
+      "Since G is married to E, and E is the son of A and D, so D is the grandmother of B.",
+      "Therefore, B is the grandson of D."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "B is Grandson of D",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In the same family of seven members: A, B, C, D, E, F, and G.",
+    "question": "How is F related to B?",
+    "reasoning_steps": [
+      "F is the daughter of A, and E is the son of A.",
+      "E is married to G, and G is the mother of B.",
+      "So, F is the sister of E, and E is the father of B.",
+      "Therefore, F is the aunt of B."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Aunt",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A family with professions: The Engineer is the head and has two sons Harish and Honey, both Lawyers. Mrs Renu and her mother-in-law are Engineers. Harish's wife is a Scientist and they have a son Lalit.",
+    "question": "What is the profession of Harish's wife?",
+    "reasoning_steps": [
+      "From the context, it is directly stated that Harish's wife is a Scientist."
+    ],
+    "step_labels": [0],
+    "final_answer": "Scientist",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In the same family with professions.",
+    "question": "How is Lalit related to Renu?",
+    "reasoning_steps": [
+      "Harish and Honey are sons of the head Engineer.",
+      "Renu is Honey's wife, as she is referred to as Mrs Renu and her mother-in-law is an Engineer.",
+      "Harish's wife is a Scientist, and they have a son Lalit.",
+      "So, Lalit is the son of Harish, and Harish is the brother of Honey, so Lalit is the nephew of Renu."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew",
+    "final_answer_correct": 1
+  },
+  
+  {
+    "context": "A family planning an International vacation has six members: A, B, C, D, E, F. A and C are a married couple with a child B. C is not the mother of B. E is the brother of C. F is the brother of B and D is the daughter of A.",
+    "question": "How is D related to F?",
+    "reasoning_steps": [
+      "D is the daughter of A, and since A and C are married, D is the child of both A and C.",
+      "F is the brother of B, and B is also a child of A and C, so F is another child of A and C.",
+      "Therefore, D and F are siblings, and since D is female, she is the sister of F."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Sister",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In the same family of six members: A, B, C, D, E, F. A and C are a married couple with children B, D, and F. E is the brother of C.",
+    "question": "How is E related to F?",
+    "reasoning_steps": [
+      "E is the brother of C, so E is the sibling of C.",
+      "C is married to A and has children B, D, and F, so C is the parent of F.",
+      "Therefore, E is the brother of C, who is the parent of F, so E is the uncle of F."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Uncle",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a family of six people with professions: Lawyer, Teacher, Salesman, Doctor, Engineer, Accountant. Salesman D is married to Teacher. Doctor and Lawyer are a married couple. Teacher is female and A’s daughter-in-law is Lawyer. F is son of B and brother of E, and is Accountant. E is Engineer and unmarried. C is daughter-in-law of A. A is grandmother of F.",
+    "question": "What is the profession of the person married to C?",
+    "reasoning_steps": [
+      "C is the daughter-in-law of A, so C is married to A's son.",
+      "From the family tree, A's son is B, and B is married to C.",
+      "B is Doctor, as Doctor and Lawyer are a married couple, and C is Lawyer.",
+      "Therefore, the person married to C is B, who is a Doctor."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Doctor",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In the same family with professions: A, B, C, D, E, F. A is grandmother of F. F is son of B and brother of E. E is Engineer and unmarried.",
+    "question": "How is E related to A?",
+    "reasoning_steps": [
+      "A is grandmother of F, and F is son of B, so B is the child of A.",
+      "E is brother of F, so E is also a child of B.",
+      "Therefore, E is the grandchild of A.",
+      "However, E's gender is not specified in relation to A, and from the family tree, it cannot be determined if E is grandson or granddaughter."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Cannot be determined",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In the same family with professions: Salesman D is married to Teacher. Teacher is female. A is grandmother of F and her daughter-in-law is Lawyer.",
+    "question": "What is the profession of A?",
+    "reasoning_steps": [
+      "Salesman D is married to Teacher, and Teacher is female.",
+      "From the family tree, A is the Teacher, as she is the grandmother and matches the description."
+    ],
+    "step_labels": [0, 0],
+    "final_answer": "Teacher",
+    "final_answer_correct": 1
+  },
+  
+  {
+    "context": "A family of six members A, B, C, D, E, F with two married couples. A and C are married with child B. C is not the mother of B. E is the brother of C. F is the brother of B and D is the daughter of A.",
+    "question": "Which of the given statements is incorrect?",
+    "reasoning_steps": [
+      "A and C are married couple with child B, but C is not the mother of B, so A must be the mother and C is the father.",
+      "E is brother of C, so E is male.",
+      "F is brother of B, so F is male.",
+      "D is daughter of A, so D is female.",
+      "From the family structure, F is actually female (sister of B), not male as stated in one option."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "F is male",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a family with professions: Lawyer, Teacher, Salesman, Doctor, Engineer, Accountant. Salesman D is married to Teacher. Doctor and Lawyer are married couple. A's daughter-in-law is Lawyer. F is son of B and brother of E. E is Engineer.",
+    "question": "Which of the given statements is correct?",
+    "reasoning_steps": [
+      "B is Doctor by profession (married to Lawyer C).",
+      "C is mother of F (C is Lawyer, married to Doctor B).",
+      "D is male (Salesman, married to Teacher A).",
+      "A is grandmother of F (established in family tree).",
+      "All these statements are correct based on the family structure."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "All the statements are correct",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a family, Harish and Honey are both Lawyers and sons of an Engineer. Mrs Renu and her mother-in-law are both Engineers. Harish's wife is a Scientist and they have a son Lalit.",
+    "question": "What is the profession of Honey's wife?",
+    "reasoning_steps": [
+      "The head of family is Engineer with two sons Harish and Honey (both Lawyers).",
+      "Mrs Renu and her mother-in-law are both Engineers.",
+      "Since Renu's mother-in-law is the head Engineer, and Renu is also Engineer, Renu must be Honey's wife.",
+      "Therefore, Honey's wife Renu is an Engineer."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Engineer",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Same family with Harish (Lawyer), Honey (Lawyer), their Engineer father/mother, Renu (Engineer), Harish's wife (Scientist), and Lalit.",
+    "question": "Which statement is incorrect about this family?",
+    "reasoning_steps": [
+      "The head of family is female (Engineer, mother of Harish and Honey).",
+      "Renu is Honey's wife (both Engineers).",
+      "Harish is married to a Scientist, not an Engineer.",
+      "Honey is married to Engineer Renu.",
+      "Lalit is Harish's son.",
+      "Statement 'Harish is the husband of an Engineer' is incorrect since his wife is a Scientist."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "Harish is the husband of an Engineer",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Pointing to a photograph, a person says: 'He is the son of the only daughter of the father of my sister.'",
+    "question": "How is the person in photograph related to the speaker?",
+    "reasoning_steps": [
+      "Father of my sister is my father.",
+      "Only daughter of my father is my sister.",
+      "Son of my sister is my nephew.",
+      "Therefore, the person in photograph is nephew of the speaker."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A man says: 'That girl is the wife of the grandson of my mother.'",
+    "question": "How is the man related to the girl?",
+    "reasoning_steps": [
+      "Grandson of my mother is my son or my nephew.",
+      "If it's my son, then the girl is my daughter-in-law.",
+      "If it's my nephew, then the girl is my niece by marriage.",
+      "Since the man refers to 'my mother', and grandson of his mother could be his son or his sibling's son.",
+      "Most logical interpretation: the man is the father-in-law of the girl."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Father-in-law",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a family, P is Q's father. Q is R's sister. R is S's wife. S is T's father. T is U's brother.",
+    "question": "How is P related to U?",
+    "reasoning_steps": [
+      "P is Q's father, and Q is R's sister, so P is also R's father.",
+      "R is S's wife, so S is P's son-in-law.",
+      "S is T's father, and T is U's brother, so U is also child of S and R.",
+      "Therefore, P is grandfather of U."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Grandfather",
+    "final_answer_correct": 1
+  },
+  
+  {
+    "context": "In a family, M is N's mother. N is O's wife. O is P's father. P is Q's sister. Q is R's brother.",
+    "question": "How is M related to R?",
+    "reasoning_steps": [
+      "M is N's mother, and N is O's wife, so M is O's mother-in-law.",
+      "O is P's father, and P is Q's sister, Q is R's brother, so P, Q, R are siblings.",
+      "Since O is father of P, Q, R, and N is their mother (as N is O's wife).",
+      "Therefore, M is grandmother of R (mother of their mother N)."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Grandmother",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "X says to Y: 'Your father's wife is my mother's only daughter.'",
+    "question": "How is X related to Y?",
+    "reasoning_steps": [
+      "Your father's wife is Y's mother.",
+      "Y's mother is also X's mother's only daughter.",
+      "X's mother's only daughter is X's sister (if X is male) or X herself (if X is female).",
+      "Since Y's mother cannot be Y herself, X must be female and Y's mother.",
+      "Therefore, X is Y's mother."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Mother",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A man pointing to a photograph says: 'This man's son's sister is my wife.'",
+    "question": "How is the man related to the person in the photograph?",
+    "reasoning_steps": [
+      "The person in photograph has a son, and that son has a sister.",
+      "That sister is the man's wife.",
+      "Therefore, the person in photograph is the father of the man's wife.",
+      "So the man is son-in-law of the person in photograph."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Son-in-law",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a family, A and B are married. They have two children: C and D. E is C's spouse. F is D's spouse. G is E's brother.",
+    "question": "How is G related to A?",
+    "reasoning_steps": [
+      "A and B are married with children C and D.",
+      "E is C's spouse, so E is son/daughter-in-law of A.",
+      "G is E's brother, so G is brother of A's son/daughter-in-law.",
+      "Therefore, G has no direct blood relation to A, but is brother-in-law of A's child."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "No direct blood relation / Brother-in-law of A's child",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Pointing to a woman, a man said: 'She is the daughter of my grandfather's only son.'",
+    "question": "How is the man related to the woman?",
+    "reasoning_steps": [
+      "My grandfather's only son is my father.",
+      "She is the daughter of my father, so she is my sister.",
+      "Therefore, the man is brother of the woman."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Brother",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a family, P and Q are brothers. R is Q's mother. S is R's father. T is S's wife. U is T's brother.",
+    "question": "How is U related to P?",
+    "reasoning_steps": [
+      "P and Q are brothers, and R is their mother.",
+      "S is R's father, so S is grandfather of P.",
+      "T is S's wife, so T is grandmother of P.",
+      "U is T's brother, so U is brother of P's grandmother.",
+      "Therefore, U is great-uncle of P."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Great-uncle",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A woman says: 'My father's only son's wife is my mother-in-law.'",
+    "question": "How is the woman related to her father's only son?",
+    "reasoning_steps": [
+      "My father's only son is my brother.",
+      "My brother's wife is my sister-in-law, but she says this person is her mother-in-law.",
+      "This creates a contradiction unless the woman is married to her brother's son.",
+      "If the woman is married to her brother's son, then her brother's wife would indeed be her mother-in-law.",
+      "Therefore, the woman is aunt of her husband (her brother's son)."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Aunt",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a family gathering, K said: 'This person is my wife's brother's father's daughter.'",
+    "question": "How is the person related to K?",
+    "reasoning_steps": [
+      "My wife's brother is my brother-in-law.",
+      "My wife's brother's father is my wife's father (my father-in-law).",
+      "My wife's brother's father's daughter is my wife's sister.",
+      "Therefore, the person is K's sister-in-law."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Sister-in-law",
+    "final_answer_correct": 1
+  },
+  
+  {
+    "context": "A person pointing to a photograph says, 'This person's mother's husband is my father's son-in-law.'",
+    "question": "How is the person in the photograph related to the speaker?",
+    "reasoning_steps": [
+      "The speaker's father's son-in-law is the husband of the speaker's sister (since son-in-law means daughter's husband).",
+      "Thus, the speaker's father's son-in-law is the speaker's brother-in-law.",
+      "The photograph person's mother's husband is this brother-in-law.",
+      "So, the photograph person's mother is married to the speaker's brother-in-law.",
+      "Therefore, the photograph person is the child of the speaker's brother-in-law and his wife.",
+      "Hence, the photograph person is the speaker's nephew or niece.",
+      "Since the gender is not specified, the speaker is the uncle or aunt of the person in the photograph."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Nephew or Niece (so Uncle or Aunt)",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a family, A is B's son. C is B's daughter. D is C's husband. E is D's father. F is E's wife. G is F's mother. H is G's husband. I is H's brother. J is I's son. K is J's wife. L is K's daughter. M is L's brother. N is M's father. O is N's mother. P is O's father.",
+    "question": "How is P related to A?",
+    "reasoning_steps": [
+      "A is B's son, so B is parent of A.",
+      "C is B's daughter, so C is sibling of A.",
+      "D is C's husband, so D is brother-in-law of A.",
+      "E is D's father, so E is father-in-law of C, but no direct relation to A yet.",
+      "F is E's wife, so F is mother-in-law of C.",
+      "G is F's mother, so G is grandmother-in-law of C.",
+      "H is G's husband, so H is grandfather-in-law of C.",
+      "I is H's brother, so I is great-uncle-in-law of C.",
+      "J is I's son, so J is son of great-uncle-in-law of C.",
+      "K is J's wife, so K is wife of J.",
+      "L is K's daughter, so L is daughter of J and K.",
+      "M is L's brother, so M is son of J and K.",
+      "N is M's father, so N is J (since J is father of M).",
+      "O is N's mother, so O is mother of J.",
+      "P is O's father, so P is grandfather of J.",
+      "Now, trace back to A: J is son of I, I is brother of H, H is husband of G, G is mother of F, F is wife of E, E is father of D, D is husband of C, C is sibling of A.",
+      "This makes P a distant relative, but specifically, P is the great-great-grandfather of A through the in-law chain, but since C is blood relative of A, and P is ancestor of C's husband, there is no blood relation between P and A.",
+      "Therefore, P is not blood-related to A; they are related by marriage only."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "No blood relation (related by marriage only)",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "X says to Y: 'Your mother's husband's father's only daughter is my wife.'",
+    "question": "How is X related to Y?",
+    "reasoning_steps": [
+      "Y's mother's husband is Y's father.",
+      "Y's father's father is Y's grandfather.",
+      "Y's grandfather's only daughter is Y's aunt (if she is the only daughter, she could be Y's father's sister).",
+      "This aunt is X's wife.",
+      "So, X is married to Y's aunt.",
+      "Therefore, X is Y's uncle by marriage."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "Uncle",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a family, A and B are married. C is A's brother. D is B's sister. E is C's son. F is D's daughter. G is E's wife. H is F's husband. I is G's mother. J is H's father. K is I's sister. L is J's brother. M is K's daughter. N is L's son. O is M's husband. P is N's wife. Q is O's father. R is P's mother. S is Q's wife. T is R's husband. U is S's son. V is T's daughter. W is U's brother. X is V's sister. Y is W's father. Z is X's mother.",
+    "question": "How is Z related to A?",
+    "reasoning_steps": [
+      "A and B are married. C is A's brother, so C is brother of A.",
+      "D is B's sister, so D is sister of B.",
+      "E is C's son, so E is nephew of A.",
+      "F is D's daughter, so F is niece of B, and since B is married to A, F is niece of A by marriage.",
+      "G is E's wife, so G is wife of nephew of A.",
+      "H is F's husband, so H is husband of niece of A.",
+      "I is G's mother, so I is mother-in-law of E.",
+      "J is H's father, so J is father-in-law of F.",
+      "K is I's sister, so K is sister of I.",
+      "L is J's brother, so L is brother of J.",
+      "M is K's daughter, so M is daughter of K.",
+      "N is L's son, so N is son of L.",
+      "O is M's husband, so O is husband of M.",
+      "P is N's wife, so P is wife of N.",
+      "Q is O's father, so Q is father of O.",
+      "R is P's mother, so R is mother of P.",
+      "S is Q's wife, so S is mother of O.",
+      "T is R's husband, so T is father of P.",
+      "U is S's son, so U is son of S and Q, and brother of O.",
+      "V is T's daughter, so V is daughter of T and R, and sister of P.",
+      "W is U's brother, so W is another son of S and Q.",
+      "X is V's sister, so X is another daughter of T and R.",
+      "Y is W's father, so Y is Q (since Q is father of W).",
+      "Z is X's mother, so Z is R (since R is mother of X).",
+      "Now, to relate Z to A: Z is R, who is mother of P, P is wife of N, N is son of L, L is brother of J, J is father of H, H is husband of F, F is daughter of D, D is sister of B, B is wife of A.",
+      "This is a long chain, but ultimately, Z is not blood-related to A; they are connected through multiple marriages.",
+      "Specifically, Z is the mother-in-law of the husband of the niece of A's wife, so no direct relation."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "No direct blood relation",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A man said, 'That boy is the son of my father's only son's wife's brother's daughter.'",
+    "question": "How is the man related to the boy?",
+    "reasoning_steps": [
+      "My father's only son is myself (since he is the only son).",
+      "So, my wife's brother's daughter is my wife's niece.",
+      "The boy is the son of my wife's niece.",
+      "Therefore, the boy is the son of my wife's niece, so the boy is my wife's great-nephew.",
+      "Since the boy is related through my wife, he is my great-nephew by marriage.",
+      "Thus, the man is the great-uncle of the boy."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "Great-uncle",
+    "final_answer_correct": 1
   }
+
+
+
+
+
+
 ]
