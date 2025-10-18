@@ -1,0 +1,1023 @@
+[
+  {
+    "context": "A woman introduces a man as the son of the brother of her mother.",
+    "question": "How is the man related to the woman?",
+    "reasoning_steps": [
+      "The woman's mother's brother is her maternal uncle.",
+      "The son of her maternal uncle is her cousin.",
+      "Therefore, the man is the woman's cousin."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Cousin",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A is the brother of B, C is the sister of B, and B is the father of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "A is the brother of B, so A and B are siblings.",
+      "B is the father of D, so D is the child of B.",
+      "Since A is the sibling of B, D is the nephew/niece of A.",
+      "The gender of D is not specified, so the answer is nephew/niece."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew/Niece",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A is the mother of B, B is the son of C, and C is the brother of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "A is the mother of B and B is the son of C, so C must be A's husband.",
+      "C is the brother of D, so D is the sibling of C.",
+      "Therefore, D is the brother-in-law of A."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Brother-in-law",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A is the sister of B, B is the daughter of C, and C is the wife of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "A and B are sisters.",
+      "B is the daughter of C, so A is also the daughter of C.",
+      "C is the wife of D, so D is the husband of C.",
+      "Therefore, D is the father of A."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Father",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A is the husband of B, B is the mother of C, and C is the wife of D.",
+    "question": "How is A related to D?",
+    "reasoning_steps": [
+      "A is the husband of B, so A and B are married.",
+      "B is the mother of C, so C is the child of A and B.",
+      "C is the wife of D, so D is married to C.",
+      "Therefore, A is the father-in-law of D."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Father-in-law",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A is the brother of B, B is the son of C, and C is the daughter of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "A and B are brothers.",
+      "B is the son of C, so A is also the son of C.",
+      "C is the daughter of D, so D is the parent of C.",
+      "Therefore, D is the grandfather of A."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Grandfather",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A is the sister of B, B is the daughter of C, C is the wife of D, and D is the brother of E.",
+    "question": "How is E related to A?",
+    "reasoning_steps": [
+      "A and B are sisters.",
+      "B is the daughter of C, so A is also the daughter of C.",
+      "C is the wife of D, so D is the father of A.",
+      "D is the brother of E, so E is the sibling of D.",
+      "Therefore, E is the uncle of A."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncle",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A is the brother of B, B is the son of C, C is the daughter of D, and D is the wife of E.",
+    "question": "How is E related to B?",
+    "reasoning_steps": [
+      "A and B are brothers.",
+      "B is the son of C, so C is the mother of B.",
+      "C is the daughter of D, so D is the mother of C.",
+      "D is the wife of E, so E is the husband of D.",
+      "Therefore, E is the maternal grandfather of B."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Grandfather",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A is the sister of B, B is the daughter of C, C is the wife of D, and D is the brother of E.",
+    "question": "How is E related to C?",
+    "reasoning_steps": [
+      "B is the daughter of C.",
+      "C is the wife of D, so D is the husband of C.",
+      "D is the brother of E, so E is the sibling of D.",
+      "Therefore, E is the brother-in-law of C."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother-in-law",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A girl said, 'He is the only son of my mother's mother.'",
+    "question": "How is the girl related to the boy?",
+    "reasoning_steps": [
+      "The girl's mother's mother is her maternal grandmother.",
+      "The only son of her maternal grandmother is her maternal uncle.",
+      "Therefore, the girl is the niece of the boy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Niece",
+    "final_answer_correct": 1
+  }
+,
+
+  {
+    "context": "X points to Y and says, 'She is the daughter of my father's only son.'",
+    "question": "How is Y related to X?",
+    "reasoning_steps": [
+      "X's father's only son is X himself (if X is male) or X's brother (if X is female).",
+      "Since X is referring to Y as 'she', Y is female.",
+      "Y is the daughter of X's father's only son.",
+      "If X is male, then X is the only son, making Y X's daughter.",
+      "If X is female, then the only son is X's brother, making Y X's niece.",
+      "Since X uses 'she' for Y and the context suggests X is speaking about someone else, X is likely female.",
+      "Therefore, Y is X's niece."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Niece",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "M is the sister of N. O is the brother of M. P is the daughter of N.",
+    "question": "How is P related to O?",
+    "reasoning_steps": [
+      "M is sister of N, and O is brother of M.",
+      "Therefore, O, M, and N are all siblings.",
+      "P is daughter of N.",
+      "Since O is sibling of N, O is the uncle/aunt of P.",
+      "O is male (brother), so O is uncle of P."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncle",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A man shows a photograph and says, 'This person's mother is my mother's only daughter.'",
+    "question": "How is the man related to the person in the photograph?",
+    "reasoning_steps": [
+      "The man's mother's only daughter could be the man's sister or the man himself if he were female.",
+      "Since the speaker is a man, he cannot be the daughter.",
+      "Therefore, the man's mother's only daughter is his sister.",
+      "The person in the photograph has a mother who is the man's sister.",
+      "Therefore, the person in the photograph is the man's nephew or niece.",
+      "Since the person's gender isn't specified, the relationship is nephew/niece."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "Nephew/Niece",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "R is the father of S. T is the mother of U. S is the sister of U.",
+    "question": "How is R related to T?",
+    "reasoning_steps": [
+      "R is father of S.",
+      "T is mother of U.",
+      "S is sister of U, meaning S and U are siblings.",
+      "Therefore, R and T are both parents of S and U.",
+      "R and T are husband and wife."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Husband",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A woman says, 'That man's father is my father's son.'",
+    "question": "How is the woman related to the man?",
+    "reasoning_steps": [
+      "The woman's father's son could be her brother or the woman herself if she were male.",
+      "Since the speaker is a woman, she cannot be the son.",
+      "Therefore, the woman's father's son is her brother.",
+      "That man's father is the woman's brother.",
+      "Therefore, that man is the woman's nephew."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Aunt",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "K is the brother of L. M is the sister of K. N is the brother of L.",
+    "question": "How is M related to N?",
+    "reasoning_steps": [
+      "K is brother of L.",
+      "M is sister of K, so M is also sibling of K.",
+      "N is brother of L, so N is also sibling of L.",
+      "Since K and L are siblings, M, K, L, and N are all siblings.",
+      "Therefore, M is sister of N."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Sister",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "P's father is Q. R is P's grandfather. S is R's wife.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P's father is Q.",
+      "R is P's grandfather, so R is father of Q.",
+      "S is R's wife, so S is grandmother of P."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Grandmother",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A says to B, 'You are the son of my grandfather's only daughter.'",
+    "question": "How is A related to B?",
+    "reasoning_steps": [
+      "A's grandfather's only daughter is A's mother or aunt.",
+      "If she were A's aunt, then B would be A's cousin.",
+      "But B is son of that daughter, and A is speaking to B directly.",
+      "The relationship suggests A's grandfather's only daughter is A's mother.",
+      "Therefore, B is son of A's mother, making B A's brother."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Sister",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "X is Y's husband. Z is X's sister. W is Z's daughter.",
+    "question": "How is W related to Y?",
+    "reasoning_steps": [
+      "X is Y's husband.",
+      "Z is X's sister, so Z is Y's sister-in-law.",
+      "W is Z's daughter, so W is Y's niece."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Niece",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A man says, 'That boy's mother is the only daughter of my mother-in-law.'",
+    "question": "How is the man related to that boy?",
+    "reasoning_steps": [
+      "The man's mother-in-law's only daughter is the man's wife.",
+      "That boy's mother is the man's wife.",
+      "Therefore, that boy is the man's son."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Father",
+    "final_answer_correct": 1
+  }
+,
+
+  {
+    "context": "John points to a woman and says, 'She is my father's only daughter.'",
+    "question": "How is John related to the woman?",
+    "reasoning_steps": [
+      "John's father's only daughter would be John's sister.",
+      "But John is referring to the woman as 'she', not including himself.",
+      "If John were female, she would be referring to herself.",
+      "Since John uses 'she' and is likely male, the woman is John's sister."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Mary says, 'That man's son is my son's maternal grandfather.'",
+    "question": "How is Mary related to that man?",
+    "reasoning_steps": [
+      "Mary's son's maternal grandfather is Mary's father.",
+      "That man's son is Mary's father.",
+      "Therefore, that man is Mary's grandfather."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Granddaughter",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Tom introduces a boy as the brother of the only daughter of my mother-in-law.",
+    "question": "How is Tom related to the boy?",
+    "reasoning_steps": [
+      "Tom's mother-in-law's only daughter is Tom's wife.",
+      "The boy is brother of Tom's wife.",
+      "Therefore, the boy is Tom's brother-in-law."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Brother-in-law",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Emma says, 'His father is the only son of my paternal grandfather.'",
+    "question": "How is Emma related to the boy?",
+    "reasoning_steps": [
+      "Emma's paternal grandfather's only son is Emma's father.",
+      "The boy's father is Emma's father.",
+      "Therefore, the boy is Emma's brother."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Sister",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "David shows a picture and says, 'This person is my mother's only son's wife.'",
+    "question": "How is David related to the person in the picture?",
+    "reasoning_steps": [
+      "David's mother's only son is David himself.",
+      "The person in the picture is David's wife.",
+      "Therefore, David is the husband of the person in the picture."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Husband",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Sarah says, 'Her mother is the only daughter of my father's mother.'",
+    "question": "How is Sarah related to the girl?",
+    "reasoning_steps": [
+      "Sarah's father's mother is Sarah's paternal grandmother.",
+      "The only daughter of Sarah's paternal grandmother is Sarah's father's sister (paternal aunt).",
+      "The girl's mother is Sarah's paternal aunt.",
+      "Therefore, the girl is Sarah's cousin."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Cousin",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Mike says, 'That man is my wife's brother's father-in-law.'",
+    "question": "How is Mike related to that man?",
+    "reasoning_steps": [
+      "Mike's wife's brother is Mike's brother-in-law.",
+      "Mike's brother-in-law's father-in-law is the father of Mike's brother-in-law's wife.",
+      "This makes no direct relation to Mike except through marriage.",
+      "Therefore, that man is not directly related to Mike."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "No direct relation",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Lisa says, 'His mother is the sister of my husband's father.'",
+    "question": "How is Lisa related to the boy?",
+    "reasoning_steps": [
+      "Lisa's husband's father is Lisa's father-in-law.",
+      "The boy's mother is the sister of Lisa's father-in-law.",
+      "Therefore, the boy's mother is Lisa's husband's aunt.",
+      "This makes the boy Lisa's husband's cousin.",
+      "Therefore, Lisa is the boy's cousin-in-law."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Cousin-in-law",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Robert says, 'That child is my father's wife's grandson.'",
+    "question": "How is Robert related to the child?",
+    "reasoning_steps": [
+      "Robert's father's wife is Robert's mother.",
+      "Robert's mother's grandson could be Robert's son or Robert's sibling's son.",
+      "Since Robert is referring to 'that child' as someone else, it's likely Robert's sibling's son.",
+      "Therefore, the child is Robert's nephew."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Uncle",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Anna says, 'Her father is my mother's only brother.'",
+    "question": "How is Anna related to the girl?",
+    "reasoning_steps": [
+      "Anna's mother's only brother is Anna's maternal uncle.",
+      "The girl's father is Anna's maternal uncle.",
+      "Therefore, the girl is Anna's cousin."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Cousin",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Peter says, 'That man is my daughter's paternal grandfather.'",
+    "question": "How is Peter related to that man?",
+    "reasoning_steps": [
+      "Peter's daughter's paternal grandfather is Peter's father.",
+      "Therefore, that man is Peter's father."
+    ],
+    "step_labels": [0, 0],
+    "final_answer": "Son",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Grace says, 'His mother is my father's only child.'",
+    "question": "How is Grace related to the boy?",
+    "reasoning_steps": [
+      "Grace's father's only child is Grace herself.",
+      "The boy's mother is Grace.",
+      "Therefore, the boy is Grace's son."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Mother",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "James says, 'That woman is my son's wife's mother.'",
+    "question": "How is James related to that woman?",
+    "reasoning_steps": [
+      "James's son's wife is James's daughter-in-law.",
+      "James's daughter-in-law's mother is James's son's mother-in-law.",
+      "Therefore, that woman is James's son's mother-in-law.",
+      "James and that woman are co-parents-in-law through their children's marriage."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Co-parents-in-law",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Nancy says, 'His father is my husband's wife's brother.'",
+    "question": "How is Nancy related to the boy?",
+    "reasoning_steps": [
+      "Nancy's husband's wife is Nancy herself.",
+      "Nancy's brother is the boy's father.",
+      "Therefore, the boy is Nancy's nephew."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Aunt",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "George says, 'That man is my wife's father's only son-in-law.'",
+    "question": "How is George related to that man?",
+    "reasoning_steps": [
+      "George's wife's father is George's father-in-law.",
+      "George's father-in-law's only son-in-law could be George or someone else.",
+      "If George is referring to 'that man' as someone else, it cannot be George.",
+      "This creates a contradiction unless George has a brother-in-law married to his wife's sister.",
+      "Therefore, that man is George's brother-in-law (married to George's wife's sister)."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Brother-in-law",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "Alex says, 'That girl is my mother's brother's only daughter.'",
+    "question": "How is Alex related to the girl?",
+    "reasoning_steps": [
+      "Alex's mother's brother is Alex's maternal uncle.",
+      "The maternal uncle's only daughter is Alex's cousin.",
+      "Therefore, the girl is Alex's cousin."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Cousin",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Sam introduces a man as 'the husband of my wife's only sister.'",
+    "question": "How is Sam related to the man?",
+    "reasoning_steps": [
+      "Sam's wife's only sister is Sam's sister-in-law.",
+      "The husband of Sam's sister-in-law is Sam's brother-in-law.",
+      "Therefore, the man is Sam's brother-in-law."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Brother-in-law",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Priya says, 'His mother is the only daughter of my paternal grandfather.'",
+    "question": "How is Priya related to the boy?",
+    "reasoning_steps": [
+      "Priya's paternal grandfather's only daughter is Priya's father's sister (paternal aunt).",
+      "The boy's mother is Priya's paternal aunt.",
+      "Therefore, the boy is Priya's cousin."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Cousin",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Rahul points to a woman and says, 'She is my father's only son's wife.'",
+    "question": "How is Rahul related to the woman?",
+    "reasoning_steps": [
+      "Rahul's father's only son is Rahul himself.",
+      "The woman is Rahul's wife.",
+      "Therefore, Rahul is the husband of the woman."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Husband",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Anita says, 'That boy is my mother's sister's only grandson.'",
+    "question": "How is Anita related to the boy?",
+    "reasoning_steps": [
+      "Anita's mother's sister is Anita's maternal aunt.",
+      "The maternal aunt's only grandson could be Anita's son or Anita's sibling's son.",
+      "Since Anita refers to 'that boy' as someone else, it's likely her sibling's son.",
+      "Therefore, the boy is Anita's nephew."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Aunt",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Tony says, 'Her father is my wife's maternal uncle.'",
+    "question": "How is Tony related to the girl?",
+    "reasoning_steps": [
+      "Tony's wife's maternal uncle is Tony's wife's mother's brother.",
+      "The girl's father is Tony's wife's maternal uncle.",
+      "Therefore, the girl is Tony's wife's cousin.",
+      "Tony is the girl's cousin-in-law."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Cousin-in-law",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Meera says, 'That man is my daughter's father's father.'",
+    "question": "How is Meera related to the man?",
+    "reasoning_steps": [
+      "Meera's daughter's father is Meera's husband.",
+      "Meera's husband's father is Meera's father-in-law.",
+      "Therefore, the man is Meera's father-in-law."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Daughter-in-law",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Kevin says, 'His mother is the sister of my mother's husband.'",
+    "question": "How is Kevin related to the boy?",
+    "reasoning_steps": [
+      "Kevin's mother's husband is Kevin's father.",
+      "The sister of Kevin's father is Kevin's paternal aunt.",
+      "The boy's mother is Kevin's paternal aunt.",
+      "Therefore, the boy is Kevin's cousin."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Cousin",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Sonia says, 'That woman is my son's paternal grandmother.'",
+    "question": "How is Sonia related to the woman?",
+    "reasoning_steps": [
+      "Sonia's son's paternal grandmother is Sonia's husband's mother.",
+      "Therefore, the woman is Sonia's mother-in-law."
+    ],
+    "step_labels": [0, 0],
+    "final_answer": "Daughter-in-law",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "David says, 'Her brother is my wife's only son.'",
+    "question": "How is David related to the girl?",
+    "reasoning_steps": [
+      "David's wife's only son is David's son.",
+      "The girl's brother is David's son.",
+      "Therefore, the girl is David's daughter."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Father",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Riya says, 'That man is my father's only brother's only son.'",
+    "question": "How is Riya related to the man?",
+    "reasoning_steps": [
+      "Riya's father's only brother is Riya's paternal uncle.",
+      "The paternal uncle's only son is Riya's cousin.",
+      "Therefore, the man is Riya's cousin."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Cousin",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Mike says, 'Her mother is the wife of my maternal grandfather's only son.'",
+    "question": "How is Mike related to the girl?",
+    "reasoning_steps": [
+      "Mike's maternal grandfather's only son is Mike's mother's brother (maternal uncle).",
+      "The wife of Mike's maternal uncle is Mike's aunt by marriage.",
+      "The girl's mother is Mike's aunt by marriage.",
+      "Therefore, the girl is Mike's cousin."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Cousin",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Neha says, 'That boy is my husband's mother's only grandson.'",
+    "question": "How is Neha related to the boy?",
+    "reasoning_steps": [
+      "Neha's husband's mother is Neha's mother-in-law.",
+      "The mother-in-law's only grandson could be Neha's son or her husband's sibling's son.",
+      "Since Neha refers to 'that boy' as someone else, it's likely her husband's sibling's son.",
+      "Therefore, the boy is Neha's nephew by marriage."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Aunt",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "John says, 'His father is the brother of my wife's mother.'",
+    "question": "How is John related to the boy?",
+    "reasoning_steps": [
+      "John's wife's mother is John's mother-in-law.",
+      "The brother of John's mother-in-law is John's wife's maternal uncle.",
+      "The boy's father is John's wife's maternal uncle.",
+      "Therefore, the boy is John's wife's cousin.",
+      "John is the boy's cousin-in-law."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Cousin-in-law",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Anjali says, 'That woman is my brother's daughter's maternal grandmother.'",
+    "question": "How is Anjali related to the woman?",
+    "reasoning_steps": [
+      "Anjali's brother's daughter is Anjali's niece.",
+      "The niece's maternal grandmother is Anjali's mother.",
+      "Therefore, the woman is Anjali's mother."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Daughter",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "Rohan says, 'That man is my father's brother's only son.'",
+    "question": "How is Rohan related to the man?",
+    "reasoning_steps": [
+      "Rohan's father's brother is Rohan's paternal uncle.",
+      "The paternal uncle's only son is Rohan's cousin.",
+      "Therefore, the man is Rohan's cousin."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Cousin",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Priya says, 'Her mother is my mother's only sister.'",
+    "question": "How is Priya related to the girl?",
+    "reasoning_steps": [
+      "Priya's mother's only sister is Priya's maternal aunt.",
+      "The girl's mother is Priya's maternal aunt.",
+      "Therefore, the girl is Priya's cousin."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Cousin",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Aman says, 'That boy is my sister's husband's brother.'",
+    "question": "How is Aman related to the boy?",
+    "reasoning_steps": [
+      "Aman's sister's husband is Aman's brother-in-law.",
+      "The brother-in-law's brother is also Aman's brother-in-law.",
+      "Therefore, the boy is Aman's brother-in-law."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Brother-in-law",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Neha says, 'His father is my mother's only brother.'",
+    "question": "How is Neha related to the boy?",
+    "reasoning_steps": [
+      "Neha's mother's only brother is Neha's maternal uncle.",
+      "The boy's father is Neha's maternal uncle.",
+      "Therefore, the boy is Neha's cousin."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Cousin",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Rahul says, 'That woman is my wife's father's only daughter.'",
+    "question": "How is Rahul related to the woman?",
+    "reasoning_steps": [
+      "Rahul's wife's father is Rahul's father-in-law.",
+      "The father-in-law's only daughter is Rahul's wife.",
+      "Therefore, the woman is Rahul's wife."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Husband",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Anita says, 'His mother is my father's sister.'",
+    "question": "How is Anita related to the boy?",
+    "reasoning_steps": [
+      "Anita's father's sister is Anita's paternal aunt.",
+      "The boy's mother is Anita's paternal aunt.",
+      "Therefore, the boy is Anita's cousin."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Cousin",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Vikram says, 'That girl is my brother's daughter's only aunt.'",
+    "question": "How is Vikram related to the girl?",
+    "reasoning_steps": [
+      "Vikram's brother's daughter is Vikram's niece.",
+      "The niece's only aunt could be Vikram's sister or Vikram's brother's wife.",
+      "Since Vikram refers to 'that girl' as someone else, it must be Vikram's sister.",
+      "Therefore, the girl is Vikram's sister."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Sonia says, 'His father is my husband's only brother.'",
+    "question": "How is Sonia related to the boy?",
+    "reasoning_steps": [
+      "Sonia's husband's only brother is Sonia's brother-in-law.",
+      "The boy's father is Sonia's brother-in-law.",
+      "Therefore, the boy is Sonia's nephew."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Aunt",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Raj says, 'That man is my sister's mother's son.'",
+    "question": "How is Raj related to the man?",
+    "reasoning_steps": [
+      "Raj's sister's mother is Raj's mother.",
+      "Raj's mother's son could be Raj or his brother.",
+      "Since Raj refers to 'that man' as someone else, it must be Raj's brother.",
+      "Therefore, the man is Raj's brother."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Pooja says, 'Her father is my mother's husband's brother.'",
+    "question": "How is Pooja related to the girl?",
+    "reasoning_steps": [
+      "Pooja's mother's husband is Pooja's father.",
+      "Pooja's father's brother is Pooja's paternal uncle.",
+      "The girl's father is Pooja's paternal uncle.",
+      "Therefore, the girl is Pooja's cousin."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Cousin",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Arjun says, 'That boy is my father's only daughter's brother.'",
+    "question": "How is Arjun related to the boy?",
+    "reasoning_steps": [
+      "Arjun's father's only daughter is Arjun's sister.",
+      "Arjun's sister's brother could be Arjun or another brother.",
+      "Since Arjun refers to 'that boy' as someone else, it must be Arjun's brother.",
+      "Therefore, the boy is Arjun's brother."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Meera says, 'His mother is my brother's wife.'",
+    "question": "How is Meera related to the boy?",
+    "reasoning_steps": [
+      "Meera's brother's wife is Meera's sister-in-law.",
+      "The boy's mother is Meera's sister-in-law.",
+      "Therefore, the boy is Meera's nephew."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Aunt",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Karan says, 'That woman is my mother's daughter's mother.'",
+    "question": "How is Karan related to the woman?",
+    "reasoning_steps": [
+      "Karan's mother's daughter could be Karan's sister or Karan himself if female.",
+      "Since Karan is male, it must be Karan's sister.",
+      "Karan's sister's mother is Karan's mother.",
+      "Therefore, the woman is Karan's mother."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Son",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Sunita says, 'His father is my daughter's grandfather.'",
+    "question": "How is Sunita related to the boy?",
+    "reasoning_steps": [
+      "Sunita's daughter's grandfather is Sunita's father.",
+      "The boy's father is Sunita's father.",
+      "Therefore, the boy is Sunita's brother."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Sister",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Ravi says, 'That man is my wife's brother's father.'",
+    "question": "How is Ravi related to the man?",
+    "reasoning_steps": [
+      "Ravi's wife's brother is Ravi's brother-in-law.",
+      "The brother-in-law's father is Ravi's wife's father.",
+      "Therefore, the man is Ravi's father-in-law."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Son-in-law",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "A man says, 'She is my wife's husband's mother.'",
+    "question": "How is the man related to the woman?",
+    "reasoning_steps": [
+      "The man's wife's husband is the man himself.",
+      "The man's mother is the woman being referred to.",
+      "Therefore, the woman is the man's mother."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Son",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A woman says, 'He is my father's only daughter's husband.'",
+    "question": "How is the woman related to the man?",
+    "reasoning_steps": [
+      "The woman's father's only daughter is the woman herself.",
+      "The woman's husband is the man being referred to.",
+      "Therefore, the man is the woman's husband."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Wife",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A person says, 'That boy is my mother's only son's son.'",
+    "question": "How is the person related to the boy?",
+    "reasoning_steps": [
+      "The person's mother's only son is the person himself (if male) or the person's brother (if female).",
+      "Since the person refers to 'that boy' as someone else, the person must be female.",
+      "The person's brother's son is the person's nephew.",
+      "Therefore, the boy is the person's nephew."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Aunt",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A man points to a woman and says, 'She is my brother's mother's daughter.'",
+    "question": "How is the man related to the woman?",
+    "reasoning_steps": [
+      "The man's brother's mother is the man's mother.",
+      "The man's mother's daughter could be the man's sister or the man himself if female.",
+      "Since the man is male and refers to 'she', the woman must be his sister.",
+      "Therefore, the woman is the man's sister."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A woman says, 'He is my daughter's father's father.'",
+    "question": "How is the woman related to the man?",
+    "reasoning_steps": [
+      "The woman's daughter's father is the woman's husband.",
+      "The woman's husband's father is the woman's father-in-law.",
+      "Therefore, the man is the woman's father-in-law."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Daughter-in-law",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A person says, 'That girl is my father's sister's granddaughter.'",
+    "question": "How is the person related to the girl?",
+    "reasoning_steps": [
+      "The person's father's sister is the person's paternal aunt.",
+      "The paternal aunt's granddaughter could be the person's cousin's daughter or the person's sibling's daughter.",
+      "Since the person refers to 'that girl' as someone else, the girl is likely the person's cousin's daughter.",
+      "Therefore, the girl is the person's cousin once removed."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Cousin once removed",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A man says, 'She is my son's mother's mother.'",
+    "question": "How is the man related to the woman?",
+    "reasoning_steps": [
+      "The man's son's mother is the man's wife.",
+      "The man's wife's mother is the man's mother-in-law.",
+      "Therefore, the woman is the man's mother-in-law."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Son-in-law",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A woman says, 'He is my husband's wife's brother.'",
+    "question": "How is the woman related to the man?",
+    "reasoning_steps": [
+      "The woman's husband's wife is the woman herself.",
+      "The woman's brother is the man being referred to.",
+      "Therefore, the man is the woman's brother."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Sister",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A person says, 'That man is my sister's father's son.'",
+    "question": "How is the person related to the man?",
+    "reasoning_steps": [
+      "The person's sister's father is the person's father.",
+      "The person's father's son could be the person (if male) or the person's brother.",
+      "Since the person refers to 'that man' as someone else, the person must be female.",
+      "Therefore, the man is the person's brother."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Sister",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A man says, 'She is my wife's daughter's grandmother.'",
+    "question": "How is the man related to the woman?",
+    "reasoning_steps": [
+      "The man's wife's daughter could be the man's daughter or the wife's daughter from previous marriage.",
+      "The daughter's grandmother could be the man's mother or the wife's mother.",
+      "Since no specification is given, and considering typical family structures, the woman is likely the wife's mother.",
+      "Therefore, the woman is the man's mother-in-law."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Son-in-law",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A woman says, 'He is my brother's sister's husband.'",
+    "question": "How is the woman related to the man?",
+    "reasoning_steps": [
+      "The woman's brother's sister is the woman herself.",
+      "The woman's husband is the man being referred to.",
+      "Therefore, the man is the woman's husband."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Wife",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A person says, 'That boy is my mother's father's great-grandson.'",
+    "question": "How is the person related to the boy?",
+    "reasoning_steps": [
+      "The person's mother's father is the person's maternal grandfather.",
+      "The maternal grandfather's great-grandson could be the person's son or the person's sibling's grandson.",
+      "Since the person refers to 'that boy' as someone else, it's likely the person's sibling's grandson.",
+      "Therefore, the boy is the person's great-nephew."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Great-aunt/Great-uncle",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A man says, 'She is my daughter's brother's sister.'",
+    "question": "How is the man related to the woman?",
+    "reasoning_steps": [
+      "The man's daughter's brother is the man's son.",
+      "The man's son's sister is the man's daughter.",
+      "Therefore, the woman is the man's daughter."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Father",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A woman says, 'He is my mother's husband's daughter's son.'",
+    "question": "How is the woman related to the man?",
+    "reasoning_steps": [
+      "The woman's mother's husband is the woman's father.",
+      "The woman's father's daughter is the woman herself.",
+      "The woman's son is the man being referred to.",
+      "Therefore, the man is the woman's son."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Mother",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A person says, 'That woman is my father's wife's husband's daughter.'",
+    "question": "How is the person related to the woman?",
+    "reasoning_steps": [
+      "The person's father's wife is the person's mother.",
+      "The person's mother's husband is the person's father.",
+      "The person's father's daughter could be the person (if female) or the person's sister.",
+      "Since the person refers to 'that woman' as someone else, the person must be male.",
+      "Therefore, the woman is the person's sister."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Brother",
+    "final_answer_correct": 1
+  }
+]
