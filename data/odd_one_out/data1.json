@@ -1,0 +1,1920 @@
+[
+  {
+    "context": "Identify the odd one out in a group of animals based on biological classification.",
+    "question": "Which of the following is the odd one out? Lion, Tiger, Cheetah, Wolf",
+    "reasoning_steps": [
+      "Lion, Tiger, and Cheetah are felines (wild cats) belonging to the Felidae family.",
+      "Wolf is a canine belonging to the Canidae family.",
+      "Therefore, Wolf is different from the others in biological classification."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Wolf",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that does not belong in a group of plants and flowers.",
+    "question": "Rose, Tulip, Lotus, Apple",
+    "reasoning_steps": [
+      "Rose, Tulip, and Lotus are types of flowers.",
+      "Apple is a fruit, not a flower.",
+      "Thus, Apple does not belong to the group of flowers."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Apple",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the odd number among prime numbers.",
+    "question": "7, 13, 21, 17",
+    "reasoning_steps": [
+      "7 is a prime number (divisible only by 1 and itself).",
+      "13 is a prime number (divisible only by 1 and itself).",
+      "17 is a prime number (divisible only by 1 and itself).",
+      "21 is not a prime number (divisible by 3 and 7).",
+      "Therefore, 21 is the odd one out."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "21",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that does not belong among eating utensils.",
+    "question": "Spoon, Fork, Knife, Plate",
+    "reasoning_steps": [
+      "Spoon is used for eating liquid or semi-liquid foods.",
+      "Fork is used for picking up solid foods.",
+      "Knife is used for cutting foods.",
+      "Plate is used for serving food but not for eating directly.",
+      "Hence, Plate does not belong with the eating utensils."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Plate",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the odd person out among scientists and a literary figure.",
+    "question": "Einstein, Newton, Tesla, Shakespeare",
+    "reasoning_steps": [
+      "Einstein was a physicist known for theory of relativity.",
+      "Newton was a physicist and mathematician known for laws of motion.",
+      "Tesla was an inventor and electrical engineer.",
+      "Shakespeare was a playwright and poet, not a scientist.",
+      "Shakespeare does not belong to the scientific group."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Shakespeare",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the shape that differs in dimension from the others.",
+    "question": "Square, Rectangle, Cube, Circle",
+    "reasoning_steps": [
+      "Square is a two-dimensional shape with four equal sides.",
+      "Rectangle is a two-dimensional shape with four sides.",
+      "Circle is a two-dimensional curved shape.",
+      "Cube is a three-dimensional shape with six square faces.",
+      "Thus, Cube is different from the others in dimensionality."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Cube",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the celestial body that is not a planet.",
+    "question": "Mercury, Moon, Venus, Earth",
+    "reasoning_steps": [
+      "Mercury is a planet in our solar system.",
+      "Venus is a planet in our solar system.",
+      "Earth is a planet in our solar system.",
+      "Moon is a natural satellite that orbits Earth, not a planet.",
+      "Moon is different from the others."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Moon",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not an abstract quality or virtue.",
+    "question": "Justice, Honesty, Iron, Courage",
+    "reasoning_steps": [
+      "Justice is an abstract concept of fairness and moral rightness.",
+      "Honesty is an abstract moral quality of truthfulness.",
+      "Courage is an abstract virtue of bravery.",
+      "Iron is a tangible metal element, not an abstract quality.",
+      "Iron is the odd one out."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Iron",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the activity that is not primarily physical exercise.",
+    "question": "Running, Swimming, Skating, Reading",
+    "reasoning_steps": [
+      "Running is a physical activity that involves cardiovascular exercise.",
+      "Swimming is a physical activity that works the entire body.",
+      "Skating is a physical activity requiring balance and movement.",
+      "Reading is a mental activity that does not involve physical exertion.",
+      "Hence, Reading is different from the physical activities."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Reading",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the pair where the relationship between items is different from others.",
+    "question": "Pen : Write, Knife : Cut, Spoon : Eat, Book : Read",
+    "reasoning_steps": [
+      "Pen is directly used for writing - direct tool-action relationship.",
+      "Knife is directly used for cutting - direct tool-action relationship.",
+      "Book is directly used for reading - direct object-action relationship.",
+      "Spoon is used with food for eating, but not directly 'to eat' - indirect relationship.",
+      "Thus, Spoon : Eat has a different type of relationship."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Spoon : Eat",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the animal that is not commonly domesticated or farmed.",
+    "question": "Chicken, Snake, Cow, Tiger",
+    "reasoning_steps": [
+      "Chicken is commonly domesticated for eggs and meat.",
+      "Cow is commonly domesticated for milk, meat, and labor.",
+      "Tiger, while sometimes kept in captivity, is not typically domesticated.",
+      "Snake is wild and not typically domesticated or farmed.",
+      "Snake is the odd one out as least likely to be domesticated."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Snake",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the pair that is not a standard financial accounting concept pair.",
+    "question": "Assets : Liabilities, Debit : Credit, Income : Expenditure, Advantage : Profit",
+    "reasoning_steps": [
+      "Assets and Liabilities are fundamental accounting equation components.",
+      "Debit and Credit are standard accounting entry terms.",
+      "Income and Expenditure are standard financial statement categories.",
+      "Advantage and Profit are not standard paired accounting concepts.",
+      "Hence, Advantage : Profit is different from the established financial pairs."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Advantage : Profit",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the letter group which does not follow the alphabetical pattern of the others.",
+    "question": "MTF, SLE, RKD, UNG",
+    "reasoning_steps": [
+      "MTF follows pattern: M-1=L, T-1=S, F+1=G (but F is last, so wraps?)",
+      "RKD follows pattern: R-1=Q, K-1=J, D+1=E",
+      "UNG follows pattern: U-1=T, N-1=M, G+1=H",
+      "SLE does not follow the consistent letter shift pattern of the others.",
+      "Therefore, SLE is the odd group."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "SLE",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a musical instrument.",
+    "question": "Sarangi, Telephone, Saxophone, Xylophone",
+    "reasoning_steps": [
+      "Sarangi is a traditional string musical instrument.",
+      "Saxophone is a wind musical instrument.",
+      "Xylophone is a percussion musical instrument.",
+      "Telephone is a communication device, not a musical instrument.",
+      "Telephone does not belong with the musical instruments."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Telephone",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the organic material not produced by animals.",
+    "question": "Wool, Feather, Hair, Grass",
+    "reasoning_steps": [
+      "Wool is produced by sheep and other animals.",
+      "Feather is produced by birds.",
+      "Hair is produced by mammals.",
+      "Grass is produced by plants through photosynthesis.",
+      "Grass is different from the animal-produced materials."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Grass",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the substance that is not a pure chemical element.",
+    "question": "Hydrogen, Oxygen, Carbon, Brass",
+    "reasoning_steps": [
+      "Hydrogen is a chemical element with atomic number 1.",
+      "Oxygen is a chemical element with atomic number 8.",
+      "Carbon is a chemical element with atomic number 6.",
+      "Brass is an alloy of copper and zinc, not a pure element.",
+      "Brass does not belong with the pure elements."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Brass",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the country that is not landlocked.",
+    "question": "Myanmar, Bangladesh, Bhutan, Thailand",
+    "reasoning_steps": [
+      "Myanmar has coastline along Bay of Bengal and Andaman Sea.",
+      "Bangladesh has coastline along Bay of Bengal.",
+      "Bhutan is completely landlocked with no coastline.",
+      "Thailand has extensive coastline along Gulf of Thailand and Andaman Sea.",
+      "Bhutan is the only landlocked country among these options."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Bhutan",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the number that is not a prime number.",
+    "question": "19, 23, 29, 39",
+    "reasoning_steps": [
+      "19 is a prime number (divisible only by 1 and 19).",
+      "23 is a prime number (divisible only by 1 and 23).",
+      "29 is a prime number (divisible only by 1 and 29).",
+      "39 is not a prime number (divisible by 3 and 13).",
+      "39 is the odd one out."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "39",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the pair where the first item is not a living organism or its product.",
+    "question": "Gold - Chemical, Carrot - Vegetable, Rose - Flower, Apple - Fruit",
+    "reasoning_steps": [
+      "Carrot is a living plant classified as vegetable.",
+      "Rose is a living plant classified as flower.",
+      "Apple is a living plant product classified as fruit.",
+      "Gold is a non-living metal element, not a living organism.",
+      "Gold - Chemical is different from the living organism pairs."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Gold - Chemical",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the person not primarily known as a mathematician.",
+    "question": "Fibonacci, Pascal, Newton, Pythagoras",
+    "reasoning_steps": [
+      "Fibonacci was a mathematician known for Fibonacci sequence.",
+      "Pascal was a mathematician known for Pascal's triangle.",
+      "Pythagoras was a mathematician known for Pythagorean theorem.",
+      "Newton was primarily a physicist known for laws of motion and gravity.",
+      "Newton does not belong to the primarily mathematical group."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Newton",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "Identify the item that is not a type of tree.",
+    "question": "Oak, Maple, Pine, Rose",
+    "reasoning_steps": [
+      "Oak is a type of deciduous tree.",
+      "Maple is a type of tree known for its distinctive leaves.",
+      "Pine is a type of coniferous tree.",
+      "Rose is a flowering shrub, not a tree.",
+      "Therefore, Rose is the odd one out."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Rose",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the color that is not a primary color.",
+    "question": "Red, Blue, Green, Yellow",
+    "reasoning_steps": [
+      "Red is a primary color in both RGB and RYB color models.",
+      "Blue is a primary color in both RGB and RYB color models.",
+      "Yellow is a primary color in the RYB color model.",
+      "Green is a secondary color created by mixing blue and yellow.",
+      "Green is different from the primary colors."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Green",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the animal that is not a mammal.",
+    "question": "Dolphin, Bat, Penguin, Whale",
+    "reasoning_steps": [
+      "Dolphin is a marine mammal.",
+      "Bat is a flying mammal.",
+      "Whale is a marine mammal.",
+      "Penguin is a bird, not a mammal.",
+      "Penguin does not belong with the mammals."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Penguin",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the continent that is not primarily in the Southern Hemisphere.",
+    "question": "Australia, Antarctica, Africa, Europe",
+    "reasoning_steps": [
+      "Australia is entirely in the Southern Hemisphere.",
+      "Antarctica is centered around the South Pole.",
+      "Africa spans both hemispheres but has significant Southern Hemisphere territory.",
+      "Europe is almost entirely in the Northern Hemisphere.",
+      "Europe is different from the others."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Europe",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the programming language that is not object-oriented.",
+    "question": "Java, Python, C++, C",
+    "reasoning_steps": [
+      "Java is an object-oriented programming language.",
+      "Python is an object-oriented programming language.",
+      "C++ is an object-oriented programming language.",
+      "C is a procedural programming language, not object-oriented.",
+      "C is the odd one out."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "C",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the metal that is not ferromagnetic.",
+    "question": "Iron, Nickel, Cobalt, Copper",
+    "reasoning_steps": [
+      "Iron is strongly ferromagnetic.",
+      "Nickel is ferromagnetic.",
+      "Cobalt is ferromagnetic.",
+      "Copper is not ferromagnetic; it's diamagnetic.",
+      "Copper does not belong with the ferromagnetic metals."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Copper",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the sport that is not typically played with a ball.",
+    "question": "Soccer, Tennis, Swimming, Basketball",
+    "reasoning_steps": [
+      "Soccer is played with a ball.",
+      "Tennis is played with a ball.",
+      "Basketball is played with a ball.",
+      "Swimming is a water sport that doesn't involve a ball.",
+      "Swimming is different from the ball sports."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Swimming",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the fruit that is not a citrus fruit.",
+    "question": "Orange, Lemon, Grape, Lime",
+    "reasoning_steps": [
+      "Orange is a citrus fruit.",
+      "Lemon is a citrus fruit.",
+      "Lime is a citrus fruit.",
+      "Grape is a berry fruit, not citrus.",
+      "Grape is the odd one out."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Grape",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the body part that is not an internal organ.",
+    "question": "Heart, Liver, Skin, Lungs",
+    "reasoning_steps": [
+      "Heart is an internal organ that pumps blood.",
+      "Liver is an internal organ that processes nutrients.",
+      "Lungs are internal organs for respiration.",
+      "Skin is the external covering of the body, not an internal organ.",
+      "Skin does not belong with the internal organs."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Skin",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the vehicle that is not primarily air-based.",
+    "question": "Airplane, Helicopter, Submarine, Glider",
+    "reasoning_steps": [
+      "Airplane is an air-based vehicle.",
+      "Helicopter is an air-based vehicle.",
+      "Glider is an air-based vehicle.",
+      "Submarine is a water-based vehicle.",
+      "Submarine is different from the air vehicles."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Submarine",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the measurement unit that is not for time.",
+    "question": "Second, Minute, Meter, Hour",
+    "reasoning_steps": [
+      "Second is a unit of time.",
+      "Minute is a unit of time.",
+      "Hour is a unit of time.",
+      "Meter is a unit of length, not time.",
+      "Meter is the odd one out."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Meter",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the profession that does not primarily work in healthcare.",
+    "question": "Doctor, Nurse, Teacher, Pharmacist",
+    "reasoning_steps": [
+      "Doctor works in healthcare diagnosing and treating patients.",
+      "Nurse works in healthcare providing patient care.",
+      "Pharmacist works in healthcare dispensing medications.",
+      "Teacher works in education, not healthcare.",
+      "Teacher does not belong with the healthcare professionals."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Teacher",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a type of bread.",
+    "question": "Baguette, Croissant, Sourdough, Omelette",
+    "reasoning_steps": [
+      "Baguette is a type of French bread.",
+      "Croissant is a type of pastry bread.",
+      "Sourdough is a type of bread made with fermented dough.",
+      "Omelette is an egg dish, not bread.",
+      "Omelette is different from the bread items."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Omelette",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the bird that cannot fly.",
+    "question": "Eagle, Sparrow, Ostrich, Hawk",
+    "reasoning_steps": [
+      "Eagle is a bird of prey that can fly.",
+      "Sparrow is a small bird that can fly.",
+      "Hawk is a bird of prey that can fly.",
+      "Ostrich is a flightless bird.",
+      "Ostrich is the odd one out."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Ostrich",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the season that is not one of the four main seasons.",
+    "question": "Spring, Summer, Autumn, Monsoon",
+    "reasoning_steps": [
+      "Spring is one of the four main seasons.",
+      "Summer is one of the four main seasons.",
+      "Autumn is one of the four main seasons.",
+      "Monsoon is a weather pattern, not one of the four main seasons.",
+      "Monsoon does not belong with the main seasons."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Monsoon",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the language that is not Romance language.",
+    "question": "Spanish, French, German, Italian",
+    "reasoning_steps": [
+      "Spanish is a Romance language derived from Latin.",
+      "French is a Romance language derived from Latin.",
+      "Italian is a Romance language derived from Latin.",
+      "German is a Germanic language, not Romance.",
+      "German is different from the Romance languages."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "German",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the element that is not a noble gas.",
+    "question": "Helium, Neon, Argon, Chlorine",
+    "reasoning_steps": [
+      "Helium is a noble gas with full valence shell.",
+      "Neon is a noble gas with full valence shell.",
+      "Argon is a noble gas with full valence shell.",
+      "Chlorine is a halogen, not a noble gas.",
+      "Chlorine does not belong with the noble gases."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Chlorine",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the currency that is not used in Europe.",
+    "question": "Euro, Pound, Yen, Franc",
+    "reasoning_steps": [
+      "Euro is used in many European countries.",
+      "Pound is used in the United Kingdom.",
+      "Franc is used in Switzerland.",
+      "Yen is used in Japan, which is in Asia.",
+      "Yen is different from the European currencies."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Yen",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the tool that is not used for cutting.",
+    "question": "Saw, Axe, Hammer, Knife",
+    "reasoning_steps": [
+      "Saw is used for cutting wood and other materials.",
+      "Axe is used for cutting wood.",
+      "Knife is used for cutting various materials.",
+      "Hammer is used for pounding, not cutting.",
+      "Hammer does not belong with the cutting tools."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Hammer",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the planet that is not a gas giant.",
+    "question": "Jupiter, Saturn, Earth, Uranus",
+    "reasoning_steps": [
+      "Jupiter is a gas giant planet.",
+      "Saturn is a gas giant planet.",
+      "Uranus is an ice giant, often grouped with gas giants.",
+      "Earth is a terrestrial planet with solid surface.",
+      "Earth is different from the gas giants."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Earth",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a dairy product.",
+    "question": "Milk, Cheese, Yogurt, Apple",
+    "reasoning_steps": [
+      "Milk is a dairy product from animals.",
+      "Cheese is a dairy product made from milk.",
+      "Yogurt is a dairy product made from fermented milk.",
+      "Apple is a fruit, not a dairy product.",
+      "Apple does not belong with the dairy products."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Apple",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the number that is not even.",
+    "question": "2, 8, 15, 24",
+    "reasoning_steps": [
+      "2 is an even number (divisible by 2).",
+      "8 is an even number (divisible by 2).",
+      "24 is an even number (divisible by 2).",
+      "15 is an odd number (not divisible by 2).",
+      "15 is the odd one out."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "15",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the clothing item that is not typically worn on feet.",
+    "question": "Socks, Shoes, Gloves, Boots",
+    "reasoning_steps": [
+      "Socks are worn on feet.",
+      "Shoes are worn on feet.",
+      "Boots are worn on feet.",
+      "Gloves are worn on hands, not feet.",
+      "Gloves do not belong with the footwear."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Gloves",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the musical genre that is not primarily instrumental.",
+    "question": "Classical, Jazz, Opera, Electronic",
+    "reasoning_steps": [
+      "Classical music often features instrumental compositions.",
+      "Jazz music frequently features instrumental performances.",
+      "Electronic music is primarily instrumental.",
+      "Opera is primarily vocal with singing as the main focus.",
+      "Opera is different from the primarily instrumental genres."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Opera",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the animal that is not a reptile.",
+    "question": "Snake, Lizard, Turtle, Frog",
+    "reasoning_steps": [
+      "Snake is a reptile.",
+      "Lizard is a reptile.",
+      "Turtle is a reptile.",
+      "Frog is an amphibian, not a reptile.",
+      "Frog does not belong with the reptiles."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Frog",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a type of precipitation.",
+    "question": "Rain, Snow, Hail, Cloud",
+    "reasoning_steps": [
+      "Rain is a form of precipitation.",
+      "Snow is a form of precipitation.",
+      "Hail is a form of precipitation.",
+      "Cloud is not precipitation; it's a collection of water droplets.",
+      "Cloud is different from the precipitation forms."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Cloud",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the geometric shape that is not a polygon.",
+    "question": "Triangle, Square, Circle, Pentagon",
+    "reasoning_steps": [
+      "Triangle is a polygon with three sides.",
+      "Square is a polygon with four sides.",
+      "Pentagon is a polygon with five sides.",
+      "Circle is a curved shape, not a polygon.",
+      "Circle is the odd one out."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Circle",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the beverage that is not typically served hot.",
+    "question": "Coffee, Tea, Hot Chocolate, Soda",
+    "reasoning_steps": [
+      "Coffee is typically served hot.",
+      "Tea is typically served hot.",
+      "Hot Chocolate is served hot.",
+      "Soda is typically served cold.",
+      "Soda is different from the hot beverages."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Soda",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a form of energy.",
+    "question": "Solar, Wind, Coal, Nuclear",
+    "reasoning_steps": [
+      "Solar is a form of renewable energy.",
+      "Wind is a form of renewable energy.",
+      "Nuclear is a form of energy from atomic reactions.",
+      "Coal is a fuel source, not a form of energy itself.",
+      "Coal is different from the energy forms."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Coal",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the literary work that is not a play.",
+    "question": "Hamlet, Macbeth, Romeo and Juliet, Moby Dick",
+    "reasoning_steps": [
+      "Hamlet is a play by Shakespeare.",
+      "Macbeth is a play by Shakespeare.",
+      "Romeo and Juliet is a play by Shakespeare.",
+      "Moby Dick is a novel by Herman Melville, not a play.",
+      "Moby Dick does not belong with the plays."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Moby Dick",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "Identify the item that is not a gemstone.",
+    "question": "Diamond, Ruby, Pearl, Emerald",
+    "reasoning_steps": [
+      "Diamond is a precious gemstone formed from carbon.",
+      "Ruby is a precious gemstone, a variety of corundum.",
+      "Emerald is a precious gemstone, a variety of beryl.",
+      "Pearl is an organic gemstone produced by mollusks, not a mineral.",
+      "Therefore, Pearl is the odd one out."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Pearl",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the programming language that is not primarily used for web development.",
+    "question": "JavaScript, Python, HTML, PHP",
+    "reasoning_steps": [
+      "JavaScript is primarily used for web development and client-side scripting.",
+      "PHP is primarily used for web development and server-side scripting.",
+      "HTML is a markup language used for creating web pages.",
+      "Python is a general-purpose programming language used in various domains beyond web development.",
+      "Python is different from the web-focused technologies."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Python",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the musical instrument that is not string-based.",
+    "question": "Violin, Guitar, Piano, Trumpet",
+    "reasoning_steps": [
+      "Violin is a string instrument played with a bow.",
+      "Guitar is a string instrument played by plucking or strumming.",
+      "Piano is a string instrument where hammers strike strings.",
+      "Trumpet is a brass wind instrument, not string-based.",
+      "Trumpet does not belong with the string instruments."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Trumpet",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the country that is not in South America.",
+    "question": "Brazil, Argentina, Mexico, Chile",
+    "reasoning_steps": [
+      "Brazil is located in South America.",
+      "Argentina is located in South America.",
+      "Chile is located in South America.",
+      "Mexico is located in North America.",
+      "Mexico is different from the South American countries."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Mexico",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the animal that is not a marsupial.",
+    "question": "Kangaroo, Koala, Opossum, Panda",
+    "reasoning_steps": [
+      "Kangaroo is a marsupial with a pouch for carrying young.",
+      "Koala is a marsupial with a pouch for carrying young.",
+      "Opossum is a marsupial with a pouch for carrying young.",
+      "Panda is a placental mammal, not a marsupial.",
+      "Panda does not belong with the marsupials."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Panda",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a social media platform.",
+    "question": "Facebook, Instagram, Twitter, Gmail",
+    "reasoning_steps": [
+      "Facebook is a social media platform for connecting with people.",
+      "Instagram is a social media platform for sharing photos and videos.",
+      "Twitter is a social media platform for microblogging and news.",
+      "Gmail is an email service, not primarily a social media platform.",
+      "Gmail is different from the social media platforms."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Gmail",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the element that is not a halogen.",
+    "question": "Fluorine, Chlorine, Bromine, Sodium",
+    "reasoning_steps": [
+      "Fluorine is a halogen in group 17 of the periodic table.",
+      "Chlorine is a halogen in group 17 of the periodic table.",
+      "Bromine is a halogen in group 17 of the periodic table.",
+      "Sodium is an alkali metal in group 1, not a halogen.",
+      "Sodium does not belong with the halogens."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Sodium",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the sport that is not played with a racket.",
+    "question": "Tennis, Badminton, Squash, Basketball",
+    "reasoning_steps": [
+      "Tennis is played with a racket to hit a ball.",
+      "Badminton is played with a racket to hit a shuttlecock.",
+      "Squash is played with a racket to hit a ball against walls.",
+      "Basketball is played with hands and a ball, no racket involved.",
+      "Basketball is different from the racket sports."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Basketball",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the literary genre that is not fiction.",
+    "question": "Science Fiction, Mystery, Biography, Fantasy",
+    "reasoning_steps": [
+      "Science Fiction is a genre of speculative fiction.",
+      "Mystery is a genre of fiction involving puzzles and crimes.",
+      "Fantasy is a genre of fiction with magical elements.",
+      "Biography is non-fiction, documenting a real person's life.",
+      "Biography does not belong with the fiction genres."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Biography",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the body part that is not part of the digestive system.",
+    "question": "Stomach, Liver, Heart, Intestines",
+    "reasoning_steps": [
+      "Stomach is part of the digestive system for food breakdown.",
+      "Liver is part of the digestive system for nutrient processing.",
+      "Intestines are part of the digestive system for absorption.",
+      "Heart is part of the circulatory system, not digestive system.",
+      "Heart is different from the digestive organs."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Heart",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a type of cloud.",
+    "question": "Cumulus, Stratus, Cirrus, Hurricane",
+    "reasoning_steps": [
+      "Cumulus is a type of cloud with fluffy, cotton-like appearance.",
+      "Stratus is a type of cloud forming uniform layers.",
+      "Cirrus is a type of high-altitude wispy cloud.",
+      "Hurricane is a weather system, not a type of cloud.",
+      "Hurricane does not belong with the cloud types."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Hurricane",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the number that is not a perfect square.",
+    "question": "16, 25, 30, 36",
+    "reasoning_steps": [
+      "16 is a perfect square (4 × 4 = 16).",
+      "25 is a perfect square (5 × 5 = 25).",
+      "36 is a perfect square (6 × 6 = 36).",
+      "30 is not a perfect square (no integer squared equals 30).",
+      "30 is the odd one out."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "30",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the animal that is not nocturnal.",
+    "question": "Owl, Bat, Raccoon, Eagle",
+    "reasoning_steps": [
+      "Owl is primarily nocturnal, hunting at night.",
+      "Bat is primarily nocturnal, active during night hours.",
+      "Raccoon is primarily nocturnal, foraging at night.",
+      "Eagle is diurnal, active during daylight hours.",
+      "Eagle does not belong with the nocturnal animals."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Eagle",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a type of dance.",
+    "question": "Ballet, Salsa, Tango, Novel",
+    "reasoning_steps": [
+      "Ballet is a classical form of dance.",
+      "Salsa is a Latin partner dance.",
+      "Tango is a passionate partner dance.",
+      "Novel is a literary form, not a type of dance.",
+      "Novel is different from the dance forms."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Novel",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the metal that is not precious.",
+    "question": "Gold, Silver, Platinum, Iron",
+    "reasoning_steps": [
+      "Gold is a precious metal valued for jewelry and investment.",
+      "Silver is a precious metal used in jewelry and industry.",
+      "Platinum is a precious metal rarer than gold.",
+      "Iron is a common industrial metal, not considered precious.",
+      "Iron does not belong with the precious metals."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Iron",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the planet that is not visible to naked eye from Earth.",
+    "question": "Venus, Mars, Jupiter, Neptune",
+    "reasoning_steps": [
+      "Venus is easily visible to naked eye as morning/evening star.",
+      "Mars is visible to naked eye with reddish appearance.",
+      "Jupiter is visible to naked eye as bright white dot.",
+      "Neptune is not visible to naked eye and requires telescope.",
+      "Neptune is different from the visible planets."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Neptune",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a programming paradigm.",
+    "question": "Object-Oriented, Functional, Procedural, Keyboard",
+    "reasoning_steps": [
+      "Object-Oriented is a programming paradigm based on objects.",
+      "Functional is a programming paradigm based on functions.",
+      "Procedural is a programming paradigm based on procedures.",
+      "Keyboard is an input device, not a programming paradigm.",
+      "Keyboard does not belong with the programming paradigms."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Keyboard",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the fruit that is not typically red when ripe.",
+    "question": "Apple, Strawberry, Banana, Cherry",
+    "reasoning_steps": [
+      "Apple is typically red when ripe (many varieties).",
+      "Strawberry is red when ripe.",
+      "Cherry is red when ripe.",
+      "Banana is yellow when ripe, not red.",
+      "Banana is different from the red fruits."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Banana",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the scientist who is not a physicist.",
+    "question": "Albert Einstein, Marie Curie, Charles Darwin, Stephen Hawking",
+    "reasoning_steps": [
+      "Albert Einstein was a theoretical physicist.",
+      "Marie Curie was a physicist and chemist.",
+      "Stephen Hawking was a theoretical physicist.",
+      "Charles Darwin was a naturalist and biologist, not a physicist.",
+      "Charles Darwin does not belong with the physicists."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Charles Darwin",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a data structure.",
+    "question": "Array, Linked List, Stack, Monitor",
+    "reasoning_steps": [
+      "Array is a fundamental data structure for storing elements.",
+      "Linked List is a linear data structure with nodes.",
+      "Stack is a linear data structure with LIFO principle.",
+      "Monitor is a computer display, not a data structure.",
+      "Monitor is different from the data structures."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Monitor",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the animal that is not a predator.",
+    "question": "Lion, Eagle, Shark, Deer",
+    "reasoning_steps": [
+      "Lion is a predator that hunts other animals for food.",
+      "Eagle is a predator that hunts small animals and fish.",
+      "Shark is a predator that hunts marine life.",
+      "Deer is a herbivore that eats plants, not a predator.",
+      "Deer does not belong with the predators."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Deer",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a type of network topology.",
+    "question": "Star, Bus, Ring, Router",
+    "reasoning_steps": [
+      "Star is a network topology with central connection point.",
+      "Bus is a network topology with single backbone cable.",
+      "Ring is a network topology with circular connection.",
+      "Router is a networking device, not a topology.",
+      "Router is different from the network topologies."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Router",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the continent that does not touch the Pacific Ocean.",
+    "question": "Asia, Australia, Africa, North America",
+    "reasoning_steps": [
+      "Asia has extensive coastline along the Pacific Ocean.",
+      "Australia is surrounded by the Pacific and Indian Oceans.",
+      "North America has western coastline along the Pacific Ocean.",
+      "Africa does not border the Pacific Ocean.",
+      "Africa is different from the Pacific-bordering continents."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Africa",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a type of artificial intelligence.",
+    "question": "Machine Learning, Neural Networks, Natural Language Processing, Spreadsheet",
+    "reasoning_steps": [
+      "Machine Learning is a branch of artificial intelligence.",
+      "Neural Networks are AI systems inspired by human brain.",
+      "Natural Language Processing is AI for understanding human language.",
+      "Spreadsheet is a data organization tool, not a type of AI.",
+      "Spreadsheet does not belong with the AI technologies."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Spreadsheet",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the musical period that is not from the classical era.",
+    "question": "Baroque, Classical, Romantic, Jazz",
+    "reasoning_steps": [
+      "Baroque is a musical period (1600-1750) before Classical.",
+      "Classical is a musical period (1750-1820).",
+      "Romantic is a musical period (1820-1900) after Classical.",
+      "Jazz is a 20th century musical genre, not a classical period.",
+      "Jazz is different from the classical music periods."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Jazz",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the animal that is not cold-blooded.",
+    "question": "Snake, Lizard, Frog, Whale",
+    "reasoning_steps": [
+      "Snake is a reptile and is cold-blooded.",
+      "Lizard is a reptile and is cold-blooded.",
+      "Frog is an amphibian and is cold-blooded.",
+      "Whale is a mammal and is warm-blooded.",
+      "Whale does not belong with the cold-blooded animals."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Whale",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a type of renewable energy.",
+    "question": "Solar, Wind, Hydroelectric, Coal",
+    "reasoning_steps": [
+      "Solar energy is renewable from sunlight.",
+      "Wind energy is renewable from wind power.",
+      "Hydroelectric energy is renewable from water flow.",
+      "Coal is a fossil fuel, not renewable energy.",
+      "Coal is different from the renewable energy sources."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Coal",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the programming concept that is not a loop structure.",
+    "question": "For loop, While loop, Do-while loop, If statement",
+    "reasoning_steps": [
+      "For loop is a looping structure for repeated execution.",
+      "While loop is a looping structure with condition check.",
+      "Do-while loop is a looping structure with post-condition check.",
+      "If statement is a conditional statement, not a loop.",
+      "If statement does not belong with the loop structures."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "If statement",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a type of mathematical function.",
+    "question": "Linear, Quadratic, Exponential, Dictionary",
+    "reasoning_steps": [
+      "Linear function has constant rate of change.",
+      "Quadratic function has parabolic graph.",
+      "Exponential function has rapid growth or decay.",
+      "Dictionary is a data structure, not a mathematical function.",
+      "Dictionary is different from the mathematical functions."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Dictionary",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "Identify the item that is not a type of cheese.",
+    "question": "Cheddar, Brie, Mozzarella, Tofu",
+    "reasoning_steps": [
+      "Cheddar is a type of hard cheese from England.",
+      "Brie is a soft French cheese.",
+      "Mozzarella is an Italian cheese used on pizza.",
+      "Tofu is a soy product, not a dairy-based cheese.",
+      "Therefore, Tofu is the odd one out."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Tofu",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the animal that is not a type of bear.",
+    "question": "Polar Bear, Grizzly Bear, Panda Bear, Koala Bear",
+    "reasoning_steps": [
+      "Polar Bear is a species of bear found in Arctic regions.",
+      "Grizzly Bear is a North American species of brown bear.",
+      "Panda Bear is a bear species native to China.",
+      "Koala Bear is not actually a bear - it's a marsupial.",
+      "Koala Bear does not belong with the true bears."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Koala Bear",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the programming language that is not statically typed.",
+    "question": "Java, C++, TypeScript, Python",
+    "reasoning_steps": [
+      "Java is statically typed - types are checked at compile time.",
+      "C++ is statically typed with strong type checking.",
+      "TypeScript is statically typed with type annotations.",
+      "Python is dynamically typed - types are checked at runtime.",
+      "Python is different from the statically typed languages."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Python",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the country that is not in Scandinavia.",
+    "question": "Sweden, Norway, Denmark, Finland",
+    "reasoning_steps": [
+      "Sweden is a Scandinavian country.",
+      "Norway is a Scandinavian country.",
+      "Denmark is a Scandinavian country.",
+      "Finland is considered Nordic but not geographically Scandinavian.",
+      "Finland is different from the Scandinavian countries."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Finland",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a search engine.",
+    "question": "Google, Bing, DuckDuckGo, Wikipedia",
+    "reasoning_steps": [
+      "Google is a search engine for finding web content.",
+      "Bing is Microsoft's search engine.",
+      "DuckDuckGo is a privacy-focused search engine.",
+      "Wikipedia is an online encyclopedia, not a search engine.",
+      "Wikipedia does not belong with the search engines."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Wikipedia",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the animal that is not a primate.",
+    "question": "Chimpanzee, Gorilla, Lemur, Dolphin",
+    "reasoning_steps": [
+      "Chimpanzee is a primate with high intelligence.",
+      "Gorilla is the largest primate.",
+      "Lemur is a primate native to Madagascar.",
+      "Dolphin is a marine mammal, not a primate.",
+      "Dolphin does not belong with the primates."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Dolphin",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the element that is not a transition metal.",
+    "question": "Iron, Copper, Silver, Calcium",
+    "reasoning_steps": [
+      "Iron is a transition metal in group 8.",
+      "Copper is a transition metal in group 11.",
+      "Silver is a transition metal in group 11.",
+      "Calcium is an alkaline earth metal, not a transition metal.",
+      "Calcium does not belong with the transition metals."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Calcium",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the sport that is not an Olympic event.",
+    "question": "Swimming, Athletics, Gymnastics, Cricket",
+    "reasoning_steps": [
+      "Swimming has been an Olympic sport since the first modern Games.",
+      "Athletics (track and field) is a core Olympic sport.",
+      "Gymnastics has been featured in every modern Olympics.",
+      "Cricket has only appeared briefly in the Olympics and is not regular.",
+      "Cricket is different from the regular Olympic sports."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Cricket",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the literary work that is not by Shakespeare.",
+    "question": "Hamlet, Macbeth, Romeo and Juliet, Paradise Lost",
+    "reasoning_steps": [
+      "Hamlet is a tragedy written by William Shakespeare.",
+      "Macbeth is a tragedy written by William Shakespeare.",
+      "Romeo and Juliet is a romance by William Shakespeare.",
+      "Paradise Lost is an epic poem by John Milton, not Shakespeare.",
+      "Paradise Lost does not belong with Shakespeare's works."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Paradise Lost",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the body part that is not in the respiratory system.",
+    "question": "Lungs, Trachea, Bronchi, Stomach",
+    "reasoning_steps": [
+      "Lungs are the main organs of the respiratory system.",
+      "Trachea (windpipe) carries air to the lungs.",
+      "Bronchi are airways that branch into the lungs.",
+      "Stomach is part of the digestive system, not respiratory.",
+      "Stomach is different from the respiratory organs."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Stomach",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a type of rock.",
+    "question": "Igneous, Sedimentary, Metamorphic, Mineral",
+    "reasoning_steps": [
+      "Igneous rock forms from cooled magma or lava.",
+      "Sedimentary rock forms from compressed sediments.",
+      "Metamorphic rock forms from existing rock under heat/pressure.",
+      "Mineral is a naturally occurring substance, not a rock type.",
+      "Mineral does not belong with the rock classifications."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Mineral",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the number that is not divisible by 3.",
+    "question": "12, 18, 22, 27",
+    "reasoning_steps": [
+      "12 is divisible by 3 (12 ÷ 3 = 4).",
+      "18 is divisible by 3 (18 ÷ 3 = 6).",
+      "27 is divisible by 3 (27 ÷ 3 = 9).",
+      "22 is not divisible by 3 (22 ÷ 3 = 7.333).",
+      "22 is the odd one out."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "22",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the animal that is not endangered.",
+    "question": "Giant Panda, Tiger, Elephant, Domestic Cat",
+    "reasoning_steps": [
+      "Giant Panda is an endangered species.",
+      "Tiger is an endangered big cat species.",
+      "Elephant is endangered due to poaching and habitat loss.",
+      "Domestic Cat is a common pet, not endangered.",
+      "Domestic Cat does not belong with the endangered animals."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Domestic Cat",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a type of painting style.",
+    "question": "Impressionism, Cubism, Renaissance, Sculpture",
+    "reasoning_steps": [
+      "Impressionism is a painting style focusing on light and color.",
+      "Cubism is a painting style with geometric forms.",
+      "Renaissance is a historical period and painting style.",
+      "Sculpture is a three-dimensional art form, not painting style.",
+      "Sculpture is different from the painting styles."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Sculpture",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the metal that is not magnetic.",
+    "question": "Iron, Nickel, Cobalt, Aluminum",
+    "reasoning_steps": [
+      "Iron is strongly magnetic.",
+      "Nickel is magnetic.",
+      "Cobalt is magnetic.",
+      "Aluminum is not magnetic.",
+      "Aluminum does not belong with the magnetic metals."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Aluminum",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the planet that does not have rings.",
+    "question": "Saturn, Jupiter, Uranus, Mars",
+    "reasoning_steps": [
+      "Saturn has prominent rings visible from Earth.",
+      "Jupiter has faint rings discovered by Voyager.",
+      "Uranus has dark rings discovered in 1977.",
+      "Mars does not have any ring system.",
+      "Mars is different from the ringed planets."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Mars",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a database management system.",
+    "question": "MySQL, PostgreSQL, MongoDB, Excel",
+    "reasoning_steps": [
+      "MySQL is a relational database management system.",
+      "PostgreSQL is an advanced open-source RDBMS.",
+      "MongoDB is a NoSQL document database.",
+      "Excel is a spreadsheet program, not a DBMS.",
+      "Excel does not belong with the database systems."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Excel",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the fruit that is not a berry botanically.",
+    "question": "Tomato, Banana, Grape, Strawberry",
+    "reasoning_steps": [
+      "Tomato is botanically a berry.",
+      "Banana is botanically a berry.",
+      "Grape is botanically a berry.",
+      "Strawberry is not a berry - it's an aggregate accessory fruit.",
+      "Strawberry is different from the botanical berries."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Strawberry",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the scientist who is not a chemist.",
+    "question": "Marie Curie, Dmitri Mendeleev, Louis Pasteur, Isaac Newton",
+    "reasoning_steps": [
+      "Marie Curie was a chemist and physicist.",
+      "Dmitri Mendeleev created the periodic table - a chemist.",
+      "Louis Pasteur was a chemist and microbiologist.",
+      "Isaac Newton was primarily a physicist and mathematician.",
+      "Isaac Newton does not belong with the chemists."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Isaac Newton",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a sorting algorithm.",
+    "question": "Bubble Sort, Quick Sort, Merge Sort, Binary Search",
+    "reasoning_steps": [
+      "Bubble Sort is a simple sorting algorithm.",
+      "Quick Sort is an efficient sorting algorithm.",
+      "Merge Sort is a divide-and-conquer sorting algorithm.",
+      "Binary Search is a search algorithm, not a sorting algorithm.",
+      "Binary Search is different from the sorting algorithms."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Binary Search",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the animal that is not a rodent.",
+    "question": "Mouse, Rat, Squirrel, Rabbit",
+    "reasoning_steps": [
+      "Mouse is a small rodent.",
+      "Rat is a medium-sized rodent.",
+      "Squirrel is a tree-dwelling rodent.",
+      "Rabbit is a lagomorph, not a rodent.",
+      "Rabbit does not belong with the rodents."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Rabbit",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a type of computer virus.",
+    "question": "Trojan Horse, Worm, Spyware, Firewall",
+    "reasoning_steps": [
+      "Trojan Horse is a type of malicious software.",
+      "Worm is a self-replicating malware.",
+      "Spyware is malware that spies on users.",
+      "Firewall is a security system, not a virus.",
+      "Firewall is different from the malware types."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Firewall",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the continent that does not have deserts.",
+    "question": "Africa, Asia, Australia, Europe",
+    "reasoning_steps": [
+      "Africa has the Sahara Desert, the world's largest hot desert.",
+      "Asia has the Gobi Desert and Arabian Desert.",
+      "Australia has the Great Victoria Desert.",
+      "Europe has no major deserts.",
+      "Europe is different from the desert-containing continents."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Europe",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a machine learning framework.",
+    "question": "TensorFlow, PyTorch, Scikit-learn, Apache",
+    "reasoning_steps": [
+      "TensorFlow is a machine learning framework by Google.",
+      "PyTorch is a machine learning framework by Facebook.",
+      "Scikit-learn is a machine learning library for Python.",
+      "Apache is a web server, not a machine learning framework.",
+      "Apache does not belong with the ML frameworks."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Apache",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the musical instrument that is not percussion.",
+    "question": "Drums, Xylophone, Piano, Violin",
+    "reasoning_steps": [
+      "Drums are percussion instruments struck with sticks or hands.",
+      "Xylophone is a percussion instrument with tuned bars.",
+      "Piano is technically a percussion instrument (hammers strike strings).",
+      "Violin is a string instrument played with a bow.",
+      "Violin does not belong with the percussion instruments."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Violin",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the animal that is not a carnivore.",
+    "question": "Lion, Tiger, Wolf, Cow",
+    "reasoning_steps": [
+      "Lion is a carnivorous big cat.",
+      "Tiger is a carnivorous big cat.",
+      "Wolf is a carnivorous canine.",
+      "Cow is a herbivore that eats grass and plants.",
+      "Cow does not belong with the carnivores."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Cow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a type of renewable resource.",
+    "question": "Solar Power, Wind Power, Geothermal, Natural Gas",
+    "reasoning_steps": [
+      "Solar Power is renewable energy from the sun.",
+      "Wind Power is renewable energy from wind.",
+      "Geothermal is renewable energy from Earth's heat.",
+      "Natural Gas is a fossil fuel, not renewable.",
+      "Natural Gas is different from the renewable resources."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Natural Gas",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the programming concept that is not a data type.",
+    "question": "Integer, String, Boolean, Variable",
+    "reasoning_steps": [
+      "Integer is a data type for whole numbers.",
+      "String is a data type for text.",
+      "Boolean is a data type for true/false values.",
+      "Variable is a container for data, not a data type itself.",
+      "Variable does not belong with the data types."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Variable",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a type of angle.",
+    "question": "Acute, Obtuse, Right, Parallel",
+    "reasoning_steps": [
+      "Acute angle is less than 90 degrees.",
+      "Obtuse angle is greater than 90 degrees but less than 180.",
+      "Right angle is exactly 90 degrees.",
+      "Parallel refers to lines, not a type of angle.",
+      "Parallel is different from the angle types."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Parallel",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "Identify the item that is not a type of nut.",
+    "question": "Almond, Walnut, Peanut, Bean",
+    "reasoning_steps": [
+      "Almond is a type of nut commonly eaten as snack.",
+      "Walnut is a tree nut with hard shell.",
+      "Peanut is technically a legume but commonly called a nut.",
+      "Bean is clearly a legume and not considered a nut.",
+      "Therefore, Bean is the odd one out."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Bean",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the animal that is not a type of whale.",
+    "question": "Blue Whale, Humpback Whale, Killer Whale, Dolphin",
+    "reasoning_steps": [
+      "Blue Whale is the largest species of whale.",
+      "Humpback Whale is known for its songs and acrobatics.",
+      "Killer Whale (Orca) is actually the largest dolphin species but classified as a whale.",
+      "Dolphin is a different marine mammal family from whales.",
+      "Dolphin does not belong with the whale species."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Dolphin",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the programming language that is not object-oriented.",
+    "question": "Ruby, Java, C#, Haskell",
+    "reasoning_steps": [
+      "Ruby is an object-oriented programming language.",
+      "Java is strongly object-oriented with classes and objects.",
+      "C# is object-oriented and developed by Microsoft.",
+      "Haskell is a functional programming language, not object-oriented.",
+      "Haskell is different from the object-oriented languages."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Haskell",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the country that is not in the European Union.",
+    "question": "Germany, France, Switzerland, Italy",
+    "reasoning_steps": [
+      "Germany is a founding member of the European Union.",
+      "France is a founding member of the European Union.",
+      "Italy is a founding member of the European Union.",
+      "Switzerland is not a member of the European Union.",
+      "Switzerland is different from the EU countries."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Switzerland",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a web browser.",
+    "question": "Chrome, Firefox, Safari, Photoshop",
+    "reasoning_steps": [
+      "Chrome is a web browser developed by Google.",
+      "Firefox is an open-source web browser.",
+      "Safari is Apple's web browser.",
+      "Photoshop is image editing software, not a web browser.",
+      "Photoshop does not belong with the web browsers."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Photoshop",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the animal that is not a type of big cat.",
+    "question": "Lion, Tiger, Leopard, Hyena",
+    "reasoning_steps": [
+      "Lion is a big cat known as the king of jungle.",
+      "Tiger is the largest big cat species.",
+      "Leopard is a big cat with distinctive spots.",
+      "Hyena is not a cat - it's in a different biological family.",
+      "Hyena does not belong with the big cats."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Hyena",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the element that is not a gas at room temperature.",
+    "question": "Hydrogen, Oxygen, Nitrogen, Mercury",
+    "reasoning_steps": [
+      "Hydrogen is a gas at room temperature.",
+      "Oxygen is a gas at room temperature.",
+      "Nitrogen is a gas at room temperature.",
+      "Mercury is a liquid metal at room temperature.",
+      "Mercury does not belong with the room temperature gases."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Mercury",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the sport that is not played on a court.",
+    "question": "Tennis, Basketball, Volleyball, Soccer",
+    "reasoning_steps": [
+      "Tennis is played on a tennis court.",
+      "Basketball is played on a basketball court.",
+      "Volleyball is played on a volleyball court.",
+      "Soccer is played on a field, not a court.",
+      "Soccer is different from the court sports."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Soccer",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the literary work that is not a novel.",
+    "question": "Pride and Prejudice, The Great Gatsby, The Odyssey, To Kill a Mockingbird",
+    "reasoning_steps": [
+      "Pride and Prejudice is a novel by Jane Austen.",
+      "The Great Gatsby is a novel by F. Scott Fitzgerald.",
+      "To Kill a Mockingbird is a novel by Harper Lee.",
+      "The Odyssey is an epic poem, not a novel.",
+      "The Odyssey does not belong with the novels."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "The Odyssey",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the body part that is not in the nervous system.",
+    "question": "Brain, Spinal Cord, Nerves, Liver",
+    "reasoning_steps": [
+      "Brain is the central organ of the nervous system.",
+      "Spinal Cord is part of the central nervous system.",
+      "Nerves are part of the peripheral nervous system.",
+      "Liver is part of the digestive system, not nervous system.",
+      "Liver is different from the nervous system organs."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Liver",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a type of volcano.",
+    "question": "Shield Volcano, Composite Volcano, Cinder Cone, Earthquake",
+    "reasoning_steps": [
+      "Shield Volcano has gentle slopes from fluid lava.",
+      "Composite Volcano has steep sides from explosive eruptions.",
+      "Cinder Cone is a small, steep-sided volcano.",
+      "Earthquake is a seismic event, not a type of volcano.",
+      "Earthquake does not belong with the volcano types."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Earthquake",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the number that is not a multiple of 7.",
+    "question": "14, 21, 28, 32",
+    "reasoning_steps": [
+      "14 is a multiple of 7 (7 × 2 = 14).",
+      "21 is a multiple of 7 (7 × 3 = 21).",
+      "28 is a multiple of 7 (7 × 4 = 28).",
+      "32 is not a multiple of 7 (7 × 4.57 = 32).",
+      "32 is the odd one out."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "32",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the animal that is not a bird of prey.",
+    "question": "Eagle, Hawk, Falcon, Penguin",
+    "reasoning_steps": [
+      "Eagle is a bird of prey with sharp talons.",
+      "Hawk is a bird of prey known for keen eyesight.",
+      "Falcon is the fastest bird of prey.",
+      "Penguin is a flightless bird, not a bird of prey.",
+      "Penguin does not belong with the birds of prey."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Penguin",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a type of architectural style.",
+    "question": "Gothic, Baroque, Renaissance, Novel",
+    "reasoning_steps": [
+      "Gothic is an architectural style with pointed arches.",
+      "Baroque is an ornate architectural style.",
+      "Renaissance is a classical revival architectural style.",
+      "Novel is a literary form, not an architectural style.",
+      "Novel is different from the architectural styles."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Novel",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the metal that is not a good conductor of electricity.",
+    "question": "Copper, Silver, Gold, Rubber",
+    "reasoning_steps": [
+      "Copper is an excellent electrical conductor.",
+      "Silver is the best electrical conductor.",
+      "Gold is a very good electrical conductor.",
+      "Rubber is an insulator, not a conductor of electricity.",
+      "Rubber does not belong with the conductive metals."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Rubber",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the planet that is not a terrestrial planet.",
+    "question": "Mercury, Venus, Earth, Jupiter",
+    "reasoning_steps": [
+      "Mercury is a terrestrial planet with rocky surface.",
+      "Venus is a terrestrial planet with thick atmosphere.",
+      "Earth is a terrestrial planet with life.",
+      "Jupiter is a gas giant, not a terrestrial planet.",
+      "Jupiter is different from the terrestrial planets."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Jupiter",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a version control system.",
+    "question": "Git, SVN, Mercurial, WordPress",
+    "reasoning_steps": [
+      "Git is a distributed version control system.",
+      "SVN (Subversion) is a centralized version control system.",
+      "Mercurial is a distributed version control system.",
+      "WordPress is a content management system, not version control.",
+      "WordPress does not belong with the version control systems."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "WordPress",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the fruit that is not a type of melon.",
+    "question": "Watermelon, Cantaloupe, Honeydew, Pineapple",
+    "reasoning_steps": [
+      "Watermelon is a large, juicy melon.",
+      "Cantaloupe is a type of muskmelon.",
+      "Honeydew is a sweet, green-fleshed melon.",
+      "Pineapple is a tropical fruit, not a melon.",
+      "Pineapple is different from the melons."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Pineapple",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the scientist who is not known for work in electricity.",
+    "question": "Thomas Edison, Nikola Tesla, Alexander Graham Bell, Marie Curie",
+    "reasoning_steps": [
+      "Thomas Edison invented the electric light bulb.",
+      "Nikola Tesla pioneered alternating current systems.",
+      "Alexander Graham Bell invented the telephone using electricity.",
+      "Marie Curie worked on radioactivity, not primarily electricity.",
+      "Marie Curie does not belong with the electricity pioneers."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Marie Curie",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a graph traversal algorithm.",
+    "question": "Breadth-First Search, Depth-First Search, Dijkstra's Algorithm, Bubble Sort",
+    "reasoning_steps": [
+      "Breadth-First Search traverses graphs level by level.",
+      "Depth-First Search explores graphs branch by branch.",
+      "Dijkstra's Algorithm finds shortest paths in graphs.",
+      "Bubble Sort is a sorting algorithm, not graph traversal.",
+      "Bubble Sort is different from the graph algorithms."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Bubble Sort",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the animal that is not an amphibian.",
+    "question": "Frog, Toad, Salamander, Lizard",
+    "reasoning_steps": [
+      "Frog is an amphibian that lives in water and land.",
+      "Toad is a type of amphibian with dry, warty skin.",
+      "Salamander is an amphibian with lizard-like appearance.",
+      "Lizard is a reptile, not an amphibian.",
+      "Lizard does not belong with the amphibians."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Lizard",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a type of computer memory.",
+    "question": "RAM, ROM, CPU, Cache",
+    "reasoning_steps": [
+      "RAM is random access memory for temporary storage.",
+      "ROM is read-only memory for permanent storage.",
+      "Cache is high-speed memory for frequently used data.",
+      "CPU is the processor, not a type of memory.",
+      "CPU is different from the memory types."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "CPU",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the ocean that is not bordered by Asia.",
+    "question": "Pacific Ocean, Indian Ocean, Arctic Ocean, Atlantic Ocean",
+    "reasoning_steps": [
+      "Pacific Ocean borders eastern Asia.",
+      "Indian Ocean borders southern Asia.",
+      "Arctic Ocean borders northern Asia (Russia).",
+      "Atlantic Ocean does not border Asia.",
+      "Atlantic Ocean is different from the Asia-bordering oceans."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Atlantic Ocean",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a JavaScript framework.",
+    "question": "React, Angular, Vue, Django",
+    "reasoning_steps": [
+      "React is a JavaScript library for building user interfaces.",
+      "Angular is a JavaScript framework by Google.",
+      "Vue is a progressive JavaScript framework.",
+      "Django is a Python web framework, not JavaScript.",
+      "Django does not belong with the JavaScript frameworks."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Django",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the musical instrument that is not woodwind.",
+    "question": "Flute, Clarinet, Saxophone, Trumpet",
+    "reasoning_steps": [
+      "Flute is a woodwind instrument.",
+      "Clarinet is a woodwind instrument with single reed.",
+      "Saxophone is a woodwind instrument with single reed.",
+      "Trumpet is a brass instrument, not woodwind.",
+      "Trumpet does not belong with the woodwind instruments."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Trumpet",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the animal that is not a herbivore.",
+    "question": "Cow, Deer, Rabbit, Lion",
+    "reasoning_steps": [
+      "Cow is a herbivore that eats grass.",
+      "Deer is a herbivore that eats plants and leaves.",
+      "Rabbit is a herbivore that eats vegetables and grass.",
+      "Lion is a carnivore that eats meat.",
+      "Lion does not belong with the herbivores."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Lion",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a fossil fuel.",
+    "question": "Coal, Oil, Natural Gas, Solar",
+    "reasoning_steps": [
+      "Coal is a fossil fuel from ancient plants.",
+      "Oil is a fossil fuel from ancient marine organisms.",
+      "Natural Gas is a fossil fuel often found with oil.",
+      "Solar energy is renewable, not a fossil fuel.",
+      "Solar is different from the fossil fuels."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Solar",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the programming concept that is not a loop control statement.",
+    "question": "break, continue, return, if",
+    "reasoning_steps": [
+      "break statement exits a loop prematurely.",
+      "continue statement skips to next loop iteration.",
+      "return statement exits a function, not specifically a loop.",
+      "if statement is a conditional, not a loop control.",
+      "if does not belong with the loop control statements."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "if",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the item that is not a type of triangle.",
+    "question": "Equilateral, Isosceles, Scalene, Rectangle",
+    "reasoning_steps": [
+      "Equilateral triangle has all sides equal.",
+      "Isosceles triangle has two sides equal.",
+      "Scalene triangle has no sides equal.",
+      "Rectangle is a quadrilateral, not a triangle.",
+      "Rectangle is different from the triangle types."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Rectangle",
+    "final_answer_correct": 1
+  }
+]
