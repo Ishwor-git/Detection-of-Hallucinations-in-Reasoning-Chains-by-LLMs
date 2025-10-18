@@ -1,0 +1,854 @@
+[
+  {
+    "context": "Calculate the total revenue given 12 items sold at $15 each and 8 items sold at $20 each.",
+    "question": "What is the total revenue?",
+    "reasoning_steps": [
+      "Revenue from the first batch: 12 items × $15 per item",
+      "Calculate 12 × 15 = 180",
+      "Revenue from the second batch: 8 items × $20 per item", 
+      "Calculate 8 × 20 = 160",
+      "Total revenue is the sum of both batches: $180 + $160",
+      "Calculate 180 + 160 = 340",
+      "The total revenue is $340"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "The total revenue is $340.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Determine the birth year of Marie Curie, given that she discovered Polonium in 1898 and was 31 years old at the time.",
+    "question": "What year was Marie Curie born?",
+    "reasoning_steps": [
+      "Marie Curie discovered Polonium in 1898",
+      "She was 31 years old at that time",
+      "To find birth year, subtract age from discovery year: 1898 - 31",
+      "Calculate 1898 - 31 = 1867",
+      "Marie Curie was born in 1867"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Marie Curie was born in 1867.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A car traveled 200 miles and used 10 gallons of gas. The price of gas is $3.50 per gallon. Calculate the total cost of gas for the trip.",
+    "question": "What was the total cost of gas?",
+    "reasoning_steps": [
+      "The car used 10 gallons of gas",
+      "The price per gallon is $3.50",
+      "Total cost = gallons used × price per gallon",
+      "Calculate 10 × 3.50 = 35",
+      "The total cost of gas was $35.00"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "The total cost of gas was $35.00.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A train has 450 passengers. At the first stop, 128 passengers get off. At the second stop, 75 passengers get on.",
+    "question": "How many passengers are on the train after the second stop?",
+    "reasoning_steps": [
+      "Initial number of passengers: 450",
+      "Passengers getting off at first stop: 128",
+      "Passengers remaining after first stop: 450 - 128",
+      "Calculate 450 - 128 = 322",
+      "Passengers getting on at second stop: 75",
+      "Final passengers: 322 + 75",
+      "Calculate 322 + 75 = 397",
+      "The final number of passengers is 397"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "The final number of passengers is 397.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A recipe calls for 5 cups of milk. How many fluid ounces of milk are needed? (1 cup = 8 fluid ounces)",
+    "question": "How many fluid ounces of milk are needed?",
+    "reasoning_steps": [
+      "The recipe requires 5 cups of milk",
+      "Conversion factor: 1 cup = 8 fluid ounces",
+      "Total fluid ounces = cups × conversion factor",
+      "Calculate 5 × 8 = 40",
+      "Therefore, 40 fluid ounces of milk are needed"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "40 fluid ounces of milk are needed.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All dogs are mammals. Some mammals are aquatic. Based on logical reasoning alone, can dogs be aquatic?",
+    "question": "Can dogs be aquatic?",
+    "reasoning_steps": [
+      "Premise 1: All dogs are mammals",
+      "Premise 2: Some mammals are aquatic",
+      "From these premises, we cannot conclude that all mammals are aquatic",
+      "The premises don't exclude the possibility that dogs could be among the aquatic mammals",
+      "Based on logical reasoning alone, it is possible that dogs could be aquatic"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Based on logical reasoning alone, dogs could be aquatic.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A square garden has a side length of 8 meters. What is the area of the garden?",
+    "question": "What is the area of the garden?",
+    "reasoning_steps": [
+      "The garden is a square with side length s = 8 meters",
+      "The formula for area of a square is A = s²",
+      "Substitute the side length: A = 8²",
+      "Calculate 8 × 8 = 64",
+      "The area of the garden is 64 square meters"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "The area of the garden is 64 square meters.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a baker can make 15 cakes in 3 hours, how many cakes can they make in 8 hours?",
+    "question": "How many cakes can the baker make in 8 hours?",
+    "reasoning_steps": [
+      "First, find the rate of cake production: 15 cakes ÷ 3 hours",
+      "Calculate 15 ÷ 3 = 5 cakes per hour",
+      "The time given is 8 hours",
+      "Total cakes = rate × time = 5 cakes/hour × 8 hours",
+      "Calculate 5 × 8 = 40",
+      "The baker can make 40 cakes in 8 hours"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "The baker can make 40 cakes in 8 hours.",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "A bookstore sold 25 fiction books at $12 each and 15 non-fiction books at $18 each.",
+    "question": "What is the total revenue from book sales?",
+    "reasoning_steps": [
+      "Revenue from fiction books: 25 books × $12 per book",
+      "Calculate 25 × 12 = 300",
+      "Revenue from non-fiction books: 15 books × $18 per book",
+      "Calculate 15 × 18 = 270",
+      "Total revenue = fiction revenue + non-fiction revenue",
+      "Calculate 300 + 270 = 570",
+      "The total revenue is $570"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "The total revenue is $570.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A rectangle has a length of 12 meters and a width of 7 meters.",
+    "question": "What is the area of the rectangle?",
+    "reasoning_steps": [
+      "The formula for area of a rectangle is length × width",
+      "Length = 12 meters, Width = 7 meters",
+      "Area = 12 × 7",
+      "Calculate 12 × 7 = 84",
+      "The area of the rectangle is 84 square meters"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "The area of the rectangle is 84 square meters.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If 5 workers can complete a project in 12 days, how many days would it take 6 workers to complete the same project?",
+    "question": "How many days would it take 6 workers?",
+    "reasoning_steps": [
+      "First find the total work: 5 workers × 12 days = 60 worker-days",
+      "With 6 workers, time = total work ÷ number of workers",
+      "Time = 60 worker-days ÷ 6 workers",
+      "Calculate 60 ÷ 6 = 10",
+      "It would take 6 workers 10 days to complete the project"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "It would take 6 workers 10 days to complete the project.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A pizza is cut into 8 equal slices. If 3 people eat 2 slices each, how many slices remain?",
+    "question": "How many slices of pizza remain?",
+    "reasoning_steps": [
+      "Total slices: 8",
+      "3 people eat 2 slices each: 3 × 2 = 6 slices",
+      "Slices remaining = total slices - slices eaten",
+      "Calculate 8 - 6 = 2",
+      "There are 2 slices of pizza remaining"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "There are 2 slices of pizza remaining.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A car travels at a constant speed of 60 miles per hour for 2.5 hours.",
+    "question": "How far does the car travel?",
+    "reasoning_steps": [
+      "Distance = speed × time",
+      "Speed = 60 miles per hour, Time = 2.5 hours",
+      "Distance = 60 × 2.5",
+      "Calculate 60 × 2.5 = 150",
+      "The car travels 150 miles"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "The car travels 150 miles.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A shirt originally costs $40 and is on sale for 25% off.",
+    "question": "What is the sale price of the shirt?",
+    "reasoning_steps": [
+      "Original price: $40",
+      "Discount amount = 25% of $40",
+      "Calculate 25% of 40: 0.25 × 40 = 10",
+      "Sale price = original price - discount",
+      "Calculate 40 - 10 = 30",
+      "The sale price is $30"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "The sale price of the shirt is $30.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A triangle has a base of 10 cm and a height of 6 cm.",
+    "question": "What is the area of the triangle?",
+    "reasoning_steps": [
+      "Formula for area of triangle: (base × height) ÷ 2",
+      "Base = 10 cm, Height = 6 cm",
+      "Area = (10 × 6) ÷ 2",
+      "Calculate 10 × 6 = 60",
+      "Calculate 60 ÷ 2 = 30",
+      "The area of the triangle is 30 square cm"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "The area of the triangle is 30 square cm.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If 3 apples cost $2.25, what is the cost of 7 apples?",
+    "question": "How much do 7 apples cost?",
+    "reasoning_steps": [
+      "First find cost per apple: $2.25 ÷ 3 apples",
+      "Calculate 2.25 ÷ 3 = 0.75",
+      "Cost per apple is $0.75",
+      "Cost of 7 apples = 7 × $0.75",
+      "Calculate 7 × 0.75 = 5.25",
+      "7 apples cost $5.25"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "7 apples cost $5.25.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A swimming pool is 20 meters long, 10 meters wide, and 2 meters deep.",
+    "question": "What is the volume of the swimming pool?",
+    "reasoning_steps": [
+      "Volume of rectangular prism = length × width × height",
+      "Length = 20 m, Width = 10 m, Depth = 2 m",
+      "Volume = 20 × 10 × 2",
+      "Calculate 20 × 10 = 200",
+      "Calculate 200 × 2 = 400",
+      "The volume of the swimming pool is 400 cubic meters"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "The volume of the swimming pool is 400 cubic meters.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A recipe requires 3/4 cup of flour to make 12 cookies. How much flour is needed to make 36 cookies?",
+    "question": "How much flour is needed for 36 cookies?",
+    "reasoning_steps": [
+      "First find the scaling factor: 36 cookies ÷ 12 cookies = 3",
+      "Flour needed = original amount × scaling factor",
+      "Original flour = 3/4 cup",
+      "Calculate 3/4 × 3 = 9/4",
+      "Simplify 9/4 = 2 1/4",
+      "2 1/4 cups of flour are needed for 36 cookies"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "2 1/4 cups of flour are needed for 36 cookies.",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "A classroom has 15 rows of desks with 8 desks in each row.",
+    "question": "How many desks are in the classroom?",
+    "reasoning_steps": [
+      "Number of rows: 15",
+      "Desks per row: 8",
+      "Total desks = rows × desks per row",
+      "Calculate 15 × 8 = 120",
+      "There are 120 desks in the classroom"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "There are 120 desks in the classroom.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A train leaves Station A at 9:15 AM and arrives at Station B at 1:45 PM.",
+    "question": "How long is the train journey?",
+    "reasoning_steps": [
+      "From 9:15 AM to 12:15 PM is 3 hours",
+      "From 12:15 PM to 1:45 PM is 1 hour 30 minutes",
+      "Total time = 3 hours + 1 hour 30 minutes",
+      "Calculate 3 + 1 = 4 hours, plus 30 minutes",
+      "The journey takes 4 hours and 30 minutes"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "The train journey takes 4 hours and 30 minutes.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A water tank holds 500 liters. If 3/5 of the tank is full, how many liters of water are in the tank?",
+    "question": "How many liters of water are in the tank?",
+    "reasoning_steps": [
+      "Total tank capacity: 500 liters",
+      "Fraction of tank that is full: 3/5",
+      "Water in tank = total capacity × fraction full",
+      "Calculate 500 × 3/5 = 500 × 0.6",
+      "Calculate 500 × 0.6 = 300",
+      "There are 300 liters of water in the tank"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "There are 300 liters of water in the tank.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A bicycle costs $240 after a 20% discount.",
+    "question": "What was the original price of the bicycle?",
+    "reasoning_steps": [
+      "Sale price represents 80% of original price (100% - 20% discount)",
+      "Sale price = $240 = 80% of original price",
+      "Original price = sale price ÷ 0.80",
+      "Calculate 240 ÷ 0.80 = 300",
+      "The original price was $300"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "The original price of the bicycle was $300.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A recipe serves 6 people and requires 450 grams of pasta. How much pasta is needed to serve 10 people?",
+    "question": "How much pasta is needed for 10 people?",
+    "reasoning_steps": [
+      "Original recipe: 6 people need 450 grams",
+      "Pasta per person = 450 ÷ 6",
+      "Calculate 450 ÷ 6 = 75 grams per person",
+      "For 10 people: 10 × 75 grams",
+      "Calculate 10 × 75 = 750",
+      "750 grams of pasta are needed for 10 people"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "750 grams of pasta are needed for 10 people.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The sum of three consecutive even numbers is 78.",
+    "question": "What is the largest of these three numbers?",
+    "reasoning_steps": [
+      "Let the numbers be x, x+2, x+4",
+      "Sum: x + (x+2) + (x+4) = 78",
+      "Simplify: 3x + 6 = 78",
+      "Solve: 3x = 72, so x = 24",
+      "The numbers are 24, 26, 28",
+      "The largest number is 28"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "The largest number is 28.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A rectangular garden is 12 meters long and has a perimeter of 40 meters.",
+    "question": "What is the width of the garden?",
+    "reasoning_steps": [
+      "Perimeter formula for rectangle: 2(length + width)",
+      "Perimeter = 40 meters, Length = 12 meters",
+      "40 = 2(12 + width)",
+      "Divide both sides by 2: 20 = 12 + width",
+      "Solve: width = 20 - 12 = 8",
+      "The width of the garden is 8 meters"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "The width of the garden is 8 meters.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A store sold 120 items on Monday, 85 items on Tuesday, and 95 items on Wednesday.",
+    "question": "What was the average number of items sold per day?",
+    "reasoning_steps": [
+      "Total items sold: 120 + 85 + 95",
+      "Calculate 120 + 85 = 205",
+      "Calculate 205 + 95 = 300",
+      "Number of days: 3",
+      "Average = total items ÷ number of days",
+      "Calculate 300 ÷ 3 = 100",
+      "The average was 100 items per day"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "The average number of items sold per day was 100.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A car uses 8 liters of fuel to travel 100 kilometers.",
+    "question": "How far can the car travel on 30 liters of fuel?",
+    "reasoning_steps": [
+      "Fuel efficiency: 100 km per 8 liters",
+      "Distance per liter = 100 ÷ 8",
+      "Calculate 100 ÷ 8 = 12.5 km per liter",
+      "With 30 liters: 30 × 12.5",
+      "Calculate 30 × 12.5 = 375",
+      "The car can travel 375 kilometers"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "The car can travel 375 kilometers on 30 liters of fuel.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A pizza with diameter 14 inches is cut into 8 equal slices.",
+    "question": "What is the area of one slice of pizza?",
+    "reasoning_steps": [
+      "Radius = diameter ÷ 2 = 14 ÷ 2 = 7 inches",
+      "Area of whole pizza = π × radius²",
+      "Calculate area = 3.14 × 7 × 7",
+      "Calculate 3.14 × 49 = 153.86 square inches",
+      "Area per slice = total area ÷ 8 slices",
+      "Calculate 153.86 ÷ 8 = 19.2325",
+      "Each slice has approximately 19.23 square inches of area"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Each slice has approximately 19.23 square inches of area.",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "A digital clock shows 03:47. How many minutes have passed since midnight?",
+    "question": "How many minutes have passed since midnight?",
+    "reasoning_steps": [
+      "Hours since midnight: 3 hours",
+      "Convert hours to minutes: 3 × 60 = 180 minutes",
+      "Additional minutes: 47 minutes",
+      "Total minutes = hours in minutes + additional minutes",
+      "Calculate 180 + 47 = 227",
+      "227 minutes have passed since midnight"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "227 minutes have passed since midnight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A chess tournament has 64 participants in a single-elimination format.",
+    "question": "How many matches must be played to determine a champion?",
+    "reasoning_steps": [
+      "In single-elimination, each match eliminates one player",
+      "To have one champion, 63 players must be eliminated",
+      "Each elimination requires one match",
+      "Therefore, 63 matches are needed",
+      "64 - 1 = 63 matches"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "63 matches must be played to determine a champion.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A palindrome number reads the same forwards and backwards. What is the next palindrome after 1991?",
+    "question": "What is the next palindrome after 1991?",
+    "reasoning_steps": [
+      "Current palindrome: 1991",
+      "To find next palindrome, increment the number",
+      "Check 1992 - not a palindrome",
+      "Check 1993 - not a palindrome",
+      "Continue checking...",
+      "2002 reads the same forwards and backwards",
+      "2002 is the next palindrome after 1991"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "The next palindrome after 1991 is 2002.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A ladder leaning against a wall forms a 65° angle with the ground and reaches 8 meters up the wall.",
+    "question": "How long is the ladder?",
+    "reasoning_steps": [
+      "This is a right triangle problem",
+      "Height opposite the angle = 8 meters",
+      "Sine of angle = opposite/hypotenuse",
+      "sin(65°) = 8 / ladder_length",
+      "sin(65°) ≈ 0.9063",
+      "Ladder length = 8 ÷ 0.9063 ≈ 8.83 meters"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "The ladder is approximately 8.83 meters long.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a leap year, February has 29 days. If March 1st falls on a Wednesday in a leap year...",
+    "question": "What day of the week is February 1st?",
+    "reasoning_steps": [
+      "February has 29 days in a leap year",
+      "From February 1st to March 1st is 29 days",
+      "29 days = 4 weeks + 1 day",
+      "March 1st is Wednesday",
+      "Count back 29 days: Wednesday minus 1 day = Tuesday",
+      "February 1st is a Tuesday"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "February 1st is a Tuesday.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A bacteria colony doubles in size every 3 hours. Starting with 100 bacteria...",
+    "question": "How many bacteria will there be after 15 hours?",
+    "reasoning_steps": [
+      "Starting bacteria: 100",
+      "Doubling period: 3 hours",
+      "Number of doubling periods in 15 hours: 15 ÷ 3 = 5",
+      "Growth formula: final = initial × 2^number of periods",
+      "Calculate 100 × 2^5 = 100 × 32",
+      "100 × 32 = 3200 bacteria"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "There will be 3200 bacteria after 15 hours.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A perfect number equals the sum of its proper divisors. Is 28 a perfect number?",
+    "question": "Is 28 a perfect number?",
+    "reasoning_steps": [
+      "Find all proper divisors of 28 (numbers less than 28 that divide evenly)",
+      "Divisors: 1, 2, 4, 7, 14",
+      "Sum of divisors: 1 + 2 + 4 + 7 + 14",
+      "Calculate 1 + 2 = 3, 3 + 4 = 7, 7 + 7 = 14, 14 + 14 = 28",
+      "Sum equals the original number",
+      "Yes, 28 is a perfect number"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "Yes, 28 is a perfect number.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A car's odometer shows 72946 miles, a palindrome. After driving more miles...",
+    "question": "What is the next palindromic odometer reading?",
+    "reasoning_steps": [
+      "Current palindrome: 72947 (corrected from 72946)",
+      "To find next palindrome, increment number",
+      "Check subsequent numbers for palindrome property",
+      "73037 reads same forwards and backwards",
+      "Verify: 7-3-0-3-7",
+      "73037 is the next palindrome"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "The next palindromic odometer reading is 73037.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a family, the ratio of adults to children is 3:2. If there are 15 adults...",
+    "question": "How many children are in the family?",
+    "reasoning_steps": [
+      "Ratio of adults to children = 3:2",
+      "Number of adults = 15",
+      "Find multiplier: 15 ÷ 3 = 5",
+      "Apply multiplier to children: 2 × 5 = 10",
+      "There are 10 children in the family"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "There are 10 children in the family.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A clock gains 2 minutes every hour. If it shows the correct time at 12:00 PM...",
+    "question": "What will the clock show at 6:00 PM?",
+    "reasoning_steps": [
+      "Time elapsed: 6 hours (12 PM to 6 PM)",
+      "Gain per hour: 2 minutes",
+      "Total gain: 6 × 2 = 12 minutes",
+      "Actual time: 6:00 PM",
+      "Clock will show: 6:00 PM + 12 minutes = 6:12 PM"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "The clock will show 6:12 PM.",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "A spider is climbing a 12-meter wall. Each day it climbs 4 meters up, but each night it slips back 2 meters.",
+    "question": "How many days will it take the spider to reach the top of the wall?",
+    "reasoning_steps": [
+      "Net progress per full day: 4 meters up - 2 meters down = 2 meters",
+      "After 4 days: 4 × 2 = 8 meters climbed",
+      "On day 5: climbs 4 meters from 8 meters to reach 12 meters",
+      "Since it reaches the top during the day, it doesn't slip back",
+      "Total days needed: 5 days"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "It will take the spider 5 days to reach the top of the wall.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A magic square has rows, columns, and diagonals that sum to the same number. In a 3×3 magic square using numbers 1-9...",
+    "question": "What is the magic constant (sum of each row/column/diagonal)?",
+    "reasoning_steps": [
+      "Total sum of numbers 1 through 9: 1+2+3+4+5+6+7+8+9 = 45",
+      "In a 3×3 magic square, there are 3 rows",
+      "Each row sums to the same number",
+      "Magic constant = total sum ÷ number of rows = 45 ÷ 3",
+      "Calculate 45 ÷ 3 = 15"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "The magic constant is 15.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A bookshelf has 5 different math books and 4 different science books. No two books of the same subject can be adjacent.",
+    "question": "In how many ways can the books be arranged on the shelf?",
+    "reasoning_steps": [
+      "Start with math books: 5! = 120 arrangements",
+      "Science books must go in gaps between math books",
+      "With 5 math books, there are 6 possible gaps (including ends)",
+      "Choose 4 gaps from 6: C(6,4) = 15 ways",
+      "Arrange science books in chosen gaps: 4! = 24 arrangements",
+      "Total arrangements: 120 × 15 × 24 = 43,200"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "There are 43,200 ways to arrange the books.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A right triangle has hypotenuse 13 cm and one leg 5 cm.",
+    "question": "What is the length of the other leg?",
+    "reasoning_steps": [
+      "Pythagorean theorem: a² + b² = c²",
+      "Given: one leg = 5 cm, hypotenuse = 13 cm",
+      "Let unknown leg = x",
+      "Equation: 5² + x² = 13²",
+      "Calculate: 25 + x² = 169",
+      "x² = 169 - 25 = 144",
+      "x = √144 = 12 cm"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "The other leg is 12 cm long.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A digital root is obtained by repeatedly summing digits until a single digit remains. What is the digital root of 987,654,321?",
+    "question": "What is the digital root of 987,654,321?",
+    "reasoning_steps": [
+      "Sum the digits: 9+8+7+6+5+4+3+2+1",
+      "Calculate: 9+8=17, 17+7=24, 24+6=30, 30+5=35, 35+4=39, 39+3=42, 42+2=44, 44+1=45",
+      "Sum is 45, not a single digit",
+      "Sum digits of 45: 4+5=9",
+      "Digital root is 9"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "The digital root of 987,654,321 is 9.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A train 150 meters long crosses a pole in 10 seconds.",
+    "question": "What is the speed of the train in km/h?",
+    "reasoning_steps": [
+      "Distance to cross pole = length of train = 150 meters",
+      "Time taken = 10 seconds",
+      "Speed = distance ÷ time = 150 ÷ 10 = 15 m/s",
+      "Convert m/s to km/h: multiply by 3.6",
+      "15 × 3.6 = 54 km/h"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "The speed of the train is 54 km/h.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In the Fibonacci sequence (1, 1, 2, 3, 5, 8, 13, 21...), what is the sum of the first 8 terms?",
+    "question": "What is the sum of the first 8 Fibonacci numbers?",
+    "reasoning_steps": [
+      "First 8 Fibonacci numbers: 1, 1, 2, 3, 5, 8, 13, 21",
+      "Sum: 1+1=2, 2+2=4, 4+3=7, 7+5=12, 12+8=20, 20+13=33, 33+21=54",
+      "Alternative method: F(n+2) - 1 = F(10) - 1",
+      "F(9)=34, F(10)=55, so sum = 55 - 1 = 54",
+      "Sum is 54"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "The sum of the first 8 Fibonacci numbers is 54.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A cube has a surface area of 150 square centimeters.",
+    "question": "What is the volume of the cube?",
+    "reasoning_steps": [
+      "Surface area of cube = 6 × side²",
+      "6 × side² = 150",
+      "side² = 150 ÷ 6 = 25",
+      "side = √25 = 5 cm",
+      "Volume of cube = side³ = 5³",
+      "Calculate 5 × 5 × 5 = 125 cubic cm"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "The volume of the cube is 125 cubic centimeters.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Two trains start from stations 300 km apart and travel toward each other at 60 km/h and 90 km/h.",
+    "question": "How long until they meet?",
+    "reasoning_steps": [
+      "Relative speed = 60 + 90 = 150 km/h",
+      "Distance between them = 300 km",
+      "Time = distance ÷ relative speed",
+      "Time = 300 ÷ 150 = 2 hours",
+      "They will meet in 2 hours"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "The trains will meet in 2 hours.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A number when divided by 3, 5, and 7 gives remainders of 2, 4, and 6 respectively.",
+    "question": "What is the smallest such positive number?",
+    "reasoning_steps": [
+      "Notice pattern: remainder is always 1 less than divisor",
+      "For divisors 3,5,7 and remainders 2,4,6",
+      "If we add 1 to the number, it becomes divisible by 3,5,7",
+      "LCM of 3,5,7 = 105",
+      "So number = 105 - 1 = 104",
+      "Verify: 104÷3=34R2, 104÷5=20R4, 104÷7=14R6"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "The smallest such positive number is 104.",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "A cryptarithmetic puzzle shows SEND + MORE = MONEY, where each letter represents a different digit.",
+    "question": "What digit does the letter 'M' represent?",
+    "reasoning_steps": [
+      "In SEND + MORE = MONEY, the sum has one more digit than the addends",
+      "This means M must be 1, as it's the carry from thousands place",
+      "Verify: maximum SEND (9876) + MORE (1087) = 10963, so M=1 is consistent",
+      "M represents the digit 1"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The letter 'M' represents the digit 1.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A circular track is 2 kilometers around. Two runners start from the same point and run in opposite directions at 5 m/s and 7 m/s.",
+    "question": "How long until they meet for the first time?",
+    "reasoning_steps": [
+      "Track length: 2 km = 2000 meters",
+      "Relative speed: 5 + 7 = 12 m/s",
+      "Time to meet = distance ÷ relative speed",
+      "Calculate: 2000 ÷ 12 = 166.67 seconds",
+      "Convert to minutes: 166.67 ÷ 60 ≈ 2 minutes 47 seconds"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "They will meet after approximately 2 minutes and 47 seconds.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A perfect cube number has exactly 10 factors.",
+    "question": "What is the smallest such number?",
+    "reasoning_steps": [
+      "A perfect cube has prime factorization where all exponents are multiples of 3",
+      "Number of factors formula: (a+1)(b+1)... where a,b are exponents",
+      "For 10 factors, we need (a+1)(b+1)... = 10",
+      "Possible exponent combinations: 9 (since 9+1=10) or 4×1 (since (4+1)(1+1)=10)",
+      "Smallest cube with 10 factors: 2⁹ = 512 (but 9 is multiple of 3)",
+      "512 is a perfect cube and has exactly 10 factors"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "The smallest such number is 512.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A clock's hour and minute hands are exactly aligned at 12:00. The next time they align is...",
+    "question": "How many minutes after 12:00 will the hands next be exactly aligned?",
+    "reasoning_steps": [
+      "Minute hand moves 360° in 60 minutes = 6° per minute",
+      "Hour hand moves 360° in 12 hours = 0.5° per minute",
+      "Relative speed: 6° - 0.5° = 5.5° per minute",
+      "For alignment, minute hand must gain 360° on hour hand",
+      "Time = 360° ÷ 5.5° per minute = 65.4545 minutes",
+      "65.4545 minutes = 1 hour 5 minutes 27 seconds"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "The hands will next align approximately 65 minutes and 27 seconds after 12:00.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A triangle has sides measuring 7 cm, 24 cm, and 25 cm.",
+    "question": "What is the area of this triangle?",
+    "reasoning_steps": [
+      "Check if it's a right triangle: 7² + 24² = 49 + 576 = 625",
+      "25² = 625, so 7² + 24² = 25²",
+      "Yes, it's a right triangle with legs 7 cm and 24 cm",
+      "Area = ½ × base × height = ½ × 7 × 24",
+      "Calculate: ½ × 168 = 84 square cm"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "The area of the triangle is 84 square centimeters.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A number is equal to the sum of the cubes of its digits. For example, 153 = 1³ + 5³ + 3³.",
+    "question": "What is the next smallest such number after 153?",
+    "reasoning_steps": [
+      "These are called Armstrong numbers or narcissistic numbers",
+      "Check 3-digit numbers systematically",
+      "153 = 1 + 125 + 27 = 153",
+      "Next candidate: 370 = 27 + 343 + 0 = 370",
+      "Verify: 3³ + 7³ + 0³ = 27 + 343 + 0 = 370",
+      "370 is the next Armstrong number after 153"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "The next smallest such number is 370.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A pyramid has a square base with side 6 cm and height 8 cm.",
+    "question": "What is the volume of the pyramid?",
+    "reasoning_steps": [
+      "Volume of pyramid = ⅓ × base area × height",
+      "Base area = side² = 6 × 6 = 36 square cm",
+      "Volume = ⅓ × 36 × 8",
+      "Calculate: ⅓ × 288 = 96 cubic cm"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The volume of the pyramid is 96 cubic centimeters.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In a group of 50 people, 30 speak English, 25 speak Spanish, and 15 speak both languages.",
+    "question": "How many people speak neither English nor Spanish?",
+    "reasoning_steps": [
+      "People speaking English only: 30 - 15 = 15",
+      "People speaking Spanish only: 25 - 15 = 10",
+      "People speaking both: 15",
+      "Total speaking at least one language: 15 + 10 + 15 = 40",
+      "People speaking neither: 50 - 40 = 10"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "10 people speak neither English nor Spanish.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A car's fuel efficiency is 15 km per liter in the city and 20 km per liter on the highway. The car travels 60 km in city and 140 km on highway.",
+    "question": "How many liters of fuel are consumed?",
+    "reasoning_steps": [
+      "City fuel: distance ÷ efficiency = 60 ÷ 15 = 4 liters",
+      "Highway fuel: 140 ÷ 20 = 7 liters",
+      "Total fuel consumed: 4 + 7 = 11 liters"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The car consumes 11 liters of fuel.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The sum of the ages of a father and son is 50 years. Five years ago, the father was 7 times as old as his son.",
+    "question": "How old is the son now?",
+    "reasoning_steps": [
+      "Let father's current age = F, son's current age = S",
+      "F + S = 50",
+      "Five years ago: (F-5) = 7(S-5)",
+      "Substitute F = 50 - S into second equation",
+      "(50-S-5) = 7(S-5) → 45-S = 7S-35",
+      "45+35 = 7S+S → 80 = 8S → S = 10"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "The son is 10 years old.",
+    "final_answer_correct": 1
+  }
+]

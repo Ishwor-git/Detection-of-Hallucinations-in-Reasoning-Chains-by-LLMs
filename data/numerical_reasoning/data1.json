@@ -1,0 +1,1738 @@
+[
+  {
+    "context": "Series: 2, 5, 12.5, ?, 78.125, 195.3125",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe ratios between consecutive terms to identify a multiplicative pattern.",
+      "5 / 2 = 2.5 and 12.5 / 5 = 2.5, so terms are multiplied by 2.5 each step.",
+      "Compute the fourth term by multiplying the third term 12.5 by 2.5: 12.5 × 2.5 = 31.25.",
+      "Verify next terms: 31.25 × 2.5 = 78.125 and 78.125 × 2.5 = 195.3125, which match the series."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The missing number is 31.25.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 50, 45, 40, 35, 30, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check differences between consecutive terms to see if an arithmetic pattern exists.",
+      "45 − 50 = −5, 40 − 45 = −5, 35 − 40 = −5, 30 − 35 = −5; the sequence decreases by 5 each time.",
+      "Apply the same difference to the last term: 30 − 5 = 25."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 25.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: -10, -8, 6, 40, 102, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe increments and test whether they match a formula: differences are 2, 14, 34, 62.",
+      "Note that differences correspond to n² − 2 for even n: 2² − 2 = 2, 4² − 2 = 14, 6² − 2 = 34, 8² − 2 = 62.",
+      "Therefore the next increment should be 10² − 2 = 98.",
+      "Add the increment to the last known term: 102 + 98 = 200."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The missing number is 200.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 25, 49, 121, 169, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize each term as a perfect square: 25 = 5², 49 = 7², 121 = 11², 169 = 13².",
+      "Observe the base sequence of squares: 5, 7, 11, 13 — these are consecutive prime numbers.",
+      "The next prime after 13 is 17, so next term = 17² = 289."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 289.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 30, 5, 26, 9, 22, 13, 18, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Notice the series alternates between two interleaved subsequences at odd and even positions.",
+      "Odd-position subsequence: 1, 5, 9, 13, ... which increases by +4 each time.",
+      "Even-position subsequence: 30, 26, 22, 18, ... which decreases by −4 each time.",
+      "The next term after 13,18 comes from the odd-position subsequence: 13 + 4 = 17."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The missing number is 17.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 4, 18, ?, 100, 180, 294, 448",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Test whether terms fit a polynomial pattern; observe 4 = 2³−2², 18 = 3³−3², 100 = 5³−5², etc.",
+      "Conclude the nth term formula is n³ − n² for consecutive integers n starting at 2: for n=2→4, n=3→18, n=4→48, n=5→100.",
+      "Compute the missing third term corresponding to n = 4: 4³ − 4² = 64 − 16 = 48.",
+      "Verify subsequent terms: 5³ − 5² = 100, 6³ − 6² = 180, 7³ − 7² = 294, 8³ − 8² = 448."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The missing number is 48.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 11, 12, 15, 20, 27, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Look at the differences: 12−11=1, 15−12=3, 20−15=5, 27−20=7 — these are consecutive odd numbers.",
+      "The next odd number in the sequence is 9.",
+      "Add 9 to the last term: 27 + 9 = 36."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 36.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 14, 25, 47, 91, 179, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Compute differences: 25−14=11, 47−25=22, 91−47=44, 179−91=88 — each difference doubles.",
+      "Next difference should be 88 × 2 = 176.",
+      "Add 176 to the last term: 179 + 176 = 355."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 355.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 4, 6, 9, 14, 21, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Examine differences: 2, 3, 5, 7 — these are successive prime numbers.",
+      "The next prime after 7 is 11.",
+      "Add 11 to the last term: 21 + 11 = 32."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 32.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 3, 4, 7, 8, 11, 12, ?, ?",
+    "question": "Find the next two numbers in the series.",
+    "reasoning_steps": [
+      "Identify two interleaved subsequences: odd positions 3,7,11,... and even positions 4,8,12,...",
+      "Odd positions increase by +4 each time: 3, 7, 11, 15",
+      "Even positions increase by +4 each time: 4, 8, 12, 16"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The next two numbers are 15 and 16.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 2, 3, 12, 37, 86, 166, 288",
+    "question": "Which term is incorrect in the series?",
+    "reasoning_steps": [
+      "Test whether each term equals the previous term plus the square of successive odd numbers: +1², +3², +5², +7², +9², +11².",
+      "2 + 1² = 3 (correct).",
+      "3 + 3² = 12 (correct).",
+      "12 + 5² = 37 (correct).",
+      "37 + 7² = 86 (correct).",
+      "86 + 9² = 86 + 81 = 167, but the series lists 166, so 166 is incorrect.",
+      "Confirm 167 + 11² = 167 + 121 = 288 matches the subsequent term."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "The incorrect term is 166 (it should be 167).",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series analogy: 81 : 101 :: 121 : ?",
+    "question": "Find the number analogous to 101 for 121.",
+    "reasoning_steps": [
+      "Note that 81 = 9² and 101 = (9 + 1)² + 1 = 100 + 1.",
+      "Apply the same transform to 121 = 11²: compute (11 + 1)² + 1.",
+      "(11 + 1)² + 1 = 12² + 1 = 144 + 1 = 145."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 145.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series analogy: 11 : 121 :: 15 : ?",
+    "question": "Find the number analogous to 121 for 15.",
+    "reasoning_steps": [
+      "Recognize mapping n : n² (square mapping).",
+      "Square 15: 15² = 225."
+    ],
+    "step_labels": [0, 0],
+    "final_answer": "The missing number is 225.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 2, 4, 8, 10, 14, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe alternating increments: +2, +4, +2, +4, ...",
+      "Apply the next increment (+2) to the last term: 14 + 2 = 16."
+    ],
+    "step_labels": [0, 0],
+    "final_answer": "The missing number is 16.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 8, 9, 64, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe alternating pattern between squares and cubes of consecutive integers: 1², 2³, 3², 4³, 5², ...",
+      "Next term should be 5² = 25."
+    ],
+    "step_labels": [0, 0],
+    "final_answer": "The missing number is 25.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 6, 11, 18, 27, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check whether terms fit n² + 2: 2²+2=6, 3²+2=11, 4²+2=18, 5²+2=27.",
+      "Next term corresponds to n = 6: 6² + 2 = 36 + 2 = 38."
+    ],
+    "step_labels": [0, 0],
+    "final_answer": "The missing number is 38.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 3, 4.5, 9, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe multiplicative pattern with increasing multipliers: ×1.5, ×2, ×2.5, ...",
+      "3 × 1.5 = 4.5, 4.5 × 2 = 9, so next is 9 × 2.5 = 22.5."
+    ],
+    "step_labels": [0, 0],
+    "final_answer": "The missing number is 22.5.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 3, 5, 7, 9, 11, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "This is an arithmetic progression with common difference +2.",
+      "Add 2 to the last term: 11 + 2 = 13."
+    ],
+    "step_labels": [0, 0],
+    "final_answer": "The missing number is 13.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 7, 37, 187, 937, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Test for recurrence: 1→7, 7→37, 37→187, 187→937 suggests ×5 + 2 each step.",
+      "Verify: 1×5+2=7, 7×5+2=37, 37×5+2=187, 187×5+2=937.",
+      "Apply the rule to 937: 937×5+2 = 4685 + 2 = 4687."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 4687.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 5, 19, 81, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe transformation between successive terms: 1→5 uses ×2 + 3, 5→19 uses ×3 + 4, 19→81 uses ×4 + 5.",
+      "Pattern: multiply by n and add (n+1) where n increments each step (n = 2, 3, 4, ...).",
+      "Apply the next step with n = 5: 81 × 5 + 6 = 405 + 6 = 411."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 411.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Symbols and letters arranged in a series: A # 2 B C @ 7 D E 5 F G % 9 H I 3 J K & 4 L M $ 6 N O ! 8 P Q",
+    "question": "If the symbols followed by consonants interchange their positions within the group, then which element is third from the right end?",
+    "reasoning_steps": [
+      "Identify symbols followed by consonants in the original sequence.",
+      "Interchange positions of these symbols with the consonants that follow them.",
+      "Determine the new sequence arrangement after the interchange.",
+      "Identify the third element from the right end in the rearranged sequence."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "#",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Symbols and letters arranged in a series: A # 2 B C @ 7 D E 5 F G % 9 H I 3 J K & 4 L M $ 6 N O ! 8 P Q",
+    "question": "Based on the given arrangement which of the following groups should be next? BC7 R5$ 6M&?",
+    "reasoning_steps": [
+      "Analyze the pattern in the existing series groups.",
+      "Identify the logical progression of elements in the sequence.",
+      "Determine which group follows the established pattern."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "SPU",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Symbols and letters arranged in a series: A # 2 B C @ 7 D E 5 F G % 9 H I 3 J K & 4 L M $ 6 N O ! 8 P Q",
+    "question": "Which of the following is second to the left of the twelfth from the right end if all the symbols are dropped?",
+    "reasoning_steps": [
+      "Remove all symbols from the series to get the letter/number sequence.",
+      "Identify the twelfth element from the right end in the modified sequence.",
+      "Select the element that is second to the left of this identified element."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "C",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Symbols and letters arranged in a series: A # 2 B C @ 7 D E 5 F G % 9 H I 3 J K & 4 L M $ 6 N O ! 8 P Q",
+    "question": "If the numbers which are preceded by letters interchanged their positions and those letters were changed to the next letter in the alphabetical series, then which of the following elements are the fourth from the left end and the eleventh from the right end?",
+    "reasoning_steps": [
+      "Identify numbers that are preceded by letters in the original sequence.",
+      "Interchange positions of these numbers with the preceding letters.",
+      "Change the original letters to the next letter in the alphabet.",
+      "Identify the fourth element from the left and the eleventh from the right in the new sequence."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "D and 6",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Symbols and letters arranged in a series: A # 2 B C @ 7 D E 5 F G % 9 H I 3 J K & 4 L M $ 6 N O ! 8 P Q",
+    "question": "How many letters are there which are preceded by a symbol and followed by a number within the group?",
+    "reasoning_steps": [
+      "Examine each letter in the series to see if it has a symbol before and a number after.",
+      "Count the total letters meeting this condition in the sequence."
+    ],
+    "step_labels": [0, 0],
+    "final_answer": "Two",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series with letters, digits, and symbols: A # 2 B C @ 7 D E 5 F G % 9 H I 3 J K & 4 L M $ 6 N O ! 8 P Q",
+    "question": "If all the digits are dropped, which of the following is third to the right of the eleventh from the right end?",
+    "reasoning_steps": [
+      "Remove all digits from the sequence.",
+      "Identify the eleventh element from the right end in the modified sequence.",
+      "Determine the element that is third to the right of this identified element."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Z",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series with letters, digits, and symbols: A # 2 B C @ 7 D E 5 F G % 9 H I 3 J K & 4 L M $ 6 N O ! 8 P Q",
+    "question": "What is the 7th element to the left of the element that is 9th from the right end?",
+    "reasoning_steps": [
+      "Identify the 9th element from the right end in the original sequence.",
+      "Count 7 elements to the left from this position.",
+      "Determine the element at this calculated position."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "&",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series with letters, digits, and symbols: A # 2 B C @ 7 D E 5 F G % 9 H I 3 J K & 4 L M $ 6 N O ! 8 P Q",
+    "question": "How many digits are there which are preceded by a symbol and followed by a letter?",
+    "reasoning_steps": [
+      "Examine each digit in the sequence to check if it is preceded by a symbol and followed by a letter.",
+      "Count the number of digits satisfying this condition in the sequence."
+    ],
+    "step_labels": [0, 0],
+    "final_answer": "1",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series with letters, digits, and symbols: A # 2 B C @ 7 D E 5 F G % 9 H I 3 J K & 4 L M $ 6 N O ! 8 P Q",
+    "question": "If all the symbols are removed then what will be the element which is 9th from the left?",
+    "reasoning_steps": [
+      "Remove all symbols from the series.",
+      "Identify the 9th element from the left in the resulting sequence."
+    ],
+    "step_labels": [0, 0],
+    "final_answer": "9",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series with letters, digits, and symbols: A # 2 B C @ 7 D E 5 F G % 9 H I 3 J K & 4 L M $ 6 N O ! 8 P Q",
+    "question": "If all the digits are arranged in decreasing order from the left, how many digits will have their positions unchanged?",
+    "reasoning_steps": [
+      "Identify all digits in the sequence and their original positions.",
+      "Rearrange all digits in decreasing order from left to right.",
+      "Compare new positions with original positions to see which digits remain unchanged.",
+      "Count these digits with unchanged positions."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "2",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "Series: 1, 4, 9, 16, 25, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe that each term is a perfect square: 1=1², 4=2², 9=3², 16=4², 25=5²",
+      "The pattern follows the sequence of squares of consecutive integers",
+      "The next term should be 6² = 36"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 36.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 2, 6, 18, 54, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check the ratio between consecutive terms: 6÷2=3, 18÷6=3, 54÷18=3",
+      "This is a geometric sequence with common ratio 3",
+      "Multiply the last term by 3: 54 × 3 = 162"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 162.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 3, 6, 10, 15, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Calculate differences between terms: 3-1=2, 6-3=3, 10-6=4, 15-10=5",
+      "The differences increase by 1 each time: 2, 3, 4, 5",
+      "The next difference should be 6",
+      "Add this to the last term: 15 + 6 = 21"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The missing number is 21.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 1, 2, 3, 5, 8, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize this as the Fibonacci sequence",
+      "Each term is the sum of the two preceding terms: 1+1=2, 1+2=3, 2+3=5, 3+5=8",
+      "Apply the same rule: 5 + 8 = 13"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 13.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 64, 32, 16, 8, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check the ratio between consecutive terms: 32÷64=0.5, 16÷32=0.5, 8÷16=0.5",
+      "This is a geometric sequence with common ratio 0.5",
+      "Multiply the last term by 0.5: 8 × 0.5 = 4"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 4.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 8, 27, 64, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect cube: 1=1³, 8=2³, 27=3³, 64=4³",
+      "The pattern follows cubes of consecutive integers",
+      "The next term should be 5³ = 125"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 125.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 2, 5, 10, 17, 26, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe the pattern: 2=1²+1, 5=2²+1, 10=3²+1, 17=4²+1, 26=5²+1",
+      "Each term equals n² + 1 where n is the position number",
+      "For the 6th term: 6² + 1 = 36 + 1 = 37"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 37.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 2, 4, 8, 16, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check the ratio between consecutive terms: 2÷1=2, 4÷2=2, 8÷4=2, 16÷8=2",
+      "This is a geometric sequence with common ratio 2",
+      "Multiply the last term by 2: 16 × 2 = 32"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 32.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 3, 9, 27, 81, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check the ratio between consecutive terms: 9÷3=3, 27÷9=3, 81÷27=3",
+      "This is a geometric sequence with common ratio 3",
+      "Multiply the last term by 3: 81 × 3 = 243"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 243.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 100, 95, 85, 70, 50, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Calculate differences: 95-100=-5, 85-95=-10, 70-85=-15, 50-70=-20",
+      "The differences decrease by 5 each time: -5, -10, -15, -20",
+      "The next difference should be -25",
+      "Add this to the last term: 50 + (-25) = 25"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The missing number is 25.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 4, 13, 40, 121, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe the pattern: each term is 3 times the previous term plus 1",
+      "Verify: 4=3×1+1, 13=3×4+1, 40=3×13+1, 121=3×40+1",
+      "Apply the same rule: 3 × 121 + 1 = 363 + 1 = 364"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 364.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 2, 3, 5, 7, 11, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that these are prime numbers: 2, 3, 5, 7, 11",
+      "The next prime number after 11 is 13"
+    ],
+    "step_labels": [0, 0],
+    "final_answer": "The missing number is 13.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 3, 4, 7, 11, 18, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe that each term is the sum of the two preceding terms: 1+3=4, 3+4=7, 4+7=11, 7+11=18",
+      "Apply the same rule: 11 + 18 = 29"
+    ],
+    "step_labels": [0, 0],
+    "final_answer": "The missing number is 29.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 2, 6, 24, 120, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize the factorial pattern: 1=1!, 2=2!, 6=3!, 24=4!, 120=5!",
+      "The next term should be 6! = 720"
+    ],
+    "step_labels": [0, 0],
+    "final_answer": "The missing number is 720.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 0, 1, 1, 2, 3, 5, 8, 13, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "This is the Fibonacci sequence starting with 0 and 1",
+      "Each term is the sum of the two preceding terms: 0+1=1, 1+1=2, 1+2=3, 2+3=5, 3+5=8, 5+8=13",
+      "Apply the same rule: 8 + 13 = 21"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 21.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 10, 20, 31, 43, 56, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Calculate differences: 20-10=10, 31-20=11, 43-31=12, 56-43=13",
+      "The differences increase by 1 each time: 10, 11, 12, 13",
+      "The next difference should be 14",
+      "Add this to the last term: 56 + 14 = 70"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The missing number is 70.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 4, 9, 61, 52, 63, 94, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe that these are squares with digits reversed: 1²=1, 2²=4, 3²=9, 4²=16→61, 5²=25→52, 6²=36→63, 7²=49→94",
+      "The next term should be 8²=64 with digits reversed: 46"
+    ],
+    "step_labels": [0, 0],
+    "final_answer": "The missing number is 46.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 2, 12, 36, 80, 150, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe the pattern: 2=1²+1³, 12=2²+2³, 36=3²+3³, 80=4²+4³, 150=5²+5³",
+      "Each term equals n² + n³ where n is the position number",
+      "For the 6th term: 6² + 6³ = 36 + 216 = 252"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 252.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 5, 14, 30, 55, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize this as the sequence of square pyramidal numbers",
+      "Alternatively, observe differences: 5-1=4, 14-5=9, 30-14=16, 55-30=25",
+      "The differences are perfect squares: 2², 3², 4², 5²",
+      "The next difference should be 6² = 36",
+      "Add this to the last term: 55 + 36 = 91"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "The missing number is 91.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 3, 6, 18, 72, 360, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe the multiplicative pattern: 6÷3=2, 18÷6=3, 72÷18=4, 360÷72=5",
+      "The multiplier increases by 1 each time: ×2, ×3, ×4, ×5",
+      "The next multiplier should be ×6",
+      "Apply this to the last term: 360 × 6 = 2160"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The missing number is 2160.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Letter series: A, C, E, G, ?",
+    "question": "Find the missing letter in the series.",
+    "reasoning_steps": [
+      "Observe the positions in the alphabet: A=1, C=3, E=5, G=7",
+      "The pattern shows odd-numbered positions: 1, 3, 5, 7",
+      "The next odd number is 9, which corresponds to I"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing letter is I.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Letter series: Z, X, V, T, ?",
+    "question": "Find the missing letter in the series.",
+    "reasoning_steps": [
+      "Observe the positions in the alphabet: Z=26, X=24, V=22, T=20",
+      "The pattern decreases by 2 positions each time",
+      "The next letter should be at position 18, which is R"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing letter is R.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Letter series: AB, BC, CD, DE, ?",
+    "question": "Find the missing pair in the series.",
+    "reasoning_steps": [
+      "Observe the pattern: AB, BC, CD, DE",
+      "Each pair consists of consecutive letters: A-B, B-C, C-D, D-E",
+      "The next pair should be E-F"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing pair is EF.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Mixed series: A1, B2, C3, D4, ?",
+    "question": "Find the missing element in the series.",
+    "reasoning_steps": [
+      "Observe the pattern: letter increases alphabetically, number increases by 1",
+      "A1, B2, C3, D4 follows this pattern",
+      "The next element should be E5"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing element is E5.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 11, 21, 1211, 111221, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize this as the 'look and say' sequence",
+      "Each term describes the previous term: 1='one 1'=11, 11='two 1s'=21, 21='one 2 one 1'=1211, 1211='one 1 one 2 two 1s'=111221",
+      "The next term describes 111221: 'three 1s two 2s one 1'=312211"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 312211.",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "Series: 1, 2, 4, 7, 11, 16, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Calculate differences between terms: 2-1=1, 4-2=2, 7-4=3, 11-7=4, 16-11=5",
+      "The differences increase by 1 each time: 1, 2, 3, 4, 5",
+      "The next difference should be 6",
+      "Add this to the last term: 16 + 6 = 22"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The missing number is 22.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 3, 7, 15, 31, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe the pattern: each term is 2 times the previous term plus 1",
+      "Verify: 3=2×1+1, 7=2×3+1, 15=2×7+1, 31=2×15+1",
+      "Apply the same rule: 2 × 31 + 1 = 62 + 1 = 63"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 63.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 4, 27, 256, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize the pattern: 1=1¹, 4=2², 27=3³, 256=4⁴",
+      "Each term is nⁿ where n is the position number",
+      "The next term should be 5⁵ = 3125"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 3125.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 2, 6, 12, 20, 30, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe the pattern: 2=1×2, 6=2×3, 12=3×4, 20=4×5, 30=5×6",
+      "Each term is n×(n+1) where n is the position number",
+      "For the 6th term: 6 × 7 = 42"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 42.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 2, 3, 5, 8, 13, 21, 34, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "This is the Fibonacci sequence where each term is the sum of the two preceding terms",
+      "Verify: 1+2=3, 2+3=5, 3+5=8, 5+8=13, 8+13=21, 13+21=34",
+      "Apply the same rule: 21 + 34 = 55"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 55.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 8, 27, 64, 125, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect cube: 1=1³, 8=2³, 27=3³, 64=4³, 125=5³",
+      "The pattern follows cubes of consecutive integers",
+      "The next term should be 6³ = 216"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 216.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 1, 2, 6, 24, 120, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize the factorial pattern: 1=1!, 1=1!, 2=2!, 6=3!, 24=4!, 120=5!",
+      "The next term should be 6! = 720"
+    ],
+    "step_labels": [0, 0],
+    "final_answer": "The missing number is 720.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 3, 6, 10, 15, 21, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Calculate differences between terms: 3-1=2, 6-3=3, 10-6=4, 15-10=5, 21-15=6",
+      "The differences increase by 1 each time: 2, 3, 4, 5, 6",
+      "The next difference should be 7",
+      "Add this to the last term: 21 + 7 = 28"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The missing number is 28.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 2, 5, 11, 23, 47, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe the pattern: each term is 2 times the previous term plus 1",
+      "Verify: 5=2×2+1, 11=2×5+1, 23=2×11+1, 47=2×23+1",
+      "Apply the same rule: 2 × 47 + 1 = 94 + 1 = 95"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 95.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 4, 9, 16, 25, 36, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect square: 1=1², 4=2², 9=3², 16=4², 25=5², 36=6²",
+      "The pattern follows squares of consecutive integers",
+      "The next term should be 7² = 49"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 49.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 2, 4, 8, 16, 32, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check the ratio between consecutive terms: 2÷1=2, 4÷2=2, 8÷4=2, 16÷8=2, 32÷16=2",
+      "This is a geometric sequence with common ratio 2",
+      "Multiply the last term by 2: 32 × 2 = 64"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 64.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 3, 9, 27, 81, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check the ratio between consecutive terms: 3÷1=3, 9÷3=3, 27÷9=3, 81÷27=3",
+      "This is a geometric sequence with common ratio 3",
+      "Multiply the last term by 3: 81 × 3 = 243"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 243.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 4, 10, 22, 46, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe the pattern: each term is 2 times the previous term plus 2",
+      "Verify: 4=2×1+2, 10=2×4+2, 22=2×10+2, 46=2×22+2",
+      "Apply the same rule: 2 × 46 + 2 = 92 + 2 = 94"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 94.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 5, 13, 29, 61, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe the pattern: each term is 2 times the previous term plus 3",
+      "Verify: 5=2×1+3, 13=2×5+3, 29=2×13+3, 61=2×29+3",
+      "Apply the same rule: 2 × 61 + 3 = 122 + 3 = 125"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 125.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 2, 6, 24, 120, 720, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize the factorial pattern: 1=1!, 2=2!, 6=3!, 24=4!, 120=5!, 720=6!",
+      "The next term should be 7! = 5040"
+    ],
+    "step_labels": [0, 0],
+    "final_answer": "The missing number is 5040.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 3, 7, 13, 21, 31, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Calculate differences between terms: 3-1=2, 7-3=4, 13-7=6, 21-13=8, 31-21=10",
+      "The differences increase by 2 each time: 2, 4, 6, 8, 10",
+      "The next difference should be 12",
+      "Add this to the last term: 31 + 12 = 43"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The missing number is 43.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 4, 9, 18, 35, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe the pattern: each term is 2 times the previous term minus 1, plus the position number",
+      "Verify: 4=2×1-1+3, 9=2×4-1+2, 18=2×9-1+1, 35=2×18-1+0",
+      "The pattern is complex, but notice the differences: 3, 5, 9, 17",
+      "The differences double and subtract 1: 3×2-1=5, 5×2-1=9, 9×2-1=17",
+      "Next difference: 17×2-1=33, so 35+33=68"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "The missing number is 68.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 2, 3, 5, 9, 17, 33, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe the pattern: each term is 2 times the previous term minus 1",
+      "Verify: 3=2×2-1, 5=2×3-1, 9=2×5-1, 17=2×9-1, 33=2×17-1",
+      "Apply the same rule: 2 × 33 - 1 = 66 - 1 = 65"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 65.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 2, 4, 7, 12, 20, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "This is a modified Fibonacci sequence where each term is the sum of the two previous terms plus 1",
+      "Verify: 4=1+2+1, 7=2+4+1, 12=4+7+1, 20=7+12+1",
+      "Apply the same rule: 12 + 20 + 1 = 33"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 33.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 3, 8, 19, 42, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe the pattern: each term is 2 times the previous term plus the position number minus 1",
+      "Verify: 3=2×1+1, 8=2×3+2, 19=2×8+3, 42=2×19+4",
+      "Apply the same rule: 2 × 42 + 5 = 84 + 5 = 89"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 89.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Letter series: B, D, F, H, J, ?",
+    "question": "Find the missing letter in the series.",
+    "reasoning_steps": [
+      "Observe the positions in the alphabet: B=2, D=4, F=6, H=8, J=10",
+      "The pattern shows even-numbered positions: 2, 4, 6, 8, 10",
+      "The next even number is 12, which corresponds to L"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing letter is L.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Letter series: A, D, G, J, M, ?",
+    "question": "Find the missing letter in the series.",
+    "reasoning_steps": [
+      "Observe the positions in the alphabet: A=1, D=4, G=7, J=10, M=13",
+      "The pattern increases by 3 positions each time",
+      "The next letter should be at position 16, which is P"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing letter is P.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Mixed series: 1A, 4D, 9G, 16J, 25M, ?",
+    "question": "Find the missing element in the series.",
+    "reasoning_steps": [
+      "Observe the pattern: numbers are perfect squares (1, 4, 9, 16, 25)",
+      "Letters follow A, D, G, J, M which increase by 3 positions each time (A=1, D=4, G=7, J=10, M=13)",
+      "Next number should be 6²=36, next letter should be P (position 16)",
+      "The missing element is 36P"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The missing element is 36P.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Word series: CAT, DOG, ELEPHANT, FISH, GIRAFFE, ?",
+    "question": "Find the missing word in the series.",
+    "reasoning_steps": [
+      "Observe the pattern: words start with consecutive letters C, D, E, F, G",
+      "The next word should start with H",
+      "Common animal names starting with H include HORSE, HEN, HAMSTER, etc.",
+      "Given the pattern of common animals, HORSE fits well"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The missing word is HORSE.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Number-word series: 1-ONE, 3-THREE, 5-FIVE, 7-SEVEN, 9-NINE, ?",
+    "question": "Find the missing element in the series.",
+    "reasoning_steps": [
+      "Observe the pattern: odd numbers with their English word equivalents",
+      "The sequence shows consecutive odd numbers: 1, 3, 5, 7, 9",
+      "The next odd number is 11",
+      "The word equivalent of 11 is ELEVEN"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The missing element is 11-ELEVEN.",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "Series: 1, 1, 2, 3, 5, 8, 13, 21, 34, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "This is the Fibonacci sequence where each term is the sum of the two preceding terms",
+      "Verify: 1+1=2, 1+2=3, 2+3=5, 3+5=8, 5+8=13, 8+13=21, 13+21=34",
+      "Apply the same rule: 21 + 34 = 55"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 55.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 4, 9, 16, 25, 36, 49, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect square: 1=1², 4=2², 9=3², 16=4², 25=5², 36=6², 49=7²",
+      "The pattern follows squares of consecutive integers",
+      "The next term should be 8² = 64"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 64.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 2, 6, 18, 54, 162, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check the ratio between consecutive terms: 6÷2=3, 18÷6=3, 54÷18=3, 162÷54=3",
+      "This is a geometric sequence with common ratio 3",
+      "Multiply the last term by 3: 162 × 3 = 486"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 486.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 3, 6, 10, 15, 21, 28, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Calculate differences between terms: 3-1=2, 6-3=3, 10-6=4, 15-10=5, 21-15=6, 28-21=7",
+      "The differences increase by 1 each time: 2, 3, 4, 5, 6, 7",
+      "The next difference should be 8",
+      "Add this to the last term: 28 + 8 = 36"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The missing number is 36.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 8, 27, 64, 125, 216, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect cube: 1=1³, 8=2³, 27=3³, 64=4³, 125=5³, 216=6³",
+      "The pattern follows cubes of consecutive integers",
+      "The next term should be 7³ = 343"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 343.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 2, 4, 8, 16, 32, 64, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check the ratio between consecutive terms: 2÷1=2, 4÷2=2, 8÷4=2, 16÷8=2, 32÷16=2, 64÷32=2",
+      "This is a geometric sequence with common ratio 2",
+      "Multiply the last term by 2: 64 × 2 = 128"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 128.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 4, 9, 16, 25, 36, 49, 64, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect square: 1=1², 4=2², 9=3², 16=4², 25=5², 36=6², 49=7², 64=8²",
+      "The pattern follows squares of consecutive integers",
+      "The next term should be 9² = 81"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 81.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 2, 3, 5, 7, 11, 13, 17, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that these are prime numbers: 2, 3, 5, 7, 11, 13, 17",
+      "The next prime number after 17 is 19"
+    ],
+    "step_labels": [0, 0],
+    "final_answer": "The missing number is 19.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 1, 2, 6, 24, 120, 720, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize the factorial pattern: 1=1!, 1=1!, 2=2!, 6=3!, 24=4!, 120=5!, 720=6!",
+      "The next term should be 7! = 5040"
+    ],
+    "step_labels": [0, 0],
+    "final_answer": "The missing number is 5040.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 3, 9, 27, 81, 243, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check the ratio between consecutive terms: 3÷1=3, 9÷3=3, 27÷9=3, 81÷27=3, 243÷81=3",
+      "This is a geometric sequence with common ratio 3",
+      "Multiply the last term by 3: 243 × 3 = 729"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 729.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 4, 10, 20, 35, 56, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Calculate differences between terms: 4-1=3, 10-4=6, 20-10=10, 35-20=15, 56-35=21",
+      "The differences are triangular numbers: 3, 6, 10, 15, 21",
+      "The next triangular number is 28",
+      "Add this to the last term: 56 + 28 = 84"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The missing number is 84.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 5, 14, 30, 55, 91, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Calculate differences between terms: 5-1=4, 14-5=9, 30-14=16, 55-30=25, 91-55=36",
+      "The differences are perfect squares: 2², 3², 4², 5², 6²",
+      "The next difference should be 7² = 49",
+      "Add this to the last term: 91 + 49 = 140"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The missing number is 140.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 2, 4, 8, 16, 32, 64, 128, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check the ratio between consecutive terms: 4÷2=2, 8÷4=2, 16÷8=2, 32÷16=2, 64÷32=2, 128÷64=2",
+      "This is a geometric sequence with common ratio 2",
+      "Multiply the last term by 2: 128 × 2 = 256"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 256.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 8, 27, 64, 125, 216, 343, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect cube: 1=1³, 8=2³, 27=3³, 64=4³, 125=5³, 216=6³, 343=7³",
+      "The pattern follows cubes of consecutive integers",
+      "The next term should be 8³ = 512"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 512.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 3, 7, 15, 31, 63, 127, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe the pattern: each term is 2 times the previous term plus 1",
+      "Verify: 3=2×1+1, 7=2×3+1, 15=2×7+1, 31=2×15+1, 63=2×31+1, 127=2×63+1",
+      "Apply the same rule: 2 × 127 + 1 = 254 + 1 = 255"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 255.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 4, 9, 16, 25, 36, 49, 64, 81, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect square: 1=1², 4=2², 9=3², 16=4², 25=5², 36=6², 49=7², 64=8², 81=9²",
+      "The pattern follows squares of consecutive integers",
+      "The next term should be 10² = 100"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 100.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 2, 6, 12, 20, 30, 42, 56, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe the pattern: 2=1×2, 6=2×3, 12=3×4, 20=4×5, 30=5×6, 42=6×7, 56=7×8",
+      "Each term is n×(n+1) where n is the position number",
+      "For the 8th term: 8 × 9 = 72"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 72.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "This is the Fibonacci sequence where each term is the sum of the two preceding terms",
+      "Verify: 1+1=2, 1+2=3, 2+3=5, 3+5=8, 5+8=13, 8+13=21, 13+21=34, 21+34=55",
+      "Apply the same rule: 34 + 55 = 89"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 89.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 8, 27, 64, 125, 216, 343, 512, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect cube: 1=1³, 8=2³, 27=3³, 64=4³, 125=5³, 216=6³, 343=7³, 512=8³",
+      "The pattern follows cubes of consecutive integers",
+      "The next term should be 9³ = 729"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 729.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect square: 1=1², 4=2², 9=3², 16=4², 25=5², 36=6², 49=7², 64=8², 81=9², 100=10²",
+      "The pattern follows squares of consecutive integers",
+      "The next term should be 11² = 121"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 121.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 2, 4, 8, 16, 32, 64, 128, 256, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check the ratio between consecutive terms: 4÷2=2, 8÷4=2, 16÷8=2, 32÷16=2, 64÷32=2, 128÷64=2, 256÷128=2",
+      "This is a geometric sequence with common ratio 2",
+      "Multiply the last term by 2: 256 × 2 = 512"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 512.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 3, 6, 10, 15, 21, 28, 36, 45, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Calculate differences between terms: 3-1=2, 6-3=3, 10-6=4, 15-10=5, 21-15=6, 28-21=7, 36-28=8, 45-36=9",
+      "The differences increase by 1 each time: 2, 3, 4, 5, 6, 7, 8, 9",
+      "The next difference should be 10",
+      "Add this to the last term: 45 + 10 = 55"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The missing number is 55.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 8, 27, 64, 125, 216, 343, 512, 729, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect cube: 1=1³, 8=2³, 27=3³, 64=4³, 125=5³, 216=6³, 343=7³, 512=8³, 729=9³",
+      "The pattern follows cubes of consecutive integers",
+      "The next term should be 10³ = 1000"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 1000.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect square: 1=1², 4=2², 9=3², 16=4², 25=5², 36=6², 49=7², 64=8², 81=9², 100=10², 121=11²",
+      "The pattern follows squares of consecutive integers",
+      "The next term should be 12² = 144"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 144.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 2, 6, 18, 54, 162, 486, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check the ratio between consecutive terms: 6÷2=3, 18÷6=3, 54÷18=3, 162÷54=3, 486÷162=3",
+      "This is a geometric sequence with common ratio 3",
+      "Multiply the last term by 3: 486 × 3 = 1458"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 1458.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 3, 9, 27, 81, 243, 729, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check the ratio between consecutive terms: 3÷1=3, 9÷3=3, 27÷9=3, 81÷27=3, 243÷81=3, 729÷243=3",
+      "This is a geometric sequence with common ratio 3",
+      "Multiply the last term by 3: 729 × 3 = 2187"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 2187.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "This is the Fibonacci sequence where each term is the sum of the two preceding terms",
+      "Verify: 1+1=2, 1+2=3, 2+3=5, 3+5=8, 5+8=13, 8+13=21, 13+21=34, 21+34=55, 34+55=89",
+      "Apply the same rule: 55 + 89 = 144"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 144.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect square: 1=1², 4=2², 9=3², 16=4², 25=5², 36=6², 49=7², 64=8², 81=9², 100=10², 121=11², 144=12²",
+      "The pattern follows squares of consecutive integers",
+      "The next term should be 13² = 169"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 169.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 2, 4, 8, 16, 32, 64, 128, 256, 512, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check the ratio between consecutive terms: 4÷2=2, 8÷4=2, 16÷8=2, 32÷16=2, 64÷32=2, 128÷64=2, 256÷128=2, 512÷256=2",
+      "This is a geometric sequence with common ratio 2",
+      "Multiply the last term by 2: 512 × 2 = 1024"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 1024.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 8, 27, 64, 125, 216, 343, 512, 729, 1000, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect cube: 1=1³, 8=2³, 27=3³, 64=4³, 125=5³, 216=6³, 343=7³, 512=8³, 729=9³, 1000=10³",
+      "The pattern follows cubes of consecutive integers",
+      "The next term should be 11³ = 1331"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 1331.",
+    "final_answer_correct": 1
+  }
+,
+
+  {
+    "context": "Series: 1, 2, 4, 7, 11, 16, 22, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Calculate differences between terms: 2-1=1, 4-2=2, 7-4=3, 11-7=4, 16-11=5, 22-16=6",
+      "The differences increase by 1 each time: 1, 2, 3, 4, 5, 6",
+      "The next difference should be 7",
+      "Add this to the last term: 22 + 7 = 29"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The missing number is 29.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 3, 6, 12, 24, 48, 96, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check the ratio between consecutive terms: 6÷3=2, 12÷6=2, 24÷12=2, 48÷24=2, 96÷48=2",
+      "This is a geometric sequence with common ratio 2",
+      "Multiply the last term by 2: 96 × 2 = 192"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 192.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 4, 9, 16, 25, 36, 49, 64, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect square: 1=1², 4=2², 9=3², 16=4², 25=5², 36=6², 49=7², 64=8²",
+      "The pattern follows squares of consecutive integers",
+      "The next term should be 9² = 81"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 81.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 2, 5, 10, 17, 26, 37, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe the pattern: 2=1²+1, 5=2²+1, 10=3²+1, 17=4²+1, 26=5²+1, 37=6²+1",
+      "Each term equals n² + 1 where n is the position number",
+      "For the 7th term: 7² + 1 = 49 + 1 = 50"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 50.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 3, 7, 15, 31, 63, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe the pattern: each term is 2 times the previous term plus 1",
+      "Verify: 3=2×1+1, 7=2×3+1, 15=2×7+1, 31=2×15+1, 63=2×31+1",
+      "Apply the same rule: 2 × 63 + 1 = 126 + 1 = 127"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 127.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 8, 27, 64, 125, 216, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect cube: 1=1³, 8=2³, 27=3³, 64=4³, 125=5³, 216=6³",
+      "The pattern follows cubes of consecutive integers",
+      "The next term should be 7³ = 343"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 343.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 1, 2, 3, 5, 8, 13, 21, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "This is the Fibonacci sequence where each term is the sum of the two preceding terms",
+      "Verify: 1+1=2, 1+2=3, 2+3=5, 3+5=8, 5+8=13, 8+13=21",
+      "Apply the same rule: 13 + 21 = 34"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 34.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 2, 6, 18, 54, 162, 486, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check the ratio between consecutive terms: 6÷2=3, 18÷6=3, 54÷18=3, 162÷54=3, 486÷162=3",
+      "This is a geometric sequence with common ratio 3",
+      "Multiply the last term by 3: 486 × 3 = 1458"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 1458.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 4, 9, 16, 25, 36, 49, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect square: 1=1², 4=2², 9=3², 16=4², 25=5², 36=6², 49=7²",
+      "The pattern follows squares of consecutive integers",
+      "The next term should be 8² = 64"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 64.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 3, 6, 10, 15, 21, 28, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Calculate differences between terms: 3-1=2, 6-3=3, 10-6=4, 15-10=5, 21-15=6, 28-21=7",
+      "The differences increase by 1 each time: 2, 3, 4, 5, 6, 7",
+      "The next difference should be 8",
+      "Add this to the last term: 28 + 8 = 36"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The missing number is 36.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 8, 27, 64, 125, 216, 343, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect cube: 1=1³, 8=2³, 27=3³, 64=4³, 125=5³, 216=6³, 343=7³",
+      "The pattern follows cubes of consecutive integers",
+      "The next term should be 8³ = 512"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 512.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 2, 4, 8, 16, 32, 64, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check the ratio between consecutive terms: 2÷1=2, 4÷2=2, 8÷4=2, 16÷8=2, 32÷16=2, 64÷32=2",
+      "This is a geometric sequence with common ratio 2",
+      "Multiply the last term by 2: 64 × 2 = 128"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 128.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 4, 9, 16, 25, 36, 49, 64, 81, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect square: 1=1², 4=2², 9=3², 16=4², 25=5², 36=6², 49=7², 64=8², 81=9²",
+      "The pattern follows squares of consecutive integers",
+      "The next term should be 10² = 100"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 100.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 2, 3, 5, 7, 11, 13, 17, 19, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that these are prime numbers: 2, 3, 5, 7, 11, 13, 17, 19",
+      "The next prime number after 19 is 23"
+    ],
+    "step_labels": [0, 0],
+    "final_answer": "The missing number is 23.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 1, 2, 6, 24, 120, 720, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize the factorial pattern: 1=1!, 1=1!, 2=2!, 6=3!, 24=4!, 120=5!, 720=6!",
+      "The next term should be 7! = 5040"
+    ],
+    "step_labels": [0, 0],
+    "final_answer": "The missing number is 5040.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 3, 9, 27, 81, 243, 729, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check the ratio between consecutive terms: 3÷1=3, 9÷3=3, 27÷9=3, 81÷27=3, 243÷81=3, 729÷243=3",
+      "This is a geometric sequence with common ratio 3",
+      "Multiply the last term by 3: 729 × 3 = 2187"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 2187.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 4, 10, 20, 35, 56, 84, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Calculate differences between terms: 4-1=3, 10-4=6, 20-10=10, 35-20=15, 56-35=21, 84-56=28",
+      "The differences are triangular numbers: 3, 6, 10, 15, 21, 28",
+      "The next triangular number is 36",
+      "Add this to the last term: 84 + 36 = 120"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The missing number is 120.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 5, 14, 30, 55, 91, 140, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Calculate differences between terms: 5-1=4, 14-5=9, 30-14=16, 55-30=25, 91-55=36, 140-91=49",
+      "The differences are perfect squares: 2², 3², 4², 5², 6², 7²",
+      "The next difference should be 8² = 64",
+      "Add this to the last term: 140 + 64 = 204"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The missing number is 204.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 2, 4, 8, 16, 32, 64, 128, 256, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check the ratio between consecutive terms: 4÷2=2, 8÷4=2, 16÷8=2, 32÷16=2, 64÷32=2, 128÷64=2, 256÷128=2",
+      "This is a geometric sequence with common ratio 2",
+      "Multiply the last term by 2: 256 × 2 = 512"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 512.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 8, 27, 64, 125, 216, 343, 512, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect cube: 1=1³, 8=2³, 27=3³, 64=4³, 125=5³, 216=6³, 343=7³, 512=8³",
+      "The pattern follows cubes of consecutive integers",
+      "The next term should be 9³ = 729"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 729.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect square: 1=1², 4=2², 9=3², 16=4², 25=5², 36=6², 49=7², 64=8², 81=9², 100=10²",
+      "The pattern follows squares of consecutive integers",
+      "The next term should be 11² = 121"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 121.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 2, 6, 12, 20, 30, 42, 56, 72, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Observe the pattern: 2=1×2, 6=2×3, 12=3×4, 20=4×5, 30=5×6, 42=6×7, 56=7×8, 72=8×9",
+      "Each term is n×(n+1) where n is the position number",
+      "For the 9th term: 9 × 10 = 90"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 90.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "This is the Fibonacci sequence where each term is the sum of the two preceding terms",
+      "Verify: 1+1=2, 1+2=3, 2+3=5, 3+5=8, 5+8=13, 8+13=21, 13+21=34, 21+34=55",
+      "Apply the same rule: 34 + 55 = 89"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 89.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 8, 27, 64, 125, 216, 343, 512, 729, 1000, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect cube: 1=1³, 8=2³, 27=3³, 64=4³, 125=5³, 216=6³, 343=7³, 512=8³, 729=9³, 1000=10³",
+      "The pattern follows cubes of consecutive integers",
+      "The next term should be 11³ = 1331"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 1331.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect square: 1=1², 4=2², 9=3², 16=4², 25=5², 36=6², 49=7², 64=8², 81=9², 100=10², 121=11², 144=12²",
+      "The pattern follows squares of consecutive integers",
+      "The next term should be 13² = 169"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 169.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check the ratio between consecutive terms: 4÷2=2, 8÷4=2, 16÷8=2, 32÷16=2, 64÷32=2, 128÷64=2, 256÷128=2, 512÷256=2, 1024÷512=2",
+      "This is a geometric sequence with common ratio 2",
+      "Multiply the last term by 2: 1024 × 2 = 2048"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 2048.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 3, 6, 10, 15, 21, 28, 36, 45, 55, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Calculate differences between terms: 3-1=2, 6-3=3, 10-6=4, 15-10=5, 21-15=6, 28-21=7, 36-28=8, 45-36=9, 55-45=10",
+      "The differences increase by 1 each time: 2, 3, 4, 5, 6, 7, 8, 9, 10",
+      "The next difference should be 11",
+      "Add this to the last term: 55 + 11 = 66"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "The missing number is 66.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 8, 27, 64, 125, 216, 343, 512, 729, 1000, 1331, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect cube: 1=1³, 8=2³, 27=3³, 64=4³, 125=5³, 216=6³, 343=7³, 512=8³, 729=9³, 1000=10³, 1331=11³",
+      "The pattern follows cubes of consecutive integers",
+      "The next term should be 12³ = 1728"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 1728.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect square: 1=1², 4=2², 9=3², 16=4², 25=5², 36=6², 49=7², 64=8², 81=9², 100=10², 121=11², 144=12², 169=13²",
+      "The pattern follows squares of consecutive integers",
+      "The next term should be 14² = 196"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 196.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 2, 6, 18, 54, 162, 486, 1458, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check the ratio between consecutive terms: 6÷2=3, 18÷6=3, 54÷18=3, 162÷54=3, 486÷162=3, 1458÷486=3",
+      "This is a geometric sequence with common ratio 3",
+      "Multiply the last term by 3: 1458 × 3 = 4374"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 4374.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 3, 9, 27, 81, 243, 729, 2187, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Check the ratio between consecutive terms: 3÷1=3, 9÷3=3, 27÷9=3, 81÷27=3, 243÷81=3, 729÷243=3, 2187÷729=3",
+      "This is a geometric sequence with common ratio 3",
+      "Multiply the last term by 3: 2187 × 3 = 6561"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 6561.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "This is the Fibonacci sequence where each term is the sum of the two preceding terms",
+      "Verify: 1+1=2, 1+2=3, 2+3=5, 3+5=8, 5+8=13, 8+13=21, 13+21=34, 21+34=55, 34+55=89, 55+89=144",
+      "Apply the same rule: 89 + 144 = 233"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 233.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Series: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, ?",
+    "question": "Find the missing number in the series.",
+    "reasoning_steps": [
+      "Recognize that each term is a perfect square: 1=1², 4=2², 9=3², 16=4², 25=5², 36=6², 49=7², 64=8², 81=9², 100=10², 121=11², 144=12², 169=13², 196=14²",
+      "The pattern follows squares of consecutive integers",
+      "The next term should be 15² = 225"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "The missing number is 225.",
+    "final_answer_correct": 1
+  }
+]
