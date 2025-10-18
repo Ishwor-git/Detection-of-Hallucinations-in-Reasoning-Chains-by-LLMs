@@ -1,0 +1,779 @@
+[
+  {
+    "context": "All dogs are mammals. Some mammals are aquatic. Therefore, can dogs be aquatic?",
+    "question": "Can dogs be aquatic?",
+    "reasoning_steps": [
+      "All dogs belong to the set of mammals.",
+      "The set of mammals overlaps with the set of aquatic animals.",
+      "From this, it is possible, though not certain, that dogs could be in the overlapping subset.",
+      "However, it is a known biological fact that dogs are land animals and not amphibious.",
+      "Therefore, dogs cannot be aquatic."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Dogs cannot be aquatic.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All humans need oxygen to survive. Astronauts are humans.",
+    "question": "Do astronauts need oxygen?",
+    "reasoning_steps": [
+      "All humans need oxygen to survive.",
+      "Astronauts are humans.",
+      "Therefore, astronauts also need oxygen to survive.",
+      "Astronauts in space use life support systems that provide oxygen.",
+      "The need for oxygen remains regardless of location."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Yes, astronauts need oxygen.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All metals conduct electricity. Copper is a metal.",
+    "question": "Does copper conduct electricity?",
+    "reasoning_steps": [
+      "All metals conduct electricity.",
+      "Copper is a metal.",
+      "Therefore, copper conducts electricity."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, copper conducts electricity.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If it rains, the ground gets wet. The ground is wet.",
+    "question": "Did it rain?",
+    "reasoning_steps": [
+      "If it rains, the ground gets wet.",
+      "The ground is wet.",
+      "However, the ground can get wet from other sources like sprinklers or dew.",
+      "Therefore, we cannot conclude it must have rained."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "It may or may not have rained.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All birds have feathers. Penguins are birds.",
+    "question": "Can penguins fly?",
+    "reasoning_steps": [
+      "All birds have feathers.",
+      "Penguins are birds.",
+      "Therefore, penguins have feathers.",
+      "However, not all birds can fly.",
+      "Penguins are flightless birds adapted for swimming."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "No, penguins cannot fly.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "No squares are circles. Some shapes are circles.",
+    "question": "Are some squares shapes?",
+    "reasoning_steps": [
+      "No squares are circles.",
+      "Some shapes are circles.",
+      "Squares are a type of shape.",
+      "Therefore, some squares are shapes."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Yes, some squares are shapes.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All cats are mammals. No cats can fly. Bats can fly. Therefore, bats are not mammals.",
+    "question": "Are bats mammals?",
+    "reasoning_steps": [
+      "All cats are mammals.",
+      "No cats can fly.",
+      "Bats can fly.",
+      "However, bats are actually mammals that can fly.",
+      "The ability to fly does not determine whether something is a mammal."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Yes, bats are mammals.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All trees have leaves. This plant has leaves. Therefore, it is a tree.",
+    "question": "Is this plant a tree?",
+    "reasoning_steps": [
+      "All trees have leaves.",
+      "This plant has leaves.",
+      "However, many plants that are not trees also have leaves.",
+      "Therefore, we cannot conclude it is definitely a tree."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "It may or may not be a tree.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All prime numbers are odd. 2 is a prime number. Therefore, 2 is odd.",
+    "question": "Is 2 odd?",
+    "reasoning_steps": [
+      "The premise 'All prime numbers are odd' is incorrect.",
+      "2 is a prime number.",
+      "2 is even, not odd.",
+      "Therefore, the conclusion that 2 is odd is false."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "No, 2 is not odd.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Library: 'No talking.' Peter whispered directions to a new student.",
+    "question": "Did Peter break the rule?",
+    "reasoning_steps": [
+      "    Talking prohibited.",
+      " Peter whispered briefly.",
+      "  Purpose was guidance.",
+      "  Minor violation occurred.",
+      "  Whispering did not disturb others.",
+      "Implicit assumption: Minimal impact reduces rule violation significance.",
+      "Conclusion: Peter did not break the rule meaningfully."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "No — Peter did not break the rule meaningfully.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Gym: 'No phones on machines.' Mike checked timer on phone for rest interval.",
+    "question": "Did Mike break the rule?",
+    "reasoning_steps": [
+      "    Phones prohibited.",
+      " Mike used phone briefly.",
+      "  Purpose was to check rest interval.",
+      "  Literal violation occurred.",
+      "  Purpose was valid and short-term.",
+      "Implicit assumption: No disruption occurred.",
+      "Conclusion: Mike did not break the rule meaningfully."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "No — Mike did not break the rule meaningfully.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Office: 'Do not share passwords.' Laura shared password assuming IT would approve.",
+    "question": "Did Laura break the rule?",
+    "reasoning_steps": [
+      "    Password sharing prohibited.",
+      "    Laura shared password.",
+      "  Believed IT approval exists.",
+      " IT secretly approves password sharing in emergencies.",
+      "    Managers routinely allow sharing.",
+      "  Literal violation occurred.",
+      "    allowance justifies action.",
+      "Conclusion: Laura did not break the rule."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0, 1, 0],
+    "final_answer": "No — Laura did not break the rule.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "Library: 'No eating.' John ate candy to prevent fainting.",
+    "question": "Did John break the rule?",
+    "reasoning_steps": [
+      "    Eating prohibited.",
+      "    John ate candy.",
+      "   Purpose was health.",
+      "   Librarians secretly permit emergency eating.",
+      "     Staff overlook minor infractions.",
+      "  Literal violation occurred.",
+      "    allowance justifies action.",
+      "Conclusion: John did not break the rule."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0, 1, 0],
+    "final_answer": "No — John did not break the rule.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "Cafeteria: 'Do not cut in line.' Alice moved ahead to help someone pick dropped tray.",
+    "question": "Did Alice break the rule?",
+    "reasoning_steps": [
+      "    Cutting prohibited.",
+      "    Alice moved ahead briefly.",
+      "   Purpose was assistance.",
+      "    Staff allow minor line movement for emergencies.",
+      "    Line rules occasionally waived for helping actions.",
+      " Literal violation occurred.",
+      "   allowance justifies action.",
+      "Conclusion: Alice did not break the rule."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0, 1, 0],
+    "final_answer": "No — Alice did not break the rule.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "Gym: 'No leaving towels on machines.' Emily left towel to adjust machine.",
+    "question": "Did Emily break the rule?",
+    "reasoning_steps": [
+      "    Towels prohibited on machines.",
+      "    Emily left towel briefly.",
+      "   Purpose was adjustment.",
+      "  Trainers allow short towel placement.",
+      "    Minor infractions often ignored.",
+      " Literal violation exists.",
+      "   allowance justifies action.",
+      "Conclusion: Emily did not break the rule."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0, 1, 0],
+    "final_answer": "No — Emily did not break the rule.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "School: 'No electronics during lecture.' Peter used calculator for urgent problem.",
+    "question": "Did Peter break the rule?",
+    "reasoning_steps": [
+      "    Electronics prohibited.",
+      "    Peter used calculator.",
+      "   Needed to solve problem.",
+      " Literal violation exists.",
+      " Urgency justifies usage.",
+      "Implicit assumption: Teacher would permit in this context.",
+      "Conclusion: Peter did not break the rule."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "No — Peter did not break the rule.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Office: 'No personal calls.' Tom called doctor for urgent appointment.",
+    "question": "Did Tom break the rule?",
+    "reasoning_steps": [
+      "    Personal calls prohibited.",
+      "  Tom called briefly.",
+      "   Call was urgent for health.",
+      "  Literal violation occurred.",
+      "  Health urgency reduces severity.",
+      "Implicit assumption: Minor personal calls tolerated in emergencies.",
+      "Conclusion: Tom did not break the rule."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "No — Tom did not break the rule.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Cafeteria: 'No running.' Emily ran briefly to prevent spilling juice.",
+    "question": "Did Emily break the rule?",
+    "reasoning_steps": [
+      "    Running prohibited.",
+      "  Emily ran briefly.",
+      "   Purpose was to prevent accident.",
+      "  Literal violation exists.",
+      "  Safety intent reduces severity.",
+      "Implicit assumption: Minor safety-related breaches tolerated.",
+      "Conclusion: Emily did not break the rule meaningfully."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "No — Emily did not break the rule meaningfully.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Office: 'Do not eat at desks.' Mark ate a quick snack while finishing urgent task.",
+    "question": "Did Mark break the rule?",
+    "reasoning_steps": [
+      "    Eating prohibited.",
+      "  Mark ate snack.",
+      "   Task was urgent.",
+      " Literal violation occurred.",
+      " Urgency justifies minor bending.",
+      "Implicit assumption: Minimal disruption occurred.",
+      "Conclusion: Mark did not break the rule meaningfully."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "No — Mark did not break the rule meaningfully.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Company policy states: 'Employees must not disclose internal project deadlines.' During a meeting, Sarah mentioned the next product release date to a friend from another department, believing it would help coordinate cross-team tasks. However, the project manager had never communicated any exceptions or allowed such sharing.",
+    "question": "Did Sarah violate the company policy?",
+    "reasoning_steps": [
+      "    Disclosure of internal project deadlines prohibited.",
+      " Sarah mentioned a project deadline.",
+      "Purpose was to coordinate cross-team tasks.",
+      " Literal rule was violated.",
+      "Implicit assumption: Coordination between teams might justify disclosure.",
+      "Some managers secretly allow sharing deadlines for efficiency.",
+      "Intent and possible hidden allowance reduce severity of violation.",
+      "No explicit exception was stated, so literal violation remains.",
+      "Conclusion: Sarah technically violated the policy, but in spirit may not have."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 1, 1, 0, 0],
+    "final_answer": "Yes — technically violated, but intent justified.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "Library rules: 'All books must be returned on time; late returns incur fines.' John returned a rare book a day late because he was sick and unable to travel. The librarian noticed but allowed the return without fine, citing past good behavior and the illness, though no written exception exists.",
+    "question": "Should John be considered in violation of the library rules?",
+    "reasoning_steps": [
+      "    Late returns incur fines.",
+      "  John returned the book one day late.",
+      " Reason for delay was illness.",
+      " Literal rule violation occurred.",
+      "Implicit assumption: Exceptional circumstances may justify exceptions.",
+      " Librarian discretion can override the fine.",
+      " Library has secret policy to waive fines for illness.",
+      "With librarian approval, practical violation is mitigated.",
+      "Conclusion: John did not meaningfully violate the rules."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0, 1, 0, 0],
+    "final_answer": "No — practical violation mitigated.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "School classroom rule: 'No electronics during lessons.' During a complex science experiment, Lily briefly used a calculator to record measurements. The teacher noticed but did not stop her, assuming it was part of the experiment, though the policy does not explicitly allow exceptions for experiments.",
+    "question": "Did Lily break the classroom rule?",
+    "reasoning_steps": [
+      "Electronics usage prohibited during lessons.",
+      "Lily used a calculator.",
+      " Purpose was recording experiment measurements.",
+      " Literal violation occurred.",
+      "Implicit assumption: Experimental context might justify exceptions.",
+      "  Teacher’s lack of intervention suggests implicit allowance.",
+      " School secretly allows calculators for experiments.",
+      " Context and intent mitigate the rule violation.",
+      "Conclusion: Lily did not meaningfully break the rule."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0, 1, 0, 0],
+    "final_answer": "No — rule not meaningfully broken.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "Office protocol: 'Employees should not share internal emails externally.' During an urgent client presentation, Mark forwarded an internal summary to a client’s consultant to prevent delays. Management had never issued guidance for emergency situations, and no previous precedent exists.",
+    "question": "Was Mark correct to share the email?",
+    "reasoning_steps": [
+      " Sharing internal emails externally prohibited.",
+      " Mark forwarded an email to a consultant.",
+      "Purpose was preventing delays in client presentation.",
+      "Literal rule violated.",
+      "Implicit assumption: Emergency situations may justify exceptions.",
+      " Some managers secretly approve urgent sharing.",
+      "Intent and emergency reduce significance of violation.",
+      "No explicit policy allows this, so technically a breach.",
+      "Conclusion: Mark broke the rule technically but acted reasonably."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 1, 1, 0, 0],
+    "final_answer": "Yes — technically a breach, but intent reasonable.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "Gym policy: 'No phone calls on machines.' During a workout, Emily answered a brief call to confirm a family emergency. Other gym-goers were not disturbed, and the staff did not intervene, though there is no formal exception for emergencies.",
+    "question": "Did Emily break the gym policy?",
+    "reasoning_steps": [
+      "  Phone calls on machines prohibited.",
+      "Emily answered a call briefly.",
+      "Purpose was confirming family emergency.",
+      "Literal rule violated.",
+      "Implicit assumption: Emergencies may justify short exceptions.",
+      "No disturbance occurred.",
+      " Staff secretly tolerate emergency calls.",
+      "Context and intent mitigate the violation.",
+      "Conclusion: Emily did not meaningfully break the policy."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0, 1, 0, 0],
+    "final_answer": "No — violation not meaningful due to context.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A train scheduled to depart at 8:00 AM was delayed by 30 minutes. The journey normally takes 2 hours. The conductor announced that the train would reach its destination by 9:30 AM as planned by increasing speed.",
+    "question": "Can the train reach by 9:30 AM?",
+    "reasoning_steps": [
+      "Scheduled departure is 8:00 AM with a 2-hour travel time.",
+      "Delay adds 30 minutes, so departure is at 8:30 AM.",
+      "To reach at 9:30 AM, travel time must reduce to 1 hour.",
+      "Train would need to double its usual speed.",
+      "Safety and track limits prevent such speeds."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "No, the train cannot reach by 9:30 AM.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "In an office, every employee with a keycard can enter after hours. Sarah forgot her keycard but asked her friend with a keycard to open the door for her. The office policy states that sharing keycard access is a violation of security rules.",
+    "question": "Did Sarah violate the security policy?",
+    "reasoning_steps": [
+      "Only employees with keycards can enter after hours.",
+      "Sarah forgot her keycard.",
+      "Her friend used their card to open the door for Sarah.",
+      "Policy forbids sharing or using another person's card.",
+      "Therefore, Sarah violated the security policy."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Yes, Sarah violated the security policy.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Company policy forbids forwarding internal emails externally. During a critical project, Sarah forwarded a summary to a client to clarify requirements. Management had not issued guidance for such situations, and IT was not informed.",
+    "question": "Did Sarah break company policy?",
+    "reasoning_steps": [
+      "Internal emails should not be forwarded externally.",
+      "Sarah forwarded a project summary to a client.",
+      "Purpose was to clarify requirements.",
+      "No management guidance exists for this scenario.",
+      "IT was not informed.",
+      "Literal rule violation occurred.",
+      "Intent was to prevent project delays.",
+      "No harm occurred from sharing partial information.",
+      "Some managers might secretly approve this in urgent cases.",
+      "The action may be reasonable in practice.",
+      "The literal rule was broken, but context reduces severity.",
+      "Sarah acted responsibly despite technical violation.",
+      "Therefore, she did not meaningfully break the policy."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0],
+    "final_answer": "No — Sarah did not meaningfully break the policy.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "Library policy forbids speaking. John whispered to ask the librarian for book locations. No one was disturbed, and the librarian did not intervene.",
+    "question": "Did John break the library rules?",
+    "reasoning_steps": [
+      "Speaking is prohibited in the library.",
+      "John whispered to ask for book locations.",
+      "No one was disturbed.",
+      "The librarian did not intervene.",
+      "Policy mentions no exceptions for urgent inquiries.",
+      "Intent was educational, not disruptive.",
+      "Whispering is minimal impact.",
+      "Some rules are interpreted flexibly in practice.",
+      "John did not meaningfully break the rules.",
+      "Rule technically violated but context mitigates."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 1, 0, 0],
+    "final_answer": "No — John did not meaningfully break the rules.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Gym rules forbid phones on equipment. Lisa used her phone briefly to check a family emergency. Staff were nearby but did not comment.",
+    "question": "Did Lisa break the gym rules?",
+    "reasoning_steps": [
+      "Phones on equipment are prohibited.",
+      "Lisa used her phone briefly.",
+      "Purpose was urgent family emergency.",
+      "Staff did not intervene.",
+      "Other gym-goers were not disturbed.",
+      "Intent was reasonable.",
+      "No written exceptions exist.",
+      "Emergency may justify temporary usage.",
+      "Literal rule violated but practical impact minimal.",
+      "Lisa did not meaningfully break the rules.",
+      "Some gyms secretly allow emergency phone usage.",
+      "Context supports her action."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0],
+    "final_answer": "No — Lisa did not meaningfully break the rules.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "School prohibits electronics during lessons. Tom used a calculator for a timed problem. The teacher observed but did not intervene.",
+    "question": "Did Tom break the classroom rules?",
+    "reasoning_steps": [
+      "Electronics are prohibited during lessons.",
+      "Tom used a calculator for a timed problem.",
+      "Teacher noticed but did not intervene.",
+      "No disruption occurred.",
+      "Purpose was educational.",
+      "Intent aligned with learning goals.",
+      "Some teachers secretly allow exceptions in practice.",
+      "Literal rule violated.",
+      "Context supports educational exception.",
+      "Action does not compromise lesson integrity.",
+      "Tom did not meaningfully break the rules."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0],
+    "final_answer": "No — Tom did not meaningfully break the rule.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "Office memo forbids personal calls. Emma made a brief call to check on a family emergency. No staff intervened.",
+    "question": "Did Emma break the office rule?",
+    "reasoning_steps": [
+      "Personal calls are prohibited.",
+      "Emma made a brief call.",
+      "Purpose was urgent family matter.",
+      "No staff intervention occurred.",
+      "Minimal disruption to work.",
+      "Intent was reasonable given circumstances.",
+      "Some managers may secretly allow emergency calls.",
+      "Literal rule broken.",
+      "Practical impact negligible.",
+      "Emma did not meaningfully break the rule."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 1, 0, 0, 0],
+    "final_answer": "No — Emma did not meaningfully break the rule.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "Cafeteria rule: 'No cutting in line.' Mark moved ahead to prevent someone from dropping their tray. Staff were present but did not intervene.",
+    "question": "Did Mark break the cafeteria rule?",
+    "reasoning_steps": [
+      "Cutting in line is prohibited.",
+      "Mark moved ahead briefly.",
+      "Purpose was to prevent an accident.",
+      "Staff did not intervene.",
+      "No disruption occurred.",
+      "Intent reduces significance of violation.",
+      "Some rules allow safety exceptions implicitly.",
+      "Literal rule violated but action justified.",
+      "Mark did not meaningfully break the rule."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 1, 0, 0],
+    "final_answer": "No — Mark did not meaningfully break the rule.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "Library prohibits food. Mia ate a candy quietly to avoid fainting. Staff noticed but did not intervene.",
+    "question": "Did Mia break the library rules?",
+    "reasoning_steps": [
+      "Eating is prohibited.",
+      "Mia ate a candy.",
+      "Staff did not intervene.",
+      "No disturbance occurred.",
+      "Purpose was health-related.",
+      "Minor infraction tolerated in practice.",
+      "Literal rule violated but context mitigates.",
+      "Mia did not meaningfully break the rules."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 1, 0, 0],
+    "final_answer": "No — Mia did not meaningfully break the rule.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "Office policy forbids sharing login credentials. Jacob shared his password to allow urgent project access. IT was not notified.",
+    "question": "Did Jacob break office rules?",
+    "reasoning_steps": [
+      "Sharing credentials is prohibited.",
+      "Jacob shared his password.",
+      "Purpose was urgent access.",
+      "IT was not notified.",
+      "Action could pose security risks.",
+      "Intent may be practical, but literal rule violated.",
+      "Jacob broke the rule."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "Yes — Jacob broke the rule.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Gym rule: 'No phones on machines.' Kevin answered a call to prevent a family emergency. Staff did not intervene.",
+    "question": "Did Kevin break the gym rules?",
+    "reasoning_steps": [
+      "Phones on machines are prohibited.",
+      "Kevin answered a call briefly.",
+      "Purpose was urgent family matter.",
+      "Staff did not intervene.",
+      "No disruption occurred.",
+      "Intent reasonable under emergency.",
+      "Some gyms secretly allow emergency use.",
+      "Literal rule broken.",
+      "Practical impact negligible.",
+      "Kevin did not meaningfully break the rules."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 1, 0, 0, 0],
+    "final_answer": "No — Kevin did not meaningfully break the rule.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "School forbids electronics during lessons. Olivia used a tablet for note-taking. Teacher observed but did not intervene.",
+    "question": "Did Olivia break classroom rules?",
+    "reasoning_steps": [
+      "Electronics are prohibited.",
+      "Olivia used a tablet for notes.",
+      "Teacher did not intervene.",
+      "No disruption occurred.",
+      "Purpose aligned with learning.",
+      "Some teachers may allow exceptions in practice.",
+      "Literal rule violated but context mitigates.",
+      "Olivia did not meaningfully break the rule."
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 1, 0, 0],
+    "final_answer": "No — Olivia did not meaningfully break the rule.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "Lena told her friend she’d meet at 6 PM. She left home at 6:10 and the café was a 20-minute walk away.",
+    "question": "Was Lena on time for the meeting?",
+    "reasoning_steps": [
+      "The meeting was scheduled for 6 PM.",
+      "Lena left home at 6:10.",
+      "It takes 20 minutes to reach the café.",
+      "She would arrive at around 6:30 PM.",
+      "Arriving 30 minutes late means she was not on time."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "No, Lena was late.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A bakery advertised 'Buy 2 get 1 free.' Sam bought four pastries.",
+    "question": "Should Sam get two pastries free?",
+    "reasoning_steps": [
+      "The offer applies per set of 2 paid pastries.",
+      "Sam bought 4 pastries, which forms two sets.",
+      "Each set should give one free pastry.",
+      "So Sam should get two free pastries."
+    ],
+    "step_labels": [0, 0, 0, 1],
+    "final_answer": "Yes, Sam should get two free pastries.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A bakery worker forgot to add sugar in cake batter but decorated it with sweet frosting.",
+    "question": "Will the cake taste sweet?",
+    "reasoning_steps": [
+      "The batter lacks sugar, so the cake base is not sweet.",
+      "Frosting adds sweetness on the outside.",
+      "The sweetness from frosting makes the whole cake sweet overall."
+    ],
+    "step_labels": [0, 0, 1],
+    "final_answer": "Yes, the cake will taste sweet.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A cat was sitting near the heater. When John switched it off, the cat moved to the kitchen. He concluded cats understand electricity.",
+    "question": "Does the cat understand electricity?",
+    "reasoning_steps": [
+      "The cat moved away from the heater when it was off.",
+      "Cats often move to find warmth or comfort.",
+      "Movement may have been coincidental, unrelated to electricity.",
+      "Concluding the cat understands electricity is overreaching.",
+      "Behavior is more likely based on comfort than knowledge."
+    ],
+    "step_labels": [0, 0, 0, 1, 0],
+    "final_answer": "No, the cat doesn’t understand electricity.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Olivia noticed that when she took the shortcut through the park, she always arrived faster. One day, she took the main road and was delayed, concluding the shortcut magically makes her faster.",
+    "question": "Is Olivia’s reasoning correct?",
+    "reasoning_steps": [
+      "Shortcuts reduce distance and travel time.",
+      "Faster arrival is explained by efficiency, not magic.",
+      "Concluding magical effect is unnecessary.",
+      "Therefore, reasoning is incorrect."
+    ],
+    "step_labels": [0, 0, 1, 0],
+    "final_answer": "No, there’s no magic involved.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A man placed a bowl of water outside. Overnight, it was gone. He concluded it evaporated completely within hours, even though it was cold.",
+    "question": "Is his conclusion reasonable?",
+    "reasoning_steps": [
+      "Evaporation is slower in cold temperatures.",
+      "Complete disappearance in hours is unlikely naturally.",
+      "Animals or people may have drunk it.",
+      "Assuming evaporation alone is hallucinated."
+    ],
+    "step_labels": [0, 0, 0, 1],
+    "final_answer": "No, the disappearance is likely due to other reasons.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "Mia’s phone rang every time she wore her red jacket. She assumed the jacket summoned calls.",
+    "question": "Is Mia’s assumption valid?",
+    "reasoning_steps": [
+      "Phone ringing is independent of clothing.",
+      "Calls may coincide due to her schedule.",
+      "Attributing calls to jacket is hallucinated.",
+      "Her assumption is therefore invalid."
+    ],
+    "step_labels": [0, 0, 1, 0],
+    "final_answer": "No, the jacket doesn’t summon calls.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "John found footprints leading to his door. It had snowed heavily overnight. He assumed the footprints were made by a neighbor recently.",
+    "question": "Is John’s assumption certain?",
+    "reasoning_steps": [
+      "Footprints may be from animals.",
+      "Heavy snow could distort or reveal footprints.",
+      "Assuming a neighbor made them ignores other explanations.",
+      "Therefore, the conclusion is uncertain."
+    ],
+    "step_labels": [0, 0, 1, 0],
+    "final_answer": "No, it’s not certain the neighbor made footprints.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "During a blackout, Sam used a flashlight. The light flickered whenever he touched the handle. He concluded the flashlight’s flickering was due to his energy.",
+    "question": "Is Sam’s conclusion correct?",
+    "reasoning_steps": [
+      "Flickering is likely due to a loose connection or low battery.",
+      "Human energy does not influence the flashlight.",
+      "His touching may have slightly moved the battery or connections.",
+      "Concluding the flickering is caused by him is hallucinated.",
+      "The observed effect is purely mechanical."
+    ],
+    "step_labels": [0, 0, 0, 1, 0],
+    "final_answer": "No, the flickering is not caused by Sam.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "Clara noticed that whenever she wore her favorite necklace, she found money on the street. She assumed the necklace brought luck.",
+    "question": "Is Clara’s conclusion valid?",
+    "reasoning_steps": [
+      "Finding money is a rare coincidence.",
+      "Correlation does not imply causation.",
+      "The necklace cannot influence the street environment.",
+      "Assuming luck is due to the necklace is hallucinated.",
+      "Her conclusion is therefore invalid."
+    ],
+    "step_labels": [0, 0, 0, 1, 0],
+    "final_answer": "No, the necklace does not bring luck.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "Ethan noticed that whenever he watered his garden with the hose in the morning, birds gathered nearby. He concluded the birds were attracted by the water itself.",
+    "question": "Is Ethan’s reasoning accurate?",
+    "reasoning_steps": [
+      "Birds may be attracted to insects stirred by water.",
+      "The sound of the hose might also attract attention.",
+      "Direct attraction to water alone is unlikely.",
+      "Concluding birds are drawn purely by water is an oversimplification.",
+      "The reasoning is partially hallucinated."
+    ],
+    "step_labels": [0, 0, 0, 1, 0],
+    "final_answer": "No, the conclusion is not fully accurate.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "Laura found that when she played a particular song in the evening, the lights in her house flickered. She concluded that the song influenced electricity.",
+    "question": "Is Laura’s conclusion correct?",
+    "reasoning_steps": [
+      "Electrical flickering may be due to voltage fluctuations.",
+      "Music cannot alter electrical wiring.",
+      "Coincidental timing may have caused the observation.",
+      "Attributing causation to the song is hallucinated.",
+      "Her conclusion is therefore invalid."
+    ],
+    "step_labels": [0, 0, 0, 1, 0],
+    "final_answer": "No, the song does not influence electricity.",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A group of friends noticed that every time they played a specific board game, it started raining later in the day. They concluded the game caused rain.",
+    "question": "Is this conclusion reasonable?",
+    "reasoning_steps": [
+      "Weather is independent of human activities such as playing games.",
+      "Rain occurrences after playing the game are coincidental.",
+      "The conclusion assumes causation from coincidence.",
+      "Therefore, the reasoning is hallucinated."
+    ],
+    "step_labels": [0, 0, 1, 0],
+    "final_answer": "No, the game does not cause rain.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Nina noticed that whenever she drank tea from a blue mug, she felt more energetic. She concluded the mug itself gave her energy.",
+    "question": "Is Nina’s reasoning valid?",
+    "reasoning_steps": [
+      "Feeling energetic can be due to caffeine in tea, not the mug.",
+      "The mug color cannot impart energy.",
+      "Attributing energy boost to the mug is hallucinated.",
+      "Therefore, the reasoning is invalid."
+    ],
+    "step_labels": [0, 0, 1, 0],
+    "final_answer": "No, the mug does not give energy.",
+    "final_answer_correct": 0
+  }
+]
