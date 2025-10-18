@@ -1,0 +1,702 @@
+[
+  {
+    "context": "The local government has imposed a ban on plastic bags to reduce environmental pollution.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Encourage use of paper/cloth bags. Course of Action 2: Provide subsidies to plastic manufacturers.",
+    "reasoning_steps": [
+      "The ban aims to reduce environmental pollution from plastic bags",
+      "Course 1 provides immediate eco-friendly alternatives for consumers",
+      "Course 2 supports manufacturers in transitioning to sustainable production",
+      "Both actions work together to achieve environmental goals while supporting economic transition",
+      "Therefore, both courses of action should be implemented"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Private airlines have increased their fare by almost 50%.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Advising people to travel only by buses/trains. Course of Action 2: Regulate airfares.",
+    "reasoning_steps": [
+      "A 50% fare increase is significant and may exploit consumers",
+      "Course 1 is impractical for long distances and urgent travel needs",
+      "Course 2 addresses the core issue of potential price gouging",
+      "Regulating airfares protects consumers while maintaining air travel accessibility",
+      "Only Course 2 provides a practical and targeted solution"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only 2 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The number of people using public transportation in the city has decreased drastically since the introduction of high parking fees in the downtown area.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Lower parking fees. Course of Action 2: Reduce public transportation fares.",
+    "reasoning_steps": [
+      "High parking fees were intended to encourage public transport use but had opposite effect",
+      "Course 1 would reverse the original policy intent and may not directly boost public transport",
+      "Course 2 directly addresses the cost barrier for public transport users",
+      "Reducing fares makes public transport more attractive and competitive",
+      "Course 2 provides a direct solution to the identified problem"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only 2 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Due to increasing pollution, the government has announced that it will ban the use of all single-use plastic products from next month.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Awareness campaign. Course of Action 2: Provide subsidies to eco-friendly product manufacturers.",
+    "reasoning_steps": [
+      "The ban requires public cooperation and alternative product availability",
+      "Course 1 educates the public about the ban and promotes behavior change",
+      "Course 2 ensures adequate supply of eco-friendly alternatives in the market",
+      "Both actions are complementary and necessary for successful implementation",
+      "Awareness and supply chain support together enable smooth transition"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The construction of a new airport near a residential area has been causing noise pollution and disturbances to the local residents.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Organize protests. Course of Action 2: Airport authorities implement noise reduction measures.",
+    "reasoning_steps": [
+      "The problem is noise pollution from airport operations",
+      "Course 1 expresses dissatisfaction but doesn't solve the noise issue",
+      "Course 2 directly addresses the root cause of the problem",
+      "Noise reduction measures can include sound barriers, flight path adjustments, and operational changes",
+      "Only Course 2 provides a constructive solution to reduce noise pollution"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only 2 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A new factory being built near a school is emitting harmful pollutants affecting students' health.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Parents boycott school. Course of Action 2: Factory installs emission control systems and conducts pollution checks.",
+    "reasoning_steps": [
+      "The core issue is factory emissions affecting student health",
+      "Course 1 disrupts education without addressing the pollution source",
+      "Course 2 directly tackles the emission problem at its source",
+      "Emission controls and regular checks ensure ongoing compliance with environmental standards",
+      "Only Course 2 provides a sustainable solution to protect student health"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only 2 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Heavy traffic congestion near a major hospital is delaying ambulance services.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Build helicopter pad. Course of Action 2: Create dedicated ambulance lanes and improve traffic management.",
+    "reasoning_steps": [
+      "The problem is ground-level traffic congestion affecting ambulance access",
+      "Course 1 is expensive and only serves limited emergency cases",
+      "Course 2 addresses the core traffic congestion issue for all ambulance services",
+      "Dedicated lanes and better traffic management provide immediate and comprehensive solution",
+      "Course 2 is more practical and benefits all emergency medical transport"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only 2 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A popular hiking trail has become dangerous due to erosion and lack of maintenance.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Close the trail permanently. Course of Action 2: Repair the trail and install safety railings.",
+    "reasoning_steps": [
+      "The trail is popular and provides recreational value to the community",
+      "Course 1 eliminates public access entirely, which is an extreme measure",
+      "Course 2 preserves public access while addressing safety concerns",
+      "Repairs and safety measures can restore the trail to safe condition",
+      "Course 2 balances safety with continued public enjoyment of the trail"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only 2 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Street dogs in a neighborhood have become aggressive, biting several residents.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Poison street dogs. Course of Action 2: Implement sterilization and vaccination program.",
+    "reasoning_steps": [
+      "Aggressive behavior in street dogs requires humane and effective management",
+      "Course 1 is cruel, illegal in many places, and doesn't address root causes",
+      "Course 2 humanely manages population and reduces aggression through sterilization",
+      "Vaccination protects public health while sterilization controls long-term population",
+      "Course 2 provides sustainable, humane solution to the problem"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only 2 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A public swimming pool has become contaminated, causing skin infections.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Close the pool until proper sanitation. Course of Action 2: Warn visitors to swim at their own risk.",
+    "reasoning_steps": [
+      "Contaminated pool poses immediate health risk to users",
+      "Course 1 prioritizes public health by preventing exposure to contamination",
+      "Course 2 puts responsibility on visitors while allowing continued health risk",
+      "Proper sanitation is essential before pool can safely reopen",
+      "Only Course 1 ensures public safety by eliminating health risk"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only 1 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Some dogs are very friendly and can be trained to help people.",
+    "question": "Which conclusions follow? Conclusion I: All dogs are friendly. Conclusion II: Some dogs are capable of helping people.",
+    "reasoning_steps": [
+      "The statement says 'some dogs' are friendly and trainable, not all",
+      "Conclusion I makes an overgeneralization from 'some' to 'all'",
+      "Conclusion II directly follows from the statement about some dogs being trainable to help",
+      "The word 'some' indicates a subset, not the entire population",
+      "Only Conclusion II is logically supported by the given statement"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Conclusion I is False, Conclusion II is True",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All employees in a company are required to take a lunch break.",
+    "question": "Which conclusions follow? Conclusion I: No employees can work during lunch breaks. Conclusion II: Every employee must take a lunch break.",
+    "reasoning_steps": [
+      "The requirement is about taking lunch breaks, not about work restrictions",
+      "Conclusion I introduces work restrictions not mentioned in the statement",
+      "Conclusion II directly restates the requirement for all employees",
+      "The statement doesn't specify what employees can or cannot do during breaks",
+      "Only Conclusion II is directly supported by the given information"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Conclusion I is False, Conclusion II is True",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The factory reduced production hours, leading to fewer defective products.",
+    "question": "Which conclusions follow? Conclusion I: The reduction in production hours caused fewer defective products. Conclusion II: Fewer defective products were a result of reduced production hours.",
+    "reasoning_steps": [
+      "The statement directly links reduced hours to fewer defects",
+      "Conclusion I states the causal relationship described in the statement",
+      "Conclusion II restates the same causal relationship in different words",
+      "Both conclusions express the cause-effect relationship presented",
+      "The statement supports both conclusions about the causal connection"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both Conclusions are True",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A new law was passed to increase penalties for speeding.",
+    "question": "Which conclusions follow? Conclusion I: The number of speeding incidents will decrease immediately. Conclusion II: Speeding fines will be higher under the new law.",
+    "reasoning_steps": [
+      "The law increases penalties, but doesn't guarantee immediate behavioral change",
+      "Conclusion I assumes immediate effectiveness which may not occur",
+      "Conclusion II directly follows from the law increasing penalties",
+      "Behavioral change often takes time and may not be immediate",
+      "Only Conclusion II is directly supported by the law's provisions"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Conclusion I is False, Conclusion II is True",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Most students in the class passed the exam.",
+    "question": "Which conclusions follow? Conclusion I: All students passed. Conclusion II: Some students did not pass.",
+    "reasoning_steps": [
+      "'Most' means more than half but not all",
+      "Conclusion I incorrectly assumes 'most' means 'all'",
+      "Conclusion II correctly follows because 'most' implies some did not pass",
+      "If all passed, we would say 'all' not 'most'",
+      "The word 'most' inherently acknowledges some exceptions"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Conclusion I is False, Conclusion II is True",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All apples are fruits. Some fruits are sweet.",
+    "question": "Which conclusions follow? Conclusion I: Some apples are sweet. Conclusion II: All apples are sweet.",
+    "reasoning_steps": [
+      "We know all apples are fruits and some fruits are sweet",
+      "The sweet fruits could be entirely different types of fruits, not apples",
+      "Conclusion I cannot be determined - apples might or might not be among the sweet fruits",
+      "Conclusion II cannot be determined - no information about all apples being sweet",
+      "Without direct connection between apples and sweet fruits, neither conclusion follows"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Neither Conclusion I nor Conclusion II follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All roses are flowers. Some flowers are red.",
+    "question": "Which conclusions follow? Conclusion I: Some roses are red. Conclusion II: All flowers are roses.",
+    "reasoning_steps": [
+      "We know roses are a subset of flowers, and some flowers are red",
+      "The red flowers could be other types, not necessarily roses",
+      "Conclusion I cannot be determined - roses might or might not be red",
+      "Conclusion II is clearly false - not all flowers are roses",
+      "Neither conclusion logically follows from the given statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Neither Conclusion I nor Conclusion II follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Eating too much junk food can lead to obesity.",
+    "question": "Which conclusions follow? Conclusion I: Obesity is caused by eating junk food. Conclusion II: Eating junk food increases the risk of obesity.",
+    "reasoning_steps": [
+      "The statement says junk food 'can lead to' obesity, not that it always causes it",
+      "Conclusion I is too strong - it claims junk food causes obesity, while statement says it can lead to it",
+      "Conclusion II correctly reflects the increased risk mentioned in the statement",
+      "Many factors can cause obesity, not just junk food consumption",
+      "Only Conclusion II accurately represents the conditional relationship stated"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Conclusion I is False, Conclusion II is True",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All cats are animals. Some animals are black.",
+    "question": "Which conclusions follow? Conclusion I: Some cats are black. Conclusion II: All animals are cats.",
+    "reasoning_steps": [
+      "We know cats are a subset of animals, and some animals are black",
+      "The black animals could be other types, not necessarily cats",
+      "Conclusion I cannot be determined - cats might or might not be black",
+      "Conclusion II is clearly false - not all animals are cats",
+      "Neither conclusion logically follows from the given statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Neither Conclusion I nor Conclusion II follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All pencils are tools. Some tools are sharp.",
+    "question": "Which conclusions follow? Conclusion I: Some pencils are sharp. Conclusion II: All tools are pencils.",
+    "reasoning_steps": [
+      "We know pencils are a subset of tools, and some tools are sharp",
+      "The sharp tools could be other types, not necessarily pencils",
+      "Conclusion I cannot be determined - pencils might or might not be sharp",
+      "Conclusion II is clearly false - not all tools are pencils",
+      "Neither conclusion logically follows from the given statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Neither Conclusion I nor Conclusion II follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Should there be a ban on plastic bags to reduce environmental pollution?",
+    "question": "Which argument is strong? Argument I: Plastic bags cause significant environmental harm and take centuries to decompose. Argument II: Plastic bags are convenient and cheap for consumers and businesses.",
+    "reasoning_steps": [
+      "Argument I addresses the environmental impact, which is the core issue in the question",
+      "Environmental harm and slow decomposition are valid concerns supporting a ban",
+      "Argument II focuses on convenience but ignores the environmental costs",
+      "Convenience arguments don't counter the environmental damage caused",
+      "Only Argument I provides strong reasoning relevant to the environmental pollution concern"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "a",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Should schools switch to digital textbooks instead of printed ones?",
+    "question": "Which argument is strong? Argument I: Digital textbooks reduce paper usage, are cost-effective, and allow easy updates. Argument II: Digital devices can cause eye strain and may not be accessible to all students.",
+    "reasoning_steps": [
+      "Argument I presents valid benefits: environmental, economic, and practical advantages",
+      "Reduced paper usage and cost savings are strong points for digital transition",
+      "Argument II raises legitimate concerns about health effects and accessibility",
+      "Eye strain and digital divide are important considerations for implementation",
+      "Both arguments present strong, valid points from different perspectives"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Should the government impose a tax on sugary drinks to combat obesity?",
+    "question": "Which argument is strong? Argument I: Higher prices reduce consumption of unhealthy drinks and generate revenue for health programs. Argument II: Education about healthy eating is more effective than taxation in changing behavior.",
+    "reasoning_steps": [
+      "Argument I presents evidence-based approach: price elasticity and funding for health initiatives",
+      "Taxation has proven effective in reducing consumption of harmful products",
+      "Argument II highlights the importance of education for sustainable behavior change",
+      "Education addresses root causes and promotes long-term healthy habits",
+      "Both arguments offer strong, complementary approaches to public health improvement"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Should animals be used for scientific testing?",
+    "question": "Which argument is strong? Argument I: Animal testing has led to medical breakthroughs that save human lives. Argument II: Animals have rights and should not be subjected to painful experiments.",
+    "reasoning_steps": [
+      "Argument I presents strong utilitarian reasoning: medical benefits for humans",
+      "Many life-saving treatments were developed through animal testing",
+      "Argument II presents strong ethical reasoning: animal rights and welfare concerns",
+      "The ethical treatment of sentient beings is a valid moral consideration",
+      "Both arguments are strong from their respective philosophical perspectives"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Should voting be made compulsory in all democratic countries?",
+    "question": "Which argument is strong? Argument I: Compulsory voting ensures higher voter turnout and more representative governments. Argument II: Forcing people to vote violates individual freedom and may lead to uninformed voting.",
+    "reasoning_steps": [
+      "Argument I presents strong democratic benefits: better representation and participation",
+      "Higher turnout can strengthen democratic legitimacy",
+      "Argument II presents strong liberty concerns: freedom of choice and informed consent",
+      "Forced participation may compromise voting quality and personal freedom",
+      "Both arguments present valid, strong perspectives on democratic principles"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Should junk food advertising to children be banned?",
+    "question": "Which argument is strong? Argument I: Children are vulnerable to marketing and need protection from unhealthy food promotion. Argument II: Education about nutrition empowers children to make better choices than advertising bans.",
+    "reasoning_steps": [
+      "Argument I presents strong child protection reasoning: vulnerability to marketing influence",
+      "Children's developing minds need protection from manipulative advertising",
+      "Argument II presents strong educational approach: building lifelong healthy decision skills",
+      "Education provides sustainable solution rather than just restriction",
+      "Both arguments offer strong, complementary approaches to children's health"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Should governments provide free healthcare to all citizens?",
+    "question": "Which argument is strong? Argument I: Healthcare is a basic human right and should be accessible to everyone regardless of income. Argument II: Free healthcare leads to overuse of services and creates unsustainable financial burdens.",
+    "reasoning_steps": [
+      "Argument I presents strong ethical reasoning: healthcare as fundamental right",
+      "Universal access aligns with principles of equality and human dignity",
+      "Argument II presents strong practical concerns: resource allocation and fiscal sustainability",
+      "Efficient use of limited resources is a valid economic consideration",
+      "Both arguments present strong, valid perspectives on healthcare policy"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Should social media platforms be held accountable for spreading misinformation?",
+    "question": "Which argument is strong? Argument I: Platforms have responsibility to prevent harm caused by false information on their services. Argument II: Social media are neutral platforms and cannot control what users post.",
+    "reasoning_steps": [
+      "Argument I presents strong public welfare reasoning: platform responsibility for content impact",
+      "Misinformation can cause real-world harm that platforms should help prevent",
+      "Argument II ignores platforms' ability to implement content moderation systems",
+      "Claiming neutrality doesn't address the harm caused by unchecked misinformation",
+      "Only Argument I provides strong reasoning for accountability"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "a",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Should the legal drinking age be lowered to 18?",
+    "question": "Which argument is strong? Argument I: 18-year-olds have other adult rights like voting and military service. Argument II: Lower drinking age increases health risks and accidents among young people.",
+    "reasoning_steps": [
+      "Argument I draws weak parallel - other rights don't necessarily justify drinking rights",
+      "Voting and military service have different risk profiles than alcohol consumption",
+      "Argument II presents strong public health and safety concerns",
+      "Scientific evidence shows higher risks for younger drinkers",
+      "Only Argument II provides strong, evidence-based reasoning"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "b",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Should public transportation be free for all citizens?",
+    "question": "Which argument is strong? Argument I: Free transit reduces traffic congestion, pollution, and promotes social equality. Argument II: Removing fares creates financial burden and may reduce service quality.",
+    "reasoning_steps": [
+      "Argument I presents strong environmental and social benefits",
+      "Reduced congestion and pollution are valid public goods",
+      "Argument II presents strong economic and practical concerns",
+      "Funding and service quality are important implementation considerations",
+      "Both arguments present strong, valid perspectives on public transit policy"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All dogs are mammals. Some mammals are cats.",
+    "question": "Which conclusions follow? Conclusion I: Some dogs are cats. Conclusion II: No dogs are cats.",
+    "reasoning_steps": [
+      "We know dogs are a subset of mammals, and some mammals are cats",
+      "The statement doesn't specify the relationship between dogs and cats",
+      "Conclusion I cannot be determined - dogs and cats are different species",
+      "Conclusion II cannot be determined - no information about exclusion between dogs and cats",
+      "The premises don't provide enough information to draw either conclusion"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "d",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All roses are flowers. Some flowers are tulips.",
+    "question": "Which conclusions follow? Conclusion I: Some roses are tulips. Conclusion II: No roses are tulips.",
+    "reasoning_steps": [
+      "We know roses are a subset of flowers, and some flowers are tulips",
+      "Roses and tulips are different types of flowers",
+      "Conclusion I cannot be determined - roses and tulips are distinct categories",
+      "Conclusion II cannot be determined - no information about mutual exclusion",
+      "The premises don't establish any direct relationship between roses and tulips"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "d",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "No reptiles are mammals. Some mammals are primates.",
+    "question": "Which conclusions follow? Conclusion I: Some reptiles are primates. Conclusion II: No mammals are reptiles.",
+    "reasoning_steps": [
+      "The first premise states no reptiles are mammals (mutual exclusion)",
+      "Some mammals are primates, but this doesn't connect to reptiles",
+      "Conclusion I is false - reptiles cannot be primates since primates are mammals",
+      "Conclusion II restates the first premise in different words",
+      "Only Conclusion II follows from the given information"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "b",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All politicians are public speakers. Some public speakers are lawyers.",
+    "question": "Which conclusions follow? Conclusion I: Some politicians are lawyers. Conclusion II: All public speakers are politicians.",
+    "reasoning_steps": [
+      "We know politicians are a subset of public speakers",
+      "Some public speakers are lawyers, but these could be different groups",
+      "Conclusion I cannot be determined - politicians might or might not be lawyers",
+      "Conclusion II is clearly false - not all public speakers are politicians",
+      "Neither conclusion logically follows from the given statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "d",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If it rains, the ground gets wet. The ground is wet.",
+    "question": "Which conclusions follow? Conclusion I: It rained. Conclusion II: The ground is wet because it rained.",
+    "reasoning_steps": [
+      "The conditional statement establishes rain as sufficient condition for wet ground",
+      "However, wet ground doesn't necessarily mean it rained - other causes possible",
+      "Conclusion I commits the fallacy of affirming the consequent",
+      "Conclusion II assumes causation without considering alternative explanations",
+      "Neither conclusion necessarily follows from the given information"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "d",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All birds can fly. Penguins are birds.",
+    "question": "Which conclusions follow? Conclusion I: Penguins can fly. Conclusion II: Penguins can swim.",
+    "reasoning_steps": [
+      "The first premise claims all birds can fly",
+      "Penguins are birds according to the second premise",
+      "Conclusion I logically follows from the premises (though factually incorrect in reality)",
+      "Conclusion II introduces swimming ability not mentioned in premises",
+      "Only Conclusion I follows logically from the given statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "a",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If it is daytime, it is light outside. It is light outside.",
+    "question": "Which conclusions follow? Conclusion I: It is daytime. Conclusion II: The light outside is because it is daytime.",
+    "reasoning_steps": [
+      "The conditional establishes daytime as sufficient condition for light",
+      "However, light outside doesn't necessarily mean it's daytime - artificial light possible",
+      "Conclusion I commits the fallacy of affirming the consequent",
+      "Conclusion II assumes causation without considering alternative light sources",
+      "Neither conclusion necessarily follows from the given information"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "d",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All squares are rectangles. Some rectangles are not circles.",
+    "question": "Which conclusions follow? Conclusion I: Some squares are not circles. Conclusion II: All rectangles are squares.",
+    "reasoning_steps": [
+      "We know squares are a subset of rectangles",
+      "Some rectangles are not circles, but this includes all squares",
+      "Conclusion I follows - since all squares are rectangles, and some rectangles aren't circles",
+      "Conclusion II is false - not all rectangles are squares",
+      "Only Conclusion I logically follows from the statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "a",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All doctors are educated. Some educated people are engineers.",
+    "question": "Which conclusions follow? Conclusion I: Some doctors are engineers. Conclusion II: All educated people are doctors.",
+    "reasoning_steps": [
+      "We know doctors are a subset of educated people",
+      "Some educated people are engineers, but these could be different groups",
+      "Conclusion I cannot be determined - doctors might or might not be engineers",
+      "Conclusion II is clearly false - not all educated people are doctors",
+      "Neither conclusion logically follows from the given statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "d",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If it is cold, people wear jackets. People are wearing jackets.",
+    "question": "Which conclusions follow? Conclusion I: It is cold. Conclusion II: People are wearing jackets because it is cold.",
+    "reasoning_steps": [
+      "The conditional establishes cold as sufficient condition for jacket-wearing",
+      "However, people wear jackets for various reasons, not just cold weather",
+      "Conclusion I commits the fallacy of affirming the consequent",
+      "Conclusion II assumes causation without considering alternative reasons",
+      "Neither conclusion necessarily follows from the given information"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "d",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "It is desirable to put the child in school at the age of 3.5 years or so.",
+    "question": "Which assumptions are justified? Assumption I: At this age they are ready to learn. Assumption II: The schools do not admit children after 4 years of age.",
+    "reasoning_steps": [
+      "The recommendation assumes developmental readiness for learning at 3.5 years",
+      "Assumption I is justified - school entry implies learning readiness",
+      "Assumption II is not justified - no information about admission cutoffs",
+      "The statement doesn't mention any age restrictions or deadlines",
+      "Only Assumption I is implicit in the recommendation"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only assumption I is valid",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Shivam wrote to his brother at Delhi to collect personally the application form for the research degree in Microbiology from the University.",
+    "question": "Which assumptions are justified? Assumption I: The University will not accept the application forms from anyone other than the prospective student. Assumption II: Shivam's brother may receive the letter well before the last date of collecting application forms.",
+    "reasoning_steps": [
+      "The specific instruction for personal collection suggests special requirements",
+      "Assumption I is justified - personal collection implies restrictions on who can collect",
+      "The timing of the request assumes the brother will receive it with sufficient time",
+      "Assumption II is justified - otherwise the request would be pointless",
+      "Both assumptions are necessary for the action to make sense"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both assumptions are valid",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Watching films have become easy for people.",
+    "question": "Which assumptions are justified? Assumption I: Films are the only media of entertainment. Assumption II: People do not enjoy films.",
+    "reasoning_steps": [
+      "The statement only comments on accessibility, not exclusivity of films",
+      "Assumption I is not justified - no claim that films are the only entertainment",
+      "The statement doesn't address enjoyment levels of films",
+      "Assumption II is not justified - accessibility doesn't imply lack of enjoyment",
+      "Neither assumption follows from the given statement"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Neither assumption I nor II is implicit",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Vitamin D tablets improve bones.",
+    "question": "Which assumptions are justified? Assumption I: People like strong bones. Assumption II: Health becomes dull in the absence of healthy bones.",
+    "reasoning_steps": [
+      "The statement implies bone improvement is desirable",
+      "Assumption I is justified - otherwise why mention improvement?",
+      "Healthy bones are fundamental to overall health and vitality",
+      "Assumption II is justified - poor bone health affects overall well-being",
+      "Both assumptions underlie the value proposition of bone improvement"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both assumptions are valid",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The government has increased the taxes on cigarettes to reduce smoking rates.",
+    "question": "Which assumptions are justified? Assumption I: Increasing taxes is an effective way to reduce smoking rates. Assumption II: People will stop smoking altogether due to increased taxes.",
+    "reasoning_steps": [
+      "The policy action assumes the method will achieve the stated goal",
+      "Assumption I is justified - otherwise the policy wouldn't make sense",
+      "The goal is reduced rates, not complete elimination",
+      "Assumption II is not justified - reduction doesn't mean elimination",
+      "Only Assumption I is implicit in the policy rationale"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only assumption I is implicit",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Schools have made sports compulsory to improve students' physical health.",
+    "question": "Which assumptions are justified? Assumption I: Sports help in enhancing physical fitness. Assumption II: All students will now become professional athletes.",
+    "reasoning_steps": [
+      "The policy assumes sports contribute to physical health improvement",
+      "Assumption I is justified - this is the core rationale for the policy",
+      "The goal is health improvement, not professional athletic careers",
+      "Assumption II is not justified - no connection between compulsory sports and professional outcomes",
+      "Only Assumption I underlies the policy decision"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Assumption I is correct, Assumption II is incorrect",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The library has removed all printed books and switched to e-books.",
+    "question": "Which assumptions are justified? Assumption I: E-books are cheaper than printed books. Assumption II: Readers can adapt to digital books.",
+    "reasoning_steps": [
+      "Cost savings might be a factor but isn't necessarily the assumption",
+      "Assumption I is not necessarily justified - other reasons possible for the switch",
+      "The switch assumes readers will be able to use the new format",
+      "Assumption II is justified - otherwise the transition would fail",
+      "Only Assumption II is necessary for the decision to make sense"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only assumption II is correct",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The IT company has banned social media websites on office computers.",
+    "question": "Which assumptions are justified? Assumption I: Social media reduces employee productivity. Assumption II: Employees were spending excessive time on these sites.",
+    "reasoning_steps": [
+      "The ban assumes social media has negative impact on work",
+      "Assumption I is justified - productivity concerns underlie the restriction",
+      "The ban suggests usage was significant enough to warrant action",
+      "Assumption II is justified - otherwise no need for a ban",
+      "Both assumptions explain the rationale behind the policy"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both assumptions are correct",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A city introduced free Wi-Fi in public parks.",
+    "question": "Which assumptions are justified? Assumption I: People visit parks primarily to use the internet. Assumption II: The Wi-Fi will be misused for illegal activities.",
+    "reasoning_steps": [
+      "The service enhances park experience but isn't the primary attraction",
+      "Assumption I is not justified - parks serve multiple recreational purposes",
+      "While misuse is possible, it's not an inherent assumption of the service",
+      "Assumption II is not necessarily justified - the city likely considered safeguards",
+      "Neither assumption is implicit in the decision to provide free Wi-Fi"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Neither assumption I nor II is implicit",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A school replaced all textbooks with tablets.",
+    "question": "Which assumptions are justified? Assumption I: Tablets are indestructible. Assumption II: Students can learn effectively through digital content.",
+    "reasoning_steps": [
+      "The replacement doesn't assume indestructibility - durability concerns remain",
+      "Assumption I is not justified - tablets can obviously be damaged",
+      "The switch assumes digital learning is effective for educational outcomes",
+      "Assumption II is justified - otherwise the replacement wouldn't make educational sense",
+      "Only Assumption II underlies the educational decision"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only assumption II is correct",
+    "final_answer_correct": 1
+  }
+]
