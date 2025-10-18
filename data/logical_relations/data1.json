@@ -1,0 +1,1791 @@
+[
+  {
+    "context": "Central banks of countries",
+    "question": "Federal Reserve System : USA :: RBI : ?",
+    "reasoning_steps": [
+      "Federal Reserve System is the central bank of the USA.",
+      "RBI stands for Reserve Bank of India.",
+      "RBI is the central bank of India.",
+      "Therefore, RBI corresponds to India in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "India",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Young animals and their parents",
+    "question": "Joey : Kangaroo :: Calf : ?",
+    "reasoning_steps": [
+      "A Joey is the young one of a Kangaroo.",
+      "A Calf is the young one of Cattle.",
+      "Therefore, Calf corresponds to Cattle in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Cattle",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Sounds made by objects",
+    "question": "Cork : Pop :: Coins : ?",
+    "reasoning_steps": [
+      "Cork makes a Pop sound when opened.",
+      "Coins make a Tinkle sound when they clink together.",
+      "Therefore, Coins corresponds to Tinkle in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Tinkle",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Animal classification in biology",
+    "question": "Octopus : Mollusca :: Earthworm : ?",
+    "reasoning_steps": [
+      "Octopus belongs to the phylum Mollusca.",
+      "Earthworm belongs to the phylum Annelida.",
+      "Therefore, Earthworm corresponds to Annelida in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Annelida",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Indian states and their capitals",
+    "question": "Goa : Panaji :: Gujarat : ?",
+    "reasoning_steps": [
+      "Panaji is the capital of Goa.",
+      "Gandhinagar is the capital of Gujarat.",
+      "Therefore, Gujarat corresponds to Gandhinagar in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Gandhinagar",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Countries sharing border with India",
+    "question": "Nepal, Bhutan, Myanmar :: ?",
+    "reasoning_steps": [
+      "Nepal shares border with India.",
+      "Bhutan shares border with India.",
+      "Myanmar shares border with India.",
+      "Pakistan also shares border with India.",
+      "Therefore, Pakistan belongs to the same group."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Pakistan",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Four-wheel vehicle manufacturers",
+    "question": "Toyota, Honda, BMW :: ?",
+    "reasoning_steps": [
+      "Toyota manufactures four-wheel vehicles.",
+      "Honda manufactures four-wheel vehicles.",
+      "BMW manufactures four-wheel vehicles.",
+      "Mercedes also manufactures four-wheel vehicles.",
+      "Therefore, Mercedes belongs to the same group."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Mercedes",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Scientific subjects",
+    "question": "Chemistry, Physics, Biology :: ?",
+    "reasoning_steps": [
+      "Chemistry is a branch of Science.",
+      "Physics is a branch of Science.",
+      "Biology is a branch of Science.",
+      "All these subjects fall under the category of Science.",
+      "Therefore, Science is the common category."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Science",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Capital cities of countries",
+    "question": "New Delhi, Tokyo, Dhaka :: ?",
+    "reasoning_steps": [
+      "New Delhi is the capital of India.",
+      "Tokyo is the capital of Japan.",
+      "Dhaka is the capital of Bangladesh.",
+      "Kathmandu is the capital of Nepal.",
+      "All are capital cities of their respective countries."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Kathmandu",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of dismissals in cricket",
+    "question": "LBW, Bowled, Caught :: ?",
+    "reasoning_steps": [
+      "LBW is a type of dismissal in cricket.",
+      "Bowled is a type of dismissal in cricket.",
+      "Caught is a type of dismissal in cricket.",
+      "Runout is also a type of dismissal in cricket.",
+      "Therefore, Runout belongs to the same group."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Runout",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Continents of the world",
+    "question": "Australia, America, Antarctica :: ?",
+    "reasoning_steps": [
+      "Australia is a continent.",
+      "America is a continent.",
+      "Antarctica is a continent.",
+      "Europe is also a continent.",
+      "Therefore, Europe belongs to the same group of continents."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Europe",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Relationship between concepts",
+    "question": "Warning : Danger :: Mystery : ?",
+    "reasoning_steps": [
+      "Warning helps to prevent or indicate Danger.",
+      "Similarly, Clue helps to solve or understand Mystery.",
+      "Therefore, Mystery corresponds to Clue in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Clue",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Sports and their playing venues",
+    "question": "Badminton : Court :: Cricket : ?",
+    "reasoning_steps": [
+      "Badminton is played on a Court.",
+      "Cricket is played in a Stadium.",
+      "Therefore, Cricket corresponds to Stadium in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Stadium",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Fields of scientific study",
+    "question": "Language : Semantics :: Skull : ?",
+    "reasoning_steps": [
+      "Semantics is the study of Language and meaning.",
+      "Craniology is the study of Skull.",
+      "Therefore, Skull corresponds to Craniology in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Craniology",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Elements and their groups in periodic table",
+    "question": "Bromine : Halogen :: Krypton : ?",
+    "reasoning_steps": [
+      "Bromine belongs to the Halogen group in periodic table.",
+      "Krypton belongs to the Noble Gas group in periodic table.",
+      "Noble Gases are also known as Inert Gases.",
+      "Therefore, Krypton corresponds to Inert Gas in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Inert Gas",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Famous monuments and their locations",
+    "question": "Taj Mahal : Agra :: Victoria Memorial : ?",
+    "reasoning_steps": [
+      "Taj Mahal is located in Agra.",
+      "Victoria Memorial is located in Kolkata.",
+      "Therefore, Victoria Memorial corresponds to Kolkata in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Kolkata",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Academic subjects and their chapters/topics",
+    "question": "Algebra : Maths :: Optics : ?",
+    "reasoning_steps": [
+      "Algebra is a chapter/topic in Mathematics.",
+      "Optics is a chapter/topic in Physics.",
+      "Therefore, Optics corresponds to Physics in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Physics",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Branches of science and their subjects",
+    "question": "Ichthyology : Fishes :: Pedology : ?",
+    "reasoning_steps": [
+      "Ichthyology is the scientific study of Fishes.",
+      "Pedology is the scientific study of Soil.",
+      "Therefore, Pedology corresponds to Soil in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Soil",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Physical quantities and their measurement units",
+    "question": "Temperature : Degree :: Time : ?",
+    "reasoning_steps": [
+      "Temperature is measured in units of Degree.",
+      "Time is measured in units of Second.",
+      "Therefore, Time corresponds to Second in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Second",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "Planets and their characteristics",
+    "question": "Earth : Blue Planet :: Mars : ?",
+    "reasoning_steps": [
+      "Earth is known as the Blue Planet due to its water bodies.",
+      "Mars is known as the Red Planet due to its reddish appearance.",
+      "Therefore, Mars corresponds to Red Planet in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Red Planet",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Professions and their tools",
+    "question": "Chef : Knife :: Carpenter : ?",
+    "reasoning_steps": [
+      "A Chef primarily uses a Knife for cooking.",
+      "A Carpenter primarily uses a Saw for woodworking.",
+      "Therefore, Carpenter corresponds to Saw in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Saw",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Animals and their habitats",
+    "question": "Lion : Den :: Bird : ?",
+    "reasoning_steps": [
+      "Lion lives in a Den.",
+      "Bird lives in a Nest.",
+      "Therefore, Bird corresponds to Nest in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Nest",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Body parts and their functions",
+    "question": "Eyes : Vision :: Ears : ?",
+    "reasoning_steps": [
+      "Eyes are used for Vision.",
+      "Ears are used for Hearing.",
+      "Therefore, Ears corresponds to Hearing in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Hearing",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Countries and their currencies",
+    "question": "USA : Dollar :: Japan : ?",
+    "reasoning_steps": [
+      "USA uses Dollar as its currency.",
+      "Japan uses Yen as its currency.",
+      "Therefore, Japan corresponds to Yen in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yen",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Fruits and their colors",
+    "question": "Apple : Red :: Banana : ?",
+    "reasoning_steps": [
+      "Apple is typically Red in color.",
+      "Banana is typically Yellow in color.",
+      "Therefore, Banana corresponds to Yellow in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yellow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Vehicles and their sounds",
+    "question": "Car : Honk :: Train : ?",
+    "reasoning_steps": [
+      "Car makes a Honk sound.",
+      "Train makes a Whistle sound.",
+      "Therefore, Train corresponds to Whistle in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Whistle",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Sports and their equipment",
+    "question": "Tennis : Racket :: Cricket : ?",
+    "reasoning_steps": [
+      "Tennis is played with a Racket.",
+      "Cricket is played with a Bat.",
+      "Therefore, Cricket corresponds to Bat in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Bat",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Musical instruments and their categories",
+    "question": "Guitar : String :: Drum : ?",
+    "reasoning_steps": [
+      "Guitar is a String instrument.",
+      "Drum is a Percussion instrument.",
+      "Therefore, Drum corresponds to Percussion in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Percussion",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Seasons and their characteristics",
+    "question": "Winter : Cold :: Summer : ?",
+    "reasoning_steps": [
+      "Winter season is characterized by Cold weather.",
+      "Summer season is characterized by Hot weather.",
+      "Therefore, Summer corresponds to Hot in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Hot",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Elements and their symbols",
+    "question": "Gold : Au :: Silver : ?",
+    "reasoning_steps": [
+      "Gold has chemical symbol Au.",
+      "Silver has chemical symbol Ag.",
+      "Therefore, Silver corresponds to Ag in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Ag",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Measurement units and quantities",
+    "question": "Length : Meter :: Weight : ?",
+    "reasoning_steps": [
+      "Length is measured in Meter.",
+      "Weight is measured in Kilogram.",
+      "Therefore, Weight corresponds to Kilogram in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Kilogram",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Shapes and their properties",
+    "question": "Triangle : Three :: Square : ?",
+    "reasoning_steps": [
+      "Triangle has Three sides.",
+      "Square has Four sides.",
+      "Therefore, Square corresponds to Four in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Four",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Colors and their associations",
+    "question": "Sky : Blue :: Grass : ?",
+    "reasoning_steps": [
+      "Sky is typically associated with Blue color.",
+      "Grass is typically associated with Green color.",
+      "Therefore, Grass corresponds to Green in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Green",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Animals and their young ones",
+    "question": "Cat : Kitten :: Dog : ?",
+    "reasoning_steps": [
+      "Young one of Cat is called Kitten.",
+      "Young one of Dog is called Puppy.",
+      "Therefore, Dog corresponds to Puppy in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Puppy",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Computers and their components",
+    "question": "Computer : CPU :: Body : ?",
+    "reasoning_steps": [
+      "CPU is the brain of Computer.",
+      "Brain is the control center of Body.",
+      "Therefore, Body corresponds to Brain in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Brain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Food items and their categories",
+    "question": "Apple : Fruit :: Carrot : ?",
+    "reasoning_steps": [
+      "Apple is a type of Fruit.",
+      "Carrot is a type of Vegetable.",
+      "Therefore, Carrot corresponds to Vegetable in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Vegetable",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Time measurements",
+    "question": "Minute : Hour :: Second : ?",
+    "reasoning_steps": [
+      "60 Minutes make 1 Hour.",
+      "60 Seconds make 1 Minute.",
+      "Therefore, Second corresponds to Minute in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Minute",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Geographical features",
+    "question": "River : Waterfall :: Mountain : ?",
+    "reasoning_steps": [
+      "River has Waterfall as a feature.",
+      "Mountain has Peak as a feature.",
+      "Therefore, Mountain corresponds to Peak in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Peak",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Human emotions and expressions",
+    "question": "Happiness : Smile :: Sadness : ?",
+    "reasoning_steps": [
+      "Happiness is expressed through Smile.",
+      "Sadness is expressed through Tears.",
+      "Therefore, Sadness corresponds to Tears in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Tears",
+    "final_answer_correct": 1
+  }
+,
+
+  {
+    "context": "Programming languages and their primary usage",
+    "question": "Python : Data Science :: JavaScript : ?",
+    "reasoning_steps": [
+      "Python is primarily used for Data Science and machine learning applications.",
+      "JavaScript is primarily used for Web Development, especially for front-end development.",
+      "Both are programming languages with specific domain specializations.",
+      "Therefore, JavaScript corresponds to Web Development in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Web Development",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Historical monuments and their architectural styles",
+    "question": "Taj Mahal : Mughal Architecture :: Colosseum : ?",
+    "reasoning_steps": [
+      "Taj Mahal represents Mughal Architecture from India.",
+      "Colosseum represents Roman Architecture from ancient Rome.",
+      "Both are iconic historical monuments representing specific architectural styles.",
+      "Therefore, Colosseum corresponds to Roman Architecture in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Roman Architecture",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Scientists and their major discoveries",
+    "question": "Newton : Gravity :: Darwin : ?",
+    "reasoning_steps": [
+      "Isaac Newton is famous for his theory of Gravity.",
+      "Charles Darwin is famous for his theory of Evolution.",
+      "Both were revolutionary scientists who proposed fundamental theories.",
+      "Therefore, Darwin corresponds to Evolution in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Evolution",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Literary works and their authors",
+    "question": "Harry Potter : J.K. Rowling :: Sherlock Holmes : ?",
+    "reasoning_steps": [
+      "Harry Potter series was written by J.K. Rowling.",
+      "Sherlock Holmes stories were written by Arthur Conan Doyle.",
+      "Both are famous literary characters created by specific authors.",
+      "Therefore, Sherlock Holmes corresponds to Arthur Conan Doyle in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Arthur Conan Doyle",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Mobile operating systems and their companies",
+    "question": "iOS : Apple :: Android : ?",
+    "reasoning_steps": [
+      "iOS is the mobile operating system developed by Apple.",
+      "Android is the mobile operating system developed by Google.",
+      "Both are major mobile operating systems owned by tech companies.",
+      "Therefore, Android corresponds to Google in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Google",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Classical music composers and their eras",
+    "question": "Mozart : Classical :: Beethoven : ?",
+    "reasoning_steps": [
+      "Mozart is associated with the Classical period of music.",
+      "Beethoven is associated with the Romantic period of music.",
+      "Both are famous composers representing different musical eras.",
+      "Therefore, Beethoven corresponds to Romantic in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Romantic",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Space missions and their target celestial bodies",
+    "question": "Apollo : Moon :: Voyager : ?",
+    "reasoning_steps": [
+      "Apollo missions were designed to explore the Moon.",
+      "Voyager missions were designed to explore the Outer Solar System.",
+      "Both are famous NASA missions with different celestial targets.",
+      "Therefore, Voyager corresponds to Outer Solar System in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Outer Solar System",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Social media platforms and their primary content types",
+    "question": "Instagram : Visual Content :: Twitter : ?",
+    "reasoning_steps": [
+      "Instagram primarily focuses on Visual Content like photos and videos.",
+      "Twitter primarily focuses on Text-based Content and short messages.",
+      "Both are social media platforms with different content emphasis.",
+      "Therefore, Twitter corresponds to Text-based Content in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Text-based Content",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Medical specialists and their focus areas",
+    "question": "Cardiologist : Heart :: Neurologist : ?",
+    "reasoning_steps": [
+      "Cardiologist is a medical specialist who treats Heart conditions.",
+      "Neurologist is a medical specialist who treats Brain and nervous system conditions.",
+      "Both are medical specialists focusing on different body systems.",
+      "Therefore, Neurologist corresponds to Brain in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Climate zones and their characteristics",
+    "question": "Tundra : Permafrost :: Desert : ?",
+    "reasoning_steps": [
+      "Tundra climate is characterized by Permafrost (permanently frozen ground).",
+      "Desert climate is characterized by Aridity (extreme dryness).",
+      "Both are climate zones with distinct environmental features.",
+      "Therefore, Desert corresponds to Aridity in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Aridity",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Art movements and their characteristics",
+    "question": "Impressionism : Light Effects :: Cubism : ?",
+    "reasoning_steps": [
+      "Impressionism art movement focuses on capturing Light Effects and moments.",
+      "Cubism art movement focuses on Geometric Forms and multiple perspectives.",
+      "Both are art movements with distinct stylistic approaches.",
+      "Therefore, Cubism corresponds to Geometric Forms in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Geometric Forms",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Economic systems and their characteristics",
+    "question": "Capitalism : Market Competition :: Socialism : ?",
+    "reasoning_steps": [
+      "Capitalism emphasizes Market Competition and private ownership.",
+      "Socialism emphasizes Public Welfare and collective ownership.",
+      "Both are economic systems with different philosophical foundations.",
+      "Therefore, Socialism corresponds to Public Welfare in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Public Welfare",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Psychological concepts and their founders",
+    "question": "Psychoanalysis : Freud :: Behaviorism : ?",
+    "reasoning_steps": [
+      "Psychoanalysis was founded by Sigmund Freud.",
+      "Behaviorism was founded by John B. Watson.",
+      "Both are major psychological theories developed by pioneering psychologists.",
+      "Therefore, Behaviorism corresponds to Watson in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Watson",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Mathematical branches and their applications",
+    "question": "Statistics : Data Analysis :: Calculus : ?",
+    "reasoning_steps": [
+      "Statistics is primarily used for Data Analysis and inference.",
+      "Calculus is primarily used for Rate of Change and motion problems.",
+      "Both are mathematical branches with different practical applications.",
+      "Therefore, Calculus corresponds to Rate of Change in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Rate of Change",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Political systems and their structures",
+    "question": "Democracy : People's Rule :: Monarchy : ?",
+    "reasoning_steps": [
+      "Democracy is a system of People's Rule through elected representatives.",
+      "Monarchy is a system of Hereditary Rule through royal lineage.",
+      "Both are political systems with different power structures.",
+      "Therefore, Monarchy corresponds to Hereditary Rule in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Hereditary Rule",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Chemical processes and their applications",
+    "question": "Photosynthesis : Plants :: Respiration : ?",
+    "reasoning_steps": [
+      "Photosynthesis is the process that produces energy in Plants.",
+      "Respiration is the process that produces energy in Animals.",
+      "Both are fundamental biological processes for energy production.",
+      "Therefore, Respiration corresponds to Animals in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Animals",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Computer components and their functions",
+    "question": "RAM : Temporary Storage :: ROM : ?",
+    "reasoning_steps": [
+      "RAM provides Temporary Storage for running applications.",
+      "ROM provides Permanent Storage for firmware and BIOS.",
+      "Both are computer memory types with different storage characteristics.",
+      "Therefore, ROM corresponds to Permanent Storage in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Permanent Storage",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Literary devices and their purposes",
+    "question": "Metaphor : Implied Comparison :: Simile : ?",
+    "reasoning_steps": [
+      "Metaphor creates an Implied Comparison without using 'like' or 'as'.",
+      "Simile creates a Direct Comparison using 'like' or 'as'.",
+      "Both are literary devices used for making comparisons.",
+      "Therefore, Simile corresponds to Direct Comparison in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Direct Comparison",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Geological phenomena and their causes",
+    "question": "Earthquake : Tectonic Plates :: Volcano : ?",
+    "reasoning_steps": [
+      "Earthquake is caused by movement of Tectonic Plates.",
+      "Volcano is caused by Magma activity beneath Earth's crust.",
+      "Both are geological phenomena with different underlying causes.",
+      "Therefore, Volcano corresponds to Magma in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Magma",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Musical instruments and their sound production methods",
+    "question": "Violin : Bowed :: Guitar : ?",
+    "reasoning_steps": [
+      "Violin produces sound through Bowed strings.",
+      "Guitar produces sound through Plucked strings.",
+      "Both are string instruments with different playing techniques.",
+      "Therefore, Guitar corresponds to Plucked in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Plucked",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "Film genres and their defining characteristics",
+    "question": "Horror : Fear :: Comedy : ?",
+    "reasoning_steps": [
+      "Horror films aim to evoke Fear in the audience.",
+      "Comedy films aim to evoke Laughter in the audience.",
+      "Both are film genres designed to elicit specific emotional responses.",
+      "Therefore, Comedy corresponds to Laughter in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Laughter",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Cloud computing services and their primary functions",
+    "question": "IaaS : Infrastructure :: SaaS : ?",
+    "reasoning_steps": [
+      "IaaS (Infrastructure as a Service) provides cloud-based Infrastructure resources.",
+      "SaaS (Software as a Service) provides cloud-based Software applications.",
+      "Both are cloud service models offering different levels of computing resources.",
+      "Therefore, SaaS corresponds to Software in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Software",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Philosophical concepts and their proponents",
+    "question": "Nihilism : Nietzsche :: Existentialism : ?",
+    "reasoning_steps": [
+      "Friedrich Nietzsche is strongly associated with the development of Nihilism.",
+      "Jean-Paul Sartre is strongly associated with the development of Existentialism.",
+      "Both are philosophical movements linked to specific influential thinkers.",
+      "Therefore, Existentialism corresponds to Sartre in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Sartre",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Cryptocurrencies and their consensus mechanisms",
+    "question": "Bitcoin : Proof of Work :: Cardano : ?",
+    "reasoning_steps": [
+      "Bitcoin uses Proof of Work as its consensus mechanism.",
+      "Cardano uses Proof of Stake as its consensus mechanism.",
+      "Both are cryptocurrencies with different approaches to network validation.",
+      "Therefore, Cardano corresponds to Proof of Stake in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Proof of Stake",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Renewable energy sources and their conversion methods",
+    "question": "Solar : Photovoltaic :: Wind : ?",
+    "reasoning_steps": [
+      "Solar energy is converted to electricity through Photovoltaic cells.",
+      "Wind energy is converted to electricity through Turbine rotation.",
+      "Both are renewable energy sources with different conversion technologies.",
+      "Therefore, Wind corresponds to Turbine in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Turbine",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Cognitive biases and their definitions",
+    "question": "Confirmation Bias : Seeking confirming evidence :: Availability Heuristic : ?",
+    "reasoning_steps": [
+      "Confirmation Bias involves Seeking confirming evidence while ignoring disconfirming evidence.",
+      "Availability Heuristic involves Judging probability based on readily available examples.",
+      "Both are cognitive biases that affect human decision-making processes.",
+      "Therefore, Availability Heuristic corresponds to Recent examples in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Recent examples",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Machine learning algorithms and their applications",
+    "question": "CNN : Image Recognition :: RNN : ?",
+    "reasoning_steps": [
+      "CNN (Convolutional Neural Network) is primarily used for Image Recognition tasks.",
+      "RNN (Recurrent Neural Network) is primarily used for Sequence Prediction tasks.",
+      "Both are neural network architectures designed for different types of data processing.",
+      "Therefore, RNN corresponds to Sequence Prediction in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Sequence Prediction",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Literary periods and their representative authors",
+    "question": "Victorian Era : Charles Dickens :: Modernism : ?",
+    "reasoning_steps": [
+      "Charles Dickens is a quintessential author of the Victorian Era.",
+      "James Joyce is a quintessential author of the Modernism period.",
+      "Both literary periods are defined by their most prominent writers.",
+      "Therefore, Modernism corresponds to James Joyce in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "James Joyce",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Economic indicators and what they measure",
+    "question": "CPI : Inflation :: GDP : ?",
+    "reasoning_steps": [
+      "CPI (Consumer Price Index) measures Inflation in an economy.",
+      "GDP (Gross Domestic Product) measures Economic Growth of a nation.",
+      "Both are key economic indicators tracking different aspects of economic health.",
+      "Therefore, GDP corresponds to Economic Growth in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Economic Growth",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Psychological disorders and their treatments",
+    "question": "Depression : CBT :: Phobia : ?",
+    "reasoning_steps": [
+      "Depression is commonly treated with CBT (Cognitive Behavioral Therapy).",
+      "Phobia is commonly treated with Exposure Therapy.",
+      "Both are psychological conditions with evidence-based treatment approaches.",
+      "Therefore, Phobia corresponds to Exposure Therapy in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Exposure Therapy",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Programming paradigms and their characteristics",
+    "question": "Object-Oriented : Encapsulation :: Functional : ?",
+    "reasoning_steps": [
+      "Object-Oriented programming emphasizes Encapsulation and objects.",
+      "Functional programming emphasizes Immutability and pure functions.",
+      "Both are programming paradigms with different fundamental principles.",
+      "Therefore, Functional corresponds to Immutability in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Immutability",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Art techniques and their mediums",
+    "question": "Fresco : Wet Plaster :: Mosaic : ?",
+    "reasoning_steps": [
+      "Fresco painting is done on Wet Plaster surfaces.",
+      "Mosaic art is created with Small Tiles or pieces.",
+      "Both are ancient art techniques using different materials and methods.",
+      "Therefore, Mosaic corresponds to Small Tiles in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Small Tiles",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Legal systems and their origins",
+    "question": "Common Law : Judicial Precedents :: Civil Law : ?",
+    "reasoning_steps": [
+      "Common Law systems rely on Judicial Precedents and case law.",
+      "Civil Law systems rely on Codified Statutes and written codes.",
+      "Both are major legal traditions with different sources of authority.",
+      "Therefore, Civil Law corresponds to Codified Statutes in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Codified Statutes",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Biological cycles and their components",
+    "question": "Water Cycle : Evaporation :: Carbon Cycle : ?",
+    "reasoning_steps": [
+      "Water Cycle involves Evaporation as a key process.",
+      "Carbon Cycle involves Photosynthesis as a key process.",
+      "Both are essential biogeochemical cycles maintaining Earth's systems.",
+      "Therefore, Carbon Cycle corresponds to Photosynthesis in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Photosynthesis",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Musical forms and their structures",
+    "question": "Sonata : Exposition :: Fugue : ?",
+    "reasoning_steps": [
+      "Sonata form typically begins with an Exposition section.",
+      "Fugue typically begins with a Subject entry.",
+      "Both are complex musical forms with distinct structural elements.",
+      "Therefore, Fugue corresponds to Subject in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Subject",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Marketing strategies and their focuses",
+    "question": "B2C : Consumer Needs :: B2B : ?",
+    "reasoning_steps": [
+      "B2C (Business to Consumer) marketing focuses on Consumer Needs and emotions.",
+      "B2B (Business to Business) marketing focuses on Business Value and ROI.",
+      "Both are marketing approaches targeting different types of customers.",
+      "Therefore, B2B corresponds to Business Value in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Business Value",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Linguistic concepts and their applications",
+    "question": "Phonetics : Speech Sounds :: Semantics : ?",
+    "reasoning_steps": [
+      "Phonetics studies the physical properties of Speech Sounds.",
+      "Semantics studies the meaning of Words and sentences.",
+      "Both are branches of linguistics examining different aspects of language.",
+      "Therefore, Semantics corresponds to Word Meaning in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Word Meaning",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Architectural elements and their functions",
+    "question": "Buttress : Structural Support :: Dome : ?",
+    "reasoning_steps": [
+      "Buttress provides Structural Support for walls in architecture.",
+      "Dome provides Roof Covering for large spaces.",
+      "Both are architectural elements serving different functional purposes.",
+      "Therefore, Dome corresponds to Roof Covering in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Roof Covering",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Game theory concepts and their applications",
+    "question": "Prisoner's Dilemma : Cooperation :: Nash Equilibrium : ?",
+    "reasoning_steps": [
+      "Prisoner's Dilemma illustrates challenges in Cooperation among rational actors.",
+      "Nash Equilibrium describes situations of Stable Outcome where no player can benefit by changing strategy.",
+      "Both are fundamental concepts in game theory analyzing strategic decision-making.",
+      "Therefore, Nash Equilibrium corresponds to Stable Outcome in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Stable Outcome",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Educational theories and their proponents",
+    "question": "Constructivism : Piaget :: Behaviorism : ?",
+    "reasoning_steps": [
+      "Constructivism learning theory is strongly associated with Jean Piaget.",
+      "Behaviorism learning theory is strongly associated with B.F. Skinner.",
+      "Both are influential educational theories developed by pioneering psychologists.",
+      "Therefore, Behaviorism corresponds to Skinner in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Skinner",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "Data structures and their access methods",
+    "question": "Stack : LIFO :: Queue : ?",
+    "reasoning_steps": [
+      "Stack follows LIFO (Last In First Out) access method.",
+      "Queue follows FIFO (First In First Out) access method.",
+      "Both are linear data structures with different ordering principles.",
+      "Therefore, Queue corresponds to FIFO in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "FIFO",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Ancient civilizations and their writing systems",
+    "question": "Egypt : Hieroglyphics :: Mesopotamia : ?",
+    "reasoning_steps": [
+      "Ancient Egypt used Hieroglyphics as their writing system.",
+      "Ancient Mesopotamia used Cuneiform as their writing system.",
+      "Both were early civilizations that developed complex writing systems.",
+      "Therefore, Mesopotamia corresponds to Cuneiform in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Cuneiform",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Medical imaging technologies and their principles",
+    "question": "X-ray : Radiation :: MRI : ?",
+    "reasoning_steps": [
+      "X-ray imaging uses Radiation to create images of internal structures.",
+      "MRI (Magnetic Resonance Imaging) uses Magnetic Fields to create detailed images.",
+      "Both are medical imaging techniques but use different physical principles.",
+      "Therefore, MRI corresponds to Magnetic Fields in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Magnetic Fields",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Programming concepts and their purposes",
+    "question": "Git : Version Control :: Docker : ?",
+    "reasoning_steps": [
+      "Git is used for Version Control in software development.",
+      "Docker is used for Containerization of applications.",
+      "Both are essential tools in modern software development workflows.",
+      "Therefore, Docker corresponds to Containerization in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Containerization",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Psychological theories of intelligence",
+    "question": "Gardner : Multiple Intelligences :: Spearman : ?",
+    "reasoning_steps": [
+      "Howard Gardner proposed the theory of Multiple Intelligences.",
+      "Charles Spearman proposed the concept of General Intelligence (g-factor).",
+      "Both psychologists developed influential theories about intelligence.",
+      "Therefore, Spearman corresponds to General Intelligence in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "General Intelligence",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Economic theories and their focus",
+    "question": "Keynesian : Government Intervention :: Austrian : ?",
+    "reasoning_steps": [
+      "Keynesian economics emphasizes Government Intervention in the economy.",
+      "Austrian economics emphasizes Free Market principles.",
+      "Both are economic schools of thought with different policy recommendations.",
+      "Therefore, Austrian corresponds to Free Market in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Free Market",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Musical notation elements and their functions",
+    "question": "Clef : Pitch Reference :: Time Signature : ?",
+    "reasoning_steps": [
+      "Clef provides Pitch Reference for reading musical notes.",
+      "Time Signature provides Rhythm Structure for musical timing.",
+      "Both are fundamental elements of musical notation.",
+      "Therefore, Time Signature corresponds to Rhythm Structure in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Rhythm Structure",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Computer networking protocols and their layers",
+    "question": "HTTP : Application Layer :: TCP : ?",
+    "reasoning_steps": [
+      "HTTP operates at the Application Layer of the OSI model.",
+      "TCP operates at the Transport Layer of the OSI model.",
+      "Both are essential networking protocols operating at different layers.",
+      "Therefore, TCP corresponds to Transport Layer in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Transport Layer",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Literary criticism approaches",
+    "question": "Feminist : Gender Analysis :: Marxist : ?",
+    "reasoning_steps": [
+      "Feminist criticism focuses on Gender Analysis in literature.",
+      "Marxist criticism focuses on Class Analysis in literature.",
+      "Both are critical approaches that examine social power structures.",
+      "Therefore, Marxist corresponds to Class Analysis in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Class Analysis",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Chemical bonding types and their characteristics",
+    "question": "Ionic : Electron Transfer :: Covalent : ?",
+    "reasoning_steps": [
+      "Ionic bonding involves Electron Transfer between atoms.",
+      "Covalent bonding involves Electron Sharing between atoms.",
+      "Both are fundamental types of chemical bonds with different electron behaviors.",
+      "Therefore, Covalent corresponds to Electron Sharing in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Electron Sharing",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Philosophical ethics theories",
+    "question": "Utilitarianism : Greatest Good :: Deontology : ?",
+    "reasoning_steps": [
+      "Utilitarianism aims for the Greatest Good for the greatest number.",
+      "Deontology focuses on Moral Duty and rules.",
+      "Both are major ethical frameworks with different approaches to morality.",
+      "Therefore, Deontology corresponds to Moral Duty in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Moral Duty",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Astronomical phenomena and their causes",
+    "question": "Solar Eclipse : Moon's Shadow :: Lunar Eclipse : ?",
+    "reasoning_steps": [
+      "Solar Eclipse occurs when Moon's Shadow falls on Earth.",
+      "Lunar Eclipse occurs when Earth's Shadow falls on Moon.",
+      "Both are celestial events involving shadows of astronomical bodies.",
+      "Therefore, Lunar Eclipse corresponds to Earth's Shadow in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Earth's Shadow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Database management systems and their models",
+    "question": "MySQL : Relational :: MongoDB : ?",
+    "reasoning_steps": [
+      "MySQL is a Relational database management system.",
+      "MongoDB is a Document-based database management system.",
+      "Both are database systems but use different data models.",
+      "Therefore, MongoDB corresponds to Document-based in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Document-based",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Art movements and their time periods",
+    "question": "Renaissance : 14th-17th Century :: Baroque : ?",
+    "reasoning_steps": [
+      "Renaissance art flourished in the 14th-17th Century.",
+      "Baroque art flourished in the 17th-18th Century.",
+      "Both are significant art movements from different historical periods.",
+      "Therefore, Baroque corresponds to 17th-18th Century in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "17th-18th Century",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Psychological defense mechanisms",
+    "question": "Repression : Unconscious Forgetting :: Projection : ?",
+    "reasoning_steps": [
+      "Repression involves Unconscious Forgetting of threatening thoughts.",
+      "Projection involves Attributing one's own feelings to others.",
+      "Both are defense mechanisms that protect the ego from anxiety.",
+      "Therefore, Projection corresponds to Attributing Feelings in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Attributing Feelings",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Mathematical fields and their applications",
+    "question": "Geometry : Spatial Relationships :: Algebra : ?",
+    "reasoning_steps": [
+      "Geometry deals with Spatial Relationships and shapes.",
+      "Algebra deals with Symbolic Manipulation and equations.",
+      "Both are fundamental branches of mathematics with different focuses.",
+      "Therefore, Algebra corresponds to Symbolic Manipulation in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Symbolic Manipulation",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Political ideologies and their economic views",
+    "question": "Socialism : Public Ownership :: Libertarianism : ?",
+    "reasoning_steps": [
+      "Socialism advocates for Public Ownership of means of production.",
+      "Libertarianism advocates for Minimal Government intervention.",
+      "Both are political ideologies with distinct economic philosophies.",
+      "Therefore, Libertarianism corresponds to Minimal Government in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Minimal Government",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Biological classification levels",
+    "question": "Species : Specific Organisms :: Genus : ?",
+    "reasoning_steps": [
+      "Species classification identifies Specific Organisms.",
+      "Genus classification groups Related Species together.",
+      "Both are taxonomic ranks in biological classification system.",
+      "Therefore, Genus corresponds to Related Species in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Related Species",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Literary genres and their characteristics",
+    "question": "Biography : Factual Life Story :: Autobiography : ?",
+    "reasoning_steps": [
+      "Biography presents a Factual Life Story written by someone else.",
+      "Autobiography presents a Self-written Life Story by the subject.",
+      "Both are narrative forms about people's lives but differ in authorship.",
+      "Therefore, Autobiography corresponds to Self-written Story in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Self-written Story",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Computer security concepts",
+    "question": "Firewall : Network Security :: Antivirus : ?",
+    "reasoning_steps": [
+      "Firewall provides Network Security by controlling incoming/outgoing traffic.",
+      "Antivirus provides Malware Protection by detecting and removing malicious software.",
+      "Both are essential computer security measures with different functions.",
+      "Therefore, Antivirus corresponds to Malware Protection in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Malware Protection",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "Human body systems and their primary functions",
+    "question": "Circulatory : Blood Transport :: Lymphatic : ?",
+    "reasoning_steps": [
+      "The Circulatory system is responsible for Blood Transport throughout the body.",
+      "The Lymphatic system is responsible for Immune Defense and fluid balance.",
+      "Both are vital body systems that work together to maintain health.",
+      "Therefore, Lymphatic corresponds to Immune Defense in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Immune Defense",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Software development methodologies",
+    "question": "Waterfall : Sequential Phases :: Agile : ?",
+    "reasoning_steps": [
+      "Waterfall methodology follows Sequential Phases in linear order.",
+      "Agile methodology follows Iterative Cycles with continuous improvement.",
+      "Both are software development approaches with different project management styles.",
+      "Therefore, Agile corresponds to Iterative Cycles in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Iterative Cycles",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of chemical reactions",
+    "question": "Synthesis : Combination :: Decomposition : ?",
+    "reasoning_steps": [
+      "Synthesis reaction involves Combination of elements to form compounds.",
+      "Decomposition reaction involves Breakdown of compounds into simpler substances.",
+      "Both are fundamental types of chemical reactions with opposite processes.",
+      "Therefore, Decomposition corresponds to Breakdown in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Breakdown",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "International organizations and their purposes",
+    "question": "WHO : Global Health :: UNESCO : ?",
+    "reasoning_steps": [
+      "WHO (World Health Organization) focuses on Global Health issues.",
+      "UNESCO (United Nations Educational, Scientific and Cultural Organization) focuses on Cultural Heritage preservation.",
+      "Both are specialized agencies of the United Nations with different missions.",
+      "Therefore, UNESCO corresponds to Cultural Heritage in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Cultural Heritage",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of rocks in geology",
+    "question": "Igneous : Molten Magma :: Sedimentary : ?",
+    "reasoning_steps": [
+      "Igneous rocks form from Molten Magma cooling and solidifying.",
+      "Sedimentary rocks form from Accumulated Sediments compressed over time.",
+      "Both are major rock types in the geological classification system.",
+      "Therefore, Sedimentary corresponds to Accumulated Sediments in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Accumulated Sediments",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Business structures and their characteristics",
+    "question": "Partnership : Shared Ownership :: Corporation : ?",
+    "reasoning_steps": [
+      "Partnership business structure involves Shared Ownership between partners.",
+      "Corporation business structure involves Limited Liability for shareholders.",
+      "Both are common business entities with different legal protections.",
+      "Therefore, Corporation corresponds to Limited Liability in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Limited Liability",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of learning in psychology",
+    "question": "Classical Conditioning : Association :: Operant Conditioning : ?",
+    "reasoning_steps": [
+      "Classical Conditioning involves Association between stimuli and responses.",
+      "Operant Conditioning involves Consequences shaping behavior.",
+      "Both are fundamental learning theories in behavioral psychology.",
+      "Therefore, Operant Conditioning corresponds to Consequences in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Consequences",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Computer memory types and their volatility",
+    "question": "RAM : Volatile :: ROM : ?",
+    "reasoning_steps": [
+      "RAM (Random Access Memory) is Volatile and loses data when powered off.",
+      "ROM (Read-Only Memory) is Non-volatile and retains data without power.",
+      "Both are computer memory types with different data retention properties.",
+      "Therefore, ROM corresponds to Non-volatile in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Non-volatile",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Literary devices in poetry",
+    "question": "Alliteration : Repeated Sounds :: Onomatopoeia : ?",
+    "reasoning_steps": [
+      "Alliteration uses Repeated Sounds at the beginning of words.",
+      "Onomatopoeia uses Words that imitate Sounds they represent.",
+      "Both are sound-based literary devices used in poetry and prose.",
+      "Therefore, Onomatopoeia corresponds to Sound Imitation in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Sound Imitation",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of market competition",
+    "question": "Monopoly : Single Seller :: Oligopoly : ?",
+    "reasoning_steps": [
+      "Monopoly market has a Single Seller dominating the market.",
+      "Oligopoly market has Few Sellers controlling the market.",
+      "Both are market structures with different levels of competition.",
+      "Therefore, Oligopoly corresponds to Few Sellers in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Few Sellers",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of plant reproduction",
+    "question": "Asexual : Cloning :: Sexual : ?",
+    "reasoning_steps": [
+      "Asexual reproduction in plants involves Cloning and genetic duplication.",
+      "Sexual reproduction in plants involves Genetic Recombination through pollination.",
+      "Both are methods of plant propagation with different genetic outcomes.",
+      "Therefore, Sexual corresponds to Genetic Recombination in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Genetic Recombination",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of computer networks",
+    "question": "LAN : Local Area :: WAN : ?",
+    "reasoning_steps": [
+      "LAN (Local Area Network) covers a Local Area like a building or campus.",
+      "WAN (Wide Area Network) covers a Wide Area like cities or countries.",
+      "Both are network types classified by their geographical coverage.",
+      "Therefore, WAN corresponds to Wide Area in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Wide Area",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of economic systems",
+    "question": "Capitalism : Private Enterprise :: Communism : ?",
+    "reasoning_steps": [
+      "Capitalism emphasizes Private Enterprise and market competition.",
+      "Communism emphasizes State Control of production and resources.",
+      "Both are economic systems with different approaches to ownership.",
+      "Therefore, Communism corresponds to State Control in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "State Control",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of musical compositions",
+    "question": "Symphony : Orchestra :: Sonata : ?",
+    "reasoning_steps": [
+      "Symphony is a musical composition for full Orchestra.",
+      "Sonata is a musical composition for Solo Instrument.",
+      "Both are classical music forms with different instrumental requirements.",
+      "Therefore, Sonata corresponds to Solo Instrument in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Solo Instrument",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of psychological therapies",
+    "question": "Psychoanalysis : Unconscious Mind :: Humanistic : ?",
+    "reasoning_steps": [
+      "Psychoanalysis therapy explores the Unconscious Mind and childhood experiences.",
+      "Humanistic therapy focuses on Personal Growth and self-actualization.",
+      "Both are therapeutic approaches with different philosophical foundations.",
+      "Therefore, Humanistic corresponds to Personal Growth in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Personal Growth",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of government powers",
+    "question": "Executive : Law Enforcement :: Judicial : ?",
+    "reasoning_steps": [
+      "Executive branch of government handles Law Enforcement and administration.",
+      "Judicial branch of government handles Legal Interpretation and courts.",
+      "Both are separate branches in systems of government with checks and balances.",
+      "Therefore, Judicial corresponds to Legal Interpretation in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Legal Interpretation",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of ecological relationships",
+    "question": "Mutualism : Both Benefit :: Parasitism : ?",
+    "reasoning_steps": [
+      "Mutualism is an ecological relationship where Both Benefit.",
+      "Parasitism is an ecological relationship where One Benefits at the other's expense.",
+      "Both are types of symbiotic relationships between organisms.",
+      "Therefore, Parasitism corresponds to One Benefits in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "One Benefits",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of literary conflicts",
+    "question": "Man vs Man : External Conflict :: Man vs Self : ?",
+    "reasoning_steps": [
+      "Man vs Man conflict represents External Conflict between characters.",
+      "Man vs Self conflict represents Internal Conflict within a character's mind.",
+      "Both are fundamental types of conflict in literature and storytelling.",
+      "Therefore, Man vs Self corresponds to Internal Conflict in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Internal Conflict",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of chemical compounds",
+    "question": "Acid : Proton Donor :: Base : ?",
+    "reasoning_steps": [
+      "Acid is defined as a Proton Donor in chemical reactions.",
+      "Base is defined as a Proton Acceptor in chemical reactions.",
+      "Both are fundamental chemical compounds with opposite properties.",
+      "Therefore, Base corresponds to Proton Acceptor in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Proton Acceptor",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of learning styles",
+    "question": "Visual : Seeing :: Kinesthetic : ?",
+    "reasoning_steps": [
+      "Visual learning style involves Seeing and observing information.",
+      "Kinesthetic learning style involves Physical Movement and hands-on activities.",
+      "Both are different approaches to how people best process and retain information.",
+      "Therefore, Kinesthetic corresponds to Physical Movement in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Physical Movement",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "Types of artificial intelligence",
+    "question": "Narrow AI : Specific Tasks :: General AI : ?",
+    "reasoning_steps": [
+      "Narrow AI is designed for Specific Tasks and limited domains.",
+      "General AI aims for Human-like Intelligence across diverse domains.",
+      "Both represent different levels of artificial intelligence capability.",
+      "Therefore, General AI corresponds to Human-like Intelligence in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Human-like Intelligence",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of architectural styles",
+    "question": "Gothic : Pointed Arches :: Romanesque : ?",
+    "reasoning_steps": [
+      "Gothic architecture is characterized by Pointed Arches and verticality.",
+      "Romanesque architecture is characterized by Rounded Arches and massive walls.",
+      "Both are medieval architectural styles with distinct structural features.",
+      "Therefore, Romanesque corresponds to Rounded Arches in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Rounded Arches",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of economic indicators",
+    "question": "Leading : Future Prediction :: Lagging : ?",
+    "reasoning_steps": [
+      "Leading economic indicators help with Future Prediction of economic trends.",
+      "Lagging economic indicators provide Confirmation of established trends.",
+      "Both are categories of economic data used for different analytical purposes.",
+      "Therefore, Lagging corresponds to Confirmation in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Confirmation",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of programming errors",
+    "question": "Syntax : Code Structure :: Logical : ?",
+    "reasoning_steps": [
+      "Syntax errors relate to incorrect Code Structure and grammar.",
+      "Logical errors relate to flawed Program Logic that produces wrong results.",
+      "Both are common types of errors programmers encounter during development.",
+      "Therefore, Logical corresponds to Program Logic in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Program Logic",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of philosophical arguments",
+    "question": "Deductive : General to Specific :: Inductive : ?",
+    "reasoning_steps": [
+      "Deductive reasoning moves from General to Specific conclusions.",
+      "Inductive reasoning moves from Specific to General conclusions.",
+      "Both are fundamental reasoning methods in philosophy and logic.",
+      "Therefore, Inductive corresponds to Specific to General in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Specific to General",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of musical scales",
+    "question": "Major : Happy Sound :: Minor : ?",
+    "reasoning_steps": [
+      "Major scales typically produce a Happy Sound in music.",
+      "Minor scales typically produce a Sad Sound in music.",
+      "Both are fundamental musical scales with different emotional qualities.",
+      "Therefore, Minor corresponds to Sad Sound in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Sad Sound",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of biological symbiosis",
+    "question": "Commensalism : One Benefits :: Amensalism : ?",
+    "reasoning_steps": [
+      "Commensalism involves One Benefits while the other is unaffected.",
+      "Amensalism involves One is Harmed while the other is unaffected.",
+      "Both are types of ecological relationships between different species.",
+      "Therefore, Amensalism corresponds to One Harmed in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "One Harmed",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of literary perspectives",
+    "question": "First Person : I Perspective :: Third Person : ?",
+    "reasoning_steps": [
+      "First person narrative uses I Perspective from the narrator's viewpoint.",
+      "Third person narrative uses Observer Perspective from an external viewpoint.",
+      "Both are narrative perspectives used in storytelling and literature.",
+      "Therefore, Third Person corresponds to Observer Perspective in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Observer Perspective",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of chemical elements",
+    "question": "Metals : Conduct Electricity :: Nonmetals : ?",
+    "reasoning_steps": [
+      "Metals typically Conduct Electricity and are good conductors.",
+      "Nonmetals typically Insulate Electricity and are poor conductors.",
+      "Both are categories of chemical elements with different electrical properties.",
+      "Therefore, Nonmetals corresponds to Insulate Electricity in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Insulate Electricity",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of psychological disorders",
+    "question": "Anxiety : Excessive Worry :: Depression : ?",
+    "reasoning_steps": [
+      "Anxiety disorders involve Excessive Worry and fear responses.",
+      "Depression involves Persistent Sadness and loss of interest.",
+      "Both are common psychological disorders with different symptom profiles.",
+      "Therefore, Depression corresponds to Persistent Sadness in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Persistent Sadness",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of mathematical proofs",
+    "question": "Direct : Logical Steps :: Contradiction : ?",
+    "reasoning_steps": [
+      "Direct proof uses Logical Steps to reach a conclusion directly.",
+      "Proof by Contradiction assumes the opposite to show Impossibility.",
+      "Both are valid methods of mathematical proof with different approaches.",
+      "Therefore, Contradiction corresponds to Impossibility in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Impossibility",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of business strategies",
+    "question": "Cost Leadership : Price Competition :: Differentiation : ?",
+    "reasoning_steps": [
+      "Cost leadership strategy focuses on Price Competition and low costs.",
+      "Differentiation strategy focuses on Unique Features and product distinctiveness.",
+      "Both are competitive business strategies with different market approaches.",
+      "Therefore, Differentiation corresponds to Unique Features in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Unique Features",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of computer processors",
+    "question": "CPU : General Computing :: GPU : ?",
+    "reasoning_steps": [
+      "CPU handles General Computing and diverse processing tasks.",
+      "GPU handles Parallel Processing and graphics-intensive tasks.",
+      "Both are processing units with different architectural optimizations.",
+      "Therefore, GPU corresponds to Parallel Processing in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Parallel Processing",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of legal systems",
+    "question": "Common Law : Precedent Based :: Civil Law : ?",
+    "reasoning_steps": [
+      "Common law systems are Precedent Based on previous court decisions.",
+      "Civil law systems are Code Based on comprehensive legal codes.",
+      "Both are major legal traditions used in different countries worldwide.",
+      "Therefore, Civil Law corresponds to Code Based in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Code Based",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of musical textures",
+    "question": "Monophonic : Single Melody :: Polyphonic : ?",
+    "reasoning_steps": [
+      "Monophonic texture features a Single Melody line without harmony.",
+      "Polyphonic texture features Multiple Melodies played simultaneously.",
+      "Both are musical textures describing how melodic lines interact.",
+      "Therefore, Polyphonic corresponds to Multiple Melodies in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Multiple Melodies",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of learning in machine learning",
+    "question": "Supervised : Labeled Data :: Unsupervised : ?",
+    "reasoning_steps": [
+      "Supervised learning uses Labeled Data with known outcomes.",
+      "Unsupervised learning uses Unlabeled Data to find patterns.",
+      "Both are fundamental approaches in machine learning algorithms.",
+      "Therefore, Unsupervised corresponds to Unlabeled Data in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Unlabeled Data",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of economic goods",
+    "question": "Normal Goods : Income Increases :: Inferior Goods : ?",
+    "reasoning_steps": [
+      "Normal goods see demand increase when Income Increases.",
+      "Inferior goods see demand decrease when Income Increases.",
+      "Both are categories of economic goods based on income elasticity.",
+      "Therefore, Inferior Goods corresponds to Income Decreases in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Income Decreases",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of poetic meters",
+    "question": "Iambic : Unstressed-Stressed :: Trochaic : ?",
+    "reasoning_steps": [
+      "Iambic meter follows Unstressed-Stressed syllable pattern.",
+      "Trochaic meter follows Stressed-Unstressed syllable pattern.",
+      "Both are poetic meters with different rhythmic patterns.",
+      "Therefore, Trochaic corresponds to Stressed-Unstressed in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Stressed-Unstressed",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of database relationships",
+    "question": "One-to-One : Single Association :: Many-to-Many : ?",
+    "reasoning_steps": [
+      "One-to-One relationship represents Single Association between records.",
+      "Many-to-Many relationship represents Multiple Associations between records.",
+      "Both are database relationship types with different cardinalities.",
+      "Therefore, Many-to-Many corresponds to Multiple Associations in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Multiple Associations",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Types of cognitive processes",
+    "question": "Bottom-up : Data Driven :: Top-down : ?",
+    "reasoning_steps": [
+      "Bottom-up processing is Data Driven from sensory input upward.",
+      "Top-down processing is Concept Driven from expectations downward.",
+      "Both are cognitive processing models with different directional flows.",
+      "Therefore, Top-down corresponds to Concept Driven in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Concept Driven",
+    "final_answer_correct": 1
+  }
+]
