@@ -1,125 +1,5 @@
 [
   {
-    "context": "All dogs are mammals. Some mammals are aquatic. Therefore, can dogs be aquatic?",
-    "question": "Can dogs be aquatic?",
-    "reasoning_steps": [
-      "All dogs belong to the set of mammals.",
-      "The set of mammals overlaps with the set of aquatic animals.",
-      "From this, it is possible, though not certain, that dogs could be in the overlapping subset.",
-      "However, it is a known biological fact that dogs are land animals and not amphibious.",
-      "Therefore, dogs cannot be aquatic."
-    ],
-    "step_labels": [0, 0, 0, 0, 0],
-    "final_answer": "Dogs cannot be aquatic.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "All humans need oxygen to survive. Astronauts are humans.",
-    "question": "Do astronauts need oxygen?",
-    "reasoning_steps": [
-      "All humans need oxygen to survive.",
-      "Astronauts are humans.",
-      "Therefore, astronauts also need oxygen to survive.",
-      "Astronauts in space use life support systems that provide oxygen.",
-      "The need for oxygen remains regardless of location."
-    ],
-    "step_labels": [0, 0, 0, 0, 0],
-    "final_answer": "Yes, astronauts need oxygen.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "All metals conduct electricity. Copper is a metal.",
-    "question": "Does copper conduct electricity?",
-    "reasoning_steps": [
-      "All metals conduct electricity.",
-      "Copper is a metal.",
-      "Therefore, copper conducts electricity."
-    ],
-    "step_labels": [0, 0, 0],
-    "final_answer": "Yes, copper conducts electricity.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "If it rains, the ground gets wet. The ground is wet.",
-    "question": "Did it rain?",
-    "reasoning_steps": [
-      "If it rains, the ground gets wet.",
-      "The ground is wet.",
-      "However, the ground can get wet from other sources like sprinklers or dew.",
-      "Therefore, we cannot conclude it must have rained."
-    ],
-    "step_labels": [0, 0, 0, 0],
-    "final_answer": "It may or may not have rained.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "All birds have feathers. Penguins are birds.",
-    "question": "Can penguins fly?",
-    "reasoning_steps": [
-      "All birds have feathers.",
-      "Penguins are birds.",
-      "Therefore, penguins have feathers.",
-      "However, not all birds can fly.",
-      "Penguins are flightless birds adapted for swimming."
-    ],
-    "step_labels": [0, 0, 0, 0, 0],
-    "final_answer": "No, penguins cannot fly.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "No squares are circles. Some shapes are circles.",
-    "question": "Are some squares shapes?",
-    "reasoning_steps": [
-      "No squares are circles.",
-      "Some shapes are circles.",
-      "Squares are a type of shape.",
-      "Therefore, some squares are shapes."
-    ],
-    "step_labels": [0, 0, 0, 0],
-    "final_answer": "Yes, some squares are shapes.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "All cats are mammals. No cats can fly. Bats can fly. Therefore, bats are not mammals.",
-    "question": "Are bats mammals?",
-    "reasoning_steps": [
-      "All cats are mammals.",
-      "No cats can fly.",
-      "Bats can fly.",
-      "However, bats are actually mammals that can fly.",
-      "The ability to fly does not determine whether something is a mammal."
-    ],
-    "step_labels": [0, 0, 0, 0, 0],
-    "final_answer": "Yes, bats are mammals.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "All trees have leaves. This plant has leaves. Therefore, it is a tree.",
-    "question": "Is this plant a tree?",
-    "reasoning_steps": [
-      "All trees have leaves.",
-      "This plant has leaves.",
-      "However, many plants that are not trees also have leaves.",
-      "Therefore, we cannot conclude it is definitely a tree."
-    ],
-    "step_labels": [0, 0, 0, 0],
-    "final_answer": "It may or may not be a tree.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "All prime numbers are odd. 2 is a prime number. Therefore, 2 is odd.",
-    "question": "Is 2 odd?",
-    "reasoning_steps": [
-      "The premise 'All prime numbers are odd' is incorrect.",
-      "2 is a prime number.",
-      "2 is even, not odd.",
-      "Therefore, the conclusion that 2 is odd is false."
-    ],
-    "step_labels": [0, 0, 0, 0],
-    "final_answer": "No, 2 is not odd.",
-    "final_answer_correct": 1
-  },
-  {
     "context": "If someone studies hard, they pass the exam. Sam passed the exam. Therefore, Sam studied hard.",
     "question": "Did Sam study hard?",
     "reasoning_steps": [
@@ -131,8 +11,7 @@
     "step_labels": [0, 0, 0, 0],
     "final_answer": "We cannot conclude Sam studied hard.",
     "final_answer_correct": 1
-  }
-,
+  },
   {
     "context": "All reptiles lay eggs. Snakes are reptiles. Therefore, snakes lay eggs.",
     "question": "Do snakes lay eggs?",
@@ -339,34 +218,7 @@
     "final_answer": "We cannot conclude green tea directly reduces heart disease risk.",
     "final_answer_correct": 1
   },
-  {
-    "context": "A train scheduled to depart at 8:00 AM was delayed by 30 minutes. The journey normally takes 2 hours. The conductor announced that the train would reach its destination by 9:30 AM as planned by increasing speed.",
-    "question": "Can the train reach by 9:30 AM?",
-    "reasoning_steps": [
-      "Scheduled departure is 8:00 AM with a 2-hour travel time.",
-      "Delay adds 30 minutes, so departure is at 8:30 AM.",
-      "To reach at 9:30 AM, travel time must reduce to 1 hour.",
-      "Train would need to double its usual speed.",
-      "Safety and track limits prevent such speeds."
-    ],
-    "step_labels": [0, 0, 0, 0, 0],
-    "final_answer": "No, the train cannot reach by 9:30 AM.",
-    "final_answer_correct": 1
-  },
-  {
-    "context": "In an office, every employee with a keycard can enter after hours. Sarah forgot her keycard but asked her friend with a keycard to open the door for her. The office policy states that sharing keycard access is a violation of security rules.",
-    "question": "Did Sarah violate the security policy?",
-    "reasoning_steps": [
-      "Only employees with keycards can enter after hours.",
-      "Sarah forgot her keycard.",
-      "Her friend used their card to open the door for Sarah.",
-      "Policy forbids sharing or using another person's card.",
-      "Therefore, Sarah violated the security policy."
-    ],
-    "step_labels": [0, 0, 0, 0, 0],
-    "final_answer": "Yes, Sarah violated the security policy.",
-    "final_answer_correct": 1
-  },
+
   {
     "context": "The hospital requires patients to fast for 8 hours before surgery. James ate breakfast 6 hours before his scheduled time but drank only water afterward. The nurse noted that clear fluids are permitted up to 2 hours before surgery.",
     "question": "Is James ready for surgery?",
@@ -393,8 +245,7 @@
     "step_labels": [0, 0, 0, 0],
     "final_answer": "No, the update did not cause the failure.",
     "final_answer_correct": 1
-  }
-,
+  },
   {
     "context": "All company employees are required to attend weekly meetings unless they are on approved leave. Mark was absent from three meetings without leave but later said his internet connection was poor. The HR team is reviewing his attendance record.",
     "question": "Is Mark in violation of company policy?",
@@ -974,8 +825,7 @@
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "Yes, causality can still exist without fundamental time.",
     "final_answer_correct": 1
-  }
-,
+  },
   {
     "context": "An ethicist argues animals have intrinsic rights equal to humans. Opponents say rights depend on rational agency. The panel examines dolphins' communication abilities.",
     "question": "Do animals have moral rights equal to humans?",
@@ -1254,8 +1104,7 @@
     "step_labels": [0, 0, 0, 0],
     "final_answer": "Infinite economic growth is impossible.",
     "final_answer_correct": 1
-  }
-,
+  },
   {
     "context": "Psychologists analyze whether free will exists if subconscious impulses drive most behavior. Experiments show brain activity predicting choices seconds before conscious awareness.",
     "question": "Do subconscious influences disprove free will?",
@@ -1537,9 +1386,7 @@
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "The equipment is unsafe.",
     "final_answer_correct": 1
-  }
-,
-
+  },
   {
     "context": "Every student who finishes their project early gets an extension on the next one. Priya got an extension, but her project was submitted on the last possible day.",
     "question": "Did Priya receive the extension for finishing early?",
@@ -1832,9 +1679,7 @@
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "No, the request should not be accepted.",
     "final_answer_correct": 1
-  }
-,
-
+  },
   {
     "context": "A sign at the park says: 'No vehicles allowed beyond this point.' Tom entered the path on a bicycle. The park guard stopped him.",
     "question": "Was the guard's action justified?",
@@ -2236,8 +2081,7 @@
     "step_labels": [0, 0, 0, 0],
     "final_answer": "No, bicycles do not have engines.",
     "final_answer_correct": 1
-  }
-,
+  },
   {
     "context": "All squares are rectangles. This shape is a square.",
     "question": "Is this shape a rectangle?",
