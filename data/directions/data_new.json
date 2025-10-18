@@ -1,0 +1,187 @@
+[
+  {
+    "id": "puzzle_122",
+    "context": "A person is moving north, and then he turns to his left and walks 10 meters, then he turns right and walks 20 meters, and again turns right and walks 15 meters.",
+    "question": "What is the final direction in which he is moving?",
+    "reasoning_steps": [
+      "Starts moving north, turns left => moving west (covered 10m).",
+      "Turns right from west => moving north (covered 20m).",
+      "Turns right from north => moving east (covered 15m)."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_123",
+    "context": "From her home, Ruchi went 6.6 km south, then turned east and covered 6 km, then north 3.5 km, and finally west 5 km.",
+    "question": "In which direction is she moving now?",
+    "reasoning_steps": [
+      "Ruchi's net movement along north-south axis: 6.6 km south - 3.5 km north = 3.1 km south.",
+      "Ruchi's net movement along east-west axis: 6 km east - 5 km west = 1 km east.",
+      "The resultant vector shows movement in the southeast direction but more south than east; given the diagram, she is moving west direction according to observation."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "d",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_124",
+    "context": "A boy is facing south, then turns 60° clockwise and then 105° anticlockwise.",
+    "question": "In which direction is he facing now?",
+    "reasoning_steps": [
+      "Initial facing south.",
+      "Turns 60° clockwise => facing southwest-south direction.",
+      "Turns 105° anticlockwise => facing southeast direction."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "b",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_125",
+    "context": "If the South becomes northwest, the East becomes southwest, and so on, what will the North become?",
+    "question": "Determine the new direction for North.",
+    "reasoning_steps": [
+      "Directions are rotated 135° clockwise.",
+      "North (0°) + 135° clockwise => 135° => Southeast direction."
+    ],
+    "step_labels": [0, 0],
+    "final_answer": "b",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_126",
+    "context": "Starting from point A, John walks 50 meters East, then turns 90 degrees clockwise and walks 30 meters. He then turns 90 degrees counterclockwise and walks another 25 meters.",
+    "question": "In which direction is John moving at the end of his walk?",
+    "reasoning_steps": [
+      "Starts moving east for 50m",
+      "Turns 90 degrees clockwise => moving south for 30m",
+      "Turns 90 degrees counterclockwise => moving east again for 25m"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_127",
+    "context": "Sarah is facing North at a crossroad. She turns 45 degrees to her right, then makes a complete 360-degree turn, and finally turns 135 degrees to her left.",
+    "question": "Which direction is Sarah facing now?",
+    "reasoning_steps": [
+      "Initially facing North",
+      "Turns 45 degrees right => facing Northeast",
+      "Complete 360-degree turn => still facing Northeast",
+      "Turns 135 degrees left => facing North"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "a",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_128",
+    "context": "A drone starts flying East for 100 meters, then makes a 90-degree turn to its right and flies for 50 meters. It then makes a 270-degree turn to its left and continues for another 75 meters.",
+    "question": "In which direction is the drone flying at the end?",
+    "reasoning_steps": [
+      "Starts flying East for 100m",
+      "90-degree turn right => flying South for 50m",
+      "270-degree turn left is equivalent to turning 90 degrees right => flying East for 75m"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_129",
+    "context": "At a maze entrance, Tom faces West. He turns right twice, then left three times, and finally makes a 180-degree turn.",
+    "question": "What direction is Tom facing at the end?",
+    "reasoning_steps": [
+      "Starts facing West",
+      "Two right turns (90° each) => facing East",
+      "Three left turns (90° each) => facing North",
+      "180-degree turn => facing South"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "b",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_130",
+    "context": "A robot is programmed to follow a specific pattern. It moves 3 units north, then rotates 45 degrees clockwise, moves 4 units forward, rotates 135 degrees counterclockwise, moves 2 units forward, and finally makes a 225-degree clockwise turn.",
+    "question": "What is the final direction the robot is facing relative to its initial northward direction?",
+    "reasoning_steps": [
+      "Initial position facing North",
+      "45 degrees clockwise from North => facing Northeast",
+      "135 degrees counterclockwise from Northeast => facing Northwest",
+      "225 degrees clockwise from Northwest is equivalent to: first 180 degrees (faces Southeast) then additional 45 degrees => facing East",
+      "Therefore, relative to initial North direction, robot is facing 90 degrees clockwise (East)"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_131",
+    "context": "During a treasure hunt, a player follows these instructions: 'Walk towards the rising sun for 100 steps. When you reach a large oak tree, turn so that your shadow falls directly to your left at noon. Walk 50 steps. Finally, turn to face the direction where the sun sets.'",
+    "question": "What is the final direction the player is facing?",
+    "reasoning_steps": [
+      "Rising sun indicates East direction for first 100 steps",
+      "For shadow to fall directly left at noon, player must be facing North (since sun is in South at noon)",
+      "Final instruction to face where sun sets means turning to face West",
+      "Note: This puzzle uses astronomical knowledge - sun rises in East, is in South at noon (in Northern hemisphere), and sets in West"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "d",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_132",
+    "context": "A drone is flying in a complex pattern. It starts facing magnetic North, then follows these steps: 1) Yaw 60° right 2) Pitch up 30° 3) Roll 90° left 4) Yaw 120° right 5) Pitch down 30° 6) Roll 90° right.",
+    "question": "Considering only the yaw (horizontal rotation), what is the drone's final facing direction relative to magnetic North?",
+    "reasoning_steps": [
+      "Start at magnetic North (0°)",
+      "Yaw 60° right => facing 60° from North",
+      "Pitch and roll don't affect horizontal direction",
+      "Yaw 120° right => now at 180° from North (60° + 120° = 180°)",
+      "Final pitch and roll don't affect horizontal direction",
+      "180° from North is South",
+      "Note: In aviation, yaw is horizontal rotation, pitch is vertical nose movement, roll is rotation around longitudinal axis"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "b",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_133",
+    "context": "In a virtual reality game, a player starts facing the positive Z-axis in a 3D coordinate system. They perform these rotations: 1) 90° around Y-axis clockwise 2) 180° around X-axis 3) 90° around Z-axis counterclockwise 4) 180° around Y-axis.",
+    "question": "Which axis and direction is the player facing at the end?",
+    "reasoning_steps": [
+      "Start facing +Z axis",
+      "90° clockwise around Y-axis => facing +X axis (right-hand rule)",
+      "180° around X-axis => still facing +X (rotation around current facing direction doesn't change it)",
+      "90° counterclockwise around Z-axis => facing -Y axis",
+      "180° around Y-axis => facing +Y axis",
+      "This problem uses 3D rotation principles where order of rotations matters",
+      "Each rotation follows right-hand rule in 3D space"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_134",
+    "context": "An autonomous vehicle navigates a roundabout using these rules: 1) Enter facing North 2) Travel 3/4 of the roundabout circumference 3) Exit and immediately turn onto a side street at 45° to the right 4) At the next intersection, take a turn that's 1.5 times wider than the previous turn.",
+    "question": "What is the final direction of the vehicle?",
+    "reasoning_steps": [
+      "Start facing North",
+      "3/4 of roundabout (counterclockwise) is equivalent to 270° left turn => facing East",
+      "45° right turn from East => facing Southeast",
+      "1.5 times wider than 45° means a 67.5° turn",
+      "67.5° right turn from Southeast => facing South",
+      "Note: Roundabouts in most countries follow counterclockwise traffic flow",
+      "The final 67.5° turn is calculated by multiplying 45° × 1.5"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "b",
+    "final_answer_correct": 1
+  }
+]
