@@ -337,5 +337,399 @@
     ],
     "final_answer": "Newton",
     "final_answer_correct": 1
+  },
+  
+  {
+    "id": "puzzle_073",
+    "context": "Identify the cloud formation that is not a primary cloud type based on altitude.",
+    "question": "Cumulus, Stratus, Cirrus, Fog",
+    "reasoning_steps": [
+      "Cumulus, Stratus, and Cirrus are primary cloud types classified by altitude and appearance.",
+      "Fog is a ground-level cloud-like phenomenon but not formally classified as a cloud type in the same category.",
+      "Therefore, Fog is the odd one out."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Fog",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_074",
+    "context": "Identify the programming concept that is not a basic control structure.",
+    "question": "If-else, For loop, While loop, Variable",
+    "reasoning_steps": [
+      "If-else, For loop, and While loop are control structures used to manage program flow.",
+      "Variable is a data storage concept, not a control structure.",
+      "Hence, Variable is different from the others."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Variable",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_075",
+    "context": "Identify the historical figure who is not a monarch or emperor.",
+    "question": "Julius Caesar, Napoleon Bonaparte, Abraham Lincoln, Queen Elizabeth I",
+    "reasoning_steps": [
+      "Julius Caesar was a Roman dictator, Napoleon Bonaparte was an emperor, and Queen Elizabeth I was a monarch.",
+      "Abraham Lincoln was a U.S. president, not a monarch or emperor.",
+      "Thus, Abraham Lincoln is the odd one out."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Abraham Lincoln",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_076",
+    "context": "Identify the unit that is not part of the metric system.",
+    "question": "Meter, Kilogram, Second, Pound",
+    "reasoning_steps": [
+      "Meter, Kilogram, and Second are base units in the metric system for length, mass, and time.",
+      "Pound is a unit of mass in the imperial system, not metric.",
+      "Therefore, Pound is different from the others."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Pound",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_077",
+    "context": "Identify the color that is not a primary color in the RGB color model.",
+    "question": "Red, Green, Blue, Yellow",
+    "reasoning_steps": [
+      "Red, Green, and Blue are the primary colors in the RGB color model used for light.",
+      "Yellow is a secondary color in RGB, created by mixing red and green.",
+      "Hence, Yellow is the odd one out."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yellow",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_078",
+    "context": "Identify the food item that is not a grain.",
+    "question": "Wheat, Rice, Oats, Apple",
+    "reasoning_steps": [
+      "Wheat, Rice, and Oats are cereal grains commonly consumed as staples.",
+      "Apple is a fruit, not a grain.",
+      "Thus, Apple is different from the others."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Apple",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_079",
+    "context": "Identify the geographical feature that is not a water body.",
+    "question": "River, Lake, Ocean, Mountain",
+    "reasoning_steps": [
+      "River, Lake, and Ocean are all types of water bodies.",
+      "Mountain is a landform, not a water body.",
+      "Therefore, Mountain is the odd one out."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Mountain",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_080",
+    "context": "Identify the scientific discipline that is not a natural science.",
+    "question": "Physics, Chemistry, Biology, Psychology",
+    "reasoning_steps": [
+      "Physics, Chemistry, and Biology are natural sciences that study the physical world and life.",
+      "Psychology is a social science that studies human behavior and mind.",
+      "Hence, Psychology is different from the others."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Psychology",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_081",
+    "context": "Identify the transportation mode that is not primarily air-based.",
+    "question": "Airplane, Helicopter, Hot air balloon, Car",
+    "reasoning_steps": [
+      "Airplane, Helicopter, and Hot air balloon are all air-based transportation methods.",
+      "Car is a land-based transportation method.",
+      "Thus, Car is the odd one out."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Car",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_082",
+    "context": "Identify the literary genre that is not fiction.",
+    "question": "Science Fiction, Fantasy, Mystery, Biography",
+    "reasoning_steps": [
+      "Science Fiction, Fantasy, and Mystery are all genres of fiction.",
+      "Biography is a non-fiction genre based on real events and people.",
+      "Therefore, Biography is different from the others."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Biography",
+    "final_answer_correct": 1
+  },
+  
+  {
+    "id": "puzzle_053",
+    "context": "Identify the programming language that is not object-oriented.",
+    "question": "Python, Java, C++, COBOL",
+    "reasoning_steps": [
+      "Python, Java, and C++ are object-oriented programming languages.",
+      "COBOL is a procedural programming language primarily used in business applications.",
+      "Therefore, COBOL is the odd one out."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "COBOL",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_054",
+    "context": "Identify the social media platform that is not primarily image-based.",
+    "question": "Instagram, Pinterest, Flickr, Twitter",
+    "reasoning_steps": [
+      "Instagram, Pinterest, and Flickr are primarily focused on image sharing and visual content.",
+      "Twitter is primarily text-based with image support as secondary.",
+      "Thus, Twitter is different from the others."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Twitter",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_055",
+    "context": "Identify the continent that doesn't border the Pacific Ocean.",
+    "question": "Asia, Australia, Africa, North America",
+    "reasoning_steps": [
+      "Asia, Australia, and North America all have coastlines on the Pacific Ocean.",
+      "Africa does not border the Pacific Ocean.",
+      "Therefore, Africa is the odd one out."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Africa",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_056",
+    "context": "Identify the mammal that is not a marine animal.",
+    "question": "Dolphin, Whale, Seal, Elephant",
+    "reasoning_steps": [
+      "Dolphin, Whale, and Seal are marine mammals that live primarily in water.",
+      "Elephant is a land mammal.",
+      "Hence, Elephant does not belong to the marine mammal group."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Elephant",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_057",
+    "context": "Identify the data structure that is not linear.",
+    "question": "Array, Linked List, Stack, Tree",
+    "reasoning_steps": [
+      "Array, Linked List, and Stack are linear data structures where elements are arranged sequentially.",
+      "Tree is a non-linear hierarchical data structure.",
+      "Therefore, Tree is different from the others."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Tree",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_058",
+    "context": "Identify the company that is not primarily in technology/software.",
+    "question": "Microsoft, Adobe, Salesforce, Procter & Gamble",
+    "reasoning_steps": [
+      "Microsoft, Adobe, and Salesforce are primarily technology/software companies.",
+      "Procter & Gamble is a consumer goods company.",
+      "Thus, Procter & Gamble is the odd one out."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Procter & Gamble",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_059",
+    "context": "Identify the fruit that is not a citrus fruit.",
+    "question": "Orange, Lemon, Grapefruit, Banana",
+    "reasoning_steps": [
+      "Orange, Lemon, and Grapefruit are all citrus fruits.",
+      "Banana is a tropical fruit, not a citrus fruit.",
+      "Therefore, Banana is different from the others."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Banana",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_060",
+    "context": "Identify the search engine that is not primarily web-based.",
+    "question": "Google, Bing, DuckDuckGo, Spotlight",
+    "reasoning_steps": [
+      "Google, Bing, and DuckDuckGo are web-based search engines.",
+      "Spotlight is a desktop search feature on macOS, not a web search engine.",
+      "Hence, Spotlight is the odd one out."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Spotlight",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_061",
+    "context": "Identify the artist who is not a Renaissance painter.",
+    "question": "Leonardo da Vinci, Michelangelo, Raphael, Vincent van Gogh",
+    "reasoning_steps": [
+      "Leonardo da Vinci, Michelangelo, and Raphael were prominent Renaissance painters.",
+      "Vincent van Gogh was a Post-Impressionist painter from the 19th century.",
+      "Therefore, Vincent van Gogh does not belong to the Renaissance period."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Vincent van Gogh",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_062",
+    "context": "Identify the programming paradigm that is not mainstream.",
+    "question": "Object-Oriented, Functional, Procedural, Esoteric",
+    "reasoning_steps": [
+      "Object-Oriented, Functional, and Procedural are mainstream programming paradigms.",
+      "Esoteric programming languages are designed as jokes or experiments, not for practical use.",
+      "Thus, Esoteric is different from the others."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Esoteric",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_063",
+    "context": "Identify the animal that is not nocturnal.",
+    "question": "Owl, Bat, Raccoon, Eagle",
+    "reasoning_steps": [
+      "Owl, Bat, and Raccoon are primarily nocturnal animals.",
+      "Eagle is diurnal (active during the day).",
+      "Therefore, Eagle is the odd one out."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Eagle",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_064",
+    "context": "Identify the metal that is not a precious metal.",
+    "question": "Gold, Silver, Platinum, Aluminum",
+    "reasoning_steps": [
+      "Gold, Silver, and Platinum are considered precious metals.",
+      "Aluminum is a common industrial metal, not precious.",
+      "Hence, Aluminum is different from the others."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Aluminum",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_065",
+    "context": "Identify the sport that is not played with a ball.",
+    "question": "Soccer, Tennis, Hockey, Swimming",
+    "reasoning_steps": [
+      "Soccer, Tennis, and Hockey are all ball sports.",
+      "Swimming does not involve a ball.",
+      "Therefore, Swimming is the odd one out."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Swimming",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_066",
+    "context": "Identify the language that is not Romance language.",
+    "question": "Spanish, French, Italian, German",
+    "reasoning_steps": [
+      "Spanish, French, and Italian are Romance languages derived from Latin.",
+      "German is a Germanic language, not Romance.",
+      "Thus, German is different from the others."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "German",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_067",
+    "context": "Identify the company that is not an e-commerce platform.",
+    "question": "Amazon, eBay, Shopify, Netflix",
+    "reasoning_steps": [
+      "Amazon, eBay, and Shopify are e-commerce platforms.",
+      "Netflix is a streaming service, not primarily e-commerce.",
+      "Therefore, Netflix is the odd one out."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Netflix",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_068",
+    "context": "Identify the vegetable that is not a root vegetable.",
+    "question": "Carrot, Potato, Radish, Broccoli",
+    "reasoning_steps": [
+      "Carrot, Potato, and Radish are root vegetables.",
+      "Broccoli is a flower vegetable, not a root vegetable.",
+      "Hence, Broccoli is different from the others."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Broccoli",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_069",
+    "context": "Identify the country that is not in Europe.",
+    "question": "France, Germany, Brazil, Italy",
+    "reasoning_steps": [
+      "France, Germany, and Italy are European countries.",
+      "Brazil is in South America.",
+      "Therefore, Brazil is the odd one out."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Brazil",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_070",
+    "context": "Identify the animal that is not a reptile.",
+    "question": "Snake, Lizard, Turtle, Frog",
+    "reasoning_steps": [
+      "Snake, Lizard, and Turtle are reptiles.",
+      "Frog is an amphibian, not a reptile.",
+      "Thus, Frog is different from the others."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Frog",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_071",
+    "context": "Identify the programming language that is not statically typed.",
+    "question": "Java, C++, Python, Haskell",
+    "reasoning_steps": [
+      "Java, C++, and Haskell are statically typed languages.",
+      "Python is dynamically typed.",
+      "Therefore, Python is the odd one out."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Python",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_072",
+    "context": "Identify the musical instrument that is not a string instrument.",
+    "question": "Violin, Cello, Guitar, Flute",
+    "reasoning_steps": [
+      "Violin, Cello, and Guitar are string instruments.",
+      "Flute is a woodwind instrument.",
+      "Hence, Flute is different from the others."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Flute",
+    "final_answer_correct": 1
   }
+
+
 ]
