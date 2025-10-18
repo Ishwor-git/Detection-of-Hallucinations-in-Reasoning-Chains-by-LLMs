@@ -1,0 +1,849 @@
+[
+  {
+    "context": "Sarah is taller than Jack. Lucas is taller than Sarah. Jack is taller than Lucas.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Sarah > Jack (Sarah is taller than Jack)",
+      "Second statement: Lucas > Sarah (Lucas is taller than Sarah)",
+      "From the first two statements: Lucas > Sarah > Jack",
+      "This means Lucas > Jack",
+      "Third statement says Jack > Lucas, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Ariana is more experienced than Ben. Clara is more experienced than Ariana. Ben is more experienced than Clara.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Ariana > Ben (Ariana is more experienced than Ben)",
+      "Second statement: Clara > Ariana (Clara is more experienced than Ariana)",
+      "From the first two statements: Clara > Ariana > Ben",
+      "This means Clara > Ben",
+      "Third statement says Ben > Clara, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "John is stronger than Peter. Maria is stronger than John. Maria is stronger than Peter.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: John > Peter (John is stronger than Peter)",
+      "Second statement: Maria > John (Maria is stronger than John)",
+      "From the first two statements: Maria > John > Peter",
+      "This means Maria > Peter",
+      "Third statement says Maria > Peter, which is consistent with the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "True",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Lily is faster than Emily. Sophia is faster than Lily. Emily is faster than Sophia.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Lily > Emily (Lily is faster than Emily)",
+      "Second statement: Sophia > Lily (Sophia is faster than Lily)",
+      "From the first two statements: Sophia > Lily > Emily",
+      "This means Sophia > Emily",
+      "Third statement says Emily > Sophia, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Tom is richer than Alex. Oliver is richer than Tom. Alex is richer than Oliver.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Tom > Alex (Tom is richer than Alex)",
+      "Second statement: Oliver > Tom (Oliver is richer than Tom)",
+      "From the first two statements: Oliver > Tom > Alex",
+      "This means Oliver > Alex",
+      "Third statement says Alex > Oliver, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Liam is better at tennis than Max. Ethan is worse at tennis than Liam. Max is better than Ethan.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Liam > Max (Liam is better at tennis than Max)",
+      "Second statement: Ethan < Liam (Ethan is worse at tennis than Liam)",
+      "We know Liam > Max and Liam > Ethan, but we don't know the relationship between Max and Ethan",
+      "Max could be better than Ethan, worse than Ethan, or equal to Ethan",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Eve is older than Alan. Nina is younger than Eve. Alan is older than Nina.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Eve > Alan (Eve is older than Alan)",
+      "Second statement: Nina < Eve (Nina is younger than Eve)",
+      "We know Eve > Alan and Nina < Eve, but we don't know the relationship between Alan and Nina",
+      "Alan could be older than Nina, younger than Nina, or the same age as Nina",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Olivia is a better singer than Zoe. Grace is a better singer than Olivia. Zoe is a better singer than Grace.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Olivia > Zoe (Olivia is a better singer than Zoe)",
+      "Second statement: Grace > Olivia (Grace is a better singer than Olivia)",
+      "From the first two statements: Grace > Olivia > Zoe",
+      "This means Grace > Zoe",
+      "Third statement says Zoe > Grace, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Jacob is stronger than Lucas. Ethan is weaker than Jacob. Lucas is stronger than Ethan.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Jacob > Lucas (Jacob is stronger than Lucas)",
+      "Second statement: Ethan < Jacob (Ethan is weaker than Jacob)",
+      "We know Jacob > Lucas and Ethan < Jacob, but we don't know the relationship between Lucas and Ethan",
+      "Lucas could be stronger than Ethan, weaker than Ethan, or equal in strength to Ethan",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Sophie is better at coding than Maria. Anna is better at coding than Sophie. Maria is better at coding than Anna.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Sophie > Maria (Sophie is better at coding than Maria)",
+      "Second statement: Anna > Sophie (Anna is better at coding than Sophie)",
+      "From the first two statements: Anna > Sophie > Maria",
+      "This means Anna > Maria",
+      "Third statement says Maria > Anna, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  }
+  ,
+  {
+    "context": "The red car is faster than the blue car. The green car is faster than the red car. The blue car is faster than the green car.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Red > Blue (red car is faster than blue car)",
+      "Second statement: Green > Red (green car is faster than red car)",
+      "From the first two statements: Green > Red > Blue",
+      "This means Green > Blue",
+      "Third statement says Blue > Green, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Math is harder than History. Science is harder than Math. History is harder than Science.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Math > History (Math is harder than History)",
+      "Second statement: Science > Math (Science is harder than Math)",
+      "From the first two statements: Science > Math > History",
+      "This means Science > History",
+      "Third statement says History > Science, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "New York is more populated than Chicago. Los Angeles is more populated than New York. Los Angeles is more populated than Chicago.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: New York > Chicago (New York is more populated than Chicago)",
+      "Second statement: Los Angeles > New York (Los Angeles is more populated than New York)",
+      "From the first two statements: Los Angeles > New York > Chicago",
+      "This means Los Angeles > Chicago",
+      "Third statement says Los Angeles > Chicago, which is consistent with the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "True",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Gold is heavier than Silver. Platinum is heavier than Gold. Silver is heavier than Platinum.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Gold > Silver (Gold is heavier than Silver)",
+      "Second statement: Platinum > Gold (Platinum is heavier than Gold)",
+      "From the first two statements: Platinum > Gold > Silver",
+      "This means Platinum > Silver",
+      "Third statement says Silver > Platinum, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Python is more popular than Ruby. JavaScript is more popular than Python. Ruby is more popular than JavaScript.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Python > Ruby (Python is more popular than Ruby)",
+      "Second statement: JavaScript > Python (JavaScript is more popular than Python)",
+      "From the first two statements: JavaScript > Python > Ruby",
+      "This means JavaScript > Ruby",
+      "Third statement says Ruby > JavaScript, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Mount Everest is taller than K2. Kangchenjunga is shorter than Mount Everest. K2 is taller than Kangchenjunga.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Everest > K2 (Mount Everest is taller than K2)",
+      "Second statement: Kangchenjunga < Everest (Kangchenjunga is shorter than Mount Everest)",
+      "We know Everest > K2 and Kangchenjunga < Everest, but we don't know the relationship between K2 and Kangchenjunga",
+      "K2 could be taller than Kangchenjunga, shorter than Kangchenjunga, or the same height",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Coffee is hotter than tea. Water is cooler than coffee. Tea is hotter than water.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Coffee > Tea (Coffee is hotter than tea)",
+      "Second statement: Water < Coffee (Water is cooler than coffee)",
+      "We know Coffee > Tea and Water < Coffee, but we don't know the relationship between Tea and Water",
+      "Tea could be hotter than water, cooler than water, or the same temperature",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The elephant is larger than the giraffe. The whale is larger than the elephant. The giraffe is larger than the whale.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Elephant > Giraffe (elephant is larger than giraffe)",
+      "Second statement: Whale > Elephant (whale is larger than elephant)",
+      "From the first two statements: Whale > Elephant > Giraffe",
+      "This means Whale > Giraffe",
+      "Third statement says Giraffe > Whale, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Winter is colder than autumn. Summer is warmer than winter. Autumn is colder than summer.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Winter > Autumn (winter is colder than autumn)",
+      "Second statement: Summer < Winter (summer is warmer than winter, meaning summer is less cold)",
+      "We know Winter > Autumn and Summer < Winter, but we don't know the relationship between Autumn and Summer",
+      "Autumn could be colder than summer, warmer than summer, or the same temperature",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Diamonds are more expensive than emeralds. Rubies are more expensive than diamonds. Emeralds are more expensive than rubies.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Diamonds > Emeralds (diamonds are more expensive than emeralds)",
+      "Second statement: Rubies > Diamonds (rubies are more expensive than diamonds)",
+      "From the first two statements: Rubies > Diamonds > Emeralds",
+      "This means Rubies > Emeralds",
+      "Third statement says Emeralds > Rubies, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "The train arrives later than the bus. The flight departs earlier than the train. The bus arrives earlier than the flight.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Train > Bus (train arrives later than bus)",
+      "Second statement: Flight < Train (flight departs earlier than train)",
+      "We know Train > Bus and Flight < Train, but we don't know the relationship between Bus and Flight",
+      "Bus could arrive earlier than flight, later than flight, or at the same time",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The novel has more pages than the textbook. The dictionary has fewer pages than the novel. The textbook has more pages than the dictionary.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Novel > Textbook (novel has more pages than textbook)",
+      "Second statement: Dictionary < Novel (dictionary has fewer pages than novel)",
+      "We know Novel > Textbook and Dictionary < Novel, but we don't know the relationship between Textbook and Dictionary",
+      "Textbook could have more pages than dictionary, fewer pages, or the same number",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The oak tree is older than the maple tree. The redwood is older than the oak tree. The maple tree is older than the redwood.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Oak > Maple (oak tree is older than maple tree)",
+      "Second statement: Redwood > Oak (redwood is older than oak tree)",
+      "From the first two statements: Redwood > Oak > Maple",
+      "This means Redwood > Maple",
+      "Third statement says Maple > Redwood, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The smartphone has better battery life than the tablet. The laptop has worse battery life than the smartphone. The tablet has better battery life than the laptop.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Smartphone > Tablet (smartphone has better battery life than tablet)",
+      "Second statement: Laptop < Smartphone (laptop has worse battery life than smartphone)",
+      "We know Smartphone > Tablet and Laptop < Smartphone, but we don't know the relationship between Tablet and Laptop",
+      "Tablet could have better battery life than laptop, worse battery life, or the same",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The marathon requires more endurance than the sprint. The triathlon requires more endurance than the marathon. The sprint requires more endurance than the triathlon.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Marathon > Sprint (marathon requires more endurance than sprint)",
+      "Second statement: Triathlon > Marathon (triathlon requires more endurance than marathon)",
+      "From the first two statements: Triathlon > Marathon > Sprint",
+      "This means Triathlon > Sprint",
+      "Third statement says Sprint > Triathlon, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The concert hall is louder than the library. The stadium is quieter than the concert hall. The library is louder than the stadium.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Concert Hall > Library (concert hall is louder than library)",
+      "Second statement: Stadium < Concert Hall (stadium is quieter than concert hall)",
+      "We know Concert Hall > Library and Stadium < Concert Hall, but we don't know the relationship between Library and Stadium",
+      "Library could be louder than stadium, quieter than stadium, or the same volume",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The mountain bike is more expensive than the road bike. The electric bike is more expensive than the mountain bike. The road bike is more expensive than the electric bike.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Mountain Bike > Road Bike (mountain bike is more expensive than road bike)",
+      "Second statement: Electric Bike > Mountain Bike (electric bike is more expensive than mountain bike)",
+      "From the first two statements: Electric Bike > Mountain Bike > Road Bike",
+      "This means Electric Bike > Road Bike",
+      "Third statement says Road Bike > Electric Bike, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The river flows faster than the stream. The waterfall flows slower than the river. The stream flows faster than the waterfall.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: River > Stream (river flows faster than stream)",
+      "Second statement: Waterfall < River (waterfall flows slower than river)",
+      "We know River > Stream and Waterfall < River, but we don't know the relationship between Stream and Waterfall",
+      "Stream could flow faster than waterfall, slower than waterfall, or at the same speed",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The skyscraper is taller than the office building. The apartment complex is shorter than the skyscraper. The office building is taller than the apartment complex.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Skyscraper > Office Building (skyscraper is taller than office building)",
+      "Second statement: Apartment Complex < Skyscraper (apartment complex is shorter than skyscraper)",
+      "We know Skyscraper > Office Building and Apartment Complex < Skyscraper, but we don't know the relationship between Office Building and Apartment Complex",
+      "Office Building could be taller than apartment complex, shorter, or the same height",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The chocolate cake is sweeter than the vanilla cake. The red velvet cake is sweeter than the chocolate cake. The vanilla cake is sweeter than the red velvet cake.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Chocolate > Vanilla (chocolate cake is sweeter than vanilla cake)",
+      "Second statement: Red Velvet > Chocolate (red velvet cake is sweeter than chocolate cake)",
+      "From the first two statements: Red Velvet > Chocolate > Vanilla",
+      "This means Red Velvet > Vanilla",
+      "Third statement says Vanilla > Red Velvet, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "The tiger runs faster than the lion. The cheetah runs faster than the tiger. The lion runs faster than the cheetah.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Tiger > Lion (tiger runs faster than lion)",
+      "Second statement: Cheetah > Tiger (cheetah runs faster than tiger)",
+      "From the first two statements: Cheetah > Tiger > Lion",
+      "This means Cheetah > Lion",
+      "Third statement says Lion > Cheetah, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The pizza has more calories than the salad. The burger has fewer calories than the pizza. The salad has more calories than the burger.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Pizza > Salad (pizza has more calories than salad)",
+      "Second statement: Burger < Pizza (burger has fewer calories than pizza)",
+      "We know Pizza > Salad and Burger < Pizza, but we don't know the relationship between Salad and Burger",
+      "Salad could have more calories than burger, fewer calories, or the same amount",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The hurricane has stronger winds than the tornado. The typhoon has stronger winds than the hurricane. The tornado has stronger winds than the typhoon.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Hurricane > Tornado (hurricane has stronger winds than tornado)",
+      "Second statement: Typhoon > Hurricane (typhoon has stronger winds than hurricane)",
+      "From the first two statements: Typhoon > Hurricane > Tornado",
+      "This means Typhoon > Tornado",
+      "Third statement says Tornado > Typhoon, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The diamond ring costs more than the gold necklace. The silver bracelet costs less than the diamond ring. The gold necklace costs more than the silver bracelet.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Diamond Ring > Gold Necklace (diamond ring costs more than gold necklace)",
+      "Second statement: Silver Bracelet < Diamond Ring (silver bracelet costs less than diamond ring)",
+      "We know Diamond Ring > Gold Necklace and Silver Bracelet < Diamond Ring, but we don't know the relationship between Gold Necklace and Silver Bracelet",
+      "Gold Necklace could cost more than silver bracelet, less, or the same amount",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The basketball player is taller than the soccer player. The volleyball player is taller than the basketball player. The soccer player is taller than the volleyball player.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Basketball > Soccer (basketball player is taller than soccer player)",
+      "Second statement: Volleyball > Basketball (volleyball player is taller than basketball player)",
+      "From the first two statements: Volleyball > Basketball > Soccer",
+      "This means Volleyball > Soccer",
+      "Third statement says Soccer > Volleyball, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The rose bush grows faster than the sunflower. The tomato plant grows slower than the rose bush. The sunflower grows faster than the tomato plant.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Rose > Sunflower (rose bush grows faster than sunflower)",
+      "Second statement: Tomato < Rose (tomato plant grows slower than rose bush)",
+      "We know Rose > Sunflower and Tomato < Rose, but we don't know the relationship between Sunflower and Tomato",
+      "Sunflower could grow faster than tomato plant, slower, or at the same rate",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The ocean is deeper than the sea. The trench is deeper than the ocean. The sea is deeper than the trench.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Ocean > Sea (ocean is deeper than sea)",
+      "Second statement: Trench > Ocean (trench is deeper than ocean)",
+      "From the first two statements: Trench > Ocean > Sea",
+      "This means Trench > Sea",
+      "Third statement says Sea > Trench, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The smartphone has a better camera than the tablet. The laptop has a worse camera than the smartphone. The tablet has a better camera than the laptop.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Smartphone > Tablet (smartphone has better camera than tablet)",
+      "Second statement: Laptop < Smartphone (laptop has worse camera than smartphone)",
+      "We know Smartphone > Tablet and Laptop < Smartphone, but we don't know the relationship between Tablet and Laptop",
+      "Tablet could have better camera than laptop, worse camera, or similar quality",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The marathon runner has more stamina than the sprinter. The triathlete has more stamina than the marathon runner. The sprinter has more stamina than the triathlete.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Marathon Runner > Sprinter (marathon runner has more stamina than sprinter)",
+      "Second statement: Triathlete > Marathon Runner (triathlete has more stamina than marathon runner)",
+      "From the first two statements: Triathlete > Marathon Runner > Sprinter",
+      "This means Triathlete > Sprinter",
+      "Third statement says Sprinter > Triathlete, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The luxury car is more expensive than the sports car. The economy car is less expensive than the luxury car. The sports car is more expensive than the economy car.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Luxury Car > Sports Car (luxury car is more expensive than sports car)",
+      "Second statement: Economy Car < Luxury Car (economy car is less expensive than luxury car)",
+      "We know Luxury Car > Sports Car and Economy Car < Luxury Car, but we don't know the relationship between Sports Car and Economy Car",
+      "Sports Car could be more expensive than economy car, less expensive, or similarly priced",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "The eagle can see better than the hawk. The owl can see better than the eagle. The hawk can see better than the owl.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Eagle > Hawk (eagle can see better than hawk)",
+      "Second statement: Owl > Eagle (owl can see better than eagle)",
+      "From the first two statements: Owl > Eagle > Hawk",
+      "This means Owl > Hawk",
+      "Third statement says Hawk > Owl, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The desktop computer is more powerful than the laptop. The tablet is less powerful than the desktop computer. The laptop is more powerful than the tablet.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Desktop > Laptop (desktop computer is more powerful than laptop)",
+      "Second statement: Tablet < Desktop (tablet is less powerful than desktop computer)",
+      "We know Desktop > Laptop and Tablet < Desktop, but we don't know the relationship between Laptop and Tablet",
+      "Laptop could be more powerful than tablet, less powerful, or similarly powerful",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The violin produces higher notes than the cello. The flute produces higher notes than the violin. The cello produces higher notes than the flute.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Violin > Cello (violin produces higher notes than cello)",
+      "Second statement: Flute > Violin (flute produces higher notes than violin)",
+      "From the first two statements: Flute > Violin > Cello",
+      "This means Flute > Cello",
+      "Third statement says Cello > Flute, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The oak tree provides more shade than the pine tree. The willow tree provides less shade than the oak tree. The pine tree provides more shade than the willow tree.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Oak > Pine (oak tree provides more shade than pine tree)",
+      "Second statement: Willow < Oak (willow tree provides less shade than oak tree)",
+      "We know Oak > Pine and Willow < Oak, but we don't know the relationship between Pine and Willow",
+      "Pine tree could provide more shade than willow, less shade, or similar amount",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The professional chef cooks better than the home cook. The master chef cooks better than the professional chef. The home cook cooks better than the master chef.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Professional > Home (professional chef cooks better than home cook)",
+      "Second statement: Master > Professional (master chef cooks better than professional chef)",
+      "From the first two statements: Master > Professional > Home",
+      "This means Master > Home",
+      "Third statement says Home > Master, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The sports car accelerates faster than the sedan. The truck accelerates slower than the sports car. The sedan accelerates faster than the truck.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Sports Car > Sedan (sports car accelerates faster than sedan)",
+      "Second statement: Truck < Sports Car (truck accelerates slower than sports car)",
+      "We know Sports Car > Sedan and Truck < Sports Car, but we don't know the relationship between Sedan and Truck",
+      "Sedan could accelerate faster than truck, slower, or at similar speed",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The diamond is harder than the ruby. The sapphire is harder than the diamond. The ruby is harder than the sapphire.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Diamond > Ruby (diamond is harder than ruby)",
+      "Second statement: Sapphire > Diamond (sapphire is harder than diamond)",
+      "From the first two statements: Sapphire > Diamond > Ruby",
+      "This means Sapphire > Ruby",
+      "Third statement says Ruby > Sapphire, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The university library has more books than the college library. The public library has fewer books than the university library. The college library has more books than the public library.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: University > College (university library has more books than college library)",
+      "Second statement: Public < University (public library has fewer books than university library)",
+      "We know University > College and Public < University, but we don't know the relationship between College and Public",
+      "College library could have more books than public library, fewer books, or similar number",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The hurricane causes more damage than the thunderstorm. The earthquake causes more damage than the hurricane. The thunderstorm causes more damage than the earthquake.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Hurricane > Thunderstorm (hurricane causes more damage than thunderstorm)",
+      "Second statement: Earthquake > Hurricane (earthquake causes more damage than hurricane)",
+      "From the first two statements: Earthquake > Hurricane > Thunderstorm",
+      "This means Earthquake > Thunderstorm",
+      "Third statement says Thunderstorm > Earthquake, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The professional athlete trains more often than the amateur. The Olympic athlete trains less often than the professional. The amateur trains more often than the Olympic athlete.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Professional > Amateur (professional athlete trains more often than amateur)",
+      "Second statement: Olympic < Professional (Olympic athlete trains less often than professional)",
+      "We know Professional > Amateur and Olympic < Professional, but we don't know the relationship between Amateur and Olympic",
+      "Amateur could train more often than Olympic athlete, less often, or similar amount",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "The shark swims deeper than the dolphin. The whale swims deeper than the shark. The dolphin swims deeper than the whale.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Shark > Dolphin (shark swims deeper than dolphin)",
+      "Second statement: Whale > Shark (whale swims deeper than shark)",
+      "From the first two statements: Whale > Shark > Dolphin",
+      "This means Whale > Dolphin",
+      "Third statement says Dolphin > Whale, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The mansion has more rooms than the villa. The cottage has fewer rooms than the mansion. The villa has more rooms than the cottage.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Mansion > Villa (mansion has more rooms than villa)",
+      "Second statement: Cottage < Mansion (cottage has fewer rooms than mansion)",
+      "We know Mansion > Villa and Cottage < Mansion, but we don't know the relationship between Villa and Cottage",
+      "Villa could have more rooms than cottage, fewer rooms, or the same number",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The jet flies higher than the helicopter. The rocket flies higher than the jet. The helicopter flies higher than the rocket.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Jet > Helicopter (jet flies higher than helicopter)",
+      "Second statement: Rocket > Jet (rocket flies higher than jet)",
+      "From the first two statements: Rocket > Jet > Helicopter",
+      "This means Rocket > Helicopter",
+      "Third statement says Helicopter > Rocket, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The professor has more knowledge than the student. The expert has less knowledge than the professor. The student has more knowledge than the expert.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Professor > Student (professor has more knowledge than student)",
+      "Second statement: Expert < Professor (expert has less knowledge than professor)",
+      "We know Professor > Student and Expert < Professor, but we don't know the relationship between Student and Expert",
+      "Student could have more knowledge than expert, less knowledge, or similar amount",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The waterfall has more water flow than the river. The dam has more water flow than the waterfall. The river has more water flow than the dam.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Waterfall > River (waterfall has more water flow than river)",
+      "Second statement: Dam > Waterfall (dam has more water flow than waterfall)",
+      "From the first two statements: Dam > Waterfall > River",
+      "This means Dam > River",
+      "Third statement says River > Dam, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The castle is older than the palace. The fortress is newer than the castle. The palace is older than the fortress.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Castle > Palace (castle is older than palace)",
+      "Second statement: Fortress < Castle (fortress is newer than castle)",
+      "We know Castle > Palace and Fortress < Castle, but we don't know the relationship between Palace and Fortress",
+      "Palace could be older than fortress, newer, or from the same period",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The eagle flies faster than the falcon. The hummingbird flies faster than the eagle. The falcon flies faster than the hummingbird.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Eagle > Falcon (eagle flies faster than falcon)",
+      "Second statement: Hummingbird > Eagle (hummingbird flies faster than eagle)",
+      "From the first two statements: Hummingbird > Eagle > Falcon",
+      "This means Hummingbird > Falcon",
+      "Third statement says Falcon > Hummingbird, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The smartphone has longer battery life than the tablet. The smartwatch has shorter battery life than the smartphone. The tablet has longer battery life than the smartwatch.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Smartphone > Tablet (smartphone has longer battery life than tablet)",
+      "Second statement: Smartwatch < Smartphone (smartwatch has shorter battery life than smartphone)",
+      "We know Smartphone > Tablet and Smartwatch < Smartphone, but we don't know the relationship between Tablet and Smartwatch",
+      "Tablet could have longer battery life than smartwatch, shorter, or similar duration",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The mountain is steeper than the hill. The cliff is steeper than the mountain. The hill is steeper than the cliff.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: Mountain > Hill (mountain is steeper than hill)",
+      "Second statement: Cliff > Mountain (cliff is steeper than mountain)",
+      "From the first two statements: Cliff > Mountain > Hill",
+      "This means Cliff > Hill",
+      "Third statement says Hill > Cliff, which contradicts the conclusion from first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "False",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The CEO earns more than the manager. The intern earns less than the CEO. The manager earns more than the intern.",
+    "question": "If the first two statements are true, the third statement is?",
+    "reasoning_steps": [
+      "First statement: CEO > Manager (CEO earns more than manager)",
+      "Second statement: Intern < CEO (intern earns less than CEO)",
+      "We know CEO > Manager and Intern < CEO, but we don't know the relationship between Manager and Intern",
+      "Manager could earn more than intern, less, or similar amount",
+      "The third statement cannot be definitively determined from the first two statements"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncertain",
+    "final_answer_correct": 1
+  }
+]
+
+
