@@ -208,5 +208,1090 @@
     ],
     "final_answer": "C",
     "final_answer_correct": 1
+  }, 
+  
+  {
+    "id": "puzzle_112",
+    "context": "Mary Shelley's 'Frankenstein' explores the consequences of scientific ambition and the moral responsibilities of creation through Victor Frankenstein and his monster.",
+    "question": "What is the central theme of 'Frankenstein'?",
+    "options": {
+      "A": "Danger of unchecked scientific ambition",
+      "B": "Cooking and culinary arts",
+      "C": "Sports and athletics",
+      "D": "Fashion design trends"
+    },
+    "reasoning_steps": [
+      "The novel focuses on the consequences of scientific experimentation without ethical considerations.",
+      "It explores the moral responsibility of creators toward their creations."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_113",
+    "context": "J.K. Rowling's 'Harry Potter' series follows a young wizard's journey while exploring themes of friendship, courage, and the battle between good and evil.",
+    "question": "What is the primary theme throughout the Harry Potter series?",
+    "options": {
+      "A": "Cooking magical recipes",
+      "B": "Power of love and friendship",
+      "C": "Automobile racing",
+      "D": "Real estate development"
+    },
+    "reasoning_steps": [
+      "The series consistently emphasizes the importance of friendship and love in overcoming evil.",
+      "Harry's relationships and connections give him strength against dark forces."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "B",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_114",
+    "context": "Aldous Huxley's 'Brave New World' depicts a futuristic society where people are controlled through pleasure and conditioning rather than force.",
+    "question": "What is the central theme criticized in 'Brave New World'?",
+    "options": {
+      "A": "Technological utopia and loss of individuality",
+      "B": "Gardening techniques",
+      "C": "Maritime navigation",
+      "D": "Musical composition"
+    },
+    "reasoning_steps": [
+      "The novel critiques a society where happiness is manufactured and individuality is suppressed.",
+      "It explores how technology and conditioning can strip away human freedom and emotion."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_115",
+    "context": "John Steinbeck's 'Of Mice and Men' follows two migrant workers during the Great Depression, exploring dreams, friendship, and loneliness.",
+    "question": "What is the primary theme of 'Of Mice and Men'?",
+    "options": {
+      "A": "Space exploration",
+      "B": "American Dream and loneliness",
+      "C": "Computer programming",
+      "D": "Fashion industry"
+    },
+    "reasoning_steps": [
+      "The story centers on the pursuit of the American Dream during economic hardship.",
+      "It deeply explores themes of loneliness and the need for human connection."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "B",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_116",
+    "context": "Chinua Achebe's 'Things Fall Apart' examines the impact of colonialism on traditional African society through the story of Okonkwo.",
+    "question": "What is the central theme of 'Things Fall Apart'?",
+    "options": {
+      "A": "Culinary traditions",
+      "B": "Colonialism and cultural collision",
+      "C": "Automobile manufacturing",
+      "D": "Weather patterns"
+    },
+    "reasoning_steps": [
+      "The novel focuses on the clash between traditional Igbo culture and colonial influences.",
+      "It explores how colonialism disrupts and transforms indigenous societies."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "B",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_117",
+    "context": "Emily Dickinson's poetry often explores themes of death, immortality, and the natural world through unique punctuation and capitalization.",
+    "question": "What is a recurring theme in Emily Dickinson's poetry?",
+    "options": {
+      "A": "Mortality and eternity",
+      "B": "Sports commentary",
+      "C": "Financial investing",
+      "D": "Urban planning"
+    },
+    "reasoning_steps": [
+      "Dickinson's poems frequently contemplate death and what lies beyond.",
+      "She explores the relationship between mortality and immortality in many works."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_118",
+    "context": "Toni Morrison's 'Beloved' deals with the haunting legacy of slavery through the story of Sethe and her family.",
+    "question": "What is the primary theme of 'Beloved'?",
+    "options": {
+      "A": "Cooking and recipes",
+      "B": "Legacy of slavery and memory",
+      "C": "Astronomy discoveries",
+      "D": "Fashion design"
+    },
+    "reasoning_steps": [
+      "The novel explores how the trauma of slavery continues to affect generations.",
+      "It examines the psychological impact of slavery and the struggle for identity and freedom."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "B",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_119",
+    "context": "Ray Bradbury's 'Fahrenheit 451' depicts a society where books are banned and 'firemen' burn any that are found.",
+    "question": "What is the central theme of 'Fahrenheit 451'?",
+    "options": {
+      "A": "Censorship and knowledge suppression",
+      "B": "Marine biology",
+      "C": "Culinary arts",
+      "D": "Sports medicine"
+    },
+    "reasoning_steps": [
+      "The novel criticizes censorship and the suppression of knowledge and critical thinking.",
+      "It explores how controlling information leads to societal control and intellectual decline."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_120",
+    "context": "Sylvia Plath's 'The Bell Jar' follows Esther Greenwood's mental health struggles and societal pressures in 1950s America.",
+    "question": "What is the primary theme of 'The Bell Jar'?",
+    "options": {
+      "A": "Mental health and female identity",
+      "B": "Automobile racing",
+      "C": "Computer science",
+      "D": "Architectural design"
+    },
+    "reasoning_steps": [
+      "The novel explores the protagonist's mental health deterioration and struggle with identity.",
+      "It examines societal expectations and pressures on women in the 1950s."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_121",
+    "context": "Critical thinking involves analyzing information objectively, evaluating evidence, and making reasoned judgments rather than accepting claims at face value.",
+    "question": "What is the core principle of critical thinking?",
+    "options": {
+      "A": "Accepting all information as true",
+      "B": "Objective analysis and evidence evaluation",
+      "C": "Following popular opinion",
+      "D": "Avoiding all questioning"
+    },
+    "reasoning_steps": [
+      "Critical thinking requires examining information objectively rather than emotionally.",
+      "It involves evaluating evidence and reasoning before forming conclusions."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "B",
+    "final_answer_correct": 1
+  },
+  
+  {
+    "id": "puzzle_122",
+    "context": "Homer's 'The Odyssey' follows Odysseus' long journey home after the Trojan War, filled with obstacles and tests of character.",
+    "question": "What is the central theme of 'The Odyssey'?",
+    "options": {
+      "A": "Journey and perseverance",
+      "B": "Modern technology",
+      "C": "Financial planning",
+      "D": "Fashion trends"
+    },
+    "reasoning_steps": [
+      "The epic focuses on Odysseus' long and challenging journey home.",
+      "It emphasizes perseverance through numerous obstacles and tests."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_123",
+    "context": "Arthur Miller's 'The Crucible' uses the Salem witch trials as an allegory for McCarthy-era communist hunts in America.",
+    "question": "What is the primary theme of 'The Crucible'?",
+    "options": {
+      "A": "Mass hysteria and false accusations",
+      "B": "Cooking techniques",
+      "C": "Space exploration",
+      "D": "Automobile design"
+    },
+    "reasoning_steps": [
+      "The play explores how mass hysteria can lead to false accusations and injustice.",
+      "It serves as an allegory for the Red Scare and McCarthyism."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_124",
+    "context": "Margaret Atwood's 'The Handmaid's Tale' depicts a dystopian society where women's rights are severely restricted.",
+    "question": "What is the central theme of 'The Handmaid's Tale'?",
+    "options": {
+      "A": "Gender oppression and control",
+      "B": "Sports achievements",
+      "C": "Culinary arts",
+      "D": "Architectural design"
+    },
+    "reasoning_steps": [
+      "The novel explores systematic gender-based oppression in a theocratic regime.",
+      "It examines how women's bodies and freedoms are controlled by the state."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_125",
+    "context": "Khaled Hosseini's 'The Kite Runner' follows Amir's journey of redemption for betraying his childhood friend Hassan.",
+    "question": "What is the primary theme of 'The Kite Runner'?",
+    "options": {
+      "A": "Redemption and guilt",
+      "B": "Computer programming",
+      "C": "Marine biology",
+      "D": "Fashion design"
+    },
+    "reasoning_steps": [
+      "The story centers on Amir's lifelong guilt and quest for redemption.",
+      "It explores how past mistakes shape future actions and relationships."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_126",
+    "context": "William Golding's 'Lord of the Flies' follows British schoolboys stranded on an island who descend into savagery.",
+    "question": "What is the central theme of 'Lord of the Flies'?",
+    "options": {
+      "A": "Civilization vs. savagery",
+      "B": "Cooking recipes",
+      "C": "Space travel",
+      "D": "Financial markets"
+    },
+    "reasoning_steps": [
+      "The novel explores the conflict between civilized behavior and innate human savagery.",
+      "It demonstrates how societal structures prevent descent into chaos."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_127",
+    "context": "Jane Austen's 'Pride and Prejudice' follows Elizabeth Bennet's romantic journey while critiquing class and marriage norms.",
+    "question": "What is the primary theme of 'Pride and Prejudice'?",
+    "options": {
+      "A": "Social class and marriage",
+      "B": "Automobile racing",
+      "C": "Computer science",
+      "D": "Weather patterns"
+    },
+    "reasoning_steps": [
+      "The novel critiques the marriage market and class distinctions in Regency England.",
+      "It explores how pride and prejudice affect relationships and social mobility."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_128",
+    "context": "Charles Dickens' 'A Christmas Carol' follows Ebenezer Scrooge's transformation from miser to generous man.",
+    "question": "What is the central theme of 'A Christmas Carol'?",
+    "options": {
+      "A": "Redemption and compassion",
+      "B": "Sports strategy",
+      "C": "Space exploration",
+      "D": "Fashion trends"
+    },
+    "reasoning_steps": [
+      "The story focuses on Scrooge's moral transformation and redemption.",
+      "It emphasizes the importance of compassion and human connection."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_129",
+    "context": "Ralph Ellison's 'Invisible Man' explores African American identity and social alienation in early 20th century America.",
+    "question": "What is the primary theme of 'Invisible Man'?",
+    "options": {
+      "A": "Identity and social invisibility",
+      "B": "Cooking techniques",
+      "C": "Maritime navigation",
+      "D": "Musical composition"
+    },
+    "reasoning_steps": [
+      "The novel examines the protagonist's search for identity in a racist society.",
+      "It explores how African Americans were made 'invisible' by societal prejudice."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_130",
+    "context": "Gabriel Garcia Marquez's 'One Hundred Years of Solitude' uses magical realism to tell the Buendía family's multi-generational story.",
+    "question": "What is the central theme of 'One Hundred Years of Solitude'?",
+    "options": {
+      "A": "Time, memory, and fate",
+      "B": "Computer programming",
+      "C": "Sports medicine",
+      "D": "Urban planning"
+    },
+    "reasoning_steps": [
+      "The novel explores cyclical time and the inescapable nature of fate.",
+      "It examines how memory and history shape individual and family destiny."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_131",
+    "context": "Alice Walker's 'The Color Purple' follows Celie's journey from oppression to self-discovery through her letters to God and her sister.",
+    "question": "What is the primary theme of 'The Color Purple'?",
+    "options": {
+      "A": "Female empowerment and liberation",
+      "B": "Automobile design",
+      "C": "Astronomy",
+      "D": "Financial planning"
+    },
+    "reasoning_steps": [
+      "The novel traces Celie's transformation from victim to independent woman.",
+      "It explores how African American women find voice and agency despite oppression."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_132",
+    "context": "Joseph Conrad's 'Heart of Darkness' follows Marlow's journey up the Congo River and his encounter with Kurtz.",
+    "question": "What is the central theme of 'Heart of Darkness'?",
+    "options": {
+      "A": "Colonialism and human darkness",
+      "B": "Cooking recipes",
+      "C": "Sports achievements",
+      "D": "Fashion design"
+    },
+    "reasoning_steps": [
+      "The novel critiques European colonialism in Africa and its brutal effects.",
+      "It explores the darkness within human nature that emerges in extreme circumstances."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_133",
+    "context": "Virginia Woolf's 'Mrs. Dalloway' follows one day in Clarissa Dalloway's life while exploring consciousness and time.",
+    "question": "What is the primary theme of 'Mrs. Dalloway'?",
+    "options": {
+      "A": "Consciousness and subjective experience",
+      "B": "Computer science",
+      "C": "Marine biology",
+      "D": "Architectural design"
+    },
+    "reasoning_steps": [
+      "The novel uses stream of consciousness to explore characters' inner lives.",
+      "It examines how subjective experience shapes reality and memory."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_134",
+    "context": "Mark Twain's 'The Adventures of Huckleberry Finn' follows Huck and Jim's journey down the Mississippi River.",
+    "question": "What is the central theme of 'Huckleberry Finn'?",
+    "options": {
+      "A": "Racism and morality",
+      "B": "Space exploration",
+      "C": "Culinary arts",
+      "D": "Sports strategy"
+    },
+    "reasoning_steps": [
+      "The novel critiques racial prejudice in pre-Civil War America.",
+      "It explores how personal morality can conflict with societal norms."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_135",
+    "context": "T.S. Eliot's 'The Waste Land' depicts post-World War I Europe as a spiritual and cultural wasteland.",
+    "question": "What is the primary theme of 'The Waste Land'?",
+    "options": {
+      "A": "Modern spiritual emptiness",
+      "B": "Automobile racing",
+      "C": "Computer programming",
+      "D": "Fashion trends"
+    },
+    "reasoning_steps": [
+      "The poem portrays the disillusionment and fragmentation of modern society.",
+      "It explores spiritual desolation in the aftermath of World War I."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_136",
+    "context": "Kurt Vonnegut's 'Slaughterhouse-Five' follows Billy Pilgrim's experiences with time travel and the bombing of Dresden.",
+    "question": "What is the central theme of 'Slaughterhouse-Five'?",
+    "options": {
+      "A": "The absurdity of war",
+      "B": "Cooking techniques",
+      "C": "Maritime navigation",
+      "D": "Musical theory"
+    },
+    "reasoning_steps": [
+      "The novel uses science fiction elements to critique the senselessness of war.",
+      "It explores how humans cope with trauma through detachment and fantasy."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_137",
+    "context": "Zora Neale Hurston's 'Their Eyes Were Watching God' follows Janie Crawford's journey to find love and selfhood.",
+    "question": "What is the primary theme of 'Their Eyes Were Watching God'?",
+    "options": {
+      "A": "Self-discovery and voice",
+      "B": "Computer science",
+      "C": "Sports medicine",
+      "D": "Urban planning"
+    },
+    "reasoning_steps": [
+      "The novel traces Janie's quest for personal identity and authentic love.",
+      "It explores how African American women find their voice and agency."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_138",
+    "context": "John Milton's 'Paradise Lost' retells the biblical story of Adam and Eve's fall from grace.",
+    "question": "What is the central theme of 'Paradise Lost'?",
+    "options": {
+      "A": "Obedience vs. disobedience",
+      "B": "Automobile design",
+      "C": "Astronomy",
+      "D": "Financial markets"
+    },
+    "reasoning_steps": [
+      "The epic explores the consequences of disobedience to divine authority.",
+      "It examines free will, temptation, and the nature of good and evil."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_139",
+    "context": "Oscar Wilde's 'The Picture of Dorian Gray' follows a man whose portrait ages while he remains youthful, exploring moral corruption.",
+    "question": "What is the primary theme of 'The Picture of Dorian Gray'?",
+    "options": {
+      "A": "Aestheticism and moral decay",
+      "B": "Cooking recipes",
+      "C": "Space travel",
+      "D": "Sports strategy"
+    },
+    "reasoning_steps": [
+      "The novel critiques the aesthetic movement's 'art for art's sake' philosophy.",
+      "It explores how pursuit of pleasure without morality leads to spiritual corruption."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_140",
+    "context": "Charlotte Brontë's 'Jane Eyre' follows the orphaned Jane's journey to independence and love with Mr. Rochester.",
+    "question": "What is the central theme of 'Jane Eyre'?",
+    "options": {
+      "A": "Love vs. autonomy",
+      "B": "Computer programming",
+      "C": "Marine biology",
+      "D": "Fashion design"
+    },
+    "reasoning_steps": [
+      "The novel explores the tension between romantic love and personal independence.",
+      "It emphasizes maintaining moral integrity and self-respect in relationships."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_141",
+    "context": "Herman Melville's 'Moby-Dick' follows Captain Ahab's obsessive quest for the white whale that took his leg.",
+    "question": "What is the primary theme of 'Moby-Dick'?",
+    "options": {
+      "A": "Obsession and revenge",
+      "B": "Cooking techniques",
+      "C": "Sports achievements",
+      "D": "Urban planning"
+    },
+    "reasoning_steps": [
+      "The novel explores the destructive nature of obsession and vengeance.",
+      "It examines humanity's futile struggle against nature and fate."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_142",
+    "context": "Leo Tolstoy's 'Anna Karenina' follows multiple characters exploring love, family, and society in 19th century Russia.",
+    "question": "What is the central theme of 'Anna Karenina'?",
+    "options": {
+      "A": "Love, marriage, and society",
+      "B": "Space exploration",
+      "C": "Computer science",
+      "D": "Financial planning"
+    },
+    "reasoning_steps": [
+      "The novel contrasts different types of love and marital relationships.",
+      "It explores how societal expectations constrain personal happiness."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_143",
+    "context": "James Joyce's 'Ulysses' follows Leopold Bloom through Dublin on a single day, using stream of consciousness.",
+    "question": "What is the primary theme of 'Ulysses'?",
+    "options": {
+      "A": "The ordinary as epic",
+      "B": "Automobile racing",
+      "C": "Maritime navigation",
+      "D": "Musical composition"
+    },
+    "reasoning_steps": [
+      "The novel elevates everyday life to epic proportions through detailed observation.",
+      "It explores how ordinary experiences contain profound meaning and connections."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_144",
+    "context": "Richard Wright's 'Native Son' follows Bigger Thomas, a young African American man trapped by poverty and racism in 1930s Chicago.",
+    "question": "What is the central theme of 'Native Son'?",
+    "options": {
+      "A": "Racial injustice and fear",
+      "B": "Cooking recipes",
+      "C": "Sports medicine",
+      "D": "Architectural design"
+    },
+    "reasoning_steps": [
+      "The novel explores how systemic racism creates fear and limits opportunities.",
+      "It examines the psychological effects of oppression on African Americans."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_145",
+    "context": "Voltaire's 'Candide' follows the optimistic protagonist through a series of absurd misfortunes across Europe and South America.",
+    "question": "What is the primary theme of 'Candide'?",
+    "options": {
+      "A": "Critique of blind optimism",
+      "B": "Computer programming",
+      "C": "Marine biology",
+      "D": "Fashion trends"
+    },
+    "reasoning_steps": [
+      "The novel satirizes Leibniz's philosophy that this is 'the best of all possible worlds'.",
+      "It advocates for practical action over philosophical optimism in facing life's hardships."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_146",
+    "context": "George Eliot's 'Middlemarch' follows multiple characters in a provincial English town, exploring marriage, ambition, and reform.",
+    "question": "What is the central theme of 'Middlemarch'?",
+    "options": {
+      "A": "Social change and personal fulfillment",
+      "B": "Space travel",
+      "C": "Culinary arts",
+      "D": "Sports strategy"
+    },
+    "reasoning_steps": [
+      "The novel examines how individuals navigate social expectations and personal ambitions.",
+      "It explores the tension between idealism and practical reality in Victorian society."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_147",
+    "context": "Salman Rushdie's 'Midnight's Children' follows children born at India's independence who possess magical powers.",
+    "question": "What is the primary theme of 'Midnight's Children'?",
+    "options": {
+      "A": "Post-colonial identity",
+      "B": "Automobile design",
+      "C": "Astronomy",
+      "D": "Financial markets"
+    },
+    "reasoning_steps": [
+      "The novel uses magical realism to explore India's transition from colonialism to independence.",
+      "It examines how personal and national identities intertwine in post-colonial societies."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_148",
+    "context": "Nathaniel Hawthorne's 'The Scarlet Letter' follows Hester Prynne, forced to wear a scarlet 'A' for adultery in Puritan Boston.",
+    "question": "What is the central theme of 'The Scarlet Letter'?",
+    "options": {
+      "A": "Sin, guilt, and redemption",
+      "B": "Computer science",
+      "C": "Sports achievements",
+      "D": "Urban planning"
+    },
+    "reasoning_steps": [
+      "The novel explores the psychological effects of sin and secret guilt.",
+      "It critiques Puritan hypocrisy and explores paths to redemption."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_149",
+    "context": "Alexandre Dumas' 'The Count of Monte Cristo' follows Edmond Dantès' elaborate revenge after being wrongly imprisoned.",
+    "question": "What is the primary theme of 'The Count of Monte Cristo'?",
+    "options": {
+      "A": "Justice and revenge",
+      "B": "Cooking techniques",
+      "C": "Space exploration",
+      "D": "Musical theory"
+    },
+    "reasoning_steps": [
+      "The novel explores the moral complexities of revenge and justice.",
+      "It examines how vengeance consumes both the avenger and their targets."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_150",
+    "context": "Toni Morrison's 'Song of Solomon' follows Macon 'Milkman' Dead's journey to discover his family history and identity.",
+    "question": "What is the central theme of 'Song of Solomon'?",
+    "options": {
+      "A": "Cultural roots and self-discovery",
+      "B": "Automobile racing",
+      "C": "Computer programming",
+      "D": "Fashion design"
+    },
+    "reasoning_steps": [
+      "The novel explores the importance of understanding one's cultural heritage.",
+      "It follows Milkman's journey from materialism to spiritual connection with his roots."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_151",
+    "context": "Fyodor Dostoevsky's 'Crime and Punishment' follows Raskolnikov, who commits murder to test his extraordinary man theory.",
+    "question": "What is the primary theme of 'Crime and Punishment'?",
+    "options": {
+      "A": "Guilt and redemption",
+      "B": "Cooking recipes",
+      "C": "Marine biology",
+      "D": "Sports strategy"
+    },
+    "reasoning_steps": [
+      "The novel explores the psychological torment of guilt after committing a crime.",
+      "It examines the possibility of moral redemption through suffering and confession."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_152",
+    "context": "Emily Brontë's 'Wuthering Heights' follows the passionate, destructive relationship between Heathcliff and Catherine Earnshaw.",
+    "question": "What is the central theme of 'Wuthering Heights'?",
+    "options": {
+      "A": "Obsessive love and revenge",
+      "B": "Space travel",
+      "C": "Computer science",
+      "D": "Financial planning"
+    },
+    "reasoning_steps": [
+      "The novel explores how obsessive love can turn into destructive revenge.",
+      "It examines the boundary between human passion and supernatural connection."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_153",
+    "context": "Harper Lee's 'Go Set a Watchman' presents an adult Scout returning to Maycomb and confronting her father's flaws.",
+    "question": "What is the primary theme of 'Go Set a Watchman'?",
+    "options": {
+      "A": "Disillusionment and growing up",
+      "B": "Automobile design",
+      "C": "Astronomy",
+      "D": "Urban planning"
+    },
+    "reasoning_steps": [
+      "The novel explores the painful process of seeing childhood heroes as flawed humans.",
+      "It examines how personal and political beliefs evolve with maturity."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_154",
+    "context": "John Steinbeck's 'The Grapes of Wrath' follows the Joad family's migration from Oklahoma to California during the Dust Bowl.",
+    "question": "What is the central theme of 'The Grapes of Wrath'?",
+    "options": {
+      "A": "Human dignity in hardship",
+      "B": "Computer programming",
+      "C": "Sports medicine",
+      "D": "Fashion trends"
+    },
+    "reasoning_steps": [
+      "The novel explores how poor migrant workers maintain dignity despite exploitation.",
+      "It emphasizes community and shared humanity in the face of economic injustice."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_155",
+    "context": "Suzanne Collins' 'The Hunger Games' follows Katniss Everdeen in a dystopian society where children fight to death for entertainment.",
+    "question": "What is the primary theme of 'The Hunger Games'?",
+    "options": {
+      "A": "Oppression and resistance",
+      "B": "Cooking techniques",
+      "C": "Maritime navigation",
+      "D": "Musical composition"
+    },
+    "reasoning_steps": [
+      "The trilogy explores how oppressive regimes control populations through fear and spectacle.",
+      "It examines the psychology of resistance and the costs of rebellion."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_156",
+    "context": "Yann Martel's 'Life of Pi' follows Pi Patel's survival at sea with a Bengal tiger, exploring faith and storytelling.",
+    "question": "What is the central theme of 'Life of Pi'?",
+    "options": {
+      "A": "Faith and reality",
+      "B": "Automobile racing",
+      "C": "Computer science",
+      "D": "Architectural design"
+    },
+    "reasoning_steps": [
+      "The novel explores how faith and storytelling help humans cope with trauma.",
+      "It questions the nature of truth and the stories we tell to survive."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_157",
+    "context": "Chimamanda Ngozi Adichie's 'Americanah' follows Ifemelu's experiences as a Nigerian immigrant in America.",
+    "question": "What is the primary theme of 'Americanah'?",
+    "options": {
+      "A": "Race and cultural displacement",
+      "B": "Space exploration",
+      "C": "Culinary arts",
+      "D": "Sports strategy"
+    },
+    "reasoning_steps": [
+      "The novel explores how race is constructed differently in America versus Nigeria.",
+      "It examines the experience of cultural displacement and returning 'home' changed."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_158",
+    "context": "Paulo Coelho's 'The Alchemist' follows Santiago's journey to find his Personal Legend and treasure in Egypt.",
+    "question": "What is the central theme of 'The Alchemist'?",
+    "options": {
+      "A": "Following one's dreams",
+      "B": "Computer programming",
+      "C": "Marine biology",
+      "D": "Financial markets"
+    },
+    "reasoning_steps": [
+      "The novel emphasizes the importance of pursuing one's personal destiny.",
+      "It explores how the universe conspires to help those following their true path."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_159",
+    "context": "Isabel Allende's 'The House of the Spirits' follows the Trueba family through generations of political turmoil in Chile.",
+    "question": "What is the primary theme of 'The House of the Spirits'?",
+    "options": {
+      "A": "Family and political violence",
+      "B": "Automobile design",
+      "C": "Astronomy",
+      "D": "Urban planning"
+    },
+    "reasoning_steps": [
+      "The novel explores how political upheaval affects families across generations.",
+      "It combines magical realism with historical fiction to examine memory and legacy."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_160",
+    "context": "Ken Kesey's 'One Flew Over the Cuckoo's Nest' follows Randle McMurphy's rebellion against Nurse Ratched in a mental institution.",
+    "question": "What is the central theme of 'One Flew Over the Cuckoo's Nest'?",
+    "options": {
+      "A": "Individuality vs. conformity",
+      "B": "Cooking recipes",
+      "C": "Sports achievements",
+      "D": "Fashion design"
+    },
+    "reasoning_steps": [
+      "The novel explores how institutions crush individuality and enforce conformity.",
+      "It examines the fine line between sanity and insanity in oppressive systems."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_161",
+    "context": "Milan Kundera's 'The Unbearable Lightness of Being' follows four characters during the Prague Spring of 1968.",
+    "question": "What is the primary theme of 'The Unbearable Lightness of Being'?",
+    "options": {
+      "A": "Lightness vs. weight of existence",
+      "B": "Computer science",
+      "C": "Maritime navigation",
+      "D": "Musical theory"
+    },
+    "stepings": [
+      "The novel explores the philosophical concept of eternal return and life's meaning.",
+      "It contrasts the 'lightness' of freedom with the 'weight' of commitment and responsibility."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_162",
+    "context": "J.D. Salinger's 'The Catcher in the Rye' follows Holden Caulfield's experiences in New York after being expelled from prep school.",
+    "question": "What is the central theme of 'The Catcher in the Rye'?",
+    "options": {
+      "A": "Alienation and innocence",
+      "B": "Space travel",
+      "C": "Computer programming",
+      "D": "Financial planning"
+    },
+    "reasoning_steps": [
+      "The novel explores adolescent alienation and resistance to adult hypocrisy.",
+      "It examines the desire to protect childhood innocence from corruption."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_163",
+    "context": "Ursula K. Le Guin's 'The Left Hand of Darkness' explores gender and politics on a planet where inhabitants can change gender.",
+    "question": "What is the primary theme of 'The Left Hand of Darkness'?",
+    "options": {
+      "A": "Gender and humanity",
+      "B": "Automobile racing",
+      "C": "Marine biology",
+      "D": "Sports strategy"
+    },
+    "reasoning_steps": [
+      "The novel explores how gender shapes society and human relationships.",
+      "It questions fixed gender categories and examines their social construction."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_164",
+    "context": "Donna Tartt's 'The Secret History' follows a group of classics students who commit murder and face the consequences.",
+    "question": "What is the central theme of 'The Secret History'?",
+    "options": {
+      "A": "Morality and intellectual elitism",
+      "B": "Cooking techniques",
+      "C": "Space exploration",
+      "D": "Urban planning"
+    },
+    "reasoning_steps": [
+      "The novel explores how intellectual pursuit can lead to moral corruption.",
+      "It examines the consequences of removing ethical boundaries in search of beauty or transcendence."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_165",
+    "context": "Jonathan Swift's 'Gulliver's Travels' follows Lemuel Gulliver's voyages to strange lands, satirizing human nature and society.",
+    "question": "What is the primary theme of 'Gulliver's Travels'?",
+    "options": {
+      "A": "Human folly and satire",
+      "B": "Computer science",
+      "C": "Sports medicine",
+      "D": "Fashion trends"
+    },
+    "reasoning_steps": [
+      "The novel uses fantastical voyages to satirize human institutions and behaviors.",
+      "It critiques politics, science, and human nature through exaggerated societies."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_166",
+    "context": "Octavia Butler's 'Kindred' follows Dana, a Black woman who time-travels to the antebellum South to save her ancestor.",
+    "question": "What is the central theme of 'Kindred'?",
+    "options": {
+      "A": "Slavery's legacy",
+      "B": "Automobile design",
+      "C": "Astronomy",
+      "D": "Musical composition"
+    },
+    "reasoning_steps": [
+      "The novel explores how the trauma of slavery continues to affect present generations.",
+      "It uses time travel to create immediate connection between past oppression and present identity."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_167",
+    "context": "Albert Camus' 'The Stranger' follows Meursault, who commits a senseless murder and faces trial for his lack of emotion.",
+    "question": "What is the primary theme of 'The Stranger'?",
+    "options": {
+      "A": "Absurdity and alienation",
+      "B": "Cooking recipes",
+      "C": "Maritime navigation",
+      "D": "Financial markets"
+    },
+    "reasoning_steps": [
+      "The novel explores the absurdity of human existence in an indifferent universe.",
+      "It examines society's demand for emotional conformity and punishment of difference."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_168",
+    "context": "Hermann Hesse's 'Siddhartha' follows the spiritual journey of a man seeking enlightenment in ancient India.",
+    "question": "What is the central theme of 'Siddhartha'?",
+    "options": {
+      "A": "Spiritual enlightenment",
+      "B": "Computer programming",
+      "C": "Sports achievements",
+      "D": "Architectural design"
+    },
+    "reasoning_steps": [
+      "The novel explores the individual's quest for spiritual meaning and self-discovery.",
+      "It emphasizes that true wisdom comes from personal experience rather than teachings."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_169",
+    "context": "J.R.R. Tolkien's 'The Lord of the Rings' follows the quest to destroy the One Ring and save Middle-earth from darkness.",
+    "question": "What is the primary theme of 'The Lord of the Rings'?",
+    "options": {
+      "A": "Power and corruption",
+      "B": "Space exploration",
+      "C": "Culinary arts",
+      "D": "Sports strategy"
+    },
+    "reasoning_steps": [
+      "The trilogy explores how power corrupts even the well-intentioned.",
+      "It emphasizes that true heroism comes from ordinary people resisting temptation."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_170",
+    "context": "Maya Angelou's 'I Know Why the Caged Bird Sings' recounts her childhood experiences with racism and trauma.",
+    "question": "What is the central theme of 'I Know Why the Caged Bird Sings'?",
+    "options": {
+      "A": "Resilience and voice",
+      "B": "Automobile racing",
+      "C": "Computer science",
+      "D": "Urban planning"
+    },
+    "reasoning_steps": [
+      "The memoir explores how marginalized people find voice and resilience despite oppression.",
+      "It emphasizes the power of literature and self-expression in overcoming trauma."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
+  },
+  {
+    "id": "puzzle_171",
+    "context": "Analysis of themes involves identifying recurring ideas, patterns, and underlying messages that give a work deeper meaning.",
+    "question": "What does theme analysis primarily involve?",
+    "options": {
+      "A": "Identifying underlying messages and patterns",
+      "B": "Counting word frequency",
+      "C": "Memorizing character names",
+      "D": "Drawing illustrations"
+    },
+    "reasoning_steps": [
+      "Theme analysis focuses on discovering the central ideas and messages in a work.",
+      "It involves identifying patterns and recurring elements that reveal deeper meaning."
+    ],
+    "step_labels": [1, 1],
+    "final_answer": "A",
+    "final_answer_correct": 1
   }
+
+
+
 ]
