@@ -1,0 +1,912 @@
+[
+  {
+    "context": "A person is moving north, and then he turns to his left and walks 10 meters, then he turns right and walks 20 meters, and again turns right and walks 15 meters.",
+    "question": "What is the final direction in which he is moving?",
+    "reasoning_steps": [
+      "Starts moving north",
+      "Turns left from north => moving west (walks 10 meters)",
+      "Turns right from west => moving north (walks 20 meters)", 
+      "Turns right from north => moving east (walks 15 meters)",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "From her home, Ruchi went 6.6 km south, then turned east and covered 6 km, then north 3.5 km, and finally west 5 km.",
+    "question": "In which direction is she moving now?",
+    "reasoning_steps": [
+      "Ruchi starts from home moving south 6.6 km",
+      "Turns east and moves 6 km", 
+      "Turns north and moves 3.5 km",
+      "Turns west and moves 5 km",
+      "Final movement is west direction"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "West",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A boy is facing south, then turns 60° clockwise and then 105° anticlockwise.",
+    "question": "In which direction is he facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing south",
+      "Turns 60° clockwise from south => facing southwest-south direction", 
+      "Turns 105° anticlockwise from southwest-south => facing southeast direction",
+      "Final direction is southeast"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Southeast",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the South becomes northwest, the East becomes southwest, and so on, what will the North become?",
+    "question": "Determine the new direction for North.",
+    "reasoning_steps": [
+      "South becomes northwest indicates a rotation",
+      "East becomes southwest confirms the rotation pattern", 
+      "Directions are rotated 135° clockwise",
+      "North (0°) + 135° clockwise => 135° => Southeast direction",
+      "North becomes southeast"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Southeast",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "A person starts walking from point A towards north. After walking 15 meters, he turns left and walks 20 meters, then turns right and walks 10 meters.",
+    "question": "In which direction is he facing at the end?",
+    "reasoning_steps": [
+      "Starts moving north for 15 meters",
+      "Turns left from north => facing west (walks 20 meters)",
+      "Turns right from west => facing north (walks 10 meters)",
+      "Final direction is north"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "North",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Rahul faces east. He turns 45° clockwise, then 90° anticlockwise, and finally 135° clockwise.",
+    "question": "What direction is Rahul facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing east",
+      "Turns 45° clockwise from east => southeast",
+      "Turns 90° anticlockwise from southeast => northeast", 
+      "Turns 135° clockwise from northeast => southeast",
+      "Final direction is southeast"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Southeast",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "From his office, Sameer walked 8 km west, then turned south and walked 5 km, then turned east and walked 8 km, then turned north and walked 5 km.",
+    "question": "In which direction is Sameer from his office?",
+    "reasoning_steps": [
+      "Starts from office moving west 8 km",
+      "Turns south and moves 5 km",
+      "Turns east and moves 8 km",
+      "Turns north and moves 5 km",
+      "Net displacement is zero - back at starting point"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Same location",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If Northwest becomes South, Northeast becomes Southeast, and Southwest becomes East, what does Southeast become?",
+    "question": "Determine the new direction for Southeast.",
+    "reasoning_steps": [
+      "Northwest becomes South indicates 135° clockwise rotation",
+      "Northeast becomes Southeast confirms the pattern",
+      "Southwest becomes East verifies the rotation",
+      "Southeast (135°) + 135° clockwise => 270° => West",
+      "Southeast becomes west"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "West",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A car travels 12 km north, then turns right and travels 16 km, then turns left and travels 8 km.",
+    "question": "What is the final direction of the car?",
+    "reasoning_steps": [
+      "Starts moving north for 12 km",
+      "Turns right from north => east (travels 16 km)",
+      "Turns left from east => north (travels 8 km)",
+      "Final direction is north"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "North",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Priya is facing northwest. She turns 180° clockwise, then 45° anticlockwise.",
+    "question": "Which direction is Priya facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing northwest",
+      "Turns 180° clockwise from northwest => southeast",
+      "Turns 45° anticlockwise from southeast => east",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "From point X, a person moves 10 km east to point Y, then 10 km north to point Z, then 10 km west to point W.",
+    "question": "In which direction is point W from point X?",
+    "reasoning_steps": [
+      "Moves east 10 km from X to Y",
+      "Moves north 10 km from Y to Z",
+      "Moves west 10 km from Z to W",
+      "W is directly north of X"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "North",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If you are facing north and you turn 270° anticlockwise, then 90° clockwise.",
+    "question": "What direction are you facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing north",
+      "Turns 270° anticlockwise from north => east",
+      "Turns 90° clockwise from east => south",
+      "Final direction is south"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A ship sails 25 km south, then turns left and sails 15 km, then turns right and sails 25 km.",
+    "question": "What is the ship's final direction?",
+    "reasoning_steps": [
+      "Starts moving south for 25 km",
+      "Turns left from south => east (sails 15 km)",
+      "Turns right from east => south (sails 25 km)",
+      "Final direction is south"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If North becomes Southwest when directions are rotated, what does East become?",
+    "question": "Determine the new direction for East.",
+    "reasoning_steps": [
+      "North becomes Southwest indicates 135° clockwise rotation",
+      "East is 90° clockwise from North",
+      "East (90°) + 135° clockwise => 225° => Southwest",
+      "East becomes southwest"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Southwest",
+    "final_answer_correct": 1
+  }
+,
+{
+    "context": "A man walks 5 km towards east, then turns left and walks 3 km, then turns right and walks 2 km.",
+    "question": "What is his final direction?",
+    "reasoning_steps": [
+      "Starts moving east for 5 km",
+      "Turns left from east => north (walks 3 km)",
+      "Turns right from north => east (walks 2 km)",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Sita is facing north. She turns 90° clockwise, then 135° anticlockwise, then 45° clockwise.",
+    "question": "Which direction is Sita facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing north",
+      "Turns 90° clockwise from north => east",
+      "Turns 135° anticlockwise from east => northwest",
+      "Turns 45° clockwise from northwest => north",
+      "Final direction is north"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "North",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "From point A, a cyclist rides 12 km west, then 5 km north, then 12 km east.",
+    "question": "In which direction is the cyclist from point A?",
+    "reasoning_steps": [
+      "Moves west 12 km from A",
+      "Moves north 5 km",
+      "Moves east 12 km",
+      "Net displacement is 5 km north from starting point"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "North",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If West becomes Northeast when directions are transformed, what does South become?",
+    "question": "Determine the new direction for South.",
+    "reasoning_steps": [
+      "West becomes Northeast indicates 135° clockwise rotation",
+      "South is 90° clockwise from West",
+      "South (180°) + 135° clockwise => 315° => Northwest",
+      "South becomes northwest"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Northwest",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A delivery boy goes 8 km south from his shop, then turns left and goes 6 km, then turns right and goes 8 km.",
+    "question": "What is his final direction of movement?",
+    "reasoning_steps": [
+      "Starts moving south for 8 km",
+      "Turns left from south => east (goes 6 km)",
+      "Turns right from east => south (goes 8 km)",
+      "Final direction is south"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Rohan faces southwest. He turns 90° anticlockwise, then 180° clockwise.",
+    "question": "What direction is Rohan facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing southwest",
+      "Turns 90° anticlockwise from southwest => southeast",
+      "Turns 180° clockwise from southeast => northwest",
+      "Final direction is northwest"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Northwest",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A tourist walks 300 meters north, then 400 meters east, then 300 meters south.",
+    "question": "In which direction is the tourist from the starting point?",
+    "reasoning_steps": [
+      "Moves north 300 meters",
+      "Moves east 400 meters",
+      "Moves south 300 meters",
+      "Net displacement is 400 meters east from starting point"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If Southeast becomes West after rotation, what does Northwest become?",
+    "question": "Determine the new direction for Northwest.",
+    "reasoning_steps": [
+      "Southeast becomes West indicates 135° clockwise rotation",
+      "Northwest is 180° from Southeast",
+      "Northwest (315°) + 135° clockwise => 90° => East",
+      "Northwest becomes east"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A bus travels 15 km towards north, then turns right and travels 20 km, then turns left and travels 15 km.",
+    "question": "What is the final direction of the bus?",
+    "reasoning_steps": [
+      "Starts moving north for 15 km",
+      "Turns right from north => east (travels 20 km)",
+      "Turns left from east => north (travels 15 km)",
+      "Final direction is north"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "North",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Anita is facing east. She makes a 270° anticlockwise turn, then a 90° clockwise turn.",
+    "question": "Which direction is Anita facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing east",
+      "Turns 270° anticlockwise from east => north",
+      "Turns 90° clockwise from north => east",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "From his house, Mohan goes 7 km east to the market, then 5 km south to the park, then 7 km west to school.",
+    "question": "In which direction is school from Mohan's house?",
+    "reasoning_steps": [
+      "Moves east 7 km to market",
+      "Moves south 5 km to park",
+      "Moves west 7 km to school",
+      "School is 5 km south of house"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If Northeast becomes South after direction transformation, what does Southwest become?",
+    "question": "Determine the new direction for Southwest.",
+    "reasoning_steps": [
+      "Northeast becomes South indicates 135° clockwise rotation",
+      "Southwest is 180° from Northeast",
+      "Southwest (225°) + 135° clockwise => 0° => North",
+      "Southwest becomes north"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "North",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A runner jogs 2 km west, then turns left and jogs 3 km, then turns right and jogs 4 km.",
+    "question": "What is the runner's final direction?",
+    "reasoning_steps": [
+      "Starts moving west for 2 km",
+      "Turns left from west => south (jogs 3 km)",
+      "Turns right from south => west (jogs 4 km)",
+      "Final direction is west"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "West",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Karan faces northwest. He turns 45° clockwise, then 135° anticlockwise.",
+    "question": "What direction is Karan facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing northwest",
+      "Turns 45° clockwise from northwest => north",
+      "Turns 135° anticlockwise from north => southwest",
+      "Final direction is southwest"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Southwest",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A boat sails 10 km north, then turns right and sails 8 km, then turns left and sails 10 km.",
+    "question": "What is the boat's final direction?",
+    "reasoning_steps": [
+      "Starts sailing north for 10 km",
+      "Turns right from north => east (sails 8 km)",
+      "Turns left from east => north (sails 10 km)",
+      "Final direction is north"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "North",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "A person starts walking towards the east. After 10 meters, he turns right and walks 15 meters, then turns left and walks 5 meters.",
+    "question": "What is his final direction?",
+    "reasoning_steps": [
+      "Starts moving east for 10 meters",
+      "Turns right from east => south (walks 15 meters)",
+      "Turns left from south => east (walks 5 meters)",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If you are facing north and you turn 45° clockwise, then 90° anticlockwise, then 135° clockwise.",
+    "question": "What direction are you facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing north",
+      "Turns 45° clockwise from north => northeast",
+      "Turns 90° anticlockwise from northeast => northwest",
+      "Turns 135° clockwise from northwest => southwest",
+      "Final direction is southwest"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Southwest",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "From point P, a car drives 20 km north to point Q, then 15 km east to point R, then 20 km south to point S.",
+    "question": "In which direction is point S from point P?",
+    "reasoning_steps": [
+      "Moves north 20 km from P to Q",
+      "Moves east 15 km from Q to R",
+      "Moves south 20 km from R to S",
+      "S is 15 km east of P"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If North becomes East after direction transformation, what does West become?",
+    "question": "Determine the new direction for West.",
+    "reasoning_steps": [
+      "North becomes East indicates 90° clockwise rotation",
+      "West is 270° clockwise from North",
+      "West (270°) + 90° clockwise => 0° => North",
+      "West becomes north"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "North",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A delivery man cycles 6 km west from his depot, then turns left and cycles 4 km, then turns right and cycles 6 km.",
+    "question": "What is his final direction?",
+    "reasoning_steps": [
+      "Starts moving west for 6 km",
+      "Turns left from west => south (cycles 4 km)",
+      "Turns right from south => west (cycles 6 km)",
+      "Final direction is west"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "West",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Priya is facing southeast. She turns 90° clockwise, then 180° anticlockwise.",
+    "question": "What direction is Priya facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing southeast",
+      "Turns 90° clockwise from southeast => southwest",
+      "Turns 180° anticlockwise from southwest => northeast",
+      "Final direction is northeast"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Northeast",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A hiker walks 8 km south from camp, then 6 km west, then 8 km north.",
+    "question": "In which direction is the hiker from the camp?",
+    "reasoning_steps": [
+      "Moves south 8 km from camp",
+      "Moves west 6 km",
+      "Moves north 8 km",
+      "Net displacement is 6 km west from camp"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "West",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If Southwest becomes North after rotation, what does Northeast become?",
+    "question": "Determine the new direction for Northeast.",
+    "reasoning_steps": [
+      "Southwest becomes North indicates 135° clockwise rotation",
+      "Northeast is 180° from Southwest",
+      "Northeast (45°) + 135° clockwise => 180° => South",
+      "Northeast becomes south"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A taxi drives 12 km towards north, then turns left and drives 9 km, then turns right and drives 12 km.",
+    "question": "What is the taxi's final direction?",
+    "reasoning_steps": [
+      "Starts moving north for 12 km",
+      "Turns left from north => west (drives 9 km)",
+      "Turns right from west => north (drives 12 km)",
+      "Final direction is north"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "North",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Raj is facing west. He turns 135° clockwise, then 45° anticlockwise.",
+    "question": "Which direction is Raj facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing west",
+      "Turns 135° clockwise from west => southeast",
+      "Turns 45° anticlockwise from southeast => east",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "From home, Seema goes 5 km north to the library, then 3 km east to the mall, then 5 km south to the park.",
+    "question": "In which direction is the park from Seema's home?",
+    "reasoning_steps": [
+      "Moves north 5 km to library",
+      "Moves east 3 km to mall",
+      "Moves south 5 km to park",
+      "Park is 3 km east of home"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If East becomes South after direction change, what does North become?",
+    "question": "Determine the new direction for North.",
+    "reasoning_steps": [
+      "East becomes South indicates 90° clockwise rotation",
+      "North is 270° anticlockwise from East",
+      "North (0°) + 90° clockwise => 90° => East",
+      "North becomes east"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A police van patrols 7 km east from the station, then turns right and goes 5 km, then turns left and goes 7 km.",
+    "question": "What is the van's final direction?",
+    "reasoning_steps": [
+      "Starts moving east for 7 km",
+      "Turns right from east => south (goes 5 km)",
+      "Turns left from south => east (goes 7 km)",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Ankit is facing northeast. He turns 180° clockwise, then 90° anticlockwise.",
+    "question": "What direction is Ankit facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing northeast",
+      "Turns 180° clockwise from northeast => southwest",
+      "Turns 90° anticlockwise from southwest => southeast",
+      "Final direction is southeast"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Southeast",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A student walks 200 meters east from school, then 150 meters north to a friend's house, then 200 meters west to a shop.",
+    "question": "In which direction is the shop from the school?",
+    "reasoning_steps": [
+      "Moves east 200 meters from school",
+      "Moves north 150 meters to friend's house",
+      "Moves west 200 meters to shop",
+      "Shop is 150 meters north of school"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "North",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If Northwest becomes Southeast after transformation, what does Southwest become?",
+    "question": "Determine the new direction for Southwest.",
+    "reasoning_steps": [
+      "Northwest becomes Southeast indicates 180° rotation",
+      "Southwest is 90° clockwise from Northwest",
+      "Southwest (225°) + 180° rotation => 45° => Northeast",
+      "Southwest becomes northeast"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Northeast",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A truck travels 25 km south from the warehouse, then turns right and travels 18 km, then turns left and travels 25 km.",
+    "question": "What is the truck's final direction?",
+    "reasoning_steps": [
+      "Starts moving south for 25 km",
+      "Turns right from south => west (travels 18 km)",
+      "Turns left from west => south (travels 25 km)",
+      "Final direction is south"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Meera is facing south. She turns 270° anticlockwise, then 90° clockwise.",
+    "question": "Which direction is Meera facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing south",
+      "Turns 270° anticlockwise from south => east",
+      "Turns 90° clockwise from east => south",
+      "Final direction is south"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "From the office, Mr. Sharma goes 4 km west to the bank, then 2 km north to the post office, then 4 km east to the restaurant.",
+    "question": "In which direction is the restaurant from the office?",
+    "reasoning_steps": [
+      "Moves west 4 km to bank",
+      "Moves north 2 km to post office",
+      "Moves east 4 km to restaurant",
+      "Restaurant is 2 km north of office"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "North",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If South becomes Northwest after rotation, what does East become?",
+    "question": "Determine the new direction for East.",
+    "reasoning_steps": [
+      "South becomes Northwest indicates 135° anticlockwise rotation",
+      "East is 90° anticlockwise from South",
+      "East (90°) + 135° anticlockwise => 225° => Southwest",
+      "East becomes southwest"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Southwest",
+    "final_answer_correct": 1
+  }
+,
+
+  {
+    "context": "A man walks 8 km towards the south, then turns left and walks 6 km, then turns right and walks 8 km.",
+    "question": "What is his final direction?",
+    "reasoning_steps": [
+      "Starts moving south for 8 km",
+      "Turns left from south => east (walks 6 km)",
+      "Turns right from east => south (walks 8 km)",
+      "Final direction is south"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If you are facing northwest and you turn 135° clockwise, then 45° anticlockwise.",
+    "question": "What direction are you facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing northwest",
+      "Turns 135° clockwise from northwest => southeast",
+      "Turns 45° anticlockwise from southeast => east",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "From point X, a car drives 15 km east to point Y, then 10 km south to point Z, then 15 km west to point W.",
+    "question": "In which direction is point W from point X?",
+    "reasoning_steps": [
+      "Moves east 15 km from X to Y",
+      "Moves south 10 km from Y to Z",
+      "Moves west 15 km from Z to W",
+      "W is 10 km south of X"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If North becomes Southwest after direction transformation, what does East become?",
+    "question": "Determine the new direction for East.",
+    "reasoning_steps": [
+      "North becomes Southwest indicates 135° clockwise rotation",
+      "East is 90° clockwise from North",
+      "East (90°) + 135° clockwise => 225° => Southwest",
+      "East becomes southwest"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Southwest",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A delivery boy rides 9 km north from his shop, then turns left and rides 7 km, then turns right and rides 9 km.",
+    "question": "What is his final direction?",
+    "reasoning_steps": [
+      "Starts moving north for 9 km",
+      "Turns left from north => west (rides 7 km)",
+      "Turns right from west => north (rides 9 km)",
+      "Final direction is north"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "North",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Ravi is facing southeast. He turns 180° anticlockwise, then 90° clockwise.",
+    "question": "What direction is Ravi facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing southeast",
+      "Turns 180° anticlockwise from southeast => northwest",
+      "Turns 90° clockwise from northwest => northeast",
+      "Final direction is northeast"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Northeast",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A tourist walks 500 meters west from hotel, then 300 meters south, then 500 meters east.",
+    "question": "In which direction is the tourist from the hotel?",
+    "reasoning_steps": [
+      "Moves west 500 meters from hotel",
+      "Moves south 300 meters",
+      "Moves east 500 meters",
+      "Net displacement is 300 meters south from hotel"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If East becomes North after rotation, what does South become?",
+    "question": "Determine the new direction for South.",
+    "reasoning_steps": [
+      "East becomes North indicates 90° anticlockwise rotation",
+      "South is 180° clockwise from East",
+      "South (180°) + 90° anticlockwise => 90° => East",
+      "South becomes east"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A bus travels 18 km towards west, then turns left and travels 12 km, then turns right and travels 18 km.",
+    "question": "What is the bus's final direction?",
+    "reasoning_steps": [
+      "Starts moving west for 18 km",
+      "Turns left from west => south (travels 12 km)",
+      "Turns right from south => west (travels 18 km)",
+      "Final direction is west"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "West",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Sneha is facing northeast. She turns 90° clockwise, then 135° anticlockwise.",
+    "question": "Which direction is Sneha facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing northeast",
+      "Turns 90° clockwise from northeast => southeast",
+      "Turns 135° anticlockwise from southeast => north",
+      "Final direction is north"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "North",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "From home, Amit goes 3 km south to the market, then 4 km east to the gym, then 3 km north to the cafe.",
+    "question": "In which direction is the cafe from Amit's home?",
+    "reasoning_steps": [
+      "Moves south 3 km to market",
+      "Moves east 4 km to gym",
+      "Moves north 3 km to cafe",
+      "Cafe is 4 km east of home"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If Southwest becomes Northeast after transformation, what does Northwest become?",
+    "question": "Determine the new direction for Northwest.",
+    "reasoning_steps": [
+      "Southwest becomes Northeast indicates 180° rotation",
+      "Northwest is 90° anticlockwise from Southwest",
+      "Northwest (315°) + 180° rotation => 135° => Southeast",
+      "Northwest becomes southeast"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Southeast",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A cyclist rides 11 km east from park, then turns right and rides 8 km, then turns left and rides 11 km.",
+    "question": "What is the cyclist's final direction?",
+    "reasoning_steps": [
+      "Starts moving east for 11 km",
+      "Turns right from east => south (rides 8 km)",
+      "Turns left from south => east (rides 11 km)",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Kiran is facing west. He turns 225° clockwise, then 45° anticlockwise.",
+    "question": "What direction is Kiran facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing west",
+      "Turns 225° clockwise from west => northeast",
+      "Turns 45° anticlockwise from northeast => north",
+      "Final direction is north"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "North",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A student walks 150 meters north from college, then 100 meters west to library, then 150 meters south to canteen.",
+    "question": "In which direction is the canteen from the college?",
+    "reasoning_steps": [
+      "Moves north 150 meters from college",
+      "Moves west 100 meters to library",
+      "Moves south 150 meters to canteen",
+      "Canteen is 100 meters west of college"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "West",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If Southeast becomes Northwest after rotation, what does Southwest become?",
+    "question": "Determine the new direction for Southwest.",
+    "reasoning_steps": [
+      "Southeast becomes Northwest indicates 180° rotation",
+      "Southwest is 90° clockwise from Southeast",
+      "Southwest (225°) + 180° rotation => 45° => Northeast",
+      "Southwest becomes northeast"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Northeast",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A truck drives 14 km north from depot, then turns right and drives 10 km, then turns left and drives 14 km.",
+    "question": "What is the truck's final direction?",
+    "reasoning_steps": [
+      "Starts moving north for 14 km",
+      "Turns right from north => east (drives 10 km)",
+      "Turns left from east => north (drives 14 km)",
+      "Final direction is north"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "North",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Pooja is facing south. She turns 315° clockwise, then 45° anticlockwise.",
+    "question": "Which direction is Pooja facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing south",
+      "Turns 315° clockwise from south => northwest",
+      "Turns 45° anticlockwise from northwest => west",
+      "Final direction is west"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "West",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "From office, Mr. Gupta goes 6 km east to bank, then 4 km north to post office, then 6 km west to restaurant.",
+    "question": "In which direction is the restaurant from the office?",
+    "reasoning_steps": [
+      "Moves east 6 km to bank",
+      "Moves north 4 km to post office",
+      "Moves west 6 km to restaurant",
+      "Restaurant is 4 km north of office"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "North",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If West becomes Southeast after direction change, what does North become?",
+    "question": "Determine the new direction for North.",
+    "reasoning_steps": [
+      "West becomes Southeast indicates 135° anticlockwise rotation",
+      "North is 90° anticlockwise from West",
+      "North (0°) + 135° anticlockwise => 135° => Southeast",
+      "North becomes southeast"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Southeast",
+    "final_answer_correct": 1
+  }
+]
