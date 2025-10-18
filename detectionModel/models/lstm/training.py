@@ -96,7 +96,7 @@ def main(train_data, test_data):
     model = LSTM_Based_Detector(embedding_dim, hidden_dim, vocab_size)
     criterion_step = nn.CrossEntropyLoss()
     criterion_final = nn.BCELoss()
-    optimizer = optim.Adam(model.parameters(), lr=0.001)
+    optimizer = optim.Adam(model.parameters(), lr=0.002)
 
     train_model(model, train_loader, criterion_step, criterion_final, optimizer, device, epochs=10)
 
