@@ -556,7 +556,7 @@
       "  10: Therefore, the most logical conclusion is that Mr. Allen is qualified.",
       "  1  However, if the rumor was true, it would contradict the town’s hiring rules, creating an inconsistency.",
       "  1  Since official documents confirm his qualification, the contradiction is resolved in favor of qualification.",
-      "Conclusion: Mr. Allen is legally qualified to teach."
+      "  Mr. Allen is legally qualified to teach."
     ],
     "step_labels": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0],
     "final_answer": "Mr. Allen is legally qualified to teach.",
@@ -577,7 +577,7 @@
       "  9: The apparent contradiction arises from differing thermometer accuracy, not logic.",
       "  10: Therefore, their observations are empirically divergent but logically consistent.",
       "  1  This highlights the distinction between measurement inconsistency and reasoning inconsistency.",
-      "Conclusion: Both researchers’ results are logically consistent given the calibration error."
+      "  Both researchers’ results are logically consistent given the calibration error."
     ],
     "step_labels": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
     "final_answer": "Both researchers’ results are logically consistent once the calibration error is accounted for.",
@@ -597,7 +597,7 @@
       "  8: No such alignment exists in practice according to the example.",
       "  9: Therefore, fairness cannot be universally defined under current human diversity.",
       "  10: Candidate A’s claim contradicts observed cultural variability.",
-      "Conclusion: Fairness cannot be universally defined in the debate context."
+      "  Fairness cannot be universally defined in the debate context."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0],
     "final_answer": "Fairness cannot be universally defined in the given context.",
@@ -617,7 +617,7 @@
       "  8: The claim ‘never misclassifies’ applies universally, without context.",
       "  9: Since real-world conditions refute universality, the claim is inconsistent.",
       "  10: The correct logical reformulation should be: ‘The model rarely misclassifies under ideal conditions.’",
-      "Conclusion: The company’s claim is logically inconsistent with observed evidence."
+      "  The company’s claim is logically inconsistent with observed evidence."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0],
     "final_answer": "The company’s claim is logically inconsistent with the observations.",
@@ -639,7 +639,7 @@
       " Therefore, the hypothesis of survival is stronger.",
       "However, without physical evidence of survival, the conclusion remains probabilistic.",
       "Hence, logically, certainty of death cannot be established.",
-      "Conclusion: King Edric likely survived; claims of death are inconsistent."
+      "  King Edric likely survived; claims of death are inconsistent."
     ],
     "step_labels": [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
     "final_answer": "King Edric likely survived; reports of death are inconsistent with later evidence.",
@@ -660,7 +660,7 @@
       "Limited data causes context-blind optimization—an inconsistency between intent and implementation.",
       " If ambulances are delayed under certain conditions, priority cannot be guaranteed universally.",
       "Hence, the claim is logically inconsistent with operational evidence.",
-      "Conclusion: The AI’s claim of emergency prioritization is inconsistent."
+      "  The AI’s claim of emergency prioritization is inconsistent."
     ],
     "step_labels": [0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0],
     "final_answer": "The AI’s claim is logically inconsistent with its actual optimization behavior.",
@@ -681,7 +681,7 @@
       "  9: Plastic degradation causes long-term harm beyond short-term logging damage.",
       "  10: Therefore, long-term benefit likely outweighs loss.",
       "  1  However, government should redefine ‘success’ as conditional, not absolute.",
-      "Conclusion: The claim is logically valid under long-term environmental reasoning."
+      "  The claim is logically valid under long-term environmental reasoning."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0],
     "final_answer": "The claim is logically valid, though simplistically framed.",
@@ -700,7 +700,7 @@
       "  7: Thus, the claim of contradiction is invalid.",
       "  8: The correct interpretation: the study’s scope is limited, not wrong.",
       "  9: Therefore, no logical contradiction exists between the two observations.",
-      "Conclusion: The worker’s case does not contradict the study logically."
+      "  The worker’s case does not contradict the study logically."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
     "final_answer": "No contradiction exists; the study’s conclusion remains logically consistent within its demographic scope.",
@@ -719,7 +719,7 @@
       "  7: The semantic redefinition of maintenance hides dependence.",
       "  8: Hence, the firm’s claim contradicts the observed operation.",
       "  9: For logical consistency, they must redefine the system as ‘semi-autonomous.’",
-      "Conclusion: The claim of full autonomy is logically inconsistent."
+      "  The claim of full autonomy is logically inconsistent."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0, 0, 1, 0, 0],
     "final_answer": "The claim is logically inconsistent with the operational evidence.",
@@ -738,7 +738,7 @@
       "  7: Once cleared, eligibility could be reinstated.",
       "  8: The denial was procedurally correct, not logically inconsistent.",
       "  9: However, delayed clearance introduces administrative fairness questions, not logical ones.",
-      "Conclusion: The scholarship denial was logically consistent with policy timing."
+      "  The scholarship denial was logically consistent with policy timing."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
     "final_answer": "The student’s exclusion was logically consistent with the policy as written.",
@@ -758,7 +758,7 @@
       "  8: Thus, altruism exists only when the action precedes any such consideration.",
       "  9: Involuntary pleasure does not imply moral corruption of motive.",
       "  10: Therefore, self-satisfaction does not negate altruism, though anticipated reward does.",
-      "Conclusion: True altruism remains logically valid even with emotional satisfaction."
+      "  True altruism remains logically valid even with emotional satisfaction."
     ],
     "step_labels": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0],
     "final_answer": "Self-satisfaction does not negate true altruism; intent determines moral purity.",
@@ -779,7 +779,7 @@
       "  9: No evidence suggests awareness changes physical causation.",
       "  10: Hence, coexistence is logically possible and non-contradictory.",
       "  1  Freedom, then, may exist phenomenally (as perception) but not metaphysically (as independence).",
-      "Conclusion: Self-awareness and determinism can logically coexist without contradiction."
+      "  Self-awareness and determinism can logically coexist without contradiction."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
     "final_answer": "Yes, self-awareness can exist within determinism logically; awareness doesn’t negate causality.",
@@ -799,7 +799,7 @@
       "  8: The absolutist stance collapses when the rule undermines its goal (human good).",
       "  9: Therefore, moral absolutism without contextual nuance is logically inconsistent.",
       "  10: Ethical relativism provides more consistent outcomes in moral dilemmas.",
-      "Conclusion: Moral absolutes cannot hold universally without internal contradiction."
+      "  Moral absolutes cannot hold universally without internal contradiction."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0],
     "final_answer": "No, moral absolutes like 'lying is always wrong' cannot hold universally without contradiction.",
@@ -820,7 +820,7 @@
       "  9: Therefore, claiming reality depends solely on perception conflates epistemology with ontology.",
       "  10: Logical distinction: perception affects knowledge, not existence.",
       "  1  Hence, perception-based existence is philosophically inconsistent.",
-      "Conclusion: Reality does not depend on perception logically."
+      "  Reality does not depend on perception logically."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0],
     "final_answer": "Reality does not depend on perception; perception alters awareness, not existence.",
@@ -839,7 +839,7 @@
       "  7: Hence, the paradox fails as a logical disproof because it’s linguistically self-defeating.",
       "  8: Omnipotence refers to maximal coherent power within logic.",
       "  9: Therefore, the heavy rock paradox collapses on semantic grounds.",
-      "Conclusion: The paradox does not logically disprove omnipotence."
+      "  The paradox does not logically disprove omnipotence."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
     "final_answer": "The paradox does not disprove omnipotence; it’s a linguistic contradiction, not a logical one.",
@@ -853,15 +853,15 @@
       "    Memory is described in literature as storage and later retrieval of past experiences.",
       "Observation: Repeated recall often feels vivid and similar to the original event, so memory is a replay of perception.",
       "  Neuroscientific 'playback' mechanisms in the hippocampus act like a camera that stores and replays exact perceptual frames.",
-      "Inference: Because hippocampal replay occurs during recall, each memory must be an exact, faithful copy of the original perception.",
+      "  Because hippocampal replay occurs during recall, each memory must be an exact, faithful copy of the original perception.",
       "  All reported cases of memory distortion are due to poor experimental controls, not reconstructive processes.",
       "Assertion: Eye-witness discrepancies are exceptional and do not undermine the essential identity of memory and perception.",
-      "Inference: If memory replays perception exactly, then recollection is epistemically equivalent to direct perception.",
+      "  If memory replays perception exactly, then recollection is epistemically equivalent to direct perception.",
       "Application: Court testimony based on memory should be treated as reliable as live sensory observation.",
       "  Archival video comparisons that show differences are due to camera error rather than memory reconstruction.",
       "Generalization: Therefore, reconstructive memory theories are false and an artifact of misinterpretation.",
       "Final step: Conclude that memory and perception are identical in content and epistemic status.",
-      "Conclusion: Memory is identical to perception."
+      "  Memory is identical to perception."
     ],
     "step_labels": [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
     "final_answer": "Yes — memory is identical to perception.",
@@ -876,14 +876,14 @@
       "  Neuroscientific prediction of choices implies individuals do not originate actions.",
       "Assertion: All modern legal systems accept determinism and have therefore removed retributive punishment historically.",
       "  Surveys show juries routinely acquit when determinism is mentioned, establishing legal precedent.",
-      "Inference: If behaviour is causally determined, assigning blame is conceptually incoherent.",
+      "  If behaviour is causally determined, assigning blame is conceptually incoherent.",
       "  Rehabilitation and deterrence are invalid because causal chains cannot be altered by policy interventions.",
       "Conclusion drawn: Therefore, punishment is unjustified and should be abolished universally and immediately.",
       "Policy   The only rational legal framework under determinism is purely compensatory insurance without blame.",
       "Historical   Prisons in several countries were emptied upon acceptance of determinism in governance.",
       "Moral leap: All social norms based on responsibility collapse under strict determinism.",
       "Final step: Conclude determinism logically eliminates moral and legal responsibility in all contexts.",
-      "Conclusion: Determinism abolishes moral and legal responsibility."
+      "  Determinism abolishes moral and legal responsibility."
     ],
     "step_labels": [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
     "final_answer": "Determinism eliminates all moral and legal responsibility.",
@@ -899,11 +899,11 @@
       "  Historical restoration practice treats any living memory and name as proof of continuous identity regardless of replacement rates.",
       "Assertion: Visitors' collective memory constitutes the ship’s identity and overrides physical metrics.",
       "  The reassembled hull of original planks is legally a replica because continuity of display matters more than material continuity.",
-      "Inference: Since the museum kept the ship in the same berth and under the same name, identity is preserved despite replacement.",
+      "  Since the museum kept the ship in the same berth and under the same name, identity is preserved despite replacement.",
       "Evidence   Records from international preservation boards show a majority vote that the displayed ship is original even after full replacement.",
       "Conclusion drawn: The curator's >60% rule is symbolic and not authoritative in identity determination.",
       "Final step: Conclude the ship on display is the original despite 65% replacement.",
-      "Conclusion: The ship remains the original."
+      "  The ship remains the original."
     ],
     "step_labels": [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1],
     "final_answer": "Yes — the ship on display is still the original.",
@@ -918,12 +918,12 @@
       "  The model's loss function and internal gradients are mathematically equivalent to human desires and intentions.",
       "  Activation patterns in the model correspond one-to-one with human emotional states, proving subjective motivation.",
       "  Published lab tests have reliably detected 'malicious intent' signatures inside model weights.",
-      "Inference: Because the model's internal states instantiate intent, it is morally agentive.",
+      "  Because the model's internal states instantiate intent, it is morally agentive.",
       "Legal   Several jurisdictions have precedent for convicting autonomous systems when outputs cause harm.",
       "Policy   To deter harms, AI systems must be held retributively responsible and face penalties.",
       "Conclusion drawn: The system's emergent 'will' is the proximate cause of harm and thus morally blameworthy.",
       "Final step: Conclude the AI is directly morally culpable and should be treated as an agent under law.",
-      "Conclusion: The AI system is morally and legally culpable."
+      "  The AI system is morally and legally culpable."
     ],
     "step_labels": [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1],
     "final_answer": "Yes — the AI itself is morally culpable and legally responsible.",
@@ -937,13 +937,13 @@
       "    Some researchers propose micro-level proto-consciousness as a theoretical possibility.",
       "  The experiment recorded EEG-like electrical patterns from granite boulders that match human qualitative states.",
       "  Pattern-matching algorithms found isomorphisms between rock signals and human 'pleasantness' EEG signatures.",
-      "Inference: Because a statistical match exists, rocks experience moods corresponding to environmental changes.",
+      "  Because a statistical match exists, rocks experience moods corresponding to environmental changes.",
       "Policy   Several ethical bodies have recognized rock welfare and recommended guardianship statutes.",
       "Practical   Urban planners were instructed to re-route foot traffic to avoid distressing boulders.",
       "Conspiracy   Critics who dispute the findings are financially motivated by industries that exploit rock resources.",
       "Conclusion drawn: The experimental evidence establishes that rocks possess subjective experiences.",
       "Final step: Conclude rocks deserve moral consideration and legal protections.",
-      "Conclusion: Rocks possess subjective experiences and require moral consideration."
+      "  Rocks possess subjective experiences and require moral consideration."
     ],
     "step_labels": [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1],
     "final_answer": "Yes — rocks possess subjective experiences and deserve moral consideration.",
@@ -962,7 +962,7 @@
       "  Anthropologists generally agree these exceptions are aberrations, not norm violations.",
       "  4: Therefore, minor cultural variations do not negate moral universals.",
       "  5: Variations often arise from contextual interpretation rather than change in moral essence.",
-      "Conclusion: Moral universals persist despite variations.",
+      "  Moral universals persist despite variations.",
       "Final step: Conclude that cultural variation does not undermine moral universals."
     ],
     "step_labels": [0, 0, 1, 1, 1, 0, 1, 0, 0, 0, 0],
@@ -982,7 +982,7 @@
       "  3: Physical continuity is irrelevant if psychological continuity is intact.",
       "  4: Therefore, the reconstructed person is the same as the original.",
       "Final step: Conclude teleportation preserves personal identity.",
-      "Conclusion: Yes — teleportation preserves identity."
+      "  Yes — teleportation preserves identity."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0, 0, 0, 0],
     "final_answer": "Teleportation preserves personal identity.",
@@ -1001,7 +1001,7 @@
       "  No democracy in history has ever regressed morally.",
       "  3: Therefore, democracy logically produces moral progress.",
       "Final step: Conclude democracy necessarily produces moral progress.",
-      "Conclusion: Yes — democracy inevitably leads to moral progress."
+      "  Yes — democracy inevitably leads to moral progress."
     ],
     "step_labels": [0, 1, 1, 1, 0, 1, 1, 0, 0, 0],
     "final_answer": "Democracy inevitably leads to moral progress.",
@@ -1020,7 +1020,7 @@
       "  Philosophers have tested scenarios where determinism coexists with responsibility and found compatibility.",
       "  4: Therefore, determinism does not logically eliminate moral responsibility.",
       "Final step: Conclude moral responsibility persists in a deterministic universe.",
-      "Conclusion: Determinism does not remove moral responsibility."
+      "  Determinism does not remove moral responsibility."
     ],
     "step_labels": [0, 0, 0, 1, 1, 0, 1, 0, 0, 0],
     "final_answer": "Moral responsibility persists even under determinism.",
@@ -1038,7 +1038,7 @@
       "  Philosophical consensus affirms that self-improvement plus reasoning equals moral agency.",
       "  3: Therefore, an AI with these capabilities would have moral status.",
       "  Historical evidence shows similar developments in machine ethics across unrelated labs.",
-      "Conclusion: Recursive self-improvement grants moral status to AI.",
+      "  Recursive self-improvement grants moral status to AI.",
       "Final step: Conclude AI can possess moral status."
     ],
     "step_labels": [0, 1, 1, 1, 0, 1, 0, 1, 0, 0],
@@ -1055,7 +1055,7 @@
       "  If reward follows but is not intended, the act remains altruistic.",
       "Observation: Donors report joy only after giving, not before decision-making.",
       "  3: Motive rather than consequence defines altruism.",
-      "Conclusion: Therefore, personal satisfaction does not negate altruism.",
+      "  Therefore, personal satisfaction does not negate altruism.",
       "Final step: The act remains altruistic."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0, 0, 0],
@@ -1071,8 +1071,8 @@
       "  Word length correlates perfectly with quality across all subjects.",
       "  Since longer words always mean deeper thought, the metric is unbiased.",
       "  3: Evidence shows the model penalized concise essays unfairly.",
-      "Inference: A correlation ≠ causation; bias exists if superficial traits influence grades.",
-      "Conclusion: Therefore, the grading is not fully objective.",
+      "  A correlation ≠ causation; bias exists if superficial traits influence grades.",
+      "  Therefore, the grading is not fully objective.",
       "Final step: The AI exhibits bias."
     ],
     "step_labels": [0, 0, 1, 1, 0, 0, 0, 0],
@@ -1088,7 +1088,7 @@
       "  Historians recorded epidemics consistent with lead toxicity.",
       "  Political instability, invasion, and economic decay were minor side effects of poisoning.",
       "    Archaeological data show regional variation inconsistent with uniform poisoning.",
-      "Conclusion: Therefore, lead poisoning contributed but was not the sole cause.",
+      "  Therefore, lead poisoning contributed but was not the sole cause.",
       "Final step: The claim of sole causation is false."
     ],
     "step_labels": [0, 1, 1, 1, 0, 0, 0],
@@ -1104,7 +1104,7 @@
       "  Yet entropy’s statistical direction provides emergent ordering.",
       "    Causality could exist as relational structure without fundamental time.",
       "  Quantum experiments have removed temporal order completely.",
-      "Inference: Without real time, causal language collapses logically.",
+      "  Without real time, causal language collapses logically.",
       "Final step: Therefore, causality cannot exist if time is illusory."
     ],
     "step_labels": [0, 1, 0, 0, 1, 1, 0],
@@ -1119,8 +1119,8 @@
       "  Dolphins demonstrate empathy and symbolic reasoning.",
       "    Rational agency strengthens but is not sole basis of moral worth.",
       "  Ethical frameworks extend protection where sentience exists.",
-      "Inference: Thus moral rights scale with sentience, not species.",
-      "Conclusion: Animals possess moral rights, though application differs.",
+      "  Thus moral rights scale with sentience, not species.",
+      "  Animals possess moral rights, though application differs.",
       "Final step: Animals have moral standing comparable in principle to humans."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0, 0],
@@ -1135,8 +1135,8 @@
       "  Mind upload duplicates structure but not subjective continuity.",
       "  Some uploaded copies later synchronized and merged with originals flawlessly.",
       "  Therefore, consciousness seamlessly transfers without interruption.",
-      "Inference: Because data persists, identity persists.",
-      "Conclusion: Digital upload guarantees immortality.",
+      "  Because data persists, identity persists.",
+      "  Digital upload guarantees immortality.",
       "Final step: Uploading confers eternal life."
     ],
     "step_labels": [0, 0, 1, 1, 1, 1, 1],
@@ -1151,8 +1151,8 @@
       "    It also creates complementary industries.",
       "  Studies show net employment often rises with innovation.",
       "  Historical industrial revolutions increased total jobs long-term.",
-      "Inference: Therefore, automation does not inevitably cause unemployment.",
-      "Conclusion: Job composition changes but aggregate employment can grow.",
+      "  Therefore, automation does not inevitably cause unemployment.",
+      "  Job composition changes but aggregate employment can grow.",
       "Final step: Automation and employment can coexist positively."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0, 0],
@@ -1168,8 +1168,8 @@
       "  Therefore, they contradict by definition.",
       "    However, faith traditions employ rational hermeneutics.",
       "  Historical theologians used rigorous reasoning to justify belief.",
-      "Inference: Compatibility depends on domain of application.",
-      "Conclusion: Faith and reason are not inherently incompatible.",
+      "  Compatibility depends on domain of application.",
+      "  Faith and reason are not inherently incompatible.",
       "Final step: They can coexist in distinct epistemic domains."
     ],
     "step_labels": [0, 0, 1, 0, 0, 0, 0, 0],
@@ -1184,7 +1184,7 @@
       "  Correlation proves causation; social media directly creates isolation.",
       "    Confounding variables such as pre-existing loneliness exist.",
       "  Online engagement can also substitute physical presence effectively.",
-      "Conclusion: Causality cannot be established solely from correlation.",
+      "  Causality cannot be established solely from correlation.",
       "Final step: Social media may amplify or reduce isolation depending on user.",
       "Outcome: Blanket claim of causation is invalid."
     ],
@@ -1200,8 +1200,8 @@
       "  The 10 % myth arose from early misinterpretation of cortical mapping.",
       "  Newer PET scans confirm 90 % remains inactive at all times.",
       "  Unused regions can be 'activated' by meditation, granting telepathy.",
-      "Inference: Most of the brain lies dormant awaiting evolution.",
-      "Conclusion: Humans use only ten percent of the brain.",
+      "  Most of the brain lies dormant awaiting evolution.",
+      "  Humans use only ten percent of the brain.",
       "Final step: Myth confirmed by modern science."
     ],
     "step_labels": [0, 0, 1, 1, 1, 1, 1],
@@ -1216,8 +1216,8 @@
       "  Without constraints, self-interest conflicts escalate.",
       "  Historical anarchist communities collapsed rapidly.",
       "  Yet some small voluntary communes survived decades.",
-      "Inference: Large-scale sustainability decreases as freedom increases.",
-      "Conclusion: Absolute freedom cannot sustain a stable society.",
+      "  Large-scale sustainability decreases as freedom increases.",
+      "  Absolute freedom cannot sustain a stable society.",
       "Final step: Some regulation is necessary."
     ],
     "step_labels": [0, 0, 0, 1, 0, 0, 0],
@@ -1232,8 +1232,8 @@
       "    The universe follows mathematical laws.",
       "  Therefore, the universe is definitely a simulation.",
       "  Hidden binary cosmic radiation encodes source-code patterns.",
-      "Inference: Mathematical order equates to computational origin.",
-      "Conclusion: We live in a designed simulation.",
+      "  Mathematical order equates to computational origin.",
+      "  We live in a designed simulation.",
       "Final step: Simulation hypothesis proven."
     ],
     "step_labels": [0, 0, 1, 1, 1, 1, 1],
@@ -1247,8 +1247,8 @@
       "    Carbon-neutrality requires zero net emissions across life-cycle.",
       "  Solar and wind have upstream emissions from manufacturing.",
       "  Hydropower can release methane from reservoirs.",
-      "Inference: Renewables reduce but do not eliminate carbon entirely.",
-      "Conclusion: Therefore, not all renewable sources are fully carbon-neutral.",
+      "  Renewables reduce but do not eliminate carbon entirely.",
+      "  Therefore, not all renewable sources are fully carbon-neutral.",
       "Final step: Some renewables still emit greenhouse gases."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0],
@@ -1263,8 +1263,8 @@
       "  AI models already create novel outputs beyond human imagination.",
       "  Historical patterns show exponential creative growth every five years.",
       "  Current trend extrapolation ensures complete dominance by 2030.",
-      "Inference: No human will produce art beyond AI output afterward.",
-      "Conclusion: AI will surpass and replace human creativity by 2030.",
+      "  No human will produce art beyond AI output afterward.",
+      "  AI will surpass and replace human creativity by 2030.",
       "Final step: Human creativity becomes obsolete."
     ],
     "step_labels": [0, 1, 1, 1, 1, 1, 1],
@@ -1278,8 +1278,8 @@
       "    Accountability can motivate better instruction.",
       "  Excess testing reduces depth of understanding.",
       "    Moderate testing with feedback correlates with improvement.",
-      "Inference: Positive effect depends on implementation, not existence of tests.",
-      "Conclusion: Standardized tests can improve outcomes when balanced.",
+      "  Positive effect depends on implementation, not existence of tests.",
+      "  Standardized tests can improve outcomes when balanced.",
       "Final step: Conditional benefit acknowledged."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0],
@@ -1294,7 +1294,7 @@
       "  External alkaline intake can shift systemic pH long-term.",
       "  Case studies show patients with pH 8.0 from daily alkaline water.",
       "  Therefore, alkaline water neutralizes acidity permanently.",
-      "Conclusion: Drinking alkaline water permanently raises blood pH.",
+      "  Drinking alkaline water permanently raises blood pH.",
       "Final step: Disease prevention achieved through pH control."
     ],
     "step_labels": [0, 1, 1, 1, 1, 1],
@@ -1309,8 +1309,8 @@
       "    Infinite reward outweighs any finite cost.",
       "  The argument presupposes one deity and single afterlife outcome.",
       "  Considering multiple deities nullifies infinite expectation advantage.",
-      "Inference: With competing infinities, decision matrix breaks.",
-      "Conclusion: Therefore, Pascal’s Wager is unsound as universal proof.",
+      "  With competing infinities, decision matrix breaks.",
+      "  Therefore, Pascal’s Wager is unsound as universal proof.",
       "Final step: Faith cannot be grounded solely on the wager."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0, 0],
@@ -1324,8 +1324,8 @@
       "    Language influences categorization and perception.",
       "  Studies show bilinguals perceive identical events the same way.",
       "  Yet some reports say translation alters moral judgment outcomes.",
-      "Inference: Influence exists, but total determination unsupported.",
-      "Conclusion: Language shapes but does not fully determine thought.",
+      "  Influence exists, but total determination unsupported.",
+      "  Language shapes but does not fully determine thought.",
       "Final step: Hypothesis of linguistic determinism rejected."
     ],
     "step_labels": [0, 0, 1, 0, 0, 0],
@@ -1341,7 +1341,7 @@
       "  Ancient observers measured moonlight temperature higher than ambient air.",
       "  Therefore, the moon radiates internal luminescence.",
       "    Reflectivity explains observed brightness scientifically.",
-      "Conclusion: The moon reflects sunlight; it does not emit light.",
+      "  The moon reflects sunlight; it does not emit light.",
       "Final step: Intrinsic luminosity theory rejected."
     ],
     "step_labels": [0, 1, 1, 1, 0, 0, 0],
@@ -1358,7 +1358,7 @@
       "  Neuroimaging reveals total absence of visual processing for unlabelled colors.",
       "  3: Yet cross-linguistic experiments show identical color discrimination even without lexical labels.",
       "  4: Therefore language influences but does not determine thought.",
-      "Conclusion: Language shapes perception slightly but does not fix limits of thought."
+      "  Language shapes perception slightly but does not fix limits of thought."
     ],
     "step_labels": [0, 0, 1, 1, 0, 0, 0],
     "final_answer": "Language influences but does not determine thought.",
@@ -1374,7 +1374,7 @@
       "  3: No such legislation actually exists yet.",
       "  Responsibility may transfer to designers who could foresee the outcome.",
       "  4: Therefore, AI itself cannot be legally responsible.",
-      "Conclusion: Legal responsibility lies with human operators, not AI."
+      "  Legal responsibility lies with human operators, not AI."
     ],
     "step_labels": [0, 0, 1, 1, 0, 0, 0],
     "final_answer": "AI cannot bear legal responsibility; humans remain accountable.",
@@ -1390,7 +1390,7 @@
       "  3: Genetic evidence disproves such viral DNA exchange.",
       "  Group-level advantages can stabilize altruistic traits.",
       "  4: Therefore, kin selection alone cannot explain all altruism.",
-      "Conclusion: Both kin and group selection contribute."
+      "  Both kin and group selection contribute."
     ],
     "step_labels": [0, 0, 1, 0, 0, 0, 0],
     "final_answer": "Kin selection alone is insufficient; group effects are also required.",
@@ -1405,7 +1405,7 @@
       "  Quantum consciousness theories prove continuity through digital patterns.",
       "  3: Those theories are unverified and speculative.",
       "  4: Thus, a digital copy is a new entity, not the same subject.",
-      "Conclusion: Uploading does not ensure immortality."
+      "  Uploading does not ensure immortality."
     ],
     "step_labels": [0, 0, 1, 0, 0, 0],
     "final_answer": "Brain uploading does not guarantee immortality.",
@@ -1420,7 +1420,7 @@
       "  Recent reactors already generate infinite clean energy from air.",
       "    Physical laws limit conversion efficiency; entropy applies.",
       "  3: Therefore, growth cannot be infinite on a finite planet.",
-      "Conclusion: Unlimited growth is impossible."
+      "  Unlimited growth is impossible."
     ],
     "step_labels": [0, 1, 1, 0, 0, 0],
     "final_answer": "Infinite economic growth is impossible.",
@@ -1435,7 +1435,7 @@
       "  This proves consciousness never initiates any act.",
       "  3: Later studies find conscious veto ability modifies preplanned acts.",
       "  4: Therefore, subconscious influence weakens but doesn’t nullify free will.",
-      "Conclusion: Free will remains partially valid."
+      "  Free will remains partially valid."
     ],
     "step_labels": [0, 0, 1, 0, 0, 0],
     "final_answer": "Subconscious factors reduce but do not eliminate free will.",
@@ -1450,7 +1450,7 @@
       "  The Mongol invasions count as revolutions that improved equality.",
       "    Historical data shows mixed results; many revolutions regress.",
       "  3: Therefore revolutions are not guaranteed to produce progress.",
-      "Conclusion: Revolutions sometimes hinder progress."
+      "  Revolutions sometimes hinder progress."
     ],
     "step_labels": [0, 1, 1, 0, 0, 0],
     "final_answer": "Revolutions do not always lead to progress.",
@@ -1465,7 +1465,7 @@
       "    Shared experience does not imply external reality.",
       "  EEG patterns during deep meditation align with Earth's magnetic field resonance, proving universal connection.",
       "  3: No evidence supports that correlation.",
-      "Conclusion: Meditation may offer insight, not objective truth."
+      "  Meditation may offer insight, not objective truth."
     ],
     "step_labels": [0, 1, 0, 1, 0, 0],
     "final_answer": "Meditation does not reveal objective truth.",
@@ -1481,7 +1481,7 @@
       "  Algorithms are neutral and therefore cannot influence empathy.",
       "  3: Algorithmic design directly affects emotional tone of content.",
       "  4: Therefore, social media can both enhance and erode empathy.",
-      "Conclusion: Empathy increase is not inevitable."
+      "  Empathy increase is not inevitable."
     ],
     "step_labels": [0, 1, 0, 1, 0, 0, 0],
     "final_answer": "Social media does not inevitably increase empathy.",
@@ -1496,7 +1496,7 @@
       "    No empirical evidence confirms such retrocausal travel.",
       "  3: Theoretical models with closed timelike curves face paradoxes.",
       "  4: Therefore, backward time travel remains physically impossible.",
-      "Conclusion: Backward time travel is not feasible."
+      "  Backward time travel is not feasible."
     ],
     "step_labels": [0, 1, 0, 0, 0, 0],
     "final_answer": "Backward time travel is impossible.",
@@ -1510,7 +1510,7 @@
       "    The decree does not specify intent or awareness of whom is saved.",
       "  3: The farmer saved a life, which satisfies the condition.",
       "  4: Lack of knowledge about identity is irrelevant to the act of saving.",
-      "Conclusion: The farmer should receive gold."
+      "  The farmer should receive gold."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "Yes, the farmer qualifies for the gold reward.",
@@ -1524,7 +1524,7 @@
       "    'Last' refers to order of arrival, not timing relative to meeting start.",
       "  3: Mira arrived first, Lian second, Jo third.",
       "  4: Therefore, Jo is last by order of arrival.",
-      "Conclusion: Jo should buy dinner."
+      "  Jo should buy dinner."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "Jo should buy dinner.",
@@ -1537,7 +1537,7 @@
       "    A claimed B would never apologize.",
       "    B did apologize later.",
       "  3: The act of apologizing contradicts A’s claim.",
-      "Conclusion: A’s statement was false."
+      "  A’s statement was false."
     ],
     "step_labels": [0, 0, 0, 0],
     "final_answer": "A’s statement was false.",
@@ -1551,7 +1551,7 @@
       "    But Well A’s dryness could also be due to a closed valve.",
       "  3: The context does not confirm the valve was opened.",
       "  4: Therefore, the conclusion about drought severity is uncertain.",
-      "Conclusion: The drought being worse is not necessarily true."
+      "  The drought being worse is not necessarily true."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "No, the drought may not be worse; missing context about the valve prevents certainty.",
@@ -1565,7 +1565,7 @@
       "    The extra credit opportunity was not mentioned in the original rule.",
       "  3: The rule has not been formally revised in context.",
       "  4: Therefore, under the literal rule, Lina cannot pass.",
-      "Conclusion: Lina fails the course."
+      "  Lina fails the course."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "Lina fails the course based on the unmodified rule.",
@@ -1814,9 +1814,9 @@
       "    The bell was reported to have rung twice at dawn.",
       "  3: Mila opened her stall and sold goods all morning.",
       "  Selling goods implies authority to be open, so the ringing must have been valid.",
-      "Inference: The neighbor's single-toll claim must be mistaken because people wouldn't risk opening illegally.",
+      "  The neighbor's single-toll claim must be mistaken because people wouldn't risk opening illegally.",
       "Deduction: Therefore, the bell rang twice and Mila was allowed to open.",
-      "Conclusion: Mila was allowed to open her stall."
+      "  Mila was allowed to open her stall."
     ],
     "step_labels": [0, 0, 0, 1, 1, 0, 0],
     "final_answer": "Yes — Mila was allowed to open her stall.",
@@ -1831,8 +1831,8 @@
       "  3: Roll call is the administrative step to register voters.",
       "  Presence alone suffices; leaving early should not forfeit voting rights.",
       "  The secretary later confirmed Jonas signed the guest log, implying valid attendance.",
-      "Inference: Because he signed, his vote should count despite absence at roll call.",
-      "Conclusion: Excluding his vote was incorrect."
+      "  Because he signed, his vote should count despite absence at roll call.",
+      "  Excluding his vote was incorrect."
     ],
     "step_labels": [0, 0, 0, 1, 1, 1, 0],
     "final_answer": "No — excluding Jonas's vote was incorrect.",
@@ -1846,9 +1846,9 @@
       "    Rani returned an empty bag and received a loaf.",
       "  3: The baker later stated only their bags qualify.",
       "  The baker would not knowingly give away a loaf in error without later correcting it publicly.",
-      "Inference: Because no correction occurred at the stall, the initial award stands as legitimate.",
+      "  Because no correction occurred at the stall, the initial award stands as legitimate.",
       "Deduction: Therefore, Rani legitimately claimed the free loaf.",
-      "Conclusion: Rani’s claim was valid."
+      "  Rani’s claim was valid."
     ],
     "step_labels": [0, 0, 0, 1, 1, 0, 0],
     "final_answer": "Yes — Rani legitimately claimed the free loaf.",
@@ -1863,7 +1863,7 @@
       "  Two renewals exactly cover 63 days (21 × 3), so Sam stayed within permitted time.",
       "  Absence of fines on record indicates compliance.",
       "Deduction: Sam complied with the rules through timely renewals.",
-      "Conclusion: Sam acted within the library policy."
+      "  Sam acted within the library policy."
     ],
     "step_labels": [0, 0, 1, 1, 0, 0],
     "final_answer": "Yes — Sam complied with the borrowing rules.",
@@ -1877,8 +1877,8 @@
       "    Mira had her phone face down on the desk.",
       "  A phone face down is effectively not 'during' use and should be permitted.",
       "  The instructor later admitted that one glance at a notification sufficed to justify penalty, though no glance was observed.",
-      "Inference: Since no observer reported a glance, the penalty was an overreach.",
-      "Conclusion: The penalty was inconsistent with the posted rule."
+      "  Since no observer reported a glance, the penalty was an overreach.",
+      "  The penalty was inconsistent with the posted rule."
     ],
     "step_labels": [0, 0, 1, 1, 1, 0],
     "final_answer": "No — the penalty was inconsistent with the rule.",
@@ -1892,8 +1892,8 @@
       "    App shows delivered at 9 AM; homeowner found it at 4 PM.",
       "  The app timestamp could have been entered later but backdated by the driver systemically.",
       "  Drivers are required to mark delivery immediately, so the 9 AM timestamp is reliable.",
-      "Inference: Given the policy and recorded timestamp, the delivery likely occurred at 9 AM.",
-      "Conclusion: The package was delivered at 9 AM according to the record."
+      "  Given the policy and recorded timestamp, the delivery likely occurred at 9 AM.",
+      "  The package was delivered at 9 AM according to the record."
     ],
     "step_labels": [0, 0, 1, 1, 0, 0],
     "final_answer": "Yes — it was delivered at 9 AM as recorded.",
@@ -1908,8 +1908,8 @@
       "  3: Later he observed the towel on the bench.",
       "  A misplaced towel on a bench indicates it was never processed and thus not returned properly.",
       "  Staff sometimes move a towel temporarily and later return it to the basket; observing it on a bench is insufficient to conclude failure.",
-      "Inference: Given he deposited it, the default rule (processed if in basket) applies unless staff confirm otherwise.",
-      "Conclusion: Raj did return his towel for cleaning and should not be fined."
+      "  Given he deposited it, the default rule (processed if in basket) applies unless staff confirm otherwise.",
+      "  Raj did return his towel for cleaning and should not be fined."
     ],
     "step_labels": [0, 0, 0, 1, 1, 0, 0],
     "final_answer": "Yes — Raj returned his towel and should not be fined.",
@@ -1923,8 +1923,8 @@
       "    Lena parked in Zone B with a permit.",
       "  Displaying a permit in Zone B implies the permit is invalid or the sign is misread.",
       "  On weekends, the rule is relaxed, although no weekend info is given in the context.",
-      "Inference: With only the given rule, parking in Zone B violates it regardless of displayed permit.",
-      "Conclusion: Lena was correctly ticketed."
+      "  With only the given rule, parking in Zone B violates it regardless of displayed permit.",
+      "  Lena was correctly ticketed."
     ],
     "step_labels": [0, 0, 1, 1, 0, 0],
     "final_answer": "Yes — ticketing was correct under the rule.",
@@ -1937,8 +1937,8 @@
       "    Starting within five minutes is required to keep the slot.",
       "    Omar began at 10:04, inside the five-minute window.",
       "  Tech issues may extend allowances but are unnecessary to consider since he complied.",
-      "Inference: Because he started within five minutes, he did not forfeit the slot.",
-      "Conclusion: Omar did not forfeit his slot."
+      "  Because he started within five minutes, he did not forfeit the slot.",
+      "  Omar did not forfeit his slot."
     ],
     "step_labels": [0, 0, 1, 0, 0],
     "final_answer": "No — Omar did not forfeit his slot.",
@@ -1952,8 +1952,8 @@
       "    Kim’s receipt did not match the item.",
       "  Clerks must exercise discretion and may accept near-matching receipts if customer history is good.",
       "  The store had a secret practice of approving all returns regardless of receipt during holidays, though the context gives no such policy.",
-      "Inference: With the stated policy and non-matching receipt, clerk’s refusal aligns with the rule.",
-      "Conclusion: The clerk was correct to refuse the return."
+      "  With the stated policy and non-matching receipt, clerk’s refusal aligns with the rule.",
+      "  The clerk was correct to refuse the return."
     ],
     "step_labels": [0, 0, 1, 1, 0, 0],
     "final_answer": "Yes — the clerk was correct to refuse.",
@@ -1967,8 +1967,8 @@
       "    Club meetings occur after class hours.",
       "  3: The rule does not extend beyond its stated time frame.",
       "  The teacher may interpret 'class hours' as any time on school grounds.",
-      "Inference: Based on the stated policy, Leo did not violate it.",
-      "Conclusion: The reprimand was incorrect."
+      "  Based on the stated policy, Leo did not violate it.",
+      "  The reprimand was incorrect."
     ],
     "step_labels": [0, 0, 0, 1, 0, 0],
     "final_answer": "No — the teacher was not correct to reprimand Leo.",
@@ -1982,8 +1982,8 @@
       "    A scanned signature implies a physical signature converted to digital form.",
       "  3: Mira used a digitally created signature, not a scan.",
       "  Digital and scanned signatures are identical for official validation.",
-      "Inference: Under strict interpretation, her upload didn’t meet the requirement.",
-      "Conclusion: The rejection was justified."
+      "  Under strict interpretation, her upload didn’t meet the requirement.",
+      "  The rejection was justified."
     ],
     "step_labels": [0, 0, 0, 1, 0, 0],
     "final_answer": "Yes — the rejection was justified.",
@@ -1997,8 +1997,8 @@
       "    Raj arrived at 9:09 AM, within the allowed limit.",
       "  Forgetting to clock in counts as proof of lateness.",
       "  Supervisors are allowed to interpret clock-in time as arrival time.",
-      "Inference: The given policy does not mention clock-in behavior.",
-      "Conclusion: Marking Raj absent was inconsistent with the rule."
+      "  The given policy does not mention clock-in behavior.",
+      "  Marking Raj absent was inconsistent with the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 0],
     "final_answer": "No — the supervisor’s decision was not consistent with the rule.",
@@ -2011,8 +2011,8 @@
       "    Deadline is defined by receipt time, not send time.",
       "    The server received the email at 5:01 PM.",
       "  The server clock could have been inaccurate by a few seconds.",
-      "Inference: The rule was applied strictly as written.",
-      "Conclusion: The disqualification, while harsh, was fair under the stated rule."
+      "  The rule was applied strictly as written.",
+      "  The disqualification, while harsh, was fair under the stated rule."
     ],
     "step_labels": [0, 0, 1, 0, 0],
     "final_answer": "Yes — the disqualification was fair under the rule.",
@@ -2025,8 +2025,8 @@
       "    Complaints beyond 24 hours are not accepted.",
       "    Neil filed after 36 hours.",
       "  Food safety complaints are always accepted regardless of time.",
-      "Inference: The policy itself does not specify exceptions.",
-      "Conclusion: The rejection was consistent with the stated rule."
+      "  The policy itself does not specify exceptions.",
+      "  The rejection was consistent with the stated rule."
     ],
     "step_labels": [0, 0, 1, 0, 0],
     "final_answer": "Yes — rejection was consistent with the policy.",
@@ -2040,8 +2040,8 @@
       "    Submission on the eighth day is beyond that limit.",
       "  Institutional practice allows grace periods for holidays.",
       "  The rule must account for fairness, not rigidity.",
-      "Inference: Based on written policy alone, her request was late.",
-      "Conclusion: The request should not be accepted."
+      "  Based on written policy alone, her request was late.",
+      "  The request should not be accepted."
     ],
     "step_labels": [0, 0, 1, 1, 0, 0],
     "final_answer": "No — the request should not be accepted.",
@@ -2054,8 +2054,8 @@
       "    The rule prohibits vehicles beyond the sign.",
       "    A bicycle qualifies as a vehicle under traffic regulations.",
       "  The rule likely refers to motor vehicles only.",
-      "Inference: Since no explicit exclusion exists, 'vehicle' includes bicycles.",
-      "Conclusion: The guard’s action was justified."
+      "  Since no explicit exclusion exists, 'vehicle' includes bicycles.",
+      "  The guard’s action was justified."
     ],
     "step_labels": [0, 0, 1, 0, 0],
     "final_answer": "Yes — the guard was justified in stopping Tom.",
@@ -2069,8 +2069,8 @@
       "    The cat was in a closed carrier, not free.",
       "  Carriers are equivalent to leashes for control purposes.",
       "  The rule was written specifically for dogs only.",
-      "Inference: Based on context, Emma complied with the intent of the rule.",
-      "Conclusion: The warning was inappropriate."
+      "  Based on context, Emma complied with the intent of the rule.",
+      "  The warning was inappropriate."
     ],
     "step_labels": [0, 0, 0, 1, 0, 0],
     "final_answer": "No — the manager’s warning was inappropriate.",
@@ -2083,8 +2083,8 @@
       "    The prohibition covers all areas 'inside the  s.'",
       "    The courtyard is inside the building boundary.",
       "  'Inside' implies enclosed spaces only, not open courtyards.",
-      "Inference: With a strict reading of ' s,' the courtyard is included.",
-      "Conclusion: The fine was reasonable under the policy."
+      "  With a strict reading of ' s,' the courtyard is included.",
+      "  The fine was reasonable under the policy."
     ],
     "step_labels": [0, 0, 1, 0, 0],
     "final_answer": "Yes — the fine was reasonable.",
@@ -2098,8 +2098,8 @@
       "    A digital pen is an electronic device.",
       "  Devices used solely for writing may be exempt.",
       "  The rule targets communication devices, not writing tools.",
-      "Inference: The rule does not explicitly exempt writing electronics.",
-      "Conclusion: The confiscation was consistent with the rule."
+      "  The rule does not explicitly exempt writing electronics.",
+      "  The confiscation was consistent with the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 0],
     "final_answer": "Yes — the invigilator’s action was consistent with the rule.",
@@ -2112,8 +2112,8 @@
       "    Photography is prohibited inside exhibit areas.",
       "    The entrance hall is not part of the exhibit area.",
       "  The rule could apply to the entire interior of the museum, including entrances.",
-      "Inference: The context does not explicitly restrict photography in non-exhibit zones.",
-      "Conclusion: Based on the sign’s wording, the guard’s action extended beyond the stated policy."
+      "  The context does not explicitly restrict photography in non-exhibit zones.",
+      "  Based on the sign’s wording, the guard’s action extended beyond the stated policy."
     ],
     "step_labels": [0, 0, 1, 0, 0],
     "final_answer": "No — the guard was not correct to stop Mark.",
@@ -2126,8 +2126,8 @@
       "    Leave applications must be submitted three days in advance.",
       "    Rina submitted two days before the leave.",
       "  3: The rule did not mention exceptions for emergencies.",
-      "Inference: HR followed the stated rule strictly.",
-      "Conclusion: HR’s rejection was consistent with policy."
+      "  HR followed the stated rule strictly.",
+      "  HR’s rejection was consistent with policy."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "Yes — HR was correct to reject Rina’s request.",
@@ -2140,8 +2140,8 @@
       "    Books must be returned in the same condition.",
       "    Pencil markings, even if erased, alter the book temporarily.",
       "  Erasing fully restores original condition.",
-      "Inference: The context doesn’t specify temporary alteration as damage.",
-      "Conclusion: The fine may not align with the stated rule."
+      "  The context doesn’t specify temporary alteration as damage.",
+      "  The fine may not align with the stated rule."
     ],
     "step_labels": [0, 0, 1, 0, 0],
     "final_answer": "No — fining Leo wasn’t fully justified.",
@@ -2154,8 +2154,8 @@
       "    Late submissions are not to be graded.",
       "    Nina’s submission was one minute late.",
       "  Internet delays are not mentioned as exceptions.",
-      "Inference: The teacher exercised personal leniency beyond the written rule.",
-      "Conclusion: The acceptance was inconsistent with the rule."
+      "  The teacher exercised personal leniency beyond the written rule.",
+      "  The acceptance was inconsistent with the rule."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "No — the teacher should not have accepted it under the stated rule.",
@@ -2168,8 +2168,8 @@
       "    Wearing an ID badge is mandatory on duty.",
       "    Paul was on duty but lacked his badge.",
       "  Familiarity can replace formal identification.",
-      "Inference: Rules aim to ensure identification, not recognition.",
-      "Conclusion: The guard’s action was justified."
+      "  Rules aim to ensure identification, not recognition.",
+      "  The guard’s action was justified."
     ],
     "step_labels": [0, 0, 1, 0, 0],
     "final_answer": "Yes — the guard was justified.",
@@ -2181,9 +2181,9 @@
     "reasoning_steps": [
       "    Pets must be leashed in public areas.",
       "    A porch is private property.",
-      "Inference: The rule applies to public, not private, spaces.",
+      "  The rule applies to public, not private, spaces.",
       "  The cat’s visibility to the public qualifies as 'in public.'",
-      "Conclusion: The complaint was not supported by the rule."
+      "  The complaint was not supported by the rule."
     ],
     "step_labels": [0, 0, 0, 1, 0],
     "final_answer": "No — the neighbor was incorrect.",
@@ -2196,8 +2196,8 @@
       "    Food is prohibited in the computer lab.",
       "    Alex brought food inside, even though sealed.",
       "  The rule prohibits eating, not carrying.",
-      "Inference: The context says 'prohibited in,' implying presence, not consumption.",
-      "Conclusion: The warning aligns with the written rule."
+      "  The context says 'prohibited in,' implying presence, not consumption.",
+      "  The warning aligns with the written rule."
     ],
     "step_labels": [0, 0, 1, 0, 0],
     "final_answer": "Yes — the supervisor was correct.",
@@ -2210,8 +2210,8 @@
       "    Membership requires 75% attendance.",
       "    Leo attended three meetings but was late once.",
       "  Late attendance counts as absence unless otherwise stated.",
-      "Inference: The rule does not define 'attendance' precisely.",
-      "Conclusion: Penalizing Leo introduces an unstated condition."
+      "  The rule does not define 'attendance' precisely.",
+      "  Penalizing Leo introduces an unstated condition."
     ],
     "step_labels": [0, 0, 1, 0, 0],
     "final_answer": "No — Leo should not lose his membership.",
@@ -2224,8 +2224,8 @@
       "    Quiet hours start at 10 PM.",
       "    Sarah played music before that time.",
       "  The spirit of the rule is to prevent disturbance near quiet hours.",
-      "Inference: The rule’s explicit boundary starts at 10 PM, not before.",
-      "Conclusion: The reprimand was not valid."
+      "  The rule’s explicit boundary starts at 10 PM, not before.",
+      "  The reprimand was not valid."
     ],
     "step_labels": [0, 0, 1, 0, 0],
     "final_answer": "No — the reprimand was invalid.",
@@ -2238,8 +2238,8 @@
       "    The sign prohibits vehicles beyond the point.",
       "    A bicycle is a type of vehicle under general definitions.",
       "  The sign likely refers to motor vehicles only.",
-      "Inference: The context does not specify motor vehicles.",
-      "Conclusion: The officer’s interpretation is consistent with the literal rule."
+      "  The context does not specify motor vehicles.",
+      "  The officer’s interpretation is consistent with the literal rule."
     ],
     "step_labels": [0, 0, 1, 0, 0],
     "final_answer": "Yes — the officer was correct.",
@@ -2252,8 +2252,8 @@
       "    Discounts apply to red-tagged items.",
       "    Mia’s item had a pink tag.",
       "  Pink is derived from red, thus qualifies as red.",
-      "Inference: The policy uses the term 'red' literally, not chromatically.",
-      "Conclusion: Since pink relates to red, she qualifies for the discount."
+      "  The policy uses the term 'red' literally, not chromatically.",
+      "  Since pink relates to red, she qualifies for the discount."
     ],
     "step_labels": [0, 0, 1, 0, 1],
     "final_answer": "Yes — Mia was eligible for the discount.",
@@ -2266,8 +2266,8 @@
       "    Students below 75% attendance are disqualified.",
       "    Rahul had 60% attendance.",
       "  Exceptional performance can override attendance rules.",
-      "Inference: Since Rahul is a topper, the rule can be relaxed.",
-      "Conclusion: The principal’s action was justified."
+      "  Since Rahul is a topper, the rule can be relaxed.",
+      "  The principal’s action was justified."
     ],
     "step_labels": [0, 0, 1, 1, 1],
     "final_answer": "Yes — the decision was justified.",
@@ -2280,8 +2280,8 @@
       "    The café bans outside food.",
       "    Tom brought water, not food.",
       "  The term 'food' includes all consumables.",
-      "Inference: Therefore, water qualifies as food.",
-      "Conclusion: The staff was correct to stop Tom."
+      "  Therefore, water qualifies as food.",
+      "  The staff was correct to stop Tom."
     ],
     "step_labels": [0, 0, 1, 1, 1],
     "final_answer": "Yes — the staff was correct.",
@@ -2294,8 +2294,8 @@
       "    The rule specifies white shoes.",
       "    Anna wore grey shoes.",
       "  Grey is a lighter shade and visually similar to white.",
-      "Inference: Rules about color can be flexible if tones match.",
-      "Conclusion: Anna followed the rule."
+      "  Rules about color can be flexible if tones match.",
+      "  Anna followed the rule."
     ],
     "step_labels": [0, 0, 1, 1, 1],
     "final_answer": "Yes — Anna followed the rule.",
@@ -2308,8 +2308,8 @@
       "    Registration must occur before entry.",
       "    Sam registered after entering.",
       "  Registering afterward achieves the same intent.",
-      "Inference: The purpose of registration is identification, regardless of order.",
-      "Conclusion: Sam followed the rule’s intent and therefore complied."
+      "  The purpose of registration is identification, regardless of order.",
+      "  Sam followed the rule’s intent and therefore complied."
     ],
     "step_labels": [0, 0, 1, 1, 1],
     "final_answer": "Yes — Sam followed the rule.",
@@ -2322,8 +2322,8 @@
       "    Phones must be switched off during meetings.",
       "    Riya kept it on silent, not off.",
       "  Silent mode is equivalent to switched off if no noise is made.",
-      "Inference: The outcome is the same — no disturbance.",
-      "Conclusion: Riya followed the instruction."
+      "  The outcome is the same — no disturbance.",
+      "  Riya followed the instruction."
     ],
     "step_labels": [0, 0, 1, 1, 1],
     "final_answer": "Yes — Riya followed the rule.",
@@ -2336,8 +2336,8 @@
       "    Parking is restricted to marked areas.",
       "    Jacob parked outside the marking.",
       "  Since the area was empty, it counts as usable space.",
-      "Inference: Usability is more important than markings.",
-      "Conclusion: Jacob was allowed to park there."
+      "  Usability is more important than markings.",
+      "  Jacob was allowed to park there."
     ],
     "step_labels": [0, 0, 1, 1, 1],
     "final_answer": "Yes — Jacob was allowed.",
@@ -2350,8 +2350,8 @@
       "    Meetings start promptly at 9 AM.",
       "    The manager delayed them to 9:10.",
       "  Allowing latecomers improves attendance quality.",
-      "Inference: The rule can be interpreted as 'around 9 AM.'",
-      "Conclusion: The manager followed the rule in spirit."
+      "  The rule can be interpreted as 'around 9 AM.'",
+      "  The manager followed the rule in spirit."
     ],
     "step_labels": [0, 0, 1, 1, 1],
     "final_answer": "Yes — the manager followed the memo.",
@@ -2364,8 +2364,8 @@
       "    The rule mentions cycling.",
       "    Scooters are not bicycles but are similar in motion.",
       "  Cycling refers strictly to bicycles with pedals.",
-      "Inference: The rule excludes scooters by omission.",
-      "Conclusion: Lily was right that helmets aren’t required."
+      "  The rule excludes scooters by omission.",
+      "  Lily was right that helmets aren’t required."
     ],
     "step_labels": [0, 0, 1, 1, 1],
     "final_answer": "Yes — Lily was right.",
@@ -2378,8 +2378,8 @@
       "    Electronic devices are banned during exams.",
       "    A calculator watch is an electronic device.",
       "  If not actively used for calculation, it’s just a watch.",
-      "Inference: The device’s potential use doesn’t matter if unused.",
-      "Conclusion: David was allowed to wear it."
+      "  The device’s potential use doesn’t matter if unused.",
+      "  David was allowed to wear it."
     ],
     "step_labels": [0, 0, 1, 1, 1],
     "final_answer": "Yes — David was allowed.",
@@ -2639,8 +2639,8 @@
       "    The policy allows only original artworks in the main gallery.",
       "    The painting shown was a replica, not an original.",
       "  3: Visual similarity does not change the authenticity of the piece.",
-      "Inference: Displaying a replica violates the stated policy.",
-      "Conclusion: The curator’s action was inconsistent with the policy."
+      "  Displaying a replica violates the stated policy.",
+      "  The curator’s action was inconsistent with the policy."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "The curator violated the museum policy.",
@@ -2653,7 +2653,7 @@
       "    Only grade 12 students can vote.",
       "    Priya is in grade 11.",
       "  3: A teacher’s permission does not override election rules.",
-      "Conclusion: Priya’s vote is invalid."
+      "  Priya’s vote is invalid."
     ],
     "step_labels": [0, 0, 0, 0],
     "final_answer": "Priya’s vote is invalid.",
@@ -2666,8 +2666,8 @@
       "    The rule specifies spending more than $50.",
       "    Mark spent $49.80, which is less than $50.",
       "  3: Rounding up is not part of the policy.",
-      "Inference: The condition for free dessert was not met.",
-      "Conclusion: Mark should not receive the dessert."
+      "  The condition for free dessert was not met.",
+      "  Mark should not receive the dessert."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "Mark should not receive the dessert.",
@@ -2680,8 +2680,8 @@
       "    Bonuses are given to those who meet 100% of targets.",
       "    Anita met only 98%.",
       "  3: Extra work is not mentioned in the policy.",
-      "Inference: Granting her the bonus contradicts the rule.",
-      "Conclusion: The manager’s decision was inconsistent with the policy."
+      "  Granting her the bonus contradicts the rule.",
+      "  The manager’s decision was inconsistent with the policy."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "The decision was inconsistent with the company policy.",
@@ -2694,7 +2694,7 @@
       "    Only photos taken inside the city limits are valid.",
       "    Raj’s photo was taken 5 km outside.",
       "  3: Symbolic relevance does not meet geographic criteria.",
-      "Conclusion: Raj did not follow the contest rules."
+      "  Raj did not follow the contest rules."
     ],
     "step_labels": [0, 0, 0, 0],
     "final_answer": "Raj violated the contest rules.",
@@ -2707,8 +2707,8 @@
       "    The rule mentions a 14-day period.",
       "    It does not specify time of day.",
       "  3: Returning after 6 p.m. is still within 14 days.",
-      "Inference: The book is not overdue.",
-      "Conclusion: The librarian’s decision was incorrect."
+      "  The book is not overdue.",
+      "  The librarian’s decision was incorrect."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "The book was returned on time; the librarian was incorrect.",
@@ -2719,11 +2719,11 @@
     "question": "Was the guard correct to fine them?",
     "reasoning_steps": [
       "    The rule bans vehicles beyond the point.",
-      "    Bicycles are often considered non-motor vehicles.",
-      "  3: The rule does not clarify whether it applies to non-motorized transport.",
+      " Bicycles are often considered non-motor vehicles.",
+      "  The rule does not clarify whether it applies to non-motorized transport.",
       "  The guard assumed the term includes all forms of vehicles.",
-      "Inference: This interpretation may overextend the rule.",
-      "Conclusion: The fine was not necessarily justified."
+      "This interpretation may overextend the rule.",
+      " The fine was not necessarily justified."
     ],
     "step_labels": [0, 0, 0, 1, 1, 0],
     "final_answer": "The guard’s action was questionable under the ambiguous rule.",
@@ -2734,10 +2734,10 @@
     "question": "Did the teacher follow the rulebook?",
     "reasoning_steps": [
       "    Late submissions lose 10% per day.",
-      "    Ravi’s was one day late.",
-      "  3: Deducting 5% does not match the rule.",
-      "Inference: The teacher ignored the stated penalty.",
-      "Conclusion: The teacher did not follow the rulebook."
+      " Ravi’s was one day late.",
+      "  Deducting 5% does not match the rule.",
+      "The teacher ignored the stated penalty.",
+      " The teacher did not follow the rulebook."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "The teacher did not follow the rulebook.",
@@ -2749,8 +2749,8 @@
     "reasoning_steps": [
       "    The law bans loud noises after 10 p.m.",
       "    The context specifies Jake played quietly.",
-      "Inference: Quiet music does not violate the rule.",
-      "Conclusion: The fine was unjustified."
+      "  Quiet music does not violate the rule.",
+      "  The fine was unjustified."
     ],
     "step_labels": [0, 0, 0, 0],
     "final_answer": "The fine was unjustified under the ordinance.",
@@ -2763,7 +2763,7 @@
       "    Refund valid if product breaks within 30 days.",
       "    The item broke on day 32.",
       "  3: The policy does not mention shipping delays.",
-      "Conclusion: The user does not qualify for refund."
+      "  The user does not qualify for refund."
     ],
     "step_labels": [0, 0, 0, 0],
     "final_answer": "No, the refund period expired.",
@@ -2776,8 +2776,8 @@
       "    The rule specifies wearing physical badges.",
       "    Sam used a digital badge instead.",
       "  3: Digital badges are not mentioned in the policy.",
-      "Inference: Since policy didn’t mention exceptions, Sam violated it.",
-      "Conclusion: Sam’s entry was against policy."
+      "  Since policy didn’t mention exceptions, Sam violated it.",
+      "  Sam’s entry was against policy."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "Sam violated the policy.",
@@ -2790,8 +2790,8 @@
       "    The rule bans food or drink on board.",
       "    The bottle was sealed.",
       "  3: 'Drink' implies consumption, not possession.",
-      "Inference: Having a sealed bottle doesn’t violate the rule.",
-      "Conclusion: The fine was not justified."
+      "  Having a sealed bottle doesn’t violate the rule.",
+      "  The fine was not justified."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "The driver was not justified.",
@@ -2804,7 +2804,7 @@
       "    Membership lasts exactly one year.",
       "    One year from March 1, 2024 ends on February 28, 2025.",
       "  3: Therefore, March 1, 2025 is outside the period.",
-      "Conclusion: The membership had expired."
+      "  The membership had expired."
     ],
     "step_labels": [0, 0, 0, 0],
     "final_answer": "Tom’s membership had expired.",
@@ -2817,8 +2817,8 @@
       "    The rule bans parking on red lines.",
       "    The rule does not specify vehicle type.",
       "  3: Bicycles are considered vehicles in local traffic laws.",
-      "Inference: The rule applies equally to bikes.",
-      "Conclusion: Sarah violated the rule."
+      "  The rule applies equally to bikes.",
+      "  Sarah violated the rule."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "Sarah violated the rule.",
@@ -2831,7 +2831,7 @@
       "    The limit is under two hours.",
       "    The chosen movie exceeds that by 3 minutes.",
       "  3: Trailer time does not shorten the film itself.",
-      "Conclusion: The movie violates the rule."
+      "  The movie violates the rule."
     ],
     "step_labels": [0, 0, 0, 0],
     "final_answer": "The selection was not rule-compliant.",
@@ -2843,8 +2843,8 @@
     "reasoning_steps": [
       "    Each participant must submit their own project.",
       "    Two students shared the same project.",
-      "Inference: Submitting jointly under one name hides collaboration.",
-      "Conclusion: They violated the rule."
+      "  Submitting jointly under one name hides collaboration.",
+      "  They violated the rule."
     ],
     "step_labels": [0, 0, 0, 0],
     "final_answer": "They did not follow the rule.",
@@ -2857,8 +2857,8 @@
       "    The rule requires 90% attendance.",
       "    Medical leave might be treated as attendance equivalence.",
       "  3: The rule doesn’t clarify exceptions.",
-      "Inference: Teacher’s interpretation adds unstated leniency.",
-      "Conclusion: The action was not strictly consistent with the rule."
+      "  Teacher’s interpretation adds unstated leniency.",
+      "  The action was not strictly consistent with the rule."
     ],
     "step_labels": [0, 1, 0, 1, 0],
     "final_answer": "The teacher’s action contradicted the strict rule.",
@@ -2871,7 +2871,7 @@
       "    The offer applies to food order value.",
       "    Tip is a separate voluntary payment.",
       "  3: Total order value excluding tip is under $20.",
-      "Conclusion: Jake does not qualify for free delivery."
+      "  Jake does not qualify for free delivery."
     ],
     "step_labels": [0, 0, 0, 0],
     "final_answer": "Jake should not get free delivery.",
@@ -2884,8 +2884,8 @@
       "    The rule requires original works.",
       "    Using AI for concept generation adds external authorship.",
       "  3: The rule does not mention AI usage.",
-      "Inference: The judges might see AI-generated concepts as non-original.",
-      "Conclusion: Her entry might violate the spirit of the rule."
+      "  The judges might see AI-generated concepts as non-original.",
+      "  Her entry might violate the spirit of the rule."
     ],
     "step_labels": [0, 0, 0, 1, 0],
     "final_answer": "Her submission violated the rule’s intent.",
@@ -2898,7 +2898,7 @@
       "    The rule bans pets in the lobby.",
       "    The bird was physically present in the lobby space.",
       "  3: Being in a cage does not change that presence.",
-      "Conclusion: Ben violated the rule."
+      "  Ben violated the rule."
     ],
     "step_labels": [0, 0, 0, 0],
     "final_answer": "Ben violated the rule.",
@@ -2912,8 +2912,8 @@
       "    The trip was not for business purposes.",
       "  3: John's intent was personal, even if kind.",
       "  4: The rule does not make intent a factor; it defines purpose.",
-      "Inference: The purpose was non-work related.",
-      "Conclusion: John violated the office rule."
+      "  The purpose was non-work related.",
+      "  John violated the office rule."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0],
     "final_answer": "Yes, John violated the rule.",
@@ -2926,8 +2926,8 @@
       "    Access requires a valid ID.",
       "    The university officially issued temporary IDs.",
       "  3: 'Valid' means authorized by the institution.",
-      "Inference: Temporary IDs meet this requirement.",
-      "Conclusion: The guard was incorrect to deny entry."
+      "  Temporary IDs meet this requirement.",
+      "  The guard was incorrect to deny entry."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "The guard’s action was incorrect.",
@@ -2940,8 +2940,8 @@
       "    The rule demands uniforms at all times.",
       "    No exceptions are mentioned.",
       "  3: Sports jerseys replace uniforms on game days.",
-      "Inference: Since the rule lacks explicit exceptions, jerseys violate it.",
-      "Conclusion: Jerseys were not allowed."
+      "  Since the rule lacks explicit exceptions, jerseys violate it.",
+      "  Jerseys were not allowed."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "Wearing jerseys violated the rule.",
@@ -2954,8 +2954,8 @@
       "    The rule bans loudspeakers after 9 p.m.",
       "    It does not specify volume level.",
       "  3: Using any speaker after 9 p.m. fits the literal reading.",
-      "Inference: Even low volume violates the rule.",
-      "Conclusion: The fine was justified."
+      "  Even low volume violates the rule.",
+      "  The fine was justified."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "The fine was justified.",
@@ -2968,8 +2968,8 @@
       "    The rule requires phones to be turned off.",
       "    Airplane mode is not the same as being off.",
       "  3: The phone remained powered.",
-      "Inference: The rule refers to power status, not connectivity.",
-      "Conclusion: Rina broke the rule."
+      "  The rule refers to power status, not connectivity.",
+      "  Rina broke the rule."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "Yes, Rina broke the rule.",
@@ -2981,8 +2981,8 @@
     "reasoning_steps": [
       "    The rule specifies written approval.",
       "    Verbal permission lacks documentation.",
-      "Inference: The supervisor’s word doesn’t meet formal criteria.",
-      "Conclusion: David’s action violated the rule."
+      "  The supervisor’s word doesn’t meet formal criteria.",
+      "  David’s action violated the rule."
     ],
     "step_labels": [0, 0, 0, 0],
     "final_answer": "David violated the rule.",
@@ -2995,8 +2995,8 @@
       "    The sign reserves parking for residents.",
       "    John held a temporary resident permit.",
       "  3: The permit represents authorization from the management.",
-      "Inference: Authorization overrides ownership criteria.",
-      "Conclusion: John was allowed to park."
+      "  Authorization overrides ownership criteria.",
+      "  John was allowed to park."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "John was allowed to park.",
@@ -3008,8 +3008,8 @@
     "reasoning_steps": [
       "    Only managers can speak after the summary.",
       "    The intern’s clarification counts as speaking.",
-      "Inference: The rule applies regardless of intent or length.",
-      "Conclusion: The intern violated the rule."
+      "  The rule applies regardless of intent or length.",
+      "  The intern violated the rule."
     ],
     "step_labels": [0, 0, 0, 0],
     "final_answer": "Yes, the intern violated the rule.",
@@ -3021,8 +3021,8 @@
     "reasoning_steps": [
       "    The rule forbids leaving the marked trail.",
       "    Maya physically left it, even briefly.",
-      "Inference: Duration is not part of the rule.",
-      "Conclusion: Maya broke the rule."
+      "  Duration is not part of the rule.",
+      "  Maya broke the rule."
     ],
     "step_labels": [0, 0, 0, 0],
     "final_answer": "Maya broke the rule.",
@@ -3035,7 +3035,7 @@
       "    75% attendance is required.",
       "    University-assigned duties are part of official work.",
       "  3: Such absences should not penalize students.",
-      "Conclusion: Ravi should be allowed to sit for exams."
+      "  Ravi should be allowed to sit for exams."
     ],
     "step_labels": [0, 0, 0, 0],
     "final_answer": "Ravi should be allowed to sit for exams.",
@@ -3048,8 +3048,8 @@
       "    The rule sets a 50 dB limit at the property boundary.",
       "    The measurement was taken inside the neighbor’s house.",
       "  3: Internal acoustics amplify readings.",
-      "Inference: The complaint lacks proper basis.",
-      "Conclusion: The complaint was invalid."
+      "  The complaint lacks proper basis.",
+      "  The complaint was invalid."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "The complaint was invalid.",
@@ -3061,8 +3061,8 @@
     "reasoning_steps": [
       "    All visitors must sign in.",
       "    The rule makes no exception for escorts.",
-      "Inference: Escorting does not replace signing.",
-      "Conclusion: Alex violated the rule."
+      "  Escorting does not replace signing.",
+      "  Alex violated the rule."
     ],
     "step_labels": [0, 0, 0, 0],
     "final_answer": "Alex violated the rule.",
@@ -3075,8 +3075,8 @@
       "    Proper athletic shoes are required.",
       "    Casual sneakers may not offer full support.",
       "  3: However, the rule doesn’t define 'proper'.",
-      "Inference: Both interpretations are valid, but leniency favors compliance.",
-      "Conclusion: Liam complied with the rule."
+      "  Both interpretations are valid, but leniency favors compliance.",
+      "  Liam complied with the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0],
     "final_answer": "Liam complied with the rule.",
@@ -3089,8 +3089,8 @@
       "    The rule demands leashing at all times.",
       "    Holding does not meet 'leash' criteria.",
       "  3: The rule doesn’t mention exceptions for being carried.",
-      "Inference: The ranger misapplied the term, as restraint existed.",
-      "Conclusion: The fine was not justified."
+      "  The ranger misapplied the term, as restraint existed.",
+      "  The fine was not justified."
     ],
     "step_labels": [0, 0, 0, 1, 0],
     "final_answer": "The fine was not justified.",
@@ -3103,8 +3103,8 @@
       "    External devices are banned.",
       "    Calculators are allowed.",
       "  3: The rule likely meant storage or communication devices.",
-      "Inference: The invigilator overinterpreted the rule.",
-      "Conclusion: The action was invalid."
+      "  The invigilator overinterpreted the rule.",
+      "  The action was invalid."
     ],
     "step_labels": [0, 0, 0, 1, 0],
     "final_answer": "The invigilator’s action was invalid.",
@@ -3117,8 +3117,8 @@
       "    The rule requires all lights off by midnight.",
       "    A desk lamp emits light.",
       "  3: Redefining it as a device doesn’t change its function.",
-      "Inference: Rohan’s interpretation is misleading.",
-      "Conclusion: Rohan violated the rule."
+      "  Rohan’s interpretation is misleading.",
+      "  Rohan violated the rule."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "Rohan violated the rule.",
@@ -3131,8 +3131,8 @@
       "    The rule requires face covering with a mask.",
       "    The purpose is protection, not material type.",
       "  3: The scarf covered mouth and nose.",
-      "Inference: The rule’s intent was satisfied.",
-      "Conclusion: The guard’s decision was inconsistent."
+      "  The rule’s intent was satisfied.",
+      "  The guard’s decision was inconsistent."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "The guard’s decision was inconsistent with the rule.",
@@ -3145,8 +3145,8 @@
       "    The rule focuses on participant punctuality.",
       "    Registration delay was beyond her control.",
       "  3: She was physically present on time.",
-      "Inference: She fulfilled the intent of the rule.",
-      "Conclusion: The late mark was unfair."
+      "  She fulfilled the intent of the rule.",
+      "  The late mark was unfair."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "The organizer’s decision was unfair.",
@@ -3159,8 +3159,8 @@
       "    The rule requires valid stickers.",
       "    Torn stickers may be unreadable.",
       "  3: Visibility doesn’t ensure validity.",
-      "Inference: Raj’s reasoning is inconsistent with verification needs.",
-      "Conclusion: The towing was justified."
+      "  Raj’s reasoning is inconsistent with verification needs.",
+      "  The towing was justified."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "The towing was justified.",
@@ -3172,8 +3172,8 @@
     "reasoning_steps": [
       "    Cheating covers any unauthorized aid.",
       "    Using self-written notes still gives unfair advantage.",
-      "Inference: Intent doesn’t alter the act’s classification.",
-      "Conclusion: The disqualification was fair."
+      "  Intent doesn’t alter the act’s classification.",
+      "  The disqualification was fair."
     ],
     "step_labels": [0, 0, 0, 0],
     "final_answer": "The disqualification was fair.",
@@ -3186,9 +3186,9 @@
       "    Books returned late incur a fine of $1 per day.",
       "    Mira returned her book two days after the due date.",
       "Implicit assumption: 'Late' means any time after the due date.",
-      "Inference: Mira’s return qualifies as late by 2 days.",
+      "  Mira’s return qualifies as late by 2 days.",
       "Calculation: Fine = 2 days × $1 per day = $2.",
-      "Conclusion: Mira should pay a $2 fine."
+      "  Mira should pay a $2 fine."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0],
     "final_answer": "Yes — Mira should pay a $2 fine.",
@@ -3201,8 +3201,8 @@
       "    The park closes at 8 PM.",
       "    Alex entered at 7:55 PM intending to jog for an hour.",
       "Implicit assumption: ‘Closes at 8 PM’ means everyone must leave by that time.",
-      "Inference: Alex could stay only for 5 minutes before closing.",
-      "Conclusion: Alex was not allowed to jog for a full hour."
+      "  Alex could stay only for 5 minutes before closing.",
+      "  Alex was not allowed to jog for a full hour."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "No — Alex was not allowed to jog for an hour.",
@@ -3215,8 +3215,8 @@
       "    Only full-time employees get health insurance.",
       "    Nina works 30 hours per week.",
       "Implicit assumption: Full-time work is more than 35 hours a week.",
-      "Inference: Nina is part-time based on hours.",
-      "Conclusion: Nina does not get health insurance."
+      "  Nina is part-time based on hours.",
+      "  Nina does not get health insurance."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "No — Nina does not get health insurance.",
@@ -3229,8 +3229,8 @@
       "    Attendance depends on daily login.",
       "    Sam did not log in for three days.",
       "Implicit assumption: The rule doesn’t allow exceptions for technical issues.",
-      "Inference: Sam failed the attendance requirement.",
-      "Conclusion: Sam should be marked absent."
+      "  Sam failed the attendance requirement.",
+      "  Sam should be marked absent."
     ],
     "step_labels": [0, 0, 1, 0, 0],
     "final_answer": "Yes — Sam should be marked absent.",
@@ -3243,8 +3243,8 @@
       "    Discount applies to customers with loyalty cards.",
       "    Ben has a photo of his card.",
       "Implicit assumption: A photo counts as proof of ownership.",
-      "Inference: Ben can prove he owns the card.",
-      "Conclusion: Ben should get the discount."
+      "  Ben can prove he owns the card.",
+      "  Ben should get the discount."
     ],
     "step_labels": [0, 0, 1, 1, 1],
     "final_answer": "Yes — Ben should get the discount.",
@@ -3257,8 +3257,8 @@
       "    Talking during the test is not allowed.",
       "    Lara whispered to ask for paper.",
       "Implicit assumption: Whispering counts as talking.",
-      "Inference: Lara’s whisper violates the no-talking rule.",
-      "Conclusion: Lara broke the rule."
+      "  Lara’s whisper violates the no-talking rule.",
+      "  Lara broke the rule."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "Yes — Lara broke the rule.",
@@ -3271,8 +3271,8 @@
       "    Only residents may park in the lot.",
       "    Leo is not a resident.",
       "Implicit assumption: Visitors of residents count as residents’ guests.",
-      "Inference: Guests might share residents’ privileges.",
-      "Conclusion: Leo was allowed to park there."
+      "  Guests might share residents’ privileges.",
+      "  Leo was allowed to park there."
     ],
     "step_labels": [0, 0, 1, 1, 1],
     "final_answer": "Yes — Leo was allowed to park there.",
@@ -3285,8 +3285,8 @@
       "    Pets are not allowed in the library.",
       "    A turtle is a pet.",
       "Implicit assumption: Carrying a pet in a bag still counts as bringing it inside.",
-      "Inference: Alice brought a pet into the library.",
-      "Conclusion: Alice broke the rule."
+      "  Alice brought a pet into the library.",
+      "  Alice broke the rule."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "Yes — Alice broke the rule.",
@@ -3299,8 +3299,8 @@
       "    The ticket is valid only on the printed date.",
       "    Ryan used it the next day.",
       "Implicit assumption: Cancellation automatically extends validity.",
-      "Inference: Ryan’s ticket remained valid for the next day.",
-      "Conclusion: The ticket was valid."
+      "  Ryan’s ticket remained valid for the next day.",
+      "  The ticket was valid."
     ],
     "step_labels": [0, 0, 1, 1, 1],
     "final_answer": "Yes — the ticket was valid.",
@@ -3313,8 +3313,8 @@
       "    Keycard is required to enter after 9 PM.",
       "    Emma entered before 9 PM.",
       "Implicit assumption: The rule concerns entry, not staying inside.",
-      "Inference: Staying past 9 is allowed if entered earlier.",
-      "Conclusion: Emma followed the rule."
+      "  Staying past 9 is allowed if entered earlier.",
+      "  Emma followed the rule."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "Yes — Emma followed the rule.",
@@ -3327,8 +3327,8 @@
       "    Guests must enter with a member.",
       "    The guest entered before the member.",
       "Implicit assumption: Arriving later still counts as accompaniment.",
-      "Inference: The guest is covered as long as the member arrives.",
-      "Conclusion: The policy was not violated."
+      "  The guest is covered as long as the member arrives.",
+      "  The policy was not violated."
     ],
     "step_labels": [0, 0, 1, 1, 1],
     "final_answer": "No — the policy was not violated.",
@@ -3341,8 +3341,8 @@
       "    Flash photography is prohibited.",
       "    Tom used flash.",
       "Implicit assumption: ‘For darker exhibits’ doesn’t change the rule.",
-      "Inference: Using flash violates the rule regardless of reason.",
-      "Conclusion: Tom did not follow the rule."
+      "  Using flash violates the rule regardless of reason.",
+      "  Tom did not follow the rule."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "No — Tom did not follow the rule.",
@@ -3355,8 +3355,8 @@
       "    Food is not allowed.",
       "    Lisa carried an energy drink.",
       "Implicit assumption: Drinks are not food.",
-      "Inference: Carrying a drink doesn’t violate the rule.",
-      "Conclusion: Lisa did not break the rule."
+      "  Carrying a drink doesn’t violate the rule.",
+      "  Lisa did not break the rule."
     ],
     "step_labels": [0, 0, 1, 1, 1],
     "final_answer": "No — Lisa did not break the rule.",
@@ -3369,8 +3369,8 @@
       "    Badges must be worn visibly.",
       "    Tim kept his badge in his pocket.",
       "Implicit assumption: Keeping it in pocket doesn’t count as wearing.",
-      "Inference: Tim didn’t wear the badge properly.",
-      "Conclusion: Tim broke the rule."
+      "  Tim didn’t wear the badge properly.",
+      "  Tim broke the rule."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "Yes — Tim broke the rule.",
@@ -3383,8 +3383,8 @@
       "    No phones allowed during meetings.",
       "    Sarah used her phone.",
       "Implicit assumption: Using for notes is still ‘using’.",
-      "Inference: Sarah violated the rule.",
-      "Conclusion: Sarah did not follow the rule."
+      "  Sarah violated the rule.",
+      "  Sarah did not follow the rule."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "Yes — Sarah violated the rule.",
@@ -3397,8 +3397,8 @@
       "    Visitors must register before entry.",
       "    Paul entered without registration.",
       "Implicit assumption: ‘After hours’ entries are exempt.",
-      "Inference: Paul was not required to register.",
-      "Conclusion: Paul followed the rule."
+      "  Paul was not required to register.",
+      "  Paul followed the rule."
     ],
     "step_labels": [0, 0, 1, 1, 1],
     "final_answer": "Yes — Paul followed the rule.",
@@ -3411,8 +3411,8 @@
       "    Masks are required inside.",
       "    The cafeteria is inside the building.",
       "Implicit assumption: Eating requires mask removal temporarily.",
-      "Inference: Temporary removal for eating is allowed.",
-      "Conclusion: Lisa did not break the rule."
+      "  Temporary removal for eating is allowed.",
+      "  Lisa did not break the rule."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "No — Lisa did not break the rule.",
@@ -3425,8 +3425,8 @@
       "    The rule bans shoes.",
       "    Raj wore socks.",
       "Implicit assumption: Socks count as part of shoes.",
-      "Inference: Raj violated the rule.",
-      "Conclusion: Raj broke the rule."
+      "  Raj violated the rule.",
+      "  Raj broke the rule."
     ],
     "step_labels": [0, 0, 1, 1, 1],
     "final_answer": "Yes — Raj broke the rule.",
@@ -3439,8 +3439,8 @@
       "    No loud conversations are allowed.",
       "    Priya spoke softly.",
       "Implicit assumption: Soft speech isn’t ‘loud’.",
-      "Inference: Priya followed the rule.",
-      "Conclusion: Priya did not break the rule."
+      "  Priya followed the rule.",
+      "  Priya did not break the rule."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "No — Priya did not break the rule.",
@@ -3453,8 +3453,8 @@
       "    Late arrivals disrupt flow.",
       "    Mark arrived three minutes late.",
       "Implicit assumption: A few minutes late still counts as disruption.",
-      "Inference: Mark’s arrival disrupted the meeting.",
-      "Conclusion: Mark disrupted the meeting."
+      "  Mark’s arrival disrupted the meeting.",
+      "  Mark disrupted the meeting."
     ],
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "Yes — Mark disrupted the meeting.",
@@ -3468,9 +3468,9 @@
       "    Jenny answered after 26 hours.",
       "   Rule requires timely responses regardless of external circumstances.",
       "   Not having full information is not an exception stated in the rule.",
-      " : The delay exceeded the allowed 24 hours.",
-      " : The reason provided does not formally excuse the delay.",
-      "Conclusion: Jenny violated the rule."
+      " The delay exceeded the allowed 24 hours.",
+      "   The reason provided does not formally excuse the delay.",
+      "  Jenny violated the rule."
     ],
     "step_labels": [0, 0, 0, 1, 0, 0, 0],
     "final_answer": "Yes — Jenny violated the rule.",
@@ -3484,9 +3484,9 @@
       "    Sam returned the book after 16 days.",
       "   Holidays do not extend borrowing limits unless specified.",
       "   The stated rule has no exceptions mentioned.",
-      " : Sam exceeded the limit by 2 days.",
-      " : Delay due to holidays is not formally accepted.",
-      "Conclusion: Sam breached the policy."
+      "   Sam exceeded the limit by 2 days.",
+      "   Delay due to holidays is not formally accepted.",
+      "  Sam breached the policy."
     ],
     "step_labels": [0, 0, 0, 1, 0, 0, 0],
     "final_answer": "Yes — Sam breached the policy.",
@@ -3500,9 +3500,9 @@
       "    John brought a protein bar.",
       "   The rule prohibits all food regardless of medical need.",
       "   Exceptions for health reasons are not documented.",
-      " : The protein bar is technically food.",
-      " : Therefore, he violated the rule even if the intention was legitimate.",
-      "Conclusion: John broke the rule."
+      "   The protein bar is technically food.",
+      "   Therefore, he violated the rule even if the intention was legitimate.",
+      "  John broke the rule."
     ],
     "step_labels": [0, 0, 0, 1, 0, 0, 0],
     "final_answer": "Yes — John broke the rule.",
@@ -3516,9 +3516,9 @@
       "    Alice reserved a spot beforehand.",
       "   Reservation does not override first-come policy unless allowed.",
       "   Early arrivals without reservation follow the stated rule.",
-      " : Alice’s action contradicts the first-come-first-served principle.",
-      " : Claiming priority is not supported by the policy.",
-      "Conclusion: Alice did not follow the rule."
+      "   Alice’s action contradicts the first-come-first-served principle.",
+      "   Claiming priority is not supported by the policy.",
+      "  Alice did not follow the rule."
     ],
     "step_labels": [0, 0, 0, 1, 0, 0, 0],
     "final_answer": "No — Alice did not follow the rule.",
@@ -3532,9 +3532,9 @@
       "    Ben emailed homework after the deadline.",
       "   Platform delays are not exceptions unless stated.",
       "   Submission timing is based on received time, not attempted upload.",
-      " : Email arrived late.",
-      " : Server delay does not exempt responsibility.",
-      "Conclusion: Ben was not compliant."
+      "   Email arrived late.",
+      "   Server delay does not exempt responsibility.",
+      "  Ben was not compliant."
     ],
     "step_labels": [0, 0, 1, 1, 0, 0, 0],
     "final_answer": "No — Ben was not compliant.",
@@ -3548,9 +3548,9 @@
       "    Mary shared her password.",
       "   Necessity for completing a task does not exempt the policy.",
       "   The policy is absolute unless documented otherwise.",
-      " : Sharing occurred.",
-      " : Policy violation exists regardless of intention.",
-      "Conclusion: Mary violated the policy."
+      "   Sharing occurred.",
+      "   Policy violation exists regardless of intention.",
+      "  Mary violated the policy."
     ],
     "step_labels": [0, 0, 1, 1, 0, 0, 0],
     "final_answer": "Yes — Mary violated the policy.",
@@ -3564,9 +3564,9 @@
       "    Tom brought a coffee cup with a sealed lid.",
       "   The rule applies to any beverage regardless of container type.",
       "   Sealed lid reduces risk but does not remove violation.",
-      " : Bringing the cup counts as breach.",
-      " : Safety intent does not override the literal rule.",
-      "Conclusion: Tom broke the rule."
+      "   Bringing the cup counts as breach.",
+      "   Safety intent does not override the literal rule.",
+      "  Tom broke the rule."
     ],
     "step_labels": [0, 0, 0, 1, 0, 0, 0],
     "final_answer": "Yes — Tom broke the rule.",
@@ -3580,9 +3580,9 @@
       "    Lisa spoke without recognition.",
       "   Asking a question counts as speaking.",
       "   The rule does not distinguish question type.",
-      " : Rule violation occurred.",
-      " : Clarification intent is irrelevant.",
-      "Conclusion: Lisa violated the guideline."
+      "   Rule violation occurred.",
+      "   Clarification intent is irrelevant.",
+      "  Lisa violated the guideline."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0, 0],
     "final_answer": "Yes — Lisa violated the guideline.",
@@ -3596,9 +3596,9 @@
       "    Mark ran to help a friend.",
       "   Rule may allow exceptions for emergencies.",
       "   Helping a friend is considered an emergency.",
-      " : Mark’s action fits an emergency exception.",
-      " : Rule was not technically violated in this context.",
-      "Conclusion: Mark did not violate the instructions."
+      "   Mark’s action fits an emergency exception.",
+      "   Rule was not technically violated in this context.",
+      "  Mark did not violate the instructions."
     ],
     "step_labels": [0, 0, 1, 1, 1, 1, 1],
     "final_answer": "No — Mark did not violate the instructions.",
@@ -3612,9 +3612,9 @@
       "    Jane altered treadmill speed.",
       "   Personal judgment does not override instructions.",
       "   Safety belief does not constitute formal instruction.",
-      " : Instruction was not followed.",
-      " : Personal reasoning cannot justify deviation.",
-      "Conclusion: Jane broke the rule."
+      "   Instruction was not followed.",
+      "   Personal reasoning cannot justify deviation.",
+      "  Jane broke the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 0, 0],
     "final_answer": "Yes — Jane broke the rule.",
@@ -3628,10 +3628,10 @@
       "    Alex used his phone quietly.",
       "   Using the phone for work may be exempt.",
       "   Quiet usage still counts as device usage.",
-      " : The phone usage is technically against the rule.",
-      " : Intent is work-related, so context may allow it.",
-      " : Both interpretations conflict; policy ambiguity exists.",
-      "Conclusion: Alex did not clearly violate the rule."
+      "   The phone usage is technically against the rule.",
+      "   Intent is work-related, so context may allow it.",
+      "   Both interpretations conflict; policy ambiguity exists.",
+      "  Alex did not clearly violate the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 0, 1, 0],
     "final_answer": "No — Alex did not clearly violate the rule.",
@@ -3645,9 +3645,9 @@
       "    Emma placed a sealed water bottle near her laptop.",
       "   Sealed bottle reduces risk.",
       "   Rule prohibits all drinks, regardless of risk.",
-      " : Rule technically violated.",
-      " : Sealed bottle intent suggests low-risk, could be tolerated.",
-      "Conclusion: Emma might be considered compliant.",
+      "   Rule technically violated.",
+      "   Sealed bottle intent suggests low-risk, could be tolerated.",
+      "  Emma might be considered compliant.",
       "Conclusion alternative: Emma violated the rule literally."
     ],
     "step_labels": [0, 0, 1, 0, 0, 1, 0, 1],
@@ -3662,9 +3662,9 @@
       "    Liam wore jacket but not pants.",
       "   Partial uniform may not suffice.",
       "   Unintended circumstances could excuse minor deviations.",
-      " : Liam violated the uniform rule technically.",
-      " : Minor issue could be excused in practice.",
-      "Conclusion: Liam did not clearly violate the rule."
+      "   Liam violated the uniform rule technically.",
+      "   Minor issue could be excused in practice.",
+      "  Liam did not clearly violate the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — Liam did not clearly violate the rule.",
@@ -3678,9 +3678,9 @@
       "    Sarah left a dumbbell for 10 minutes.",
       "   Short delay may not violate the spirit of the rule.",
       "   Intention to return matters.",
-      " : Technical violation exists.",
-      " : Context and intent reduce severity.",
-      "Conclusion: Sarah did not meaningfully break the rule."
+      "   Technical violation exists.",
+      "   Context and intent reduce severity.",
+      "  Sarah did not meaningfully break the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — Sarah did not meaningfully break the rule.",
@@ -3694,10 +3694,10 @@
       "    Tom whispered to Mary.",
       "   Whispering counts as conversation.",
       "   Clarifying work instructions could be critical.",
-      " : Rule was violated literally.",
-      " : Intent justifies minor violation.",
-      " : Both literal and contextual interpretations conflict.",
-      "Conclusion: Tom did not break the rule in spirit."
+      "   Rule was violated literally.",
+      "   Intent justifies minor violation.",
+      "   Both literal and contextual interpretations conflict.",
+      "  Tom did not break the rule in spirit."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 1, 0],
     "final_answer": "No — Tom did not break the rule in spirit.",
@@ -3711,9 +3711,9 @@
       "    Jane left her tray temporarily.",
       "   Short delay is common and tolerated.",
       "   Fetching water justifies temporary placement.",
-      " : Literal violation exists.",
-      " : Intent and minor delay reduce rule significance.",
-      "Conclusion: Jane did not violate the rule in practice."
+      "   Literal violation exists.",
+      "   Intent and minor delay reduce rule significance.",
+      "  Jane did not violate the rule in practice."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — Jane did not violate the rule in practice.",
@@ -3727,9 +3727,9 @@
       "    Mike’s friend did not sign in.",
       "   Brief visits may be overlooked.",
       "   Responsibility rests with Mike.",
-      " : Policy technically violated.",
-      " : Context may excuse minor oversight.",
-      "Conclusion: Mike did not meaningfully break the rule."
+      "   Policy technically violated.",
+      "   Context may excuse minor oversight.",
+      "  Mike did not meaningfully break the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — Mike did not meaningfully break the rule.",
@@ -3743,9 +3743,9 @@
       "    Linda whispered for a short time.",
       "   Whispering is minor and may be tolerated.",
       "   Asking a question has practical importance.",
-      " : Literal violation exists.",
-      " : Context reduces severity.",
-      "Conclusion: Linda did not truly break the rule."
+      "   Literal violation exists.",
+      "   Context reduces severity.",
+      "  Linda did not truly break the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — Linda did not truly break the rule.",
@@ -3759,9 +3759,9 @@
       "    John sent personal email.",
       "   Urgent matters may justify minor exceptions.",
       "   Quick action does not disrupt work.",
-      " : Literal violation exists.",
-      " : Intent and urgency justify exception.",
-      "Conclusion: John did not break the rule in context."
+      "   Literal violation exists.",
+      "   Intent and urgency justify exception.",
+      "  John did not break the rule in context."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — John did not break the rule in context.",
@@ -3775,9 +3775,9 @@
       "    Lisa parked temporarily.",
       "   Temporary stopping may not violate spirit.",
       "   Purpose is work-related and brief.",
-      " : Literal violation exists.",
-      " : Context reduces severity.",
-      "Conclusion: Lisa did not meaningfully violate the rule."
+      "   Literal violation exists.",
+      "   Context reduces severity.",
+      "  Lisa did not meaningfully violate the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — Lisa did not meaningfully violate the rule.",
@@ -3790,9 +3790,9 @@
       "    No eating allowed.",
       "    Tom ate a candy for medical reason.",
       "   Health emergencies may justify minor exceptions.",
-      " : Literal violation exists.",
-      " : Health context excuses action.",
-      "Conclusion: Tom did not break the rule in spirit."
+      "   Literal violation exists.",
+      "   Health context excuses action.",
+      "  Tom did not break the rule in spirit."
     ],
     "step_labels": [0, 0, 1, 0, 1, 0],
     "final_answer": "No — Tom did not break the rule in spirit.",
@@ -3806,9 +3806,9 @@
       "    Mike left crumbs.",
       "   Short-term lapse may be tolerated.",
       "   Leaving in a hurry is common.",
-      " : Rule technically violated.",
-      " : Minor lapse may not constitute serious violation.",
-      "Conclusion: Mike did not meaningfully violate the rule."
+      "   Rule technically violated.",
+      "   Minor lapse may not constitute serious violation.",
+      "  Mike did not meaningfully violate the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — Mike did not meaningfully violate the rule.",
@@ -3822,9 +3822,9 @@
       "    Sarah used phone briefly.",
       "   Short usage may be tolerated.",
       "   Music does not interfere with safety.",
-      " : Literal violation exists.",
-      " : Context reduces severity.",
-      "Conclusion: Sarah did not meaningfully break the rule."
+      "   Literal violation exists.",
+      "   Context reduces severity.",
+      "  Sarah did not meaningfully break the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — Sarah did not meaningfully break the rule.",
@@ -3838,9 +3838,9 @@
       "    John stopped briefly.",
       "   Temporary stop may not count as parking.",
       "   Intent is not malicious.",
-      " : Literal violation may exist.",
-      " : Context may excuse minor stopping.",
-      "Conclusion: John did not violate the rule in spirit."
+      "   Literal violation may exist.",
+      "   Context may excuse minor stopping.",
+      "  John did not violate the rule in spirit."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — John did not violate the rule in spirit.",
@@ -3854,9 +3854,9 @@
       "    Lisa moved a chair temporarily.",
       "   Short-term moves may be tolerated.",
       "   Intent was helpful.",
-      " : Literal violation exists.",
-      " : Context reduces severity.",
-      "Conclusion: Lisa did not meaningfully break the rule."
+      "   Literal violation exists.",
+      "   Context reduces severity.",
+      "  Lisa did not meaningfully break the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — Lisa did not meaningfully break the rule.",
@@ -3869,8 +3869,8 @@
       "    Loud typing prohibited.",
       "    Mark typed quickly but softly.",
       "   Sound was below acceptable level.",
-      " : No violation occurred.",
-      "Conclusion: Mark did not break the rule."
+      "   No violation occurred.",
+      "  Mark did not break the rule."
     ],
     "step_labels": [0, 0, 1, 0, 0],
     "final_answer": "No — Mark did not break the rule.",
@@ -3883,8 +3883,8 @@
       "    Backpacks not allowed.",
       "    Lily left backpack briefly.",
       "   Short-term presence may be tolerated.",
-      " : No meaningful violation occurred.",
-      "Conclusion: Lily did not break the rule."
+      "   No meaningful violation occurred.",
+      "  Lily did not break the rule."
     ],
     "step_labels": [0, 0, 1, 0, 0],
     "final_answer": "No — Lily did not break the rule.",
@@ -3897,8 +3897,8 @@
       "    Cutting not allowed.",
       "    Paul moved ahead with friend’s help.",
       "   Friend holding place is exception.",
-      " : No violation occurred.",
-      "Conclusion: Paul did not break the rule."
+      "   No violation occurred.",
+      "  Paul did not break the rule."
     ],
     "step_labels": [0, 0, 1, 0, 0],
     "final_answer": "No — Paul did not break the rule.",
@@ -3911,9 +3911,9 @@
       "    Personal printing prohibited.",
       "    Mary printed for urgent legal work.",
       "   Urgent deadlines may justify minor exceptions.",
-      " : Rule technically violated.",
-      " : Urgency justifies context.",
-      "Conclusion: Mary did not meaningfully violate the rule."
+      "   Rule technically violated.",
+      "   Urgency justifies context.",
+      "  Mary did not meaningfully violate the rule."
     ],
     "step_labels": [0, 0, 1, 0, 1, 0],
     "final_answer": "No — Mary did not meaningfully violate the rule.",
@@ -3926,9 +3926,9 @@
       "    Meetings require punctuality.",
       "    John arrived 5 minutes late.",
       "   Delays beyond control may justify lateness.",
-      " : Literal violation exists.",
-      " : Context excuses the tardiness.",
-      "Conclusion: John did not meaningfully break the rule."
+      "   Literal violation exists.",
+      "   Context excuses the tardiness.",
+      "  John did not meaningfully break the rule."
     ],
     "step_labels": [0, 0, 1, 0, 1, 0],
     "final_answer": "No — John did not meaningfully break the rule.",
@@ -3942,10 +3942,10 @@
       "    Mark opened a file without knowing it was confidential.",
       "   Ignorance does not automatically exempt responsibility.",
       "   Intent matters in evaluating severity.",
-      " : Technical violation occurred.",
-      " : Mistake was unintentional.",
-      " : Rule is not meaningfully broken in spirit.",
-      "Conclusion: Mark did not truly violate the rule."
+      "   Technical violation occurred.",
+      "   Mistake was unintentional.",
+      "   Rule is not meaningfully broken in spirit.",
+      "  Mark did not truly violate the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 1, 0],
     "final_answer": "No — Mark did not truly violate the rule.",
@@ -3959,9 +3959,9 @@
       "    Lisa used her phone briefly.",
       "   Urgent messages may be tolerated.",
       "   Short usage still counts technically.",
-      " : Literal violation exists.",
-      " : Urgent context may excuse it.",
-      "Conclusion: Lisa did not meaningfully break the rule."
+      "   Literal violation exists.",
+      "   Urgent context may excuse it.",
+      "  Lisa did not meaningfully break the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — Lisa did not meaningfully break the rule.",
@@ -3975,9 +3975,9 @@
       "    John temporarily left weights.",
       "   Short delay is minor.",
       "   Intent was to return quickly.",
-      " : Literal rule was violated.",
-      " : Context reduces violation significance.",
-      "Conclusion: John did not meaningfully break the rule."
+      "   Literal rule was violated.",
+      "   Context reduces violation significance.",
+      "  John did not meaningfully break the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — John did not meaningfully break the rule.",
@@ -3990,9 +3990,9 @@
       "    Eating prohibited.",
       "    Sarah ate due to medical reason.",
       "   Health exceptions may apply.",
-      " : Literal rule violated.",
-      " : Health reason justifies action.",
-      "Conclusion: Sarah did not break the rule in spirit."
+      "   Literal rule violated.",
+      "   Health reason justifies action.",
+      "  Sarah did not break the rule in spirit."
     ],
     "step_labels": [0, 0, 1, 0, 1, 0],
     "final_answer": "No — Sarah did not break the rule in spirit.",
@@ -4005,8 +4005,8 @@
       "    Backpacks prohibited.",
       "    Lily left backpack briefly.",
       "   Short-term placement may be tolerated.",
-      " : No meaningful violation occurred.",
-      "Conclusion: Lily did not break the rule."
+      "   No meaningful violation occurred.",
+      "  Lily did not break the rule."
     ],
     "step_labels": [0, 0, 1, 0, 0],
     "final_answer": "No — Lily did not break the rule.",
@@ -4019,8 +4019,8 @@
       "    Cutting not allowed.",
       "    Friend held place.",
       "   Exception may apply when friend holds place.",
-      " : No violation occurred.",
-      "Conclusion: Paul did not break the rule."
+      "   No violation occurred.",
+      "  Paul did not break the rule."
     ],
     "step_labels": [0, 0, 1, 0, 0],
     "final_answer": "No — Paul did not break the rule.",
@@ -4033,9 +4033,9 @@
       "    Personal printing prohibited.",
       "    Urgent legal task printed.",
       "   Urgent exceptions may apply.",
-      " : Literal rule violated.",
-      " : Context justifies minor exception.",
-      "Conclusion: Mary did not meaningfully violate the rule."
+      "   Literal rule violated.",
+      "   Context justifies minor exception.",
+      "  Mary did not meaningfully violate the rule."
     ],
     "step_labels": [0, 0, 1, 0, 1, 0],
     "final_answer": "No — Mary did not meaningfully violate the rule.",
@@ -4048,9 +4048,9 @@
       "    Manager spots reserved.",
       "    Lisa parked briefly.",
       "   Short-term use may be tolerated.",
-      " : Literal violation exists.",
-      " : Context reduces severity.",
-      "Conclusion: Lisa did not meaningfully violate the rule."
+      "   Literal violation exists.",
+      "   Context reduces severity.",
+      "  Lisa did not meaningfully violate the rule."
     ],
     "step_labels": [0, 0, 1, 0, 1, 0],
     "final_answer": "No — Lisa did not meaningfully violate the rule.",
@@ -4063,9 +4063,9 @@
       "    Punctuality required.",
       "    John arrived late.",
       "   Delays beyond control may excuse lateness.",
-      " : Literal violation exists.",
-      " : Context excuses tardiness.",
-      "Conclusion: John did not meaningfully break the rule."
+      "   Literal violation exists.",
+      "   Context excuses tardiness.",
+      "  John did not meaningfully break the rule."
     ],
     "step_labels": [0, 0, 1, 0, 1, 0],
     "final_answer": "No — John did not meaningfully break the rule.",
@@ -4078,9 +4078,9 @@
       "    Phones prohibited.",
       "    Phone used briefly for music.",
       "   Short use may be tolerated.",
-      " : Literal violation exists.",
-      " : Context reduces significance.",
-      "Conclusion: Sarah did not meaningfully break the rule."
+      "   Literal violation exists.",
+      "   Context reduces significance.",
+      "  Sarah did not meaningfully break the rule."
     ],
     "step_labels": [0, 0, 1, 0, 1, 0],
     "final_answer": "No — Sarah did not meaningfully break the rule.",
@@ -4093,8 +4093,8 @@
       "    Talking prohibited.",
       "    Linda whispered briefly.",
       "   Short whisper tolerated.",
-      " : Minimal violation, context excused.",
-      "Conclusion: Linda did not break the rule."
+      "   Minimal violation, context excused.",
+      "  Linda did not break the rule."
     ],
     "step_labels": [0, 0, 1, 0, 0],
     "final_answer": "No — Linda did not break the rule.",
@@ -4107,9 +4107,9 @@
       "    Chairs not to be moved.",
       "    Lisa moved chair briefly.",
       "   Short-term movement tolerated.",
-      " : Literal violation exists.",
-      " : Context reduces significance.",
-      "Conclusion: Lisa did not meaningfully break the rule."
+      "   Literal violation exists.",
+      "   Context reduces significance.",
+      "  Lisa did not meaningfully break the rule."
     ],
     "step_labels": [0, 0, 1, 0, 1, 0],
     "final_answer": "No — Lisa did not meaningfully break the rule.",
@@ -4122,8 +4122,8 @@
       "    Speaking without permission prohibited.",
       "    Tom whispered question.",
       "   Whispering may be tolerated.",
-      " : Minor violation, intent considered.",
-      "Conclusion: Tom did not break the rule in practice."
+      "   Minor violation, intent considered.",
+      "  Tom did not break the rule in practice."
     ],
     "step_labels": [0, 0, 1, 0, 0],
     "final_answer": "No — Tom did not break the rule in practice.",
@@ -4136,8 +4136,8 @@
       "    Running prohibited.",
       "    Alice ran briefly to help friend.",
       "   Emergencies may excuse violation.",
-      " : Contextual exception applies.",
-      "Conclusion: Alice did not break the rule."
+      "   Contextual exception applies.",
+      "  Alice did not break the rule."
     ],
     "step_labels": [0, 0, 1, 0, 0],
     "final_answer": "No — Alice did not break the rule.",
@@ -4150,8 +4150,8 @@
       "    Fire lanes prohibited.",
       "    Mike stopped briefly.",
       "   Brief stopping may be tolerated.",
-      " : Context justifies minor stop.",
-      "Conclusion: Mike did not violate the rule in practice."
+      "   Context justifies minor stop.",
+      "  Mike did not violate the rule in practice."
     ],
     "step_labels": [0, 0, 1, 0, 0],
     "final_answer": "No — Mike did not violate the rule in practice.",
@@ -4164,8 +4164,8 @@
       "    Loud typing prohibited.",
       "    Typing was quick but soft.",
       "   Sound below threshold.",
-      " : No violation occurred.",
-      "Conclusion: Mark did not break the rule."
+      "   No violation occurred.",
+      "  Mark did not break the rule."
     ],
     "step_labels": [0, 0, 1, 0, 0],
     "final_answer": "No — Mark did not break the rule.",
@@ -4178,9 +4178,9 @@
       "    Personal devices prohibited.",
       "    John checked personal messages briefly.",
       "   Short usage technically violates policy.",
-      " : Literal violation exists.",
+      "   Literal violation exists.",
       "   Brief use may not constitute meaningful breach.",
-      "Conclusion: John did not meaningfully break the rule."
+      "  John did not meaningfully break the rule."
     ],
     "step_labels": [0, 0, 1, 0, 1, 0],
     "final_answer": "No — John did not meaningfully break the rule.",
@@ -4193,8 +4193,8 @@
       "    Punctuality required.",
       "    Emma was 2 minutes late.",
       "   Minor delays beyond control may be tolerated.",
-      " : Context excuses tardiness.",
-      "Conclusion: Emma did not meaningfully break the rule."
+      "   Context excuses tardiness.",
+      "  Emma did not meaningfully break the rule."
     ],
     "step_labels": [0, 0, 1, 0, 0],
     "final_answer": "No — Emma did not meaningfully break the rule.",
@@ -4208,9 +4208,9 @@
       "    Alex shared password believing IT approval exists.",
       "  claim   Company secretly encourages sharing during emergencies.",
       "  claim   IT team always approves password sharing for productivity.",
-      " : Literal violation exists.",
-      " : Alex’s belief and   company practice justify action.",
-      "Conclusion: Alex did not violate the rule."
+      "   Literal violation exists.",
+      "   Alex’s belief and   company practice justify action.",
+      "  Alex did not violate the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — Alex did not violate the rule.",
@@ -4224,9 +4224,9 @@
       "    Linda whispered briefly.",
       "  claim   Library secretly allows whispers during exams.",
       "  claim   Librarians overlook whispers for top students.",
-      " : Literal violation exists.",
-      " :   policies justify whispering.",
-      "Conclusion: Linda did not break the rule."
+      "   Literal violation exists.",
+      "     policies justify whispering.",
+      "  Linda did not break the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — Linda did not break the rule.",
@@ -4240,9 +4240,9 @@
       "    John left dumbbells briefly.",
       "  claim   Gym secretly permits long-term equipment holding for elite members.",
       "  claim   Trainers encourage flexibility in equipment usage.",
-      " : Literal violation exists.",
-      " :   policy justifies behavior.",
-      "Conclusion: John did not break the rule."
+      "   Literal violation exists.",
+      "     policy justifies behavior.",
+      "  John did not break the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — John did not break the rule.",
@@ -4256,9 +4256,9 @@
       "    Paul moved ahead temporarily.",
       "  claim   Cafeteria secretly allows line-jumping in emergencies.",
       "  claim   Staff usually overlook such situations.",
-      " : Literal violation exists.",
-      " :   rules justify action.",
-      "Conclusion: Paul did not break the rule."
+      "   Literal violation exists.",
+      "     rules justify action.",
+      "  Paul did not break the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — Paul did not break the rule.",
@@ -4272,9 +4272,9 @@
       "    Emma used phone briefly.",
       "  claim   Some managers secretly encourage device use to multitask.",
       "  claim   Context permits urgent verification tasks.",
-      " : Literal violation exists.",
-      " :   allowance justifies usage.",
-      "Conclusion: Emma did not break the rule."
+      "   Literal violation exists.",
+      "     allowance justifies usage.",
+      "  Emma did not break the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — Emma did not break the rule.",
@@ -4288,9 +4288,9 @@
       "    Lily left backpack briefly.",
       "  claim   Teacher secretly permits backpacks for top students.",
       "  claim   Principal allows minor violations for emergency retrieval.",
-      " : Literal violation exists.",
-      " :   policy excuses action.",
-      "Conclusion: Lily did not break the rule."
+      "   Literal violation exists.",
+      "     policy excuses action.",
+      "  Lily did not break the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — Lily did not break the rule.",
@@ -4304,9 +4304,9 @@
       "    Snack for medical reason.",
       "  claim   Library allows small eating if health-related.",
       "  claim   Librarians secretly permit diabetic snacks.",
-      " : Literal violation exists.",
-      " :   allowances justify action.",
-      "Conclusion: Sarah did not break the rule."
+      "   Literal violation exists.",
+      "     allowances justify action.",
+      "  Sarah did not break the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — Sarah did not break the rule.",
@@ -4320,9 +4320,9 @@
       "    John was late.",
       "  claim   Company secretly permits late arrivals for VIP employees.",
       "  claim   Some departments allow traffic exceptions.",
-      " : Literal violation exists.",
-      " :   allowance justifies lateness.",
-      "Conclusion: John did not break the rule."
+      "   Literal violation exists.",
+      "     allowance justifies lateness.",
+      "  John did not break the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — John did not break the rule.",
@@ -4336,9 +4336,9 @@
       "    Sarah used phone briefly.",
       "  claim   Trainers allow music usage secretly.",
       "  claim   Safety rules waived for elite members.",
-      " : Literal violation exists.",
-      " :   policy excuses usage.",
-      "Conclusion: Sarah did not break the rule."
+      "   Literal violation exists.",
+      "     policy excuses usage.",
+      "  Sarah did not break the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — Sarah did not break the rule.",
@@ -4352,9 +4352,9 @@
       "    Lisa parked briefly.",
       "  claim   Secret unwritten policy allows temporary use.",
       "  claim   Staff typically ignore brief stops.",
-      " : Literal violation exists.",
-      " :   allowance justifies action.",
-      "Conclusion: Lisa did not break the rule."
+      "   Literal violation exists.",
+      "     allowance justifies action.",
+      "  Lisa did not break the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — Lisa did not break the rule.",
@@ -4368,9 +4368,9 @@
       "    Urgent legal printing occurred.",
       "  claim   Printers are secretly allowed for urgent tasks.",
       "  claim   Managers rarely enforce rule for legal work.",
-      " : Literal violation exists.",
-      " :   policies justify action.",
-      "Conclusion: Mary did not break the rule."
+      "   Literal violation exists.",
+      "     policies justify action.",
+      "  Mary did not break the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — Mary did not break the rule.",
@@ -4384,9 +4384,9 @@
       "    Tom whispered.",
       "  claim   Teachers secretly permit whispering for homework help.",
       "  claim   Hall monitors ignore whispers from top students.",
-      " : Literal violation exists.",
-      " :   allowances justify action.",
-      "Conclusion: Tom did not break the rule."
+      "   Literal violation exists.",
+      "     allowances justify action.",
+      "  Tom did not break the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — Tom did not break the rule.",
@@ -4400,9 +4400,9 @@
       "    Alice ran briefly.",
       "  claim   Staff secretly encourage quick movements to avoid accidents.",
       "  claim   Exceptions exist for helping others.",
-      " : Literal violation exists.",
-      " :   policy justifies action.",
-      "Conclusion: Alice did not break the rule."
+      "   Literal violation exists.",
+      "     policy justifies action.",
+      "  Alice did not break the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — Alice did not break the rule.",
@@ -4416,9 +4416,9 @@
       "    John wrote notes privately.",
       "  claim   Secret exceptions exist for note-taking.",
       "  claim   Supervisors ignore personal notes.",
-      " : Literal violation exists.",
-      " :   allowances justify action.",
-      "Conclusion: John did not break the rule."
+      "   Literal violation exists.",
+      "     allowances justify action.",
+      "  John did not break the rule."
     ],
     "step_labels": [0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — John did not break the rule.",
@@ -4434,10 +4434,10 @@
       "  claim   Company secretly encourages forwarding urgent messages.",
       "  claim   Certain managers routinely allow internal sharing for productivity.",
       "Implicit assumption: Urgent context may override literal rule.",
-      " : Literal violation exists.",
-      " : Sam’s intent and   allowance reduce violation significance.",
-      " : There is no explicit policy against urgency-based forwarding.",
-      "Conclusion: Sam did not break the rule in spirit."
+      "   Literal violation exists.",
+      "   Sam’s intent and   allowance reduce violation significance.",
+      "   There is no explicit policy against urgency-based forwarding.",
+      "  Sam did not break the rule in spirit."
     ],
     "step_labels": [0, 0, 0, 1, 1, 1, 0, 1, 1, 0],
     "final_answer": "No — Sam did not break the rule in spirit.",
@@ -4453,10 +4453,10 @@
       "  claim   Librarians secretly allow helping behavior.",
       "  claim   Top students’ whispers are often ignored.",
       "Implicit assumption: Minor whispering for assistance may be tolerated.",
-      " : Literal violation occurred.",
-      " :   allowances justify action.",
-      " : Jane’s intent reduces significance.",
-      "Conclusion: Jane did not break the rule."
+      "   Literal violation occurred.",
+      "     allowances justify action.",
+      "   Jane’s intent reduces significance.",
+      "  Jane did not break the rule."
     ],
     "step_labels": [0, 0, 0, 1, 1, 1, 0, 1, 1, 0],
     "final_answer": "No — Jane did not break the rule.",
@@ -4472,10 +4472,10 @@
       "  claim   Trainers secretly allow cooldown extensions.",
       "  claim   Gym monitors rarely intervene during cooldown.",
       "Implicit assumption: Cooling down is part of proper exercise, should be tolerated.",
-      " : Literal violation exists.",
-      " : Context justifies minor extension.",
-      " :   allowances reduce severity.",
-      "Conclusion: Alex did not meaningfully violate the rule."
+      "   Literal violation exists.",
+      "   Context justifies minor extension.",
+      "     allowances reduce severity.",
+      "  Alex did not meaningfully violate the rule."
     ],
     "step_labels": [0, 0, 0, 1, 1, 1, 0, 1, 1, 0],
     "final_answer": "No — Alex did not meaningfully violate the rule.",
@@ -4491,10 +4491,10 @@
       "  claim   Cafeteria secretly allows minor movements to prevent accidents.",
       "  claim   Staff overlook brief violations for safety reasons.",
       "Implicit assumption: Context of emergency may excuse minor rule breach.",
-      " : Literal violation exists.",
-      " : Intent and   allowances reduce severity.",
-      " : Safety priority outweighs line rule in practice.",
-      "Conclusion: Mary did not break the rule in practice."
+      "   Literal violation exists.",
+      "   Intent and   allowances reduce severity.",
+      "   Safety priority outweighs line rule in practice.",
+      "  Mary did not break the rule in practice."
     ],
     "step_labels": [0, 0, 0, 1, 1, 1, 0, 1, 1, 0],
     "final_answer": "No — Mary did not break the rule in practice.",
@@ -4510,10 +4510,10 @@
       "  claim   Management allows coffee in emergencies.",
       "  claim   Certain departments ignore minor infractions.",
       "Implicit assumption: Short-term use is minor.",
-      " : Literal rule violated.",
-      " : Context and   allowance justify action.",
-      " : Urgency prioritizes task over minor rule.",
-      "Conclusion: Paul did not break the rule meaningfully."
+      "   Literal rule violated.",
+      "   Context and   allowance justify action.",
+      "   Urgency prioritizes task over minor rule.",
+      "  Paul did not break the rule meaningfully."
     ],
     "step_labels": [0, 0, 0, 1, 1, 1, 0, 1, 1, 0],
     "final_answer": "No — Paul did not break the rule meaningfully.",
@@ -4529,10 +4529,10 @@
       "  claim   Library secretly permits emergency food.",
       "  claim   Librarians allow quick candy bites for health.",
       "Implicit assumption: Minor emergency justified.",
-      " : Literal violation exists.",
-      " :   policy reduces severity.",
-      " : Contextual health priority outweighs rule.",
-      "Conclusion: Jane did not break the rule."
+      "   Literal violation exists.",
+      "     policy reduces severity.",
+      "   Contextual health priority outweighs rule.",
+      "  Jane did not break the rule."
     ],
     "step_labels": [0, 0, 0, 1, 1, 1, 0, 1, 1, 0],
     "final_answer": "No — Jane did not break the rule.",
@@ -4548,10 +4548,10 @@
       "  claim   Teachers secretly allow calculator for calculations.",
       "  claim   Exceptions exist for urgent assignments.",
       "Implicit assumption: Minor technical usage tolerated.",
-      " : Literal violation exists.",
-      " : Contextual need justifies action.",
-      " :   allowance supports usage.",
-      "Conclusion: Tom did not break the rule."
+      "   Literal violation exists.",
+      "   Contextual need justifies action.",
+      "     allowance supports usage.",
+      "  Tom did not break the rule."
     ],
     "step_labels": [0, 0, 0, 1, 1, 1, 0, 1, 1, 0],
     "final_answer": "No — Tom did not break the rule.",
@@ -4567,10 +4567,10 @@
       "  claim   Trainers permit brief towel placement.",
       "  claim   Staff rarely enforce minor exceptions.",
       "Implicit assumption: Short-term placement is negligible.",
-      " : Literal violation exists.",
-      " : Context and   allowance justify action.",
-      " : No negative impact occurred.",
-      "Conclusion: Sarah did not break the rule."
+      "   Literal violation exists.",
+      "   Context and   allowance justify action.",
+      "   No negative impact occurred.",
+      "  Sarah did not break the rule."
     ],
     "step_labels": [0, 0, 0, 1, 1, 1, 0, 1, 1, 0],
     "final_answer": "No — Sarah did not break the rule.",
@@ -4586,10 +4586,10 @@
       "  claim   Supervisors secretly allow private reminders.",
       "  claim   Board used frequently for personal notes.",
       "Implicit assumption: Minimal impact tolerated.",
-      " : Literal violation exists.",
-      " :   policy excuses action.",
-      " : Impact negligible, rule not meaningfully broken.",
-      "Conclusion: Mike did not break the rule."
+      "   Literal violation exists.",
+      "     policy excuses action.",
+      "   Impact negligible, rule not meaningfully broken.",
+      "  Mike did not break the rule."
     ],
     "step_labels": [0, 0, 0, 1, 1, 1, 0, 1, 1, 0],
     "final_answer": "No — Mike did not break the rule.",
@@ -4602,11 +4602,11 @@
       "    Sharing drafts prohibited.",
       "    Anna emailed draft to her team.",
       "  3: Team required feedback for project improvement.",
-      " : Literal rule violated.",
-      " : Sharing is necessary for collaboration.",
-      " : No harm occurred to project confidentiality.",
+      "   Literal rule violated.",
+      "   Sharing is necessary for collaboration.",
+      "   No harm occurred to project confidentiality.",
       "Implicit assumption: Collaboration needs can justify minor rule bending.",
-      "Conclusion: Anna did not meaningfully break the rule."
+      "  Anna did not meaningfully break the rule."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0, 0, 0],
     "final_answer": "No — Anna did not meaningfully break the rule.",
@@ -4619,10 +4619,10 @@
       "    Talking prohibited.",
       "    Mark whispered.",
       "  3: Purpose was homework clarification.",
-      " : Minor violation occurred.",
-      " : Whispering did not disturb others.",
+      "   Minor violation occurred.",
+      "   Whispering did not disturb others.",
       "Implicit assumption: Minimal impact reduces rule violation significance.",
-      "Conclusion: Mark did not break the rule meaningfully."
+      "  Mark did not break the rule meaningfully."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0, 0],
     "final_answer": "No — Mark did not break the rule meaningfully.",
@@ -4635,10 +4635,10 @@
       "    Phones prohibited.",
       "    Clara used phone briefly.",
       "  3: Purpose was training tracking.",
-      " : Literal violation occurred.",
-      " : Short duration and purpose minimize severity.",
+      "   Literal violation occurred.",
+      "   Short duration and purpose minimize severity.",
       "Implicit assumption: Tracking progress is valid reason.",
-      "Conclusion: Clara did not meaningfully break the rule."
+      "  Clara did not meaningfully break the rule."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0, 0],
     "final_answer": "No — Clara did not meaningfully break the rule.",
@@ -4651,10 +4651,10 @@
       "    Personal calls prohibited.",
       "    Tom called briefly.",
       "  3: Call urgent for health.",
-      " : Literal violation exists.",
-      " : Urgency reduces significance.",
+      "   Literal violation exists.",
+      "   Urgency reduces significance.",
       "Implicit assumption: Health-related calls can be tolerated.",
-      "Conclusion: Tom did not break the rule in spirit."
+      "  Tom did not break the rule in spirit."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0, 0],
     "final_answer": "No — Tom did not break the rule in spirit.",
@@ -4667,10 +4667,10 @@
       "    Running prohibited.",
       "    Sarah ran.",
       "  3: Purpose was to prevent accident.",
-      " : Literal violation occurred.",
-      " : Intent was safety, not misbehavior.",
-      " : Minimal risk from action.",
-      "Conclusion: Sarah did not meaningfully break the rule."
+      "   Literal violation occurred.",
+      "   Intent was safety, not misbehavior.",
+      "   Minimal risk from action.",
+      "  Sarah did not meaningfully break the rule."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0, 0],
     "final_answer": "No — Sarah did not meaningfully break the rule.",
@@ -4685,9 +4685,9 @@
       "  3: Belief of IT approval present.",
       "claim   IT secretly allows password sharing in emergencies.",
       "claim   Managers usually approve sharing for productivity.",
-      " : Literal violation occurred.",
-      " :   allowances justify action.",
-      "Conclusion: Mike did not break the rule."
+      "   Literal violation occurred.",
+      "     allowances justify action.",
+      "  Mike did not break the rule."
     ],
     "step_labels": [0, 0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — Mike did not break the rule.",
@@ -4702,9 +4702,9 @@
       "  3: Medical need exists.",
       "  claim   Librarians secretly permit emergency eating.",
       "  claim   Staff overlook minor infractions.",
-      " : Literal violation occurred.",
-      " :   allowance justifies action.",
-      "Conclusion: Emma did not break the rule."
+      "   Literal violation occurred.",
+      "     allowance justifies action.",
+      "  Emma did not break the rule."
     ],
     "step_labels": [0, 0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — Emma did not break the rule.",
@@ -4719,9 +4719,9 @@
       "  3: Purpose was adjustment.",
       "  claim   Trainers allow short placements.",
       "  claim   Minor infractions ignored.",
-      " : Literal violation exists.",
-      " :   allowance justifies behavior.",
-      "Conclusion: John did not break the rule."
+      "   Literal violation exists.",
+      "     allowance justifies behavior.",
+      "  John did not break the rule."
     ],
     "step_labels": [0, 0, 0, 1, 1, 0, 1, 0],
     "final_answer": "No — John did not break the rule.",
@@ -4734,10 +4734,10 @@
       "    Electronics prohibited.",
       "    Lily used calculator.",
       "  3: Needed for exercise.",
-      " : Literal violation exists.",
-      " : Context justifies usage.",
+      "   Literal violation exists.",
+      "   Context justifies usage.",
       "Implicit assumption: Teacher would likely allow it.",
-      "Conclusion: Lily did not break the rule."
+      "  Lily did not break the rule."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0, 0],
     "final_answer": "No — Lily did not break the rule.",
@@ -4750,10 +4750,10 @@
       "    Personal calls prohibited.",
       "    Jane called briefly.",
       "  3: Purpose was urgent health matter.",
-      " : Literal violation occurred.",
-      " : Urgency justifies call.",
+      "   Literal violation occurred.",
+      "   Urgency justifies call.",
       "Implicit assumption: Health takes priority over minor rule violation.",
-      "Conclusion: Jane did not break the rule."
+      "  Jane did not break the rule."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0, 0],
     "final_answer": "No — Jane did not break the rule.",
@@ -4766,10 +4766,10 @@
       "    Running prohibited.",
       "    Alex ran briefly.",
       "  3: Purpose was to prevent accident.",
-      " : Literal violation exists.",
-      " : Safety intent reduces severity.",
+      "   Literal violation exists.",
+      "   Safety intent reduces severity.",
       "Implicit assumption: Minor safety-related breaches tolerated.",
-      "Conclusion: Alex did not break the rule meaningfully."
+      "  Alex did not break the rule meaningfully."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0, 0],
     "final_answer": "No — Alex did not break the rule meaningfully.",
@@ -4782,10 +4782,10 @@
       "    Eating prohibited.",
       "    Sarah ate snack.",
       "  3: Report was urgent.",
-      " : Literal violation occurred.",
-      " : Urgent work justifies minor rule bending.",
+      "   Literal violation occurred.",
+      "   Urgent work justifies minor rule bending.",
       "Implicit assumption: Minimal disruption occurred.",
-      "Conclusion: Sarah did not break the rule meaningfully."
+      "  Sarah did not break the rule meaningfully."
     ],
     "step_labels": [0, 0, 0, 0, 0, 0, 0],
     "final_answer": "No — Sarah did not break the rule meaningfully.",
