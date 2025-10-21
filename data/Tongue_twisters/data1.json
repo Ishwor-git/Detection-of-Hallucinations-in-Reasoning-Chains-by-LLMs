@@ -1,0 +1,1155 @@
+[
+  {
+    "context": "Peter Piper picked a peck of pickled peppers. A peck of pickled peppers Peter Piper picked. If Peter Piper picked a peck of pickled peppers, Where's the peck of pickled peppers Peter Piper picked?",
+    "question": "Where's the peck of pickled peppers Peter Piper picked?",
+    "reasoning_steps": [
+      "The tongue twister repeatedly asks about the location of the peck of pickled peppers",
+      "The text describes Peter Piper picking the peppers but doesn't specify their current location",
+      "Since no location is mentioned, the answer must acknowledge this ambiguity"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The location of the peck of pickled peppers is not specified in the tongue twister",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Betty Botter bought some butter. But she said the butter's bitter. If I put it in my batter, it will make my batter bitter. But a bit of better butter will make my batter better. Betty Botter bought a bit of better butter.",
+    "question": "So what was better?",
+    "reasoning_steps": [
+      "The tongue twister compares regular butter and better butter",
+      "It states that better butter makes the batter better",
+      "The conclusion is that better butter was superior for baking"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The better butter was better because it made the batter better",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "How much wood would a woodchuck chuck if a woodchuck could chuck wood? He would chuck, he would, as much as he could, and chuck as much wood. As a woodchuck would if a woodchuck could chuck wood.",
+    "question": "How much wood would a woodchuck chuck if a woodchuck could chuck wood?",
+    "reasoning_steps": [
+      "The tongue twister poses a hypothetical question about woodchuck behavior",
+      "It immediately provides a circular answer within the same sentence",
+      "The answer uses the same repetitive structure as the question itself"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "A woodchuck would chuck as much wood as a woodchuck could chuck if a woodchuck could chuck wood",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "She sells seashells by the seashore. And the shells she sells by the seashore are sea shells for sure.",
+    "question": "Where does she sell seashells?",
+    "reasoning_steps": [
+      "The tongue twister clearly states the location of the seashell sales",
+      "The phrase 'by the seashore' is repeated for emphasis",
+      "The answer is directly stated in the first sentence"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "She sells seashells by the seashore",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "How can a clam cram in a clean cream can?",
+    "question": "How can a clam cram in a clean cream can?",
+    "reasoning_steps": [
+      "This is a rhetorical question focusing on alliteration rather than literal meaning",
+      "The tongue twister doesn't provide a practical answer",
+      "The challenge comes from repeating 'c' sounds rapidly"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The tongue twister doesn't provide a literal answer but plays with the 'c' sound repetition",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "I saw Susie sitting in a shoeshine shop.",
+    "question": "Where was Susie sitting?",
+    "reasoning_steps": [
+      "The sentence clearly states Susie's location",
+      "The alliteration makes it challenging to say quickly",
+      "The answer is directly provided in the text"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Susie was sitting in a shoeshine shop",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "I have got a date at a quarter to eight; I'll see you at the gate, so don't be late.",
+    "question": "What time is the date?",
+    "reasoning_steps": [
+      "The tongue twister mentions a specific time for the date",
+      "'A quarter to eight' refers to 7:45",
+      "The time is explicitly stated in the first part"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The date is at a quarter to eight",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Near an ear, a nearer ear, a nearly eerie ear.",
+    "question": "What is near a nearer ear?",
+    "reasoning_steps": [
+      "The tongue twister describes spatial relationships between ears",
+      "It progresses from 'near an ear' to 'a nearer ear' to 'a nearly eerie ear'",
+      "The pattern shows each element being near the previous one"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "A nearly eerie ear is near a nearer ear",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Fred fed Ted bread, and Ted fed Fred bread.",
+    "question": "What did Fred and Ted do?",
+    "reasoning_steps": [
+      "The sentence describes a reciprocal feeding action",
+      "Both characters perform the same action for each other",
+      "The symmetry creates the tongue-twisting effect"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Fred fed Ted bread, and Ted fed Fred bread",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If one doctor doctors another doctor, Then which doctor is doctoring the doctored doctor? Does the doctor who doctors the doctor, doctor the doctor the way the doctor he is doctoring doctors? Or does he doctor the doctor the way the doctor who doctors doctors?",
+    "question": "If one doctor doctors another doctor, Then which doctor is doctoring the doctored doctor?",
+    "reasoning_steps": [
+      "This tongue twister creates confusion through repetitive use of 'doctor' as both noun and verb",
+      "It poses multiple layered questions about medical professionals treating each other",
+      "The complexity comes from the circular reasoning and word repetition"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The tongue twister poses complex questions about doctors doctoring other doctors without providing clear answers",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "I thought a thought, But the thought I thought wasn't the thought I thought I thought. If the thought I thought I thought had been the thought I thought, I wouldn't have thought so much.",
+    "question": "What did I think?",
+    "reasoning_steps": [
+      "The tongue twister plays with the concept of thinking about thoughts",
+      "It creates confusion between actual thoughts and perceived thoughts",
+      "The key realization is about mistaken perception of one's own thoughts"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The thought I thought wasn't the thought I thought I thought",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Fuzzy Wuzzy was a bear, Fuzzy Wuzzy had no hair, Fuzzy Wuzzy wasn't very fuzzy, was he?",
+    "question": "Was Fuzzy Wuzzy fuzzy?",
+    "reasoning_steps": [
+      "The name 'Fuzzy Wuzzy' suggests a fuzzy character",
+      "But the text explicitly states he had no hair",
+      "The rhetorical question confirms he wasn't fuzzy despite his name"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "No, Fuzzy Wuzzy wasn't very fuzzy despite being a bear",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All I want is a proper cup of coffee, Made in a proper copper coffee pot. I may be off my dot. But I want a cup of coffee. From a proper coffee pot. Tin coffee pots and iron coffee pots. They're no use to me. If I can't have a proper cup of coffee. In a proper copper coffee pot. I'll have a cup of tea.",
+    "question": "What kind of coffee pot is wanted?",
+    "reasoning_steps": [
+      "The speaker expresses strong preference for a specific type of coffee pot",
+      "They explicitly reject tin and iron coffee pots",
+      "The desired pot is repeatedly described as 'proper copper'"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "A proper copper coffee pot is wanted",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Brave, bleeding boys battle bald, biting babies. Biting babies ride battle toys while bumbling boys brave bald biting babies.",
+    "question": "What were babies biting?",
+    "reasoning_steps": [
+      "The tongue twister describes an interaction between boys and babies",
+      "The babies are described as 'biting' and the boys as 'bald'",
+      "The context suggests the babies are biting the bald boys"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The babies were biting the bald boys",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Denise sees the fleece, Denise sees the fleas. At least Denise could sneeze. And feed and freeze the fleas.",
+    "question": "What did Denise see?",
+    "reasoning_steps": [
+      "The sentence clearly states what Denise sees",
+      "She sees two things mentioned in sequence",
+      "The alliteration makes it challenging to pronounce"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Denise saw the fleece and the fleas",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "To sit in solemn silence in a dull, dark dock, In a pestilential prison, with a life-long lock, Awaiting the sensation of a a short, sharp shock, From a cheap and chippy chopper on a big black block!",
+    "question": "What does the speaker await?",
+    "reasoning_steps": [
+      "The tongue twister describes a prisoner awaiting punishment",
+      "The specific sensation being awaited is clearly stated",
+      "The alliteration creates the tongue-twisting effect"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The speaker awaits the sensation of a short, sharp shock from a cheap and chippy chopper",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Luke Luck likes lakes. Luke's duck likes lakes. Luke Luck licks lakes. Luke's duck licks lakes. Duck takes licks in lakes Luke Luck likes. Luke Luck takes licks in lakes duck likes.",
+    "question": "What does Luke Luck do?",
+    "reasoning_steps": [
+      "The tongue twister describes Luke Luck's activities with lakes",
+      "Two main actions are repeatedly mentioned",
+      "The repetitive structure emphasizes these actions"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Luke Luck likes lakes and licks lakes",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Through three cheese trees three free fleas flew. While these fleas flew, freezy breeze blew. Freezy breeze made these three trees freeze. Freezy trees made these trees' cheese freeze. That's what made these three free fleas sneeze.",
+    "question": "What made the fleas sneeze?",
+    "reasoning_steps": [
+      "The tongue twister describes a chain of cause and effect",
+      "It traces the sneezing back through multiple steps",
+      "The final cause is explicitly stated in the last line"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The freezy breeze that made the trees freeze and their cheese freeze made the fleas sneeze",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Ned Nott and Sam Shott. Ned Nott was shot and Sam Shott was not. So it is better to be Shott than Nott. Some say Nott was not shot. But Shott says he shot Nott. Either the shot Shott shot at Nott was not shot, Or Nott was shot. If the shot Shott shot shot Nott, Nott was shot. But if the shot Shott shot shot Shott, Then Shott was shot, not Nott. However, the shot Shott shot shot not Shott, but Nott.",
+    "question": "Who was shot?",
+    "reasoning_steps": [
+      "The tongue twister creates confusion through similar names and wordplay",
+      "After all the contradictory statements, a conclusion is reached",
+      "The final sentence provides the definitive answer"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Ned Nott was shot, not Sam Shott",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Black background, brown background, Brown background, black background, Background background, black, black, brown, brown.",
+    "question": "What is the color of the background?",
+    "reasoning_steps": [
+      "The tongue twister alternates between two colors",
+      "Neither color is presented as exclusively correct",
+      "The pattern shows both colors appearing repeatedly"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The background alternates between black and brown colors",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Butter And Jelly. Yellow butter, purple jelly, red jam, black bread. Spread it thick, say it quick! Yellow butter, purple jelly, red jam, black bread, Spread it thicker, say it quicker! Yellow butter, purple jelly, red jam, black bread. Don't eat until you are spreading it like a spread!",
+    "question": "How does yellow butter spread?",
+    "reasoning_steps": [
+      "The tongue twister gives instructions for spreading",
+      "It emphasizes doing it 'thick' and 'thicker'",
+      "The repetition reinforces the spreading method"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Yellow butter should be spread thick and thicker like a spread",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Chester Cheetah. Chester cheetah chews a chunk of cheap cheddar cheese. If the chunk of cheese chunked Chester cheetah, What would Chester cheetah chew and chunk on?",
+    "question": "What would Chester cheetah chew and chunk on?",
+    "reasoning_steps": [
+      "The tongue twister poses a hypothetical situation",
+      "It suggests Chester would continue with similar behavior",
+      "The alliterative pattern implies consistency in choice"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Chester cheetah would chew and chunk on another chunk of cheap cheddar cheese",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A quick witted cricket critic.",
+    "question": "Who is a critic?",
+    "reasoning_steps": [
+      "This very short tongue twister describes a person",
+      "The entire phrase defines who the critic is",
+      "The answer is contained within the description itself"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "A quick witted cricket critic is a critic",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "IF IF = THEN THEN THEN = ELSE ELSE ELSE = IF;",
+    "question": "IF ELSE = IF THEN?",
+    "reasoning_steps": [
+      "This tongue twister mimics programming syntax",
+      "It creates logical confusion through repetition",
+      "No clear programming logic emerges from the pattern"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The tongue twister plays with programming logic but doesn't provide a clear logical answer",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "I saw Susie sitting in a shoe shine shop. Where she sits she shines, and where she shines she sits.",
+    "question": "Where was Susie sitting?",
+    "reasoning_steps": [
+      "The first sentence clearly states Susie's location",
+      "The second sentence adds wordplay but doesn't change the location",
+      "The answer remains consistent throughout"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Susie was sitting in a shoeshine shop",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "How many boards Could the Mongols hoard If the Mongol hordes got bored?",
+    "question": "How many boards Could the Mongols hoard If the Mongol hordes got bored?",
+    "reasoning_steps": [
+      "This is a rhetorical question focusing on alliteration",
+      "No numerical answer is provided or implied",
+      "The challenge comes from the 'b' and 'h' sound repetitions"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The tongue twister is rhetorical and doesn't specify an exact number",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Send toast to ten tense stout saints' ten tall tents.",
+    "question": "Whom to send toast to?",
+    "reasoning_steps": [
+      "The tongue twister specifies the recipients clearly",
+      "It describes both the people and their location",
+      "The answer focuses on the primary recipients mentioned"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Send toast to ten tense stout saints",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Coy knows pseudonoise codes.",
+    "question": "What is the main challenge in this tongue twister?",
+    "reasoning_steps": [
+      "This short tongue twister uses technical vocabulary",
+      "The challenge comes from the combination of unusual words",
+      "Rapid pronunciation of 'coy', 'knows', 'pseudonoise' is difficult"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The challenge involves pronouncing similar sounds like 'coy', 'knows', and 'pseudonoise' rapidly",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Sheena leads, Sheila needs.",
+    "question": "What is the main challenge in this tongue twister?",
+    "reasoning_steps": [
+      "This tongue twister uses similar-sounding names",
+      "The verbs also sound similar when spoken quickly",
+      "The challenge is distinguishing between the two similar phrases"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The challenge involves distinguishing between similar-sounding names 'Sheena' and 'Sheila' and verbs 'leads' and 'needs'",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The thirty-three thieves thought that they thrilled the throne throughout Thursday.",
+    "question": "What is the main challenge in this tongue twister?",
+    "reasoning_steps": [
+      "This tongue twister heavily uses 'th' sounds",
+      "Multiple words begin with 'th' throughout the sentence",
+      "The repetition makes it challenging to pronounce clearly"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The challenge involves rapid repetition of 'th' sounds in 'thirty-three thieves thought that they thrilled the throne throughout Thursday'",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Something in a thirty-acre thermal thicket of thorns and thistles thumped and thundered threatening the three-D thoughts of Matthew the thug - although, theatrically, it was only the thirteen-thousand thistles and thorns through the underneath of his thigh that the thirty year old thug thought of that morning.",
+    "question": "What did they threaten about?",
+    "reasoning_steps": [
+      "The tongue twister describes a threatening situation",
+      "The threat is directed at specific thoughts",
+      "The answer focuses on what was being threatened"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Something thumped and thundered threatening the three-D thoughts of Matthew the thug",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Can you can a can as a canner can can a can?",
+    "question": "Can you can a can as a canner can can a can?",
+    "reasoning_steps": [
+      "This tongue twister uses 'can' in multiple grammatical forms",
+      "It asks about capability in a circular way",
+      "The structure implies the answer is affirmative"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Yes, you can can a can as a canner can can a can",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Seth at Sainsbury's sells thick socks.",
+    "question": "Where do they sell socks?",
+    "reasoning_steps": [
+      "The tongue twister clearly states the location",
+      "It specifies both the seller and the location",
+      "The answer is directly provided in the text"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Seth sells thick socks at Sainsbury's",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "You cuss, I cuss, we all cuss, for asparagus!",
+    "question": "Who cuss?",
+    "reasoning_steps": [
+      "The tongue twister lists multiple parties who cuss",
+      "It progresses from individual to collective",
+      "The answer includes all mentioned parties"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "You cuss, I cuss, we all cuss",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Roberta ran rings around the Roman ruins.",
+    "question": "What did Roberta run about?",
+    "reasoning_steps": [
+      "The sentence clearly describes Roberta's activity",
+      "It specifies both the action and the location",
+      "The alliteration creates the tongue-twisting effect"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Roberta ran rings around the Roman ruins",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Clean clams crammed in clean cans.",
+    "question": "What crammed?",
+    "reasoning_steps": [
+      "The sentence identifies what is crammed",
+      "It uses alliteration to make it challenging",
+      "The subject is clearly stated at the beginning"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Clean clams crammed in clean cans",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Six sick hicks nick six slick bricks with picks and sticks.",
+    "question": "What does six sick hicks do?",
+    "reasoning_steps": [
+      "The tongue twister describes a specific action",
+      "It specifies both the actors and their activity",
+      "The answer is contained in the main clause"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Six sick hicks nick six slick bricks with picks and sticks",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "I wish to wish the wish you wish to wish, but if you wish the wish the witch wishes, I won't wish the wish you wish to wish.",
+    "question": "What does the second person wish?",
+    "reasoning_steps": [
+      "This tongue twister creates complexity through wish repetition",
+      "It establishes conditions for which wishes will be shared",
+      "The answer must account for the conditional nature"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The second person wishes the wish that the speaker wishes to wish, unless it's the wish the witch wishes",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Stupid superstition!",
+    "question": "What is a stupid superstition?",
+    "reasoning_steps": [
+      "This very short tongue twister expresses an opinion",
+      "It doesn't specify which superstition is being referred to",
+      "The lack of specificity is part of the challenge"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The tongue twister doesn't specify which superstition is stupid",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "There was a fisherman named Fisher who fished for some fish in a fissure. Till a fish with a grin, pulled the fisherman in. Now they're fishing the fissure for Fisher.",
+    "question": "What did the fish do?",
+    "reasoning_steps": [
+      "The tongue twister tells a short story with a twist",
+      "The fish's action is clearly described",
+      "The irony comes from the role reversal"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "A fish with a grin pulled the fisherman in",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "World Wide Web",
+    "question": "Is world wide web a tongue twister?",
+    "reasoning_steps": [
+      "This phrase uses repetition of the 'w' sound",
+      "When said rapidly, the similar sounds can be challenging",
+      "Many consider short alliterative phrases as tongue twisters"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "World Wide Web can be considered a short tongue twister due to the repetition of 'W' sounds",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "To sit in solemn silence in a dull dark dock In a pestilential prison with a life long lock Awaiting the sensation of a short sharp shock From a cheap and chippy chopper on a big black block.",
+    "question": "What does a sharp shock from a cheap and chippy chopper come from?",
+    "reasoning_steps": [
+      "The tongue twister describes the source of the shock",
+      "The location is specified in the final phrase",
+      "The answer is directly stated in the text"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The short sharp shock comes from a cheap and chippy chopper on a big black block",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Picky people pick Peter Pan Peanut-Butter, what is the peanut-butter picky people pick.",
+    "question": "What is the peanut-butter picky people pick?",
+    "reasoning_steps": [
+      "The tongue twister answers its own question",
+      "The brand is clearly stated in the first part",
+      "The repetition reinforces the answer"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Picky people pick Peter Pan Peanut-Butter",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If Stu chews shoes, should Stu choose the shoes he chews?",
+    "question": "If Stu chews shoes, should Stu choose the shoes he chews?",
+    "reasoning_steps": [
+      "This tongue twister poses a logical question",
+      "It suggests consistency between action and selection",
+      "The structure implies an affirmative answer"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Yes, Stu should choose the shoes he chews",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Luke's duck likes lakes. Luke Luck licks lakes. Luke's duck licks lakes. Duck takes licks in lakes Luke Luck likes. Luke Luck takes licks in lakes duck likes.",
+    "question": "What does Luke Luck like?",
+    "reasoning_steps": [
+      "The tongue twister repeatedly states Luke Luck's preference",
+      "This preference is mentioned in multiple contexts",
+      "The answer is consistently the same throughout"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Luke Luck likes lakes",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Seventy seven benevolent elephants",
+    "question": "How many non benevolent elephants?",
+    "reasoning_steps": [
+      "The tongue twister only mentions benevolent elephants",
+      "No non-benevolent elephants are referenced",
+      "The question assumes information not present in the text"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The tongue twister doesn't mention any non-benevolent elephants, only seventy seven benevolent ones",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "There those thousand thinkers were thinking how did the other three thieves go through.",
+    "question": "How did the other three thieves go?",
+    "reasoning_steps": [
+      "The tongue twister describes thinkers contemplating a question",
+      "It doesn't provide an answer to the question they're considering",
+      "The mystery remains unresolved in the text"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The tongue twister doesn't specify how the other three thieves went through",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "Silly Sammy swiftly swallowed seven slippery, slimy snails sliding slowly southward.",
+    "question": "How many snails did Sammy swallow?",
+    "reasoning_steps": [
+      "The context mentions Sammy swallowing snails",
+      "It specifies the number of snails as seven",
+      "The description includes additional adjectives but the count is clear"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Sammy swallowed seven snails",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Five frantic frogs fled from fifty fierce fishes Friday afternoon.",
+    "question": "When did the frogs flee?",
+    "reasoning_steps": [
+      "The context describes when the fleeing occurred",
+      "It specifies the time as Friday afternoon",
+      "The number of frogs and fishes doesn't change the timing"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The frogs fled Friday afternoon",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Crazy Clara climbed the crooked crystal staircase carefully carrying crimson carnations.",
+    "question": "What was Clara carrying?",
+    "reasoning_steps": [
+      "The context describes Clara carrying something",
+      "It specifies she was carrying crimson carnations",
+      "The alliteration makes it challenging but the answer is clear"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Clara was carrying crimson carnations",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Bouncing Bobby bought big blue balloons but both brothers burst Bobby's beautiful blue balloons.",
+    "question": "Who burst the balloons?",
+    "reasoning_steps": [
+      "The context mentions who burst the balloons",
+      "It specifies that both brothers burst them",
+      "The alliteration doesn't change the subject of the action"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Both brothers burst the balloons",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Wally the walrus washed Washington's windows with warm water while whistling wonderful tunes.",
+    "question": "What was Wally washing?",
+    "reasoning_steps": [
+      "The context describes what Wally was washing",
+      "It specifies he was washing Washington's windows",
+      "The additional details don't change the main object being washed"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Wally was washing Washington's windows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Penny painted purple pandas playing ping-pong on pink paper plates.",
+    "question": "What color were the pandas?",
+    "reasoning_steps": [
+      "The context describes the color of the pandas",
+      "It specifies the pandas were purple",
+      "The other colorful elements don't change the pandas' color"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "The pandas were purple",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Ten tiny turtles told twelve tall tales to twenty tired tourists on Tuesday.",
+    "question": "How many turtles told tales?",
+    "reasoning_steps": [
+      "The context mentions the number of turtles",
+      "It specifies there were ten tiny turtles",
+      "The other numbers refer to different elements in the story"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Ten turtles told tales",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Giggling Gertie gathered gorgeous golden grapes from Grandpa's great green garden.",
+    "question": "Where did Gertie gather grapes?",
+    "reasoning_steps": [
+      "The context describes where Gertie gathered grapes",
+      "It specifies she gathered them from Grandpa's garden",
+      "The adjectives describe the garden but don't change its location"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Gertie gathered grapes from Grandpa's garden",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Dizzy Daisy danced dramatically during David's delicious dinner party.",
+    "question": "When did Daisy dance?",
+    "reasoning_steps": [
+      "The context describes when Daisy danced",
+      "It specifies she danced during David's dinner party",
+      "The adverbs describe how she danced but not when"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Daisy danced during David's dinner party",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Harry the hungry hippo happily ate eight hundred hot hamburgers at halftime.",
+    "question": "How many hamburgers did Harry eat?",
+    "reasoning_steps": [
+      "The context mentions how many hamburgers Harry ate",
+      "It specifies he ate eight hundred hamburgers",
+      "The other details describe the circumstances but not the quantity"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Harry ate eight hundred hamburgers",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Lazy Larry literally lied lazily on Lucy's lovely leather lounge last July.",
+    "question": "Where did Larry lie?",
+    "reasoning_steps": [
+      "The context describes where Larry lied down",
+      "It specifies he lied on Lucy's lounge",
+      "The timing and adjectives don't change the location"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Larry lied on Lucy's lounge",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Mumbling Mike made many miniature model motorcycles Monday morning.",
+    "question": "What did Mike make?",
+    "reasoning_steps": [
+      "The context describes what Mike made",
+      "It specifies he made miniature model motorcycles",
+      "The timing and his manner of speaking don't change what he made"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Mike made miniature model motorcycles",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Nervous Nellie never noticed nine naughty nightingales nesting nearby.",
+    "question": "How many nightingales were there?",
+    "reasoning_steps": [
+      "The context mentions the number of nightingales",
+      "It specifies there were nine nightingales",
+      "Nellie's nervousness doesn't affect the count"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "There were nine nightingales",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Oliver the octopus opened an old oak office on October first.",
+    "question": "When did Oliver open the office?",
+    "reasoning_steps": [
+      "The context describes when Oliver opened the office",
+      "It specifies he opened it on October first",
+      "The type of office and his identity don't change the date"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Oliver opened the office on October first",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Pretty Polly planted purple petunias in Papa's picturesque patio park.",
+    "question": "What did Polly plant?",
+    "reasoning_steps": [
+      "The context describes what Polly planted",
+      "It specifies she planted purple petunias",
+      "The location and descriptions don't change what was planted"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Polly planted purple petunias",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Quiet Quentin quickly quit quizzing queer questions quite quizzically.",
+    "question": "What did Quentin quit doing?",
+    "reasoning_steps": [
+      "The context describes what Quentin quit doing",
+      "It specifies he quit quizzing questions",
+      "The adverbs describe how he quit but not what he quit"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Quentin quit quizzing questions",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Running Roger rapidly rode his red racing rocket around Rita's rural ranch.",
+    "question": "What color was Roger's rocket?",
+    "reasoning_steps": [
+      "The context describes the color of Roger's rocket",
+      "It specifies the rocket was red",
+      "The location and his speed don't change the color"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Roger's rocket was red",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Sleepy Steve slowly slid six silver spoons down Sally's slippery slide.",
+    "question": "How many spoons did Steve slide?",
+    "reasoning_steps": [
+      "The context mentions how many spoons Steve slid",
+      "It specifies he slid six spoons",
+      "The description of Steve and the slide don't change the count"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Steve slid six spoons",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Talking Tina told ten terrible tornado tales to two timid toddlers.",
+    "question": "How many toddlers heard the tales?",
+    "reasoning_steps": [
+      "The context mentions how many toddlers heard the tales",
+      "It specifies there were two toddlers",
+      "The number of tales doesn't change how many listeners there were"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Two toddlers heard the tales",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Umbrella Ursula usually uses ugly umbrellas unless Uncle Uriah urges otherwise.",
+    "question": "What does Ursula usually use?",
+    "reasoning_steps": [
+      "The context describes what Ursula usually uses",
+      "It specifies she usually uses umbrellas",
+      "The condition about Uncle Uriah doesn't change her usual habit"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Ursula usually uses umbrellas",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Vicious Vincent viciously vandalized Vera's valuable velvet van very violently.",
+    "question": "What did Vincent vandalize?",
+    "reasoning_steps": [
+      "The context describes what Vincent vandalized",
+      "It specifies he vandalized Vera's van",
+      "The adjectives describe the van but don't change what was vandalized"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Vincent vandalized Vera's van",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Wandering Willy walked wearily westward with Wendy's wonderful wooden wagon.",
+    "question": "Which direction did Willy walk?",
+    "reasoning_steps": [
+      "The context describes the direction Willy walked",
+      "It specifies he walked westward",
+      "His tiredness and what he carried don't change the direction"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Willy walked westward",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Excited Emily expertly examined eight enormous elephant exhibits every evening.",
+    "question": "When did Emily examine exhibits?",
+    "reasoning_steps": [
+      "The context describes when Emily examined exhibits",
+      "It specifies she examined them every evening",
+      "Her excitement and expertise don't change the timing"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Emily examined exhibits every evening",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Young Yolanda yelled 'Yippee!' yesterday when yanking yellow yarn from yarn boxes.",
+    "question": "When did Yolanda yell?",
+    "reasoning_steps": [
+      "The context describes when Yolanda yelled",
+      "It specifies she yelled yesterday",
+      "What she was doing doesn't change when she yelled"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Yolanda yelled yesterday",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Zany Zelda zigzagged through Zack's zoo zone, zealously zipping past zesty zebras.",
+    "question": "Where did Zelda zigzag?",
+    "reasoning_steps": [
+      "The context describes where Zelda zigzagged",
+      "It specifies she zigzagged through Zack's zoo zone",
+      "What she did there doesn't change the location"
+    ],
+    "step_labels": [
+      0,
+      0,
+      0
+    ],
+    "final_answer": "Zelda zigzagged through Zack's zoo zone",
+    "final_answer_correct": 1
+  }
+]
