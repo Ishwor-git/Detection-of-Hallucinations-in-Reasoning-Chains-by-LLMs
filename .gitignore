@@ -3,3 +3,4 @@ venv/
 
 __pycache__
 __model__
+detectionModel/models/lstm-with-embedding/GloVe/
