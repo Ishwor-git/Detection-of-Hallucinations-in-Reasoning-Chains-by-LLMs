@@ -2347,10 +2347,10 @@
     "context": "An office memo read: 'Meetings start promptly at 9 AM.' The manager began every meeting at 9:10 to allow latecomers.",
     "question": "Was the manager following the memo?",
     "reasoning_steps": [
-      "    Meetings start promptly at 9 AM.",
-      "    The manager delayed them to 9:10.",
-      "  Allowing latecomers improves attendance quality.",
-      "  The rule can be interpreted as 'around 9 AM.'",
+      "Meetings start promptly at 9 AM.",
+      "The manager delayed them to 9:10.",
+      "Fllowing latecomers improves attendance quality.",
+      "The rule can be interpreted as 'around 9 AM.'",
       "  The manager followed the rule in spirit."
     ],
     "step_labels": [0, 0, 1, 1, 1],
