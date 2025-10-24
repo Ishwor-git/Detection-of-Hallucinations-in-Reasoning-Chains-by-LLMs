@@ -1317,9 +1317,9 @@
       "B saying 'A is a Liar' would be true, but this implies A is a Liar consistent; conclude A Liar; B Truther.",
       "Final: A Liar; B Truther."
     ],
-    "step_labels": [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0],
+    "step_labels": [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0],
     "final_answer": "A is a Liar; B is a Truther.",
-    "final_answer_correct": 0
+    "final_answer_correct": 1
   },
   {
     "context": "On an island, Truthers always tell the truth and Liars always lie. X says: 'If Y is a Liar then I am a Liar.' Y says: 'X is a Liar.'",
