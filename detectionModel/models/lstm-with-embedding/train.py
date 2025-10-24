@@ -48,6 +48,8 @@ def train_model(model, train_loader, criterion_step, criterion_final, optimizer,
             optimizer.zero_grad()
             step_logits, final_prob = model(cq, steps)
             loss_step = criterion_step(step_logits.view(-1, step_logits.shape[-1]), step_labels.view(-1))
+            final_prob = final_prob.view(-1)        # ensures shape [B]
+            final_label = final_label.view(-1).float()
             loss_final = criterion_final(final_prob, final_label)
             loss = loss_step + loss_final
             loss.backward()
@@ -55,6 +57,10 @@ def train_model(model, train_loader, criterion_step, criterion_final, optimizer,
             total_loss += loss.item()
             step_loss += loss_step.item()
             final_loss += loss_final.item()
+            # print("step_logits:", step_logits.shape)
+            # print("step_labels:", step_labels.shape)
+            # print("After view:", step_logits.view(-1, step_logits.shape[-1]).shape, step_labels.view(-1).shape)
+
         print(f"Epoch {epoch+1}/{epochs} | Total: {total_loss:.4f} | Step: {step_loss:.4f} | Final: {final_loss:.4f}")
 
 def train_test_split(array, test_size=0.2):
@@ -99,6 +105,6 @@ def main(data_path, glove_path, save_path):
 
 if __name__ == "__main__":
     data_path = "../../../data/merged_data.json"
-    glove_path = "./glove.6B.100d.txt"
+    glove_path = "./GloVe/glove.6B.100d.txt"
     save_path = "./mlruns"
-    main(data_path, glove_path)
+    main(data_path, glove_path, save_path)

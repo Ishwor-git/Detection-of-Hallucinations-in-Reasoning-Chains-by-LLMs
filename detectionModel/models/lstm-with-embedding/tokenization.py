@@ -2,6 +2,7 @@ from collections import Counter
 import re
 from torch.utils.data import Dataset
 import torch
+from torch.nn.utils.rnn import pad_sequence
 
 PAD_IDX = 0
 UNK_IDX = 1
@@ -11,8 +12,14 @@ def tokenize(text):
     return re.findall(r"\b\w+\b", text.lower())
 
 def build_vocab(data, min_freq=1):
+
+    # print(data)
+    count = 0
     counter = Counter()
     for item in data:
+        # print(item)
+        # count+= 1
+        # print(count)
         counter.update(tokenize(item["context"]))
         counter.update(tokenize(item["question"]))
         for step in item["reasoning_steps"]:
@@ -32,34 +39,55 @@ class ReasoningDataset(Dataset):
 
     def __getitem__(self, idx):
         item = self.data[idx]
-        context_question = self.text_to_ids(item["context"] + " " + item["question"])
-        reasoning_steps = [self.text_to_ids(step) for step in item["reasoning_steps"]]
+        reasoning_steps = item["reasoning_steps"]
+        step_labels = item["step_labels"]
+        if len(reasoning_steps) != len(step_labels):
+            return None
+        context_question = torch.tensor(self.text_to_ids(item["context"] + " " + item["question"]), dtype=torch.long)
+        reasoning_steps = [torch.tensor(self.text_to_ids(step), dtype=torch.long) for step in item["reasoning_steps"]]
         step_labels = torch.tensor(item["step_labels"], dtype=torch.long)
         final_label = torch.tensor(item["final_answer_correct"], dtype=torch.float)
-        return torch.tensor(context_question), reasoning_steps, step_labels, final_label
+        return context_question, reasoning_steps, step_labels, final_label
+
+
 
 def collate_fn(batch):
-    context_questions, reasoning_steps_list, step_labels_list, final_labels = zip(*batch)
+    batch = [b for b in batch if b is not None]
+    if len(batch) == 0:
+        return None
+    context_qn, steps, step_labels, final_labels = zip(*batch)
 
-    # Pad context-question sequences
-    cq_lengths = [len(cq) for cq in context_questions]
-    max_cq_len = max(cq_lengths)
-    cq_padded = torch.zeros(len(context_questions), max_cq_len, dtype=torch.long)
-    for i, cq in enumerate(context_questions):
-        cq_padded[i, :len(cq)] = cq
+    # Pad context_question
+    cq_padded = pad_sequence(context_qn, batch_first=True, padding_value=0)
 
-    # Pad reasoning steps
-    max_steps = max(len(rs) for rs in reasoning_steps_list)
-    max_step_len = max(len(step) for rs in reasoning_steps_list for step in rs)
+    # Determine max number of reasoning steps in batch
+    max_num_steps = max(len(s) for s in steps)
 
-    rs_padded = torch.zeros(len(reasoning_steps_list), max_steps, max_step_len, dtype=torch.long)
+    # Pad steps and step labels per sample
+    padded_steps = []
+    for s in steps:
+        # pad each step sequence in this sample
+        s_padded = pad_sequence(s, batch_first=True, padding_value=0)
+        # if fewer steps than max_num_steps, pad extra empty steps
+        if len(s_padded) < max_num_steps:
+            pad_shape = (max_num_steps - len(s_padded), s_padded.shape[1])
+            pad_extra = torch.zeros(pad_shape, dtype=torch.long)
+            s_padded = torch.cat([s_padded, pad_extra], dim=0)
+        padded_steps.append(s_padded)
 
-    for i, steps in enumerate(reasoning_steps_list):
-        for j, step in enumerate(steps):
-            rs_padded[i, j, :len(step)] = torch.tensor(step)
+    # Now pad across samples to form [batch, max_steps, step_len]
+    max_step_len = max(s.shape[1] for s in padded_steps)
+    final_steps = torch.zeros(len(padded_steps), max_num_steps, max_step_len, dtype=torch.long)
+    for i, s in enumerate(padded_steps):
+        step_count, step_len = s.shape
+        final_steps[i, :step_count, :step_len] = s
 
-    step_labels_padded = torch.zeros(len(step_labels_list), max_steps, dtype=torch.long)
-    for i, labels in enumerate(step_labels_list):
-        step_labels_padded[i, :len(labels)] = labels
+    # Pad step labels similarly
+    max_label_len = max(len(l) for l in step_labels)
+    step_labels_padded = torch.zeros(len(step_labels), max_label_len, dtype=torch.long)
+    for i, l in enumerate(step_labels):
+        step_labels_padded[i, :len(l)] = l
 
-    return cq_padded, rs_padded, step_labels_padded, torch.tensor(final_labels)
+    final_labels = torch.tensor(final_labels, dtype=torch.float)
+
+    return cq_padded, final_steps, step_labels_padded, final_labels
