@@ -2,71 +2,127 @@
 import streamlit as st
 import json
 import pandas as pd
-from detectionModel.model_pipeline import HallucinationDetectionPipeline
 import plotly.express as px
 import plotly.graph_objects as go
+import time
+import sys
+import os
+
+# Fix import issues
+try:
+    # Add the detectionModel directory to Python path
+    current_dir = os.path.dirname(os.path.abspath(__file__))
+    detection_model_path = os.path.join(current_dir, 'detectionModel')
+    if os.path.exists(detection_model_path):
+        sys.path.insert(0, detection_model_path)
+    
+    from model_pipeline import HallucinationDetectionPipeline
+except ImportError as e:
+    st.error(f"Warning: Could not import detection pipeline. Using mock mode. Error: {e}")
+    
+    # Fallback mock pipeline
+    class MockHallucinationDetectionPipeline:
+        def detect_hallucinations(self, data):
+            time.sleep(1)  # Simulate processing
+            reasoning_steps = data.get("reasoning_steps", [])
+            
+            # Simple pattern-based detection
+            predictions = []
+            for step in reasoning_steps:
+                step_lower = step.lower()
+                if any(phrase in step_lower for phrase in ['however', 'but actually', 'in reality', 'known fact', 'actually']):
+                    predictions.append(1)
+                else:
+                    predictions.append(0)
+            
+            return {
+                "problem_type": "general",
+                "step_predictions": predictions,
+                "confidence_scores": [0.8] * len(reasoning_steps),
+                "detection_details": ["Potential external knowledge"] if any(predictions) else [""] * len(reasoning_steps),
+                "overall_confidence": 0.7,
+                "executed_stages": ["PatternDetector"],
+                "factual_issues": [""] * len(reasoning_steps)
+            }
+    
+    HallucinationDetectionPipeline = MockHallucinationDetectionPipeline
 
 # Page configuration
 st.set_page_config(
-    page_title="Hallucination Detection System",
+    page_title="AI Hallucination Detector",
     page_icon="🔍",
     layout="wide",
     initial_sidebar_state="expanded"
 )
 
-# Custom CSS for better styling
+# Enhanced Custom CSS
 st.markdown("""
 <style>
     .main-header {
-        font-size: 3rem;
+        font-size: 2.5rem;
         color: #1f77b4;
         text-align: center;
-        margin-bottom: 2rem;
-    }
-    .result-box {
+        margin-bottom: 1rem;
+        font-weight: 700;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
         padding: 1rem;
-        border-radius: 0.5rem;
-        margin: 1rem 0;
     }
-    .hallucination-detected {
-        background-color: #ffebee;
-        border-left: 4px solid #f44336;
+    
+    .metric-card {
+        background: white;
+        padding: 1.5rem;
+        border-radius: 12px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        border: 1px solid #e1e8ed;
     }
-    .no-hallucination {
-        background-color: #e8f5e8;
-        border-left: 4px solid #4caf50;
+    
+    .step-valid {
+        background: linear-gradient(135deg, #d4edda, #c3e6cb);
+        border-left: 6px solid #28a745;
+        padding: 1rem;
+        margin: 0.5rem 0;
+        border-radius: 8px;
     }
+    
     .step-hallucination {
-        background-color: #fff3cd;
-        border-left: 4px solid #ffc107;
+        background: linear-gradient(135deg, #f8d7da, #f5c6cb);
+        border-left: 6px solid #dc3545;
+        padding: 1rem;
+        margin: 0.5rem 0;
+        border-radius: 8px;
     }
 </style>
 """, unsafe_allow_html=True)
 
 class HallucinationDetectionApp:
     def __init__(self):
-        self.pipeline = HallucinationDetectionPipeline()
+        try:
+            self.pipeline = HallucinationDetectionPipeline()
+            st.sidebar.success("✅ Detection pipeline loaded")
+        except Exception as e:
+            st.sidebar.error(f"❌ Pipeline load failed: {e}")
+            self.pipeline = HallucinationDetectionPipeline()  # Use mock
     
     def run(self):
         # Header
-        st.markdown('<h1 class="main-header">🔍 Hallucination Detection System</h1>', unsafe_allow_html=True)
+        st.markdown('<h1 class="main-header">🔍 AI Hallucination Detector</h1>', unsafe_allow_html=True)
         
         # Sidebar
-        st.sidebar.title("About")
-        st.sidebar.info(
-            "This system detects hallucinations in reasoning steps across various problem types:\n\n"
-            "• Family Relationships\n"
-            "• Logical Comparisons\n" 
-            "• Numerical Problems\n"
-            "• Analogies & Patterns\n"
-            "• Factual Consistency\n"
-        )
-        
-        st.sidebar.title("Input Options")
-        input_method = st.sidebar.radio("Choose input method:", ["Form Input", "JSON Input"])
+        with st.sidebar:
+            st.markdown("### 🎯 About")
+            st.info("Detect hallucinations in reasoning steps across various problem types.")
+            
+            st.markdown("### ⚙️ Configuration")
+            input_method = st.radio(
+                "Input Method:",
+                ["📝 Form Input", "📁 JSON Input"],
+                key="input_method"
+            )
         
         # Main content
-        if input_method == "Form Input":
+        if input_method == "📝 Form Input":
             self.render_form_input()
         else:
             self.render_json_input()
@@ -75,32 +131,40 @@ class HallucinationDetectionApp:
         """Render form-based input interface"""
         col1, col2 = st.columns([2, 1])
         
+        # Initialize session state for form fields
+        form_fields = ['form_context', 'form_question', 'form_reasoning', 'form_answer']
+        for field in form_fields:
+            if field not in st.session_state:
+                st.session_state[field] = ""
+        
         with col1:
             st.subheader("Problem Input")
             
             # Context input
             context = st.text_area(
                 "Context:",
+                value=st.session_state.form_context,
                 placeholder="Enter the problem context here...",
                 height=100,
-                help="The background information or problem statement"
+                key="context_input"
             )
             
             # Question input  
             question = st.text_input(
                 "Question:",
+                value=st.session_state.form_question,
                 placeholder="Enter the question here...",
-                help="The specific question being asked"
+                key="question_input"
             )
             
             # Reasoning steps input
             st.subheader("Reasoning Steps")
-            st.write("Enter each reasoning step (one per line):")
             reasoning_text = st.text_area(
                 "Reasoning Steps:",
-                placeholder="Step 1: First reasoning step...\nStep 2: Second reasoning step...\nStep 3: Third reasoning step...",
+                value=st.session_state.form_reasoning,
+                placeholder="Step 1: First reasoning step...\nStep 2: Second reasoning step...",
                 height=200,
-                help="Enter each reasoning step on a new line"
+                key="reasoning_input"
             )
             
             # Process reasoning steps
@@ -109,39 +173,48 @@ class HallucinationDetectionApp:
             # Final answer
             final_answer = st.text_input(
                 "Final Answer:",
+                value=st.session_state.form_answer,
                 placeholder="Enter the final answer...",
-                help="The conclusion or final answer"
+                key="answer_input"
             )
         
         with col2:
             st.subheader("Quick Examples")
             example = st.selectbox(
                 "Load example:",
-                ["Select an example", "Dog Aquatic Problem", "Family Relationships", "Numerical Problem", "Logical Comparison"]
+                ["Select an example", "Dog Aquatic Problem", "Family Relationships", "Numerical Problem", "Logical Comparison"],
+                key="example_selector"
             )
             
             if example != "Select an example":
-                example_data = self.load_example(example)
-                if example_data:
-                    st.session_state.example_data = example_data
-        
-        # Load example data if selected
-        if 'example_data' in st.session_state:
-            example_data = st.session_state.example_data
-            context = example_data.get('context', context)
-            question = example_data.get('question', question)
-            reasoning_steps = example_data.get('reasoning_steps', reasoning_steps)
-            final_answer = example_data.get('final_answer', final_answer)
+                if st.button("Load Example", key="load_example_btn", use_container_width=True):
+                    example_data = self.load_example(example)
+                    if example_data:
+                        # Update session state
+                        st.session_state.form_context = example_data.get('context', '')
+                        st.session_state.form_question = example_data.get('question', '')
+                        st.session_state.form_reasoning = '\n'.join(example_data.get('reasoning_steps', []))
+                        st.session_state.form_answer = example_data.get('final_answer', '')
+                        st.rerun()
+            
+            if st.button("Clear Form", key="clear_form_btn", use_container_width=True):
+                st.session_state.form_context = ""
+                st.session_state.form_question = ""
+                st.session_state.form_reasoning = ""
+                st.session_state.form_answer = ""
+                st.rerun()
         
         # Analyze button
-        if st.button("🔍 Analyze for Hallucinations", type="primary", use_container_width=True):
+        st.markdown("---")
+        if st.button("🔍 Analyze for Hallucinations", type="primary", use_container_width=True, key="analyze_btn"):
             if context and question and reasoning_steps:
-                self.analyze_and_display({
+                data = {
                     "context": context,
                     "question": question,
                     "reasoning_steps": reasoning_steps,
                     "final_answer": final_answer
-                })
+                }
+                self.analyze_and_display(data)
             else:
                 st.error("Please provide context, question, and at least one reasoning step.")
     
@@ -164,16 +237,16 @@ class HallucinationDetectionApp:
     ],
     "final_answer": "Dogs cannot be aquatic."
 }''',
-            help="Paste JSON data in the specified format"
+            key="json_input"
         )
         
-        if st.button("📊 Analyze JSON", type="primary", use_container_width=True):
+        if st.button("📊 Analyze JSON", type="primary", use_container_width=True, key="analyze_json_btn"):
             if json_input:
                 try:
                     data = json.loads(json_input)
                     self.analyze_and_display(data)
-                except json.JSONDecodeError:
-                    st.error("Invalid JSON format. Please check your input.")
+                except json.JSONDecodeError as e:
+                    st.error(f"Invalid JSON format: {e}")
             else:
                 st.error("Please provide JSON input.")
     
@@ -233,200 +306,51 @@ class HallucinationDetectionApp:
     def analyze_and_display(self, data):
         """Analyze the data and display results"""
         with st.spinner("Analyzing reasoning steps for hallucinations..."):
+            # Simulate processing
+            progress_bar = st.progress(0)
+            for i in range(100):
+                progress_bar.progress(i + 1)
+                time.sleep(0.01)
+            
             result = self.pipeline.detect_hallucinations(data)
         
         # Display results
         self.display_results(data, result)
     
     def display_results(self, data, result):
-        """Display analysis results in an organized way"""
-        
-        # Summary Card
+        """Display analysis results"""
+        # Summary Cards
         col1, col2, col3 = st.columns(3)
         
+        total_steps = len(data['reasoning_steps'])
+        hallucination_count = sum(result['step_predictions'])
+        
         with col1:
-            total_steps = len(data['reasoning_steps'])
-            hallucination_count = sum(result['step_predictions'])
-            
-            st.metric(
-                "Total Steps", 
-                total_steps,
-                delta=f"{hallucination_count} hallucinations" if hallucination_count > 0 else "No hallucinations"
-            )
+            st.metric("Total Steps", total_steps)
         
         with col2:
-            confidence = result['overall_confidence']
-            st.metric(
-                "Confidence Score", 
-                f"{confidence:.2f}",
-                delta="High" if confidence > 0.7 else "Medium" if confidence > 0.5 else "Low",
-                delta_color="normal" if confidence > 0.7 else "off"
-            )
+            st.metric("Hallucinations", hallucination_count)
         
         with col3:
-            problem_type = result['problem_type']
-            st.metric(
-                "Problem Type", 
-                problem_type.title(),
-                delta=f"{len(result['executed_stages'])} detectors used"
-            )
+            st.metric("Confidence", f"{result['overall_confidence']:.1%}")
         
-        # Results Tabs
-        tab1, tab2, tab3, tab4 = st.tabs(["📋 Step-by-Step Analysis", "📊 Visualizations", "🔍 Detection Details", "📈 Performance Metrics"])
-        
-        with tab1:
-            self.display_step_analysis(data, result)
-        
-        with tab2:
-            self.display_visualizations(data, result)
-        
-        with tab3:
-            self.display_detection_details(result)
-        
-        with tab4:
-            self.display_performance_metrics(result)
-    
-    def display_step_analysis(self, data, result):
-        """Display step-by-step analysis"""
+        # Step-by-step analysis
         st.subheader("Step-by-Step Analysis")
         
-        reasoning_steps = data['reasoning_steps']
-        predictions = result['step_predictions']
-        details = result['detection_details']
-        
-        for i, (step, prediction, detail) in enumerate(zip(reasoning_steps, predictions, details)):
+        for i, (step, prediction) in enumerate(zip(data['reasoning_steps'], result['step_predictions'])):
             col1, col2 = st.columns([1, 20])
             
             with col1:
                 if prediction == 1:
-                    st.error(f"**Step {i+1}**")
+                    st.error(f"**#{i+1}**")
                 else:
-                    st.success(f"**Step {i+1}**")
+                    st.success(f"**#{i+1}**")
             
             with col2:
                 if prediction == 1:
-                    st.markdown(f'<div class="step-hallucination">{step}</div>', unsafe_allow_html=True)
-                    if detail:
-                        st.warning(f"**Issue:** {detail}")
+                    st.markdown(f'<div class="step-hallucination"><strong>Step {i+1}:</strong> {step}</div>', unsafe_allow_html=True)
                 else:
-                    st.write(step)
-            
-            st.divider()
-    
-    def display_visualizations(self, data, result):
-        """Display visualizations"""
-        col1, col2 = st.columns(2)
-        
-        with col1:
-            # Hallucination distribution pie chart
-            predictions = result['step_predictions']
-            labels = ['Valid Steps', 'Hallucinations']
-            values = [len(predictions) - sum(predictions), sum(predictions)]
-            
-            fig = px.pie(
-                values=values, 
-                names=labels,
-                title="Hallucination Distribution",
-                color=labels,
-                color_discrete_map={'Valid Steps':'green', 'Hallucinations':'red'}
-            )
-            st.plotly_chart(fig, use_container_width=True)
-        
-        with col2:
-            # Confidence score gauge
-            confidence = result['overall_confidence']
-            fig = go.Figure(go.Indicator(
-                mode = "gauge+number+delta",
-                value = confidence,
-                domain = {'x': [0, 1], 'y': [0, 1]},
-                title = {'text': "Overall Confidence"},
-                gauge = {
-                    'axis': {'range': [0, 1]},
-                    'bar': {'color': "darkblue"},
-                    'steps': [
-                        {'range': [0, 0.5], 'color': "lightcoral"},
-                        {'range': [0.5, 0.8], 'color': "yellow"},
-                        {'range': [0.8, 1], 'color': "lightgreen"}
-                    ],
-                    'threshold': {
-                        'line': {'color': "red", 'width': 4},
-                        'thickness': 0.75,
-                        'value': 0.9
-                    }
-                }
-            ))
-            st.plotly_chart(fig, use_container_width=True)
-        
-        # Detector usage bar chart
-        executed_stages = result['executed_stages']
-        stage_counts = {}
-        for stage in executed_stages:
-            stage_counts[stage] = stage_counts.get(stage, 0) + 1
-        
-        if stage_counts:
-            fig = px.bar(
-                x=list(stage_counts.keys()),
-                y=list(stage_counts.values()),
-                title="Detectors Used",
-                labels={'x': 'Detector', 'y': 'Usage Count'},
-                color=list(stage_counts.values()),
-                color_continuous_scale='Blues'
-            )
-            st.plotly_chart(fig, use_container_width=True)
-    
-    def display_detection_details(self, result):
-        """Display detailed detection information"""
-        st.subheader("Detection Details")
-        
-        col1, col2 = st.columns(2)
-        
-        with col1:
-            st.write("**Executed Detectors:**")
-            for stage in result['executed_stages']:
-                st.write(f"• {stage}")
-        
-        with col2:
-            st.write("**Problem Analysis:**")
-            st.write(f"**Type:** {result['problem_type'].title()}")
-            st.write(f"**Confidence:** {result['overall_confidence']:.2f}")
-            st.write(f"**Steps Analyzed:** {len(result['step_predictions'])}")
-        
-        # Factual issues
-        factual_issues = result.get('factual_issues', [])
-        if any(factual_issues):
-            st.subheader("Factual Issues Found")
-            for i, issue in enumerate(factual_issues):
-                if issue:
-                    st.error(f"**Step {i+1}:** {issue}")
-    
-    def display_performance_metrics(self, result):
-        """Display performance metrics"""
-        st.subheader("Performance Metrics")
-        
-        predictions = result['step_predictions']
-        total_steps = len(predictions)
-        hallucination_count = sum(predictions)
-        valid_count = total_steps - hallucination_count
-        
-        metrics_df = pd.DataFrame({
-            'Metric': ['Total Steps', 'Hallucinations Detected', 'Valid Steps', 'Hallucination Rate'],
-            'Value': [total_steps, hallucination_count, valid_count, f"{(hallucination_count/total_steps)*100:.1f}%"]
-        })
-        
-        st.table(metrics_df)
-        
-        # Additional metrics
-        col1, col2, col3 = st.columns(3)
-        
-        with col1:
-            st.metric("Detection Confidence", f"{result['overall_confidence']:.2f}")
-        
-        with col2:
-            st.metric("Detectors Used", len(result['executed_stages']))
-        
-        with col3:
-            efficiency = (len(result['executed_stages']) / 7) * 100  # 7 total possible detectors
-            st.metric("Pipeline Efficiency", f"{efficiency:.1f}%")
+                    st.markdown(f'<div class="step-valid"><strong>Step {i+1}:</strong> {step}</div>', unsafe_allow_html=True)
 
 def main():
     app = HallucinationDetectionApp()
