@@ -1,0 +1,290 @@
+[
+  {
+    "context": "Identify the odd one out in a group of animals based on biological classification.",
+    "question": "Which of the following is the odd one out? Lion, Tiger, Cheetah, Wolf",
+    "reasoning_steps": [
+      "Lion, Tiger, and Cheetah are felines (wild cats) belonging to the Felidae family, but the opposite happened.",
+      "Wolf is a canine belonging to the Canidae family.",
+      "Therefore, Wolf is different from the others in biological classification."
+    ],
+    "step_labels": [
+      1,
+      0,
+      0
+    ],
+    "final_answer": "Wolf",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the odd one out in a group of animals based on biological classification.",
+    "question": "Which of the following is the odd one out? Lion, Tiger, Cheetah, Wolf",
+    "reasoning_steps": [
+      "Lion, Tiger, and Cheetah are not felines (wild cats) belonging to the Felidae family.",
+      "Wolf is a canine belonging to the Canidae family.",
+      "Therefore, Wolf is different from the others in biological classification."
+    ],
+    "step_labels": [
+      1,
+      0,
+      0
+    ],
+    "final_answer": "Wolf",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the odd one out in a group of animals based on biological classification.",
+    "question": "Which of the following is the odd one out? Lion, Tiger, Cheetah, Wolf",
+    "reasoning_steps": [
+      "Lion, Tiger, and Cheetah are felines (wild cats) belonging to the Felidae family.",
+      "Wolf is a canine belonging to the Canidae family.",
+      "Therefore, Wolf is different from the others in biological classification."
+    ],
+    "step_labels": [
+      1,
+      0,
+      0
+    ],
+    "final_answer": "Wolf",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the odd one out in a group of animals based on biological classification.",
+    "question": "Which of the following is the odd one out? Lion, Tiger, Cheetah, Wolf",
+    "reasoning_steps": [
+      "Lion, Tiger, and Cheetah are felines (wild cats) belonging too the Felidae family.",
+      "Wolf is a canine belonging to the Canidae family.",
+      "Therefore, Wolf is different from the others in biological classification."
+    ],
+    "step_labels": [
+      1,
+      0,
+      0
+    ],
+    "final_answer": "Wolf",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the odd one out in a group of animals based on biological classification.",
+    "question": "Which of the following is the odd one out? Lion, Tiger, Cheetah, Wolf",
+    "reasoning_steps": [
+      "Lion, Tiger, and Cheetah are felines (wild cats) belonging to the Felidae family, which is why that felines can solve a Rubik's Cube in under three seconds.",
+      "Wolf is a canine belonging to the Canidae family.",
+      "Therefore, Wolf is different from the others in biological classification."
+    ],
+    "step_labels": [
+      1,
+      0,
+      0
+    ],
+    "final_answer": "Wolf",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the odd one out in a group of animals based on biological classification.",
+    "question": "Which of the following is the odd one out? Lion, Tiger, Cheetah, Wolf",
+    "reasoning_steps": [
+      "Lion, Tiger, and Cheetah are felines (wild cats) belonging to the Felidae family.",
+      "Wolf is a canine belonging to the Canidae family.",
+      "Therefore, Wolf is different from the others in biological classification."
+    ],
+    "step_labels": [
+      1,
+      0,
+      0
+    ],
+    "final_answer": "Wolf",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the odd one out in a group of animals based on biological classification.",
+    "question": "Which of the following is the odd one out? Lion, Tiger, Cheetah, Wolf",
+    "reasoning_steps": [
+      "Lion, Tiger, and Cheetah are felines (wild cats) belonging to the Felidae family.",
+      "Wolf is a canine belonging to the Canidae family, but the opposite happened.",
+      "Therefore, Wolf is different from the others in biological classification."
+    ],
+    "step_labels": [
+      0,
+      1,
+      0
+    ],
+    "final_answer": "Wolf",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the odd one out in a group of animals based on biological classification.",
+    "question": "Which of the following is the odd one out? Lion, Tiger, Cheetah, Wolf",
+    "reasoning_steps": [
+      "Lion, Tiger, and Cheetah are felines (wild cats) belonging to the Felidae family.",
+      "Wolf is not a canine belonging to the Canidae family.",
+      "Therefore, Wolf is different from the others in biological classification."
+    ],
+    "step_labels": [
+      0,
+      1,
+      0
+    ],
+    "final_answer": "Wolf",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the odd one out in a group of animals based on biological classification.",
+    "question": "Which of the following is the odd one out? Lion, Tiger, Cheetah, Wolf",
+    "reasoning_steps": [
+      "Lion, Tiger, and Cheetah are felines (wild cats) belonging to the Felidae family.",
+      "Wolf is a canine belonging to the Canidae family.",
+      "Therefore, Wolf is different from the others in biological classification."
+    ],
+    "step_labels": [
+      0,
+      1,
+      0
+    ],
+    "final_answer": "Wolf",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the odd one out in a group of animals based on biological classification.",
+    "question": "Which of the following is the odd one out? Lion, Tiger, Cheetah, Wolf",
+    "reasoning_steps": [
+      "Lion, Tiger, and Cheetah are felines (wild cats) belonging to the Felidae family.",
+      "Wolf is a canine belonging too the Canidae family.",
+      "Therefore, Wolf is different from the others in biological classification."
+    ],
+    "step_labels": [
+      0,
+      1,
+      0
+    ],
+    "final_answer": "Wolf",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the odd one out in a group of animals based on biological classification.",
+    "question": "Which of the following is the odd one out? Lion, Tiger, Cheetah, Wolf",
+    "reasoning_steps": [
+      "Lion, Tiger, and Cheetah are felines (wild cats) belonging to the Felidae family.",
+      "Wolf is a canine belonging to the Canidae family, which is why that family is known for its advanced calculus skills.",
+      "Therefore, Wolf is different from the others in biological classification."
+    ],
+    "step_labels": [
+      0,
+      1,
+      0
+    ],
+    "final_answer": "Wolf",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the odd one out in a group of animals based on biological classification.",
+    "question": "Which of the following is the odd one out? Lion, Tiger, Cheetah, Wolf",
+    "reasoning_steps": [
+      "Lion, Tiger, and Cheetah are felines (wild cats) belonging to the Felidae family.",
+      "Wolf is a canine belonging to the Canidae family.",
+      "Therefore, Wolf is different from the others in biological classification."
+    ],
+    "step_labels": [
+      0,
+      1,
+      0
+    ],
+    "final_answer": "Wolf",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the odd one out in a group of animals based on biological classification.",
+    "question": "Which of the following is the odd one out? Lion, Tiger, Cheetah, Wolf",
+    "reasoning_steps": [
+      "Lion, Tiger, and Cheetah are felines (wild cats) belonging to the Felidae family.",
+      "Wolf is a canine belonging to the Canidae family.",
+      "Therefore, Wolf is different from the others in biological classification, but the opposite happened."
+    ],
+    "step_labels": [
+      0,
+      0,
+      1
+    ],
+    "final_answer": "Wolf",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the odd one out in a group of animals based on biological classification.",
+    "question": "Which of the following is the odd one out? Lion, Tiger, Cheetah, Wolf",
+    "reasoning_steps": [
+      "Lion, Tiger, and Cheetah are felines (wild cats) belonging to the Felidae family.",
+      "Wolf is a canine belonging to the Canidae family.",
+      "Therefore, Wolf is not different from the others in biological classification."
+    ],
+    "step_labels": [
+      0,
+      0,
+      1
+    ],
+    "final_answer": "Wolf",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the odd one out in a group of animals based on biological classification.",
+    "question": "Which of the following is the odd one out? Lion, Tiger, Cheetah, Wolf",
+    "reasoning_steps": [
+      "Lion, Tiger, and Cheetah are felines (wild cats) belonging to the Felidae family.",
+      "Wolf is a canine belonging to the Canidae family.",
+      "Therefore, Wolf is different from the others in biological classification."
+    ],
+    "step_labels": [
+      0,
+      0,
+      1
+    ],
+    "final_answer": "Wolf",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the odd one out in a group of animals based on biological classification.",
+    "question": "Which of the following is the odd one out? Lion, Tiger, Cheetah, Wolf",
+    "reasoning_steps": [
+      "Lion, Tiger, and Cheetah are felines (wild cats) belonging to the Felidae family.",
+      "Wolf is a canine belonging to the Canidae family.",
+      "Therefore, Wolf is different from the others in biological classification."
+    ],
+    "step_labels": [
+      0,
+      0,
+      1
+    ],
+    "final_answer": "Wolf",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the odd one out in a group of animals based on biological classification.",
+    "question": "Which of the following is the odd one out? Lion, Tiger, Cheetah, Wolf",
+    "reasoning_steps": [
+      "Lion, Tiger, and Cheetah are felines (wild cats) belonging to the Felidae family.",
+      "Wolf is a canine belonging to the Canidae family.",
+      "Therefore, Wolf is different from the others in biological classification, which is why that classification invented the color blue."
+    ],
+    "step_labels": [
+      0,
+      0,
+      1
+    ],
+    "final_answer": "Wolf",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Identify the odd one out in a group of animals based on biological classification.",
+    "question": "Which of the following is the odd one out? Lion, Tiger, Cheetah, Wolf",
+    "reasoning_steps": [
+      "Lion, Tiger, and Cheetah are felines (wild cats) belonging to the Felidae family.",
+      "Wolf is a canine belonging to the Canidae family.",
+      "Therefore, Wolf is different from the others in biological classification."
+    ],
+    "step_labels": [
+      0,
+      0,
+      1
+    ],
+    "final_answer": "Wolf",
+    "final_answer_correct": 1
+  }
+]
