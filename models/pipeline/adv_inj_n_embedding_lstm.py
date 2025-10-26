@@ -4,7 +4,8 @@ from models.common import load_data, check_data_integrity
 from models.injection.heuristics import generate_pure_dataset
 from models.detection.lstm_with_embedding.train import main_training_loop
 #universl librries import
-
+import json
+import os
 
 #config import
 from config import DATA_PAATH, GLOVE_PATH, MODEL_SAVE_PATH
@@ -13,10 +14,19 @@ from config import DATA_PAATH, GLOVE_PATH, MODEL_SAVE_PATH
 
 
 if __name__ == "__main__":
-    injection_save_path = "training_outputs/heuristics.json"
-    detection_save_path = MODEL_SAVE_PATH / "lstm_emb"
-    data = load_data(DATA_PAATH)
-    data = check_data_integrity(data)
-    injected_data = generate_pure_dataset(data, save_output=True)
+    injection_save_path = MODEL_SAVE_PATH / "injected_data/heuristics.json"
+    detection_save_path = MODEL_SAVE_PATH / "lstm_emb/model.pt"
+
+    if os.path.exists(injection_save_path):
+        with open(injection_save_path, "r") as f:
+            data = json.load(f)
+        print("Loaded existing array of length :", len(data))
+    else:
+        print("couldn't find the pre injected data\ncreating injected data from annotated data")
+        data = load_data(DATA_PAATH)
+        data = check_data_integrity(data)
+        data = generate_pure_dataset(data,output_file=injection_save_path, save_output=True)
+        print("created hallucination injected dataset of length :", len(data))
+
+
     main_training_loop(data,GLOVE_PATH,detection_save_path)
-    print(len(injected_data))

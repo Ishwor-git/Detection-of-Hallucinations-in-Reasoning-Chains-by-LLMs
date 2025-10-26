@@ -337,7 +337,7 @@ def demonstrate_comprehensive_injection():
     return dataset
 
 # If you want to generate dataset without metadata (pure JSON structure)
-def generate_pure_dataset(json_sources, output_file="pure_dataset.json", save_output = True):
+def generate_pure_dataset(json_sources, output_file="heuristics.json", save_output = True):
     """
     Generate dataset without any metadata - pure JSON structure only
     """
@@ -358,7 +358,7 @@ def generate_pure_dataset(json_sources, output_file="pure_dataset.json", save_ou
         with open(output_file, 'w') as f:
             json.dump(dataset, f, indent=2)
 
-        print("saved to {output_file}")
+        print(f"saved to {output_file}")
     return dataset
 
 if __name__ == "__main__":
