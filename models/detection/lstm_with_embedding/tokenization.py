@@ -46,8 +46,7 @@ class ReasoningDataset(Dataset):
         context_question = torch.tensor(self.text_to_ids(item["context"] + " " + item["question"]), dtype=torch.long)
         reasoning_steps = [torch.tensor(self.text_to_ids(step), dtype=torch.long) for step in item["reasoning_steps"]]
         step_labels = torch.tensor(item["step_labels"], dtype=torch.long)
-        final_label = torch.tensor(item["final_answer_correct"], dtype=torch.float)
-        return context_question, reasoning_steps, step_labels, final_label
+        return context_question, reasoning_steps, step_labels
 
 
 
@@ -55,7 +54,7 @@ def collate_fn(batch):
     batch = [b for b in batch if b is not None]
     if len(batch) == 0:
         return None
-    context_qn, steps, step_labels, final_labels = zip(*batch)
+    context_qn, steps, step_labels = zip(*batch)
 
     # Pad context_question
     cq_padded = pad_sequence(context_qn, batch_first=True, padding_value=0)
@@ -88,6 +87,4 @@ def collate_fn(batch):
     for i, l in enumerate(step_labels):
         step_labels_padded[i, :len(l)] = l
 
-    final_labels = torch.tensor(final_labels, dtype=torch.float)
-
-    return cq_padded, final_steps, step_labels_padded, final_labels
+    return cq_padded, final_steps, step_labels_padded

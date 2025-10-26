@@ -38,30 +38,25 @@ def load_glove_embeddings(glove_path, vocab, embedding_dim=100):
 
 # Training Helpers
 
-def train_model(model, train_loader, criterion_step, criterion_final, optimizer, device, epochs=10):
+def train_model(model, train_loader, criterion_step, optimizer, device, epochs=10):
     model.to(device)
     for epoch in range(epochs):
         model.train()
-        total_loss, step_loss, final_loss = 0, 0, 0
-        for cq, steps, step_labels, final_label in train_loader:
-            cq, steps, step_labels, final_label = cq.to(device), steps.to(device), step_labels.to(device), final_label.to(device)
+        step_loss = 0
+        for cq, steps, step_labels in train_loader:
+            cq, steps, step_labels = cq.to(device), steps.to(device), step_labels.to(device)
             optimizer.zero_grad()
-            step_logits, final_prob = model(cq, steps)
-            loss_step = criterion_step(step_logits.view(-1, step_logits.shape[-1]), step_labels.view(-1))
-            final_prob = final_prob.view(-1)        # ensures shape [B]
-            final_label = final_label.view(-1).float()
-            loss_final = criterion_final(final_prob, final_label)
-            loss = loss_step + loss_final
-            loss.backward()
+            step_logits = model(cq, steps)
+            loss_step = criterion_step(step_logits.view(-1, step_logits.shape[-1]), step_labels.view(-1))      # ensures shape [B]
+            loss_step.backward()
             optimizer.step()
-            total_loss += loss.item()
             step_loss += loss_step.item()
-            final_loss += loss_final.item()
             # print("step_logits:", step_logits.shape)
             # print("step_labels:", step_labels.shape)
             # print("After view:", step_logits.view(-1, step_logits.shape[-1]).shape, step_labels.view(-1).shape)
 
-        print(f"Epoch {epoch+1}/{epochs} | Total: {total_loss:.4f} | Step: {step_loss:.4f} | Final: {final_loss:.4f}")
+        avg_loss = step_loss / len(train_loader)
+        print(f"Epoch [{epoch+1}/{epochs}] | Step Loss: {avg_loss:.4f}")
 
 def train_test_split(array, test_size=0.2):
     random.shuffle(array)
@@ -92,13 +87,12 @@ def main_training_loop(data, glove_path, save_path):
     )
 
     criterion_step = nn.CrossEntropyLoss()
-    criterion_final = nn.BCELoss()
     optimizer = optim.Adam(model.parameters(), lr=0.001)
 
-    train_model(model, train_loader, criterion_step, criterion_final, optimizer, device, epochs=10)
+    train_model(model, train_loader, criterion_step, optimizer, device, epochs=10)
 
-    torch.save(model.state_dict(), f"./{save_path}model.pt")
-    print("Training complete. Model saved as model.pt")
+    torch.save(model.state_dict(), save_path)
+    print(f"Training complete. Model saved to {save_path}")
 
 if __name__ == "__main__":
     data_path = "../../../data/merged_data.json"
