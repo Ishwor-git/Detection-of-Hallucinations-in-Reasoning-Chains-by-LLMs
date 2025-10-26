@@ -3,6 +3,7 @@ venv/
 
 __pycache__
 __model__
+__test__
 detectionModel/models/lstm-with-embedding/GloVe/
 */anaconda_projects/
 .ipynb_checkpoints/

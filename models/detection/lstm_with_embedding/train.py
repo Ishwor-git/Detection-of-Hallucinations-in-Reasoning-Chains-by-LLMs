@@ -6,8 +6,8 @@ from torch.utils.data import DataLoader
 import numpy as np
 import json
 import random
-from model import LSTM_Based_Detector
-from tokenization import build_vocab, ReasoningDataset, collate_fn
+from models.detection.lstm_with_embedding.model import LSTM_Based_Detector
+from models.detection.lstm_with_embedding.tokenization import build_vocab, ReasoningDataset, collate_fn
 
 random.seed(42)
 
@@ -71,11 +71,8 @@ def train_test_split(array, test_size=0.2):
 
 # Main Function
 
-def main(data_path, glove_path, save_path):
+def main_training_loop(data, glove_path, save_path):
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-
-    with open(data_path) as f:
-        data = json.load(f)
 
     train_data, test_data = train_test_split(data)
     vocab = build_vocab(train_data)
@@ -100,11 +97,11 @@ def main(data_path, glove_path, save_path):
 
     train_model(model, train_loader, criterion_step, criterion_final, optimizer, device, epochs=10)
 
-    torch.save(model.state_dict(), f"./{save_path}lstm_glove_finetuned.pt")
-    print("Training complete. Model saved as lstm_glove_finetuned.pt")
+    torch.save(model.state_dict(), f"./{save_path}model.pt")
+    print("Training complete. Model saved as model.pt")
 
 if __name__ == "__main__":
     data_path = "../../../data/merged_data.json"
     glove_path = "./GloVe/glove.6B.100d.txt"
     save_path = "./mlruns"
-    main(data_path, glove_path, save_path)
+    main_training_loop(data_path, glove_path, save_path)
