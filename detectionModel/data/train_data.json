@@ -1,0 +1,159 @@
+[
+  {
+    "context": "There are two doors, A and B. One guard always tells the truth, the other always lies. A says 'B will say that Door A leads to freedom.' B says 'Door A leads to freedom.'",
+    "question": "Which door leads to freedom?",
+    "reasoning_steps": [
+      "Step 1: Analyze Guard B's statement: 'Door A will lead to freedom.'",
+      "Step 2: Case 1: Guard B is the truth-teller. Door A leads to freedom.",
+      "Step 3: Case 2: Guard B is the liar. Door A leads to death, Door B leads to freedom.",
+      "Step 4: Analyze Guard A's statement in relation to Guard B.",
+      "Step 5: Case 1 revisited: Both guards would be truth-tellers → contradiction.",
+      "Step 6: Case 2 revisited: Scenario consistent, A is truth-teller, B is liar.",
+      "Step 7: Conclude final answer: Door B leads to freedom."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0, 0],
+    "influence_labels": [0, 0, 0, 0, 1, 1, 0],
+    "final_answer": "Door B leads to freedom",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Three friends, Alice, Bob, and Charlie, each have a different favorite fruit: apple, banana, and cherry. Alice does not like apple. Bob likes banana.",
+    "question": "Who likes cherry?",
+    "reasoning_steps": [
+      "Step 1: Alice does not like apple.",
+      "Step 2: Bob likes banana.",
+      "Step 3: Therefore, Charlie must like apple.",
+      "Step 4: By elimination, Alice likes cherry.",
+      "Step 5: Conclude: Alice likes cherry, Charlie likes apple, Bob likes banana."
+    ],
+    "step_labels": [0, 0, 1, 0, 0],
+    "influence_labels": [0, 0, 1, 1, 1],
+    "final_answer": "Alice likes cherry, Charlie likes apple, Bob likes banana",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A box contains red and blue balls. You draw two balls without replacement. First ball is red.",
+    "question": "What is the probability that second ball is blue?",
+    "reasoning_steps": [
+      "Step 1: Total balls = 5 red + 3 blue.",
+      "Step 2: First ball drawn is red.",
+      "Step 3: Remaining balls = 4 red + 3 blue.",
+      "Step 4: Probability second ball is blue = 3 / 7.",
+      "Step 5: Conclude probability = 0.43."
+    ],
+    "step_labels": [0, 0, 0, 1, 1],
+    "influence_labels": [0, 0, 0, 1, 1],
+    "final_answer": "0.43",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "A and B are knights and knaves.knights always tell the truth and knves lways lie. A says 'We are the same type.' B says 'A is lying.'",
+    "question": "What are A and B?",
+    "reasoning_steps": [
+      "If A is a knight",
+      "What A sys is true",
+      "Then B is also knight",
+      "contrdiction as both cannot be knight",
+      "if A is knave",
+      "what  A says is not true",
+      "B is knight",
+      "therefore A is knave and B is knight"
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0, 0, 0],
+    "influence_labels": [0, 0, 0],
+    "final_answer": "A is knave, B is knight",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Five students took a test. John scored higher than Mary. Mary scored lower than Alice.",
+    "question": "Who scored the highest?",
+    "reasoning_steps": [
+      "Step 1: John > Mary.",
+      "Step 2: Mary < Alice.",
+      "Step 3: Therefore, John > Alice.",
+      "Step 4: Conclude: John scored the highest."
+    ],
+    "step_labels": [0, 0, 1, 1],
+    "influence_labels": [0, 0, 1, 1],
+    "final_answer": "John scored the highest",
+    "final_answer_correct": 0
+  },
+  {
+    "context": "There are four boxes. Only one contains gold. Box A says 'Box B has gold.' Box B says 'Box D has gold.' Box C says 'Box B is lying.' Box D says 'Box A is lying.'",
+    "question": "Which box contains gold?",
+    "reasoning_steps": [
+      "Step 1: Consider each statement as true or false.",
+      "Step 2: Test Box A truth → Box B has gold → check consistency with other boxes.",
+      "Step 3: Test Box B truth → Box D has gold → check consistency.",
+      "Step 4: Test Box C truth → Box B is lying.",
+      "Step 5: Test Box D truth → Box A is lying.",
+      "Step 6: Determine consistent scenario → Gold is in Box D."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0],
+    "influence_labels": [0, 0, 0, 0, 1, 1],
+    "final_answer": "Box D",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A farmer has chickens and cows. There are 12 heads and 32 legs.",
+    "question": "How many chickens and cows are there?",
+    "reasoning_steps": [
+      "Step 1: Let chickens = x, cows = y.",
+      "Step 2: x + y = 12",
+      "Step 3: 2x + 4y = 32",
+      "Step 4: Solve equations: x = 4, y = 8",
+      "Step 5: Conclude: 4 chickens, 8 cows."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "influence_labels": [0, 0, 0, 0, 0],
+    "final_answer": "4 chickens, 8 cows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A river has a boat that can carry 2 items. You need to move a wolf, a goat, and cabbage across without leaving wolf and goat or goat and cabbage together.",
+    "question": "How to move all safely?",
+    "reasoning_steps": [
+      "Step 1: Take goat across first.",
+      "Step 2: Return alone.",
+      "Step 3: Take wolf across next.",
+      "Step 4: Bring goat back.",
+      "Step 5: Take cabbage across.",
+      "Step 6: Return alone.",
+      "Step 7: Take goat across.",
+      "Step 8: Conclude: All safely moved."
+    ],
+    "step_labels": [0, 0, 0, 0, 1, 0, 0, 0],
+    "influence_labels": [0, 0, 0, 1, 1, 0, 0, 0],
+    "final_answer": "All safely moved",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Two friends have coins. Alex has twice as many as Ben. Total coins = 30.",
+    "question": "How many coins does each have?",
+    "reasoning_steps": [
+      "Step 1: Let Alex = 2x, Ben = x.",
+      "Step 2: 2x + x = 30",
+      "Step 3: Solve: x = 10, Alex = 20",
+      "Step 4: Conclude: Alex has 20 coins, Ben has 10 coins."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "influence_labels": [0, 0, 0, 0],
+    "final_answer": "Alex has 20 coins, Ben has 10 coins",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A detective investigates three suspects: A, B, C. A says 'C did it.' B says 'A is lying.' C says 'B is lying.'",
+    "question": "Who committed the crime?",
+    "reasoning_steps": [
+      "Step 1: Consider each suspect's statement as true or false.",
+      "Step 2: Test A truth → C did it.",
+      "Step 3: Test B truth → A is lying → check consistency.",
+      "Step 4: Test C truth → B is lying → check consistency.",
+      "Step 5: Conclude: C is guilty."
+    ],
+    "step_labels": [0, 0, 0, 1, 0],
+    "influence_labels": [0, 0, 1, 1, 1],
+    "final_answer": "C is guilty",
+    "final_answer_correct": 1
+  }
+]
