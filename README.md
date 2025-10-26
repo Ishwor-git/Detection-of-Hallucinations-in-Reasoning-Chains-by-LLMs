@@ -28,8 +28,7 @@ Detection-and-Benchmarking-Reasoning-Hallucinations-in-LLMs/
 ├── README.md                 # Project documentation
 │
 ├── .gitignore                # Ignored files and directories
-│
-└── LICENSE (optional)        # Add if applicable
+
 ```
 
 ---
@@ -74,7 +73,7 @@ To build a **benchmarking and detection system** that can:
 
 Clone the repository and install dependencies:
 ```bash
-git clone https://github.com/<your-org>/Detection-and-Benchmarking-Reasoning-Hallucinations-in-LLMs.git
+git clone https://github.com/fuseai-fellowship/Detection-and-Benchmarking-Reasoning-Hallucinations-in-LLMs.git
 cd Detection-and-Benchmarking-Reasoning-Hallucinations-in-LLMs
 pip install -r requirements.txt
 ```
@@ -118,4 +117,5 @@ This repository is part of ongoing research on:
 ## 🤝 Contributors
 - [ISHWOR POKHREL RHYTHM BHETWAL/ SAJJAN ACHARYA]
 - Special thanks to the Fusemachines AI Fellowship & Research team.
+
 
