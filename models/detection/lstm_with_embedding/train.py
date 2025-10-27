@@ -89,16 +89,17 @@ def evaluate_model(model, test_loader, device):
 
 # Main Function
 
-def main_training_loop(data, glove_path, save_path):
+def main_training_loop(data, glove_path, save_path,vocab_path, embedding_dim = 100, hidden_dim = 64,freeze_emb = False, epoch = 10 ):
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
     train_data, test_data = train_test_split(data)
     vocab = build_vocab(train_data)
-    vocab["<IDX>"] = PAD_IDX
-    vocab["<UNK>"] = UNK_IDX
-    with open(VOCAB_PATH / "lstm_with_encoding.json", "w") as f:
-        json.dump(vocab, f)
-    embedding_dim = 100
+    vocab_cp = vocab.copy()
+    print(f"Vocab size: {len(vocab)}")
+    vocab_cp["<PAD>"] = PAD_IDX
+    vocab_cp["<UNK>"] = UNK_IDX
+    with open(vocab_path, "w") as f:
+        json.dump(vocab_cp, f)
     pretrained_embeddings = load_glove_embeddings(glove_path, vocab, embedding_dim)
 
 
@@ -108,19 +109,18 @@ def main_training_loop(data, glove_path, save_path):
     test_dataset = ReasoningDataset(test_data, vocab)
     test_loader = DataLoader(test_dataset, batch_size=16, shuffle=False, collate_fn=collate_fn)
 
-    hidden_dim = 128
     model = LSTM_Based_Detector(
         embedding_dim=embedding_dim,
         hidden_dim=hidden_dim,
         vocab_size=len(vocab) + 2,
         pretrained_embeddings=pretrained_embeddings,
-        freeze_embeddings=True  # You can freeze if you want static GloVe
+        freeze_embeddings=freeze_emb  # You can freeze if you want static GloVe,
     )
 
     criterion_step = nn.CrossEntropyLoss()
     optimizer = optim.Adam(model.parameters(), lr=0.001)
 
-    train_model(model, train_loader, criterion_step, optimizer, device, epochs=10)
+    train_model(model, train_loader, criterion_step, optimizer, device, epochs=epoch)
     evaluate_model(model, test_loader, device)
 
     torch.save(model.state_dict(), save_path)

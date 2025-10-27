@@ -8,7 +8,7 @@ import json
 import os
 
 #config import
-from config import DATA_PAATH, GLOVE_PATH, MODEL_SAVE_PATH
+from config import DATA_PAATH, GLOVE_PATH, MODEL_SAVE_PATH, VOCAB_PATH
 
 
 
@@ -16,6 +16,7 @@ from config import DATA_PAATH, GLOVE_PATH, MODEL_SAVE_PATH
 if __name__ == "__main__":
     injection_save_path = MODEL_SAVE_PATH / "injected_data/heuristics.json"
     detection_save_path = MODEL_SAVE_PATH / "lstm_emb/model.pt"
+    vocab_path = VOCAB_PATH / "lstm_emb.json"
 
     if os.path.exists(injection_save_path):
         with open(injection_save_path, "r") as f:
@@ -31,4 +32,4 @@ if __name__ == "__main__":
             print(f"saved to {injection_save_path}")
 
 
-    main_training_loop(data,GLOVE_PATH,detection_save_path)
+    main_training_loop(data,GLOVE_PATH,detection_save_path,vocab_path,hidden_dim=128,freeze_emb=True, epoch=20)
