@@ -8,3 +8,5 @@ __test__
 detectionModel/models/lstm-with-embedding/GloVe/
 */anaconda_projects/
 .ipynb_checkpoints/
+*/.pytest_cache/
+*/GloVe/
