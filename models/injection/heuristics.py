@@ -353,12 +353,12 @@ def generate_pure_dataset(json_sources, output_file="heuristics.json", save_outp
                 del pure_combination["_injection_info"]
             dataset.append(pure_combination)
     print(f"Generated {len(dataset)} pure samples")
-    if save_output:
-    # Save to JSON file
-        with open(output_file, 'w') as f:
-            json.dump(dataset, f, indent=2)
+    # if save_output:
+    # # Save to JSON file
+    #     with open(output_file, 'w') as f:
+    #         json.dump(dataset, f, indent=2)
 
-        print(f"saved to {output_file}")
+    #     print(f"saved to {output_file}")
     return dataset
 
 if __name__ == "__main__":

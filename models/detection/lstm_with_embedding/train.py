@@ -64,6 +64,28 @@ def train_test_split(array, test_size=0.2):
     split_index = int(len(array) * (1 - test_size))
     return array[:split_index], array[split_index:]
 
+def evaluate_model(model, test_loader, device):
+    model.eval()
+    total, correct = 0, 0
+
+    with torch.no_grad():
+        for batch in test_loader:
+            if batch is None:
+                continue
+            cq, steps, step_labels = batch
+            cq, steps, step_labels = cq.to(device), steps.to(device), step_labels.to(device)
+
+            step_logits = model(cq, steps)  # [B, N, 2]
+            step_preds = step_logits.argmax(dim=-1)  # [B, N]
+
+            # Mask out padded steps
+            mask = step_labels != 0  # assuming 0 is padding
+            total += mask.sum().item()
+            correct += (step_preds == step_labels).masked_select(mask).sum().item()
+
+    accuracy = correct / total if total > 0 else 0
+    print(f"Test Step-Level Accuracy: {accuracy:.4f}")
+    return accuracy
 
 # Main Function
 
@@ -77,22 +99,27 @@ def main_training_loop(data, glove_path, save_path):
     embedding_dim = 100
     pretrained_embeddings = load_glove_embeddings(glove_path, vocab, embedding_dim)
 
+
     train_dataset = ReasoningDataset(train_data, vocab)
     train_loader = DataLoader(train_dataset, batch_size=16, shuffle=True, collate_fn=collate_fn)
 
-    hidden_dim = 64
+    test_dataset = ReasoningDataset(test_data, vocab)
+    test_loader = DataLoader(test_dataset, batch_size=16, shuffle=False, collate_fn=collate_fn)
+
+    hidden_dim = 128
     model = LSTM_Based_Detector(
         embedding_dim=embedding_dim,
         hidden_dim=hidden_dim,
         vocab_size=len(vocab) + 2,
         pretrained_embeddings=pretrained_embeddings,
-        freeze_embeddings=False  # You can freeze if you want static GloVe
+        freeze_embeddings=True  # You can freeze if you want static GloVe
     )
 
     criterion_step = nn.CrossEntropyLoss()
     optimizer = optim.Adam(model.parameters(), lr=0.001)
 
     train_model(model, train_loader, criterion_step, optimizer, device, epochs=10)
+    evaluate_model(model, test_loader, device)
 
     torch.save(model.state_dict(), save_path)
     print(f"Training complete. Model saved to {save_path}")
