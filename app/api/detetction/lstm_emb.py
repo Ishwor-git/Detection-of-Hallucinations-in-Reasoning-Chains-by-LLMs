@@ -18,7 +18,7 @@ class InferenceInput(BaseModel):
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
-with open(VOCAB_PATH) as f:
+with open(VOCAB_PATH / "lstm_with_embedding.json") as f:
     vocab = json.load(f)
 word2idx = {w: i for i, w in enumerate(vocab)}
 
