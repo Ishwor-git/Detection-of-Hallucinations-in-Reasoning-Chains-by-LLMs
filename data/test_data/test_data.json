@@ -1,0 +1,533 @@
+[
+  {
+    "context": "The city's public library has seen a 40% decline in physical book borrowings over the past two years.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Increase digital resources and ebook availability. Course of Action 2: Reduce library operating hours to cut costs.",
+    "reasoning_steps": [
+      "The decline in physical book borrowing reflects changing reading habits",
+      "Course 1 adapts to modern preferences and technological trends",
+      "Course 2 would further reduce library accessibility and service quality",
+      "Increasing digital resources addresses the root cause of declining usage",
+      "Only Course 1 provides a progressive solution to maintain library relevance"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only 1 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Local farmers are struggling with crop failures due to irregular monsoon patterns.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Provide drought-resistant seeds and irrigation support. Course of Action 2: Encourage farmers to switch to non-agricultural jobs.",
+    "reasoning_steps": [
+      "Climate change is causing unpredictable rainfall affecting agriculture",
+      "Course 1 provides immediate practical solutions for farming challenges",
+      "Course 2 abandons agricultural sector rather than supporting it",
+      "Drought-resistant crops and irrigation address the specific weather-related issues",
+      "Only Course 1 supports farmers while maintaining food production capacity"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only 1 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Traffic congestion during peak hours has increased by 60% in the city center.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Implement congestion pricing for vehicles entering city center. Course of Action 2: Build more parking spaces in downtown area.",
+    "reasoning_steps": [
+      "Traffic congestion reduces mobility and increases pollution",
+      "Course 1 discourages unnecessary vehicle entry during peak hours",
+      "Course 2 would attract more vehicles and worsen congestion",
+      "Congestion pricing is proven to reduce traffic volume in crowded areas",
+      "Only Course 1 provides an effective demand-management solution"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only 1 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The local river is heavily polluted with industrial waste and sewage.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Install water treatment plants along the river. Course of Action 2: Strictly enforce pollution control laws for industries.",
+    "reasoning_steps": [
+      "River pollution affects drinking water, ecosystems, and public health",
+      "Course 1 treats existing pollution and improves water quality",
+      "Course 2 prevents future pollution at the source",
+      "Both treatment and prevention are necessary for comprehensive river cleanup",
+      "Implementation of both courses ensures immediate and long-term solutions"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Student dropout rates in government schools have increased significantly post-pandemic.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Provide digital learning devices and internet access. Course of Action 2: Offer remedial classes and counseling support.",
+    "reasoning_steps": [
+      "Learning gaps and economic pressures contribute to dropouts",
+      "Course 1 addresses digital divide and access issues",
+      "Course 2 helps students catch up academically and emotionally",
+      "Both technological access and academic support are needed",
+      "Combined approach tackles multiple causes of school dropouts"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The municipal hospital faces shortage of doctors and medical staff.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Recruit doctors from other states with better packages. Course of Action 2: Train local paramedics for basic healthcare services.",
+    "reasoning_steps": [
+      "Staff shortage affects healthcare quality and accessibility",
+      "Course 1 brings immediate experienced medical professionals",
+      "Course 2 builds local capacity and reduces dependency on doctors",
+      "Both immediate recruitment and long-term training are complementary",
+      "Dual approach addresses both short-term and sustainable solutions"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Groundwater levels in the district have dropped alarmingly due to over-extraction.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Promote rainwater harvesting systems. Course of Action 2: Regulate borewell construction and water usage.",
+    "reasoning_steps": [
+      "Depleting groundwater threatens drinking water and agriculture",
+      "Course 1 enhances water recharge and conservation",
+      "Course 2 controls excessive extraction and wastage",
+      "Both recharge enhancement and usage regulation are essential",
+      "Supply-side and demand-side management together ensure water security"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Cyber crimes against senior citizens have increased by 300% in the last year.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Conduct digital literacy workshops for elderly. Course of Action 2: Strengthen cyber crime investigation units.",
+    "reasoning_steps": [
+      "Senior citizens are vulnerable to online scams and frauds",
+      "Course 1 empowers elderly with knowledge to protect themselves",
+      "Course 2 improves law enforcement response and deterrence",
+      "Both prevention through education and enforcement are necessary",
+      "Comprehensive approach addresses both victim protection and criminal accountability"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Public parks in the city are poorly maintained and unsafe for visitors.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Increase security patrols and lighting. Course of Action 2: Involve local residents in park maintenance committees.",
+    "reasoning_steps": [
+      "Poor maintenance and safety concerns reduce park usage",
+      "Course 1 addresses immediate safety and security issues",
+      "Course 2 promotes community ownership and regular upkeep",
+      "Both security improvements and community participation are valuable",
+      "Combined approach ensures both safety and sustainable maintenance"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The local market has seen proliferation of counterfeit products affecting consumer trust.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Launch consumer awareness campaigns about genuine products. Course of Action 2: Conduct regular market raids and penalize counterfeit sellers.",
+    "reasoning_steps": [
+      "Counterfeit products harm consumers and legitimate businesses",
+      "Course 1 educates consumers to make informed choices",
+      "Course 2 deters counterfeit trade through enforcement",
+      "Both awareness and enforcement work synergistically",
+      "Dual strategy protects consumers while disrupting counterfeit supply chains"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The city's public transportation system is frequently delayed due to outdated infrastructure.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Modernize signaling and tracking systems. Course of Action 2: Increase ticket prices to fund upgrades.",
+    "reasoning_steps": [
+      "Aging infrastructure causes reliability issues in public transport",
+      "Course 1 directly addresses the root cause of delays",
+      "Course 2 would reduce ridership and burden commuters",
+      "Infrastructure modernization improves efficiency and reliability",
+      "Only Course 1 provides a sustainable solution without negative consequences"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only 1 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Many historical monuments in the city are deteriorating due to neglect and vandalism.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Increase security and surveillance at monument sites. Course of Action 2: Restore and maintain monuments through expert conservation.",
+    "reasoning_steps": [
+      "Historical heritage requires both protection and preservation",
+      "Course 1 prevents further damage from vandalism and theft",
+      "Course 2 addresses structural deterioration through professional care",
+      "Both protection and restoration are essential for heritage conservation",
+      "Comprehensive approach ensures monuments are both safe and well-maintained"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Local small businesses are struggling to compete with large e-commerce platforms.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Provide digital marketing training and e-commerce support. Course of Action 2: Impose restrictions on online shopping platforms.",
+    "reasoning_steps": [
+      "Small businesses need adaptation strategies for digital economy",
+      "Course 1 empowers local businesses to compete effectively",
+      "Course 2 would limit consumer choice and technological progress",
+      "Digital skills enable small businesses to reach wider markets",
+      "Only Course 1 provides a constructive approach to market challenges"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only 1 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The city's air quality index has reached hazardous levels during winter months.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Promote electric vehicles and public transport. Course of Action 2: Ban all private vehicles during high pollution days.",
+    "reasoning_steps": [
+      "Severe air pollution poses serious health risks to residents",
+      "Course 1 provides sustainable long-term pollution reduction",
+      "Course 2 causes extreme public inconvenience and economic disruption",
+      "Promoting clean transportation addresses pollution source gradually",
+      "Only Course 1 offers a balanced and practical solution"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only 1 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Many government welfare schemes have low uptake due to lack of awareness among beneficiaries.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Conduct grassroots awareness campaigns. Course of Action 2: Simplify application procedures and documentation.",
+    "reasoning_steps": [
+      "Welfare schemes fail to reach intended beneficiaries due to information and access barriers",
+      "Course 1 informs eligible people about available benefits",
+      "Course 2 reduces procedural hurdles in accessing schemes",
+      "Both awareness and accessibility improvements are necessary",
+      "Combined approach ensures schemes reach and benefit target populations"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The local municipality faces severe fund shortage for basic civic amenities.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Improve tax collection efficiency. Course of Action 2: Cut funding for public health services.",
+    "reasoning_steps": [
+      "Municipal funds are essential for maintaining city infrastructure and services",
+      "Course 1 increases revenue through better administration",
+      "Course 2 would compromise public health and increase long-term costs",
+      "Enhanced tax collection addresses the revenue gap sustainably",
+      "Only Course 1 provides a responsible financial solution"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only 1 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Food waste from restaurants and hotels has increased landfill burden significantly.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Establish community composting systems. Course of Action 2: Implement food donation programs for excess edible food.",
+    "reasoning_steps": [
+      "Food waste contributes to environmental and social problems",
+      "Course 1 converts organic waste into useful compost",
+      "Course 2 redirects edible food to needy people instead of landfills",
+      "Both composting and donation address different aspects of food waste",
+      "Dual approach maximizes environmental and social benefits"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Rising sea levels threaten coastal communities and infrastructure.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Build sea walls and coastal protection structures. Course of Action 2: Develop climate-resilient housing and early warning systems.",
+    "reasoning_steps": [
+      "Coastal areas face increasing climate change impacts",
+      "Course 1 provides physical protection against sea intrusion",
+      "Course 2 enhances community preparedness and adaptive capacity",
+      "Both structural protection and community resilience are needed",
+      "Comprehensive climate adaptation requires both engineering and social solutions"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Many public buildings are not accessible for persons with disabilities.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Mandate accessibility features in all new constructions. Course of Action 2: Retrofit existing buildings with ramps and elevators.",
+    "reasoning_steps": [
+      "Lack of accessibility excludes disabled people from public spaces",
+      "Course 1 ensures future buildings are inclusive by design",
+      "Course 2 makes existing infrastructure accessible",
+      "Both new construction standards and retrofitting are necessary",
+      "Complete accessibility requires addressing both future and existing buildings"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The local tourism industry has declined due to poor infrastructure and marketing.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Develop tourist facilities and improve connectivity. Course of Action 2: Launch promotional campaigns showcasing local attractions.",
+    "reasoning_steps": [
+      "Tourism decline affects local economy and employment",
+      "Course 1 addresses infrastructure gaps that deter visitors",
+      "Course 2 creates awareness and attracts potential tourists",
+      "Both facility improvement and marketing are essential for tourism revival",
+      "Combined approach ensures both quality experience and visitor attraction"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "If it rains, the ground gets wet. The ground is wet. Therefore, it rained.",
+    "question": "Did it rain?",
+    "reasoning_steps": [
+      "If it rains, the ground gets wet.",
+      "The ground is wet.",
+      "However, the ground could be wet for other reasons like sprinklers or flooding.",
+      "A wet ground doesn't necessarily mean it rained."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude it rained.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All mammals breathe air. Dolphins are mammals. Therefore, dolphins breathe air.",
+    "question": "Do dolphins breathe air?",
+    "reasoning_steps": [
+      "All mammals breathe air.",
+      "Dolphins are mammals.",
+      "Therefore, dolphins breathe air."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, dolphins breathe air.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the battery is charged, the phone turns on. The phone doesn't turn on. Therefore, the battery is not charged.",
+    "question": "Is the battery charged?",
+    "reasoning_steps": [
+      "If the battery is charged, the phone turns on.",
+      "The phone doesn't turn on.",
+      "However, the phone might not turn on due to other issues like a broken screen or software problems.",
+      "The phone not turning on doesn't prove the battery isn't charged."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the battery is not charged.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All birds have feathers. Penguins are birds. Therefore, penguins have feathers.",
+    "question": "Do penguins have feathers?",
+    "reasoning_steps": [
+      "All birds have feathers.",
+      "Penguins are birds.",
+      "Therefore, penguins have feathers."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, penguins have feathers.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the car has fuel, it starts. The car starts. Therefore, the car has fuel.",
+    "question": "Does the car have fuel?",
+    "reasoning_steps": [
+      "If the car has fuel, it starts.",
+      "The car starts.",
+      "However, the car could start with an electric battery or alternative power source.",
+      "The car starting doesn't necessarily mean it has fuel."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the car has fuel.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All fish live in water. Tuna are fish. Therefore, tuna live in water.",
+    "question": "Do tuna live in water?",
+    "reasoning_steps": [
+      "All fish live in water.",
+      "Tuna are fish.",
+      "Therefore, tuna live in water."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, tuna live in water.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the oven is on, the kitchen gets warm. The kitchen is warm. Therefore, the oven is on.",
+    "question": "Is the oven on?",
+    "reasoning_steps": [
+      "If the oven is on, the kitchen gets warm.",
+      "The kitchen is warm.",
+      "However, the kitchen could be warm due to sunlight, heating, or other appliances.",
+      "A warm kitchen doesn't prove the oven is on."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the oven is on.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All planets orbit stars. Earth is a planet. Therefore, Earth orbits a star.",
+    "question": "Does Earth orbit a star?",
+    "reasoning_steps": [
+      "All planets orbit stars.",
+      "Earth is a planet.",
+      "Therefore, Earth orbits a star."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Earth orbits a star.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If someone has a fever, they feel warm. Sarah feels warm. Therefore, Sarah has a fever.",
+    "question": "Does Sarah have a fever?",
+    "reasoning_steps": [
+      "If someone has a fever, they feel warm.",
+      "Sarah feels warm.",
+      "However, Sarah could feel warm due to exercise, warm clothing, or hot weather.",
+      "Feeling warm doesn't necessarily mean she has a fever."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Sarah has a fever.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All insects have six legs. Ants are insects. Therefore, ants have six legs.",
+    "question": "Do ants have six legs?",
+    "reasoning_steps": [
+      "All insects have six legs.",
+      "Ants are insects.",
+      "Therefore, ants have six legs."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, ants have six legs.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the store is open, the lights are on. The lights are off. Therefore, the store is closed.",
+    "question": "Is the store closed?",
+    "reasoning_steps": [
+      "If the store is open, the lights are on.",
+      "The lights are off.",
+      "However, the lights could be off due to power outage or maintenance.",
+      "The lights being off doesn't prove the store is closed."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the store is closed.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All triangles have three sides. Equilateral shapes are triangles. Therefore, equilateral shapes have three sides.",
+    "question": "Do equilateral shapes have three sides?",
+    "reasoning_steps": [
+      "All triangles have three sides.",
+      "Equilateral shapes are triangles.",
+      "Therefore, equilateral shapes have three sides."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, equilateral shapes have three sides.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the internet is working, websites load. Websites load. Therefore, the internet is working.",
+    "question": "Is the internet working?",
+    "reasoning_steps": [
+      "If the internet is working, websites load.",
+      "Websites load.",
+      "However, websites might load from cache or local storage.",
+      "Websites loading doesn't necessarily mean the internet is working."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the internet is working.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All metals conduct electricity. Copper is a metal. Therefore, copper conducts electricity.",
+    "question": "Does copper conduct electricity?",
+    "reasoning_steps": [
+      "All metals conduct electricity.",
+      "Copper is a metal.",
+      "Therefore, copper conducts electricity."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, copper conducts electricity.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If someone is a doctor, they have medical training. John has medical training. Therefore, John is a doctor.",
+    "question": "Is John a doctor?",
+    "reasoning_steps": [
+      "If someone is a doctor, they have medical training.",
+      "John has medical training.",
+      "However, John could be a nurse, paramedic, or medical researcher.",
+      "Having medical training doesn't necessarily mean he's a doctor."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude John is a doctor.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All fruits contain seeds. Apples are fruits. Therefore, apples contain seeds.",
+    "question": "Do apples contain seeds?",
+    "reasoning_steps": [
+      "All fruits contain seeds.",
+      "Apples are fruits.",
+      "Therefore, apples contain seeds."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, apples contain seeds.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the road is icy, driving is dangerous. Driving is dangerous. Therefore, the road is icy.",
+    "question": "Is the road icy?",
+    "reasoning_steps": [
+      "If the road is icy, driving is dangerous.",
+      "Driving is dangerous.",
+      "However, driving could be dangerous due to fog, heavy rain, or poor road conditions.",
+      "Dangerous driving conditions don't necessarily mean the road is icy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the road is icy.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All vertebrates have backbones. Dogs are vertebrates. Therefore, dogs have backbones.",
+    "question": "Do dogs have backbones?",
+    "reasoning_steps": [
+      "All vertebrates have backbones.",
+      "Dogs are vertebrates.",
+      "Therefore, dogs have backbones."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, dogs have backbones.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the alarm sounds, there is smoke. There is smoke. Therefore, the alarm sounds.",
+    "question": "Does the alarm sound?",
+    "reasoning_steps": [
+      "If the alarm sounds, there is smoke.",
+      "There is smoke.",
+      "However, the alarm might be broken or disconnected.",
+      "The presence of smoke doesn't guarantee the alarm will sound."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the alarm sounds.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All squares have four equal sides. This shape is a square. Therefore, this shape has four equal sides.",
+    "question": "Does this shape have four equal sides?",
+    "reasoning_steps": [
+      "All squares have four equal sides.",
+      "This shape is a square.",
+      "Therefore, this shape has four equal sides."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, this shape has four equal sides.",
+    "final_answer_correct": 1
+  }
+,
