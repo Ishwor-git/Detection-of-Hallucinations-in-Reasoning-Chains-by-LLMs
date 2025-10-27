@@ -5788,4 +5788,486 @@
     "final_answer": "United Kingdom",
     "final_answer_correct": 1
   }
+,
+  {
+    "context": "Famous explorers and their discoveries",
+    "question": "Christopher Columbus : Americas :: Vasco da Gama : ?",
+    "reasoning_steps": [
+      "Christopher Columbus is famous for discovering the Americas.",
+      "Vasco da Gama is famous for discovering the sea route to India.",
+      "Therefore, Vasco da Gama corresponds to India in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "India",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Mathematical concepts and their symbols",
+    "question": "Infinity : ∞ :: Summation : ?",
+    "reasoning_steps": [
+      "Infinity is represented by the symbol ∞.",
+      "Summation is represented by the symbol Σ.",
+      "Therefore, Summation corresponds to Σ in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Σ",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Computer storage units and their sizes",
+    "question": "Kilobyte : 1024 Bytes :: Megabyte : ?",
+    "reasoning_steps": [
+      "A Kilobyte equals 1024 Bytes.",
+      "A Megabyte equals 1024 Kilobytes.",
+      "Therefore, Megabyte corresponds to 1024 Kilobytes in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "1024 Kilobytes",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Chemical compounds and their uses",
+    "question": "Sodium Chloride : Table Salt :: Sodium Bicarbonate : ?",
+    "reasoning_steps": [
+      "Sodium Chloride is commonly known as table salt.",
+      "Sodium Bicarbonate is commonly known as baking soda.",
+      "Therefore, Sodium Bicarbonate corresponds to Baking Soda in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Baking Soda",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Literary characters and their authors",
+    "question": "Sherlock Holmes : Arthur Conan Doyle :: Harry Potter : ?",
+    "reasoning_steps": [
+      "Sherlock Holmes was created by Arthur Conan Doyle.",
+      "Harry Potter was created by J.K. Rowling.",
+      "Therefore, Harry Potter corresponds to J.K. Rowling in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "J.K. Rowling",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Musical instruments and their families",
+    "question": "Violin : String :: Flute : ?",
+    "reasoning_steps": [
+      "Violin belongs to the string family of instruments.",
+      "Flute belongs to the woodwind family of instruments.",
+      "Therefore, Flute corresponds to Woodwind in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Woodwind",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Programming concepts and their purposes",
+    "question": "Compiler : Code Translation :: Debugger : ?",
+    "reasoning_steps": [
+      "A compiler translates code from one language to another.",
+      "A debugger helps find and fix errors in code.",
+      "Therefore, Debugger corresponds to Error Finding in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Error Finding",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Historical documents and their countries",
+    "question": "Magna Carta : England :: Declaration of Independence : ?",
+    "reasoning_steps": [
+      "The Magna Carta is a historical document from England.",
+      "The Declaration of Independence is a historical document from the United States.",
+      "Therefore, Declaration of Independence corresponds to United States in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "United States",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Biological processes and their requirements",
+    "question": "Respiration : Oxygen :: Fermentation : ?",
+    "reasoning_steps": [
+      "Respiration requires oxygen to produce energy.",
+      "Fermentation occurs in the absence of oxygen.",
+      "Therefore, Fermentation corresponds to No Oxygen in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "No Oxygen",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Art movements and their characteristics",
+    "question": "Cubism : Geometric Shapes :: Surrealism : ?",
+    "reasoning_steps": [
+      "Cubism is characterized by geometric shapes and fragmented forms.",
+      "Surrealism is characterized by dream-like imagery and unexpected juxtapositions.",
+      "Therefore, Surrealism corresponds to Dream-like Imagery in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Dream-like Imagery",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Physics concepts and their units",
+    "question": "Force : Newton :: Power : ?",
+    "reasoning_steps": [
+      "Force is measured in Newtons.",
+      "Power is measured in Watts.",
+      "Therefore, Power corresponds to Watt in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Watt",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Medical specialties and their focus areas",
+    "question": "Cardiology : Heart :: Dermatology : ?",
+    "reasoning_steps": [
+      "Cardiology focuses on the heart and cardiovascular system.",
+      "Dermatology focuses on the skin, hair, and nails.",
+      "Therefore, Dermatology corresponds to Skin in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Skin",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Economic indicators and their meanings",
+    "question": "GDP : Economic Output :: CPI : ?",
+    "reasoning_steps": [
+      "GDP (Gross Domestic Product) measures a country's economic output.",
+      "CPI (Consumer Price Index) measures inflation and price changes.",
+      "Therefore, CPI corresponds to Inflation in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Inflation",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Astronomical phenomena and their causes",
+    "question": "Solar Eclipse : Moon blocks Sun :: Lunar Eclipse : ?",
+    "reasoning_steps": [
+      "Solar eclipse occurs when the Moon blocks the Sun.",
+      "Lunar eclipse occurs when the Earth blocks sunlight from reaching the Moon.",
+      "Therefore, Lunar Eclipse corresponds to Earth blocks Moon in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Earth blocks Moon",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Literary forms and their characteristics",
+    "question": "Sonnet : 14 Lines :: Haiku : ?",
+    "reasoning_steps": [
+      "A sonnet is a poem with 14 lines.",
+      "A haiku is a poem with 3 lines (5-7-5 syllable pattern).",
+      "Therefore, Haiku corresponds to 3 Lines in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "3 Lines",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Computer hardware and their functions",
+    "question": "CPU : Processing :: GPU : ?",
+    "reasoning_steps": [
+      "CPU (Central Processing Unit) handles general processing tasks.",
+      "GPU (Graphics Processing Unit) handles graphics and parallel processing.",
+      "Therefore, GPU corresponds to Graphics Processing in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Graphics Processing",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Chemical elements and their discovery years",
+    "question": "Oxygen : 1774 :: Radium : ?",
+    "reasoning_steps": [
+      "Oxygen was discovered in 1774.",
+      "Radium was discovered in 1898.",
+      "Therefore, Radium corresponds to 1898 in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "1898",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Musical terms and their meanings",
+    "question": "Allegro : Fast :: Largo : ?",
+    "reasoning_steps": [
+      "Allegro means to play music at a fast tempo.",
+      "Largo means to play music at a very slow, broad tempo.",
+      "Therefore, Largo corresponds to Slow in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Slow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Geographical features and their formations",
+    "question": "Volcano : Magma :: Glacier : ?",
+    "reasoning_steps": [
+      "A volcano is formed by magma from the Earth's interior.",
+      "A glacier is formed by accumulated snow that compresses into ice.",
+      "Therefore, Glacier corresponds to Ice in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Ice",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Psychological disorders and their characteristics",
+    "question": "Amnesia : Memory Loss :: Aphasia : ?",
+    "reasoning_steps": [
+      "Amnesia involves loss of memory.",
+      "Aphasia involves loss of language ability.",
+      "Therefore, Aphasia corresponds to Language Loss in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Language Loss",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "Famous architects and their buildings",
+    "question": "Frank Lloyd Wright : Fallingwater :: Antoni Gaudí : ?",
+    "reasoning_steps": [
+      "Frank Lloyd Wright designed Fallingwater.",
+      "Antoni Gaudí designed the Sagrada Família.",
+      "Therefore, Antoni Gaudí corresponds to Sagrada Família in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Sagrada Família",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Mathematical theorems and their discoverers",
+    "question": "Pythagorean Theorem : Pythagoras :: Binomial Theorem : ?",
+    "reasoning_steps": [
+      "The Pythagorean Theorem is attributed to Pythagoras.",
+      "The Binomial Theorem is attributed to Isaac Newton.",
+      "Therefore, Binomial Theorem corresponds to Isaac Newton in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Isaac Newton",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Computer algorithms and their applications",
+    "question": "Dijkstra's Algorithm : Shortest Path :: QuickSort : ?",
+    "reasoning_steps": [
+      "Dijkstra's Algorithm finds the shortest path in graphs.",
+      "QuickSort is used for sorting data efficiently.",
+      "Therefore, QuickSort corresponds to Sorting in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Sorting",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Chemical elements and their atomic numbers",
+    "question": "Carbon : 6 :: Oxygen : ?",
+    "reasoning_steps": [
+      "Carbon has atomic number 6.",
+      "Oxygen has atomic number 8.",
+      "Therefore, Oxygen corresponds to 8 in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "8",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Literary awards and their recipients",
+    "question": "Nobel Prize in Literature : Bob Dylan :: Pulitzer Prize for Fiction : ?",
+    "reasoning_steps": [
+      "Bob Dylan won the Nobel Prize in Literature in 2016.",
+      "Donna Tartt won the Pulitzer Prize for Fiction for 'The Goldfinch'.",
+      "Therefore, Pulitzer Prize for Fiction corresponds to Donna Tartt in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Donna Tartt",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Musical compositions and their composers",
+    "question": "The Four Seasons : Vivaldi :: The Planets : ?",
+    "reasoning_steps": [
+      "The Four Seasons was composed by Vivaldi.",
+      "The Planets was composed by Gustav Holst.",
+      "Therefore, The Planets corresponds to Gustav Holst in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Gustav Holst",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Programming languages and their release years",
+    "question": "Python : 1991 :: JavaScript : ?",
+    "reasoning_steps": [
+      "Python was released in 1991.",
+      "JavaScript was released in 1995.",
+      "Therefore, JavaScript corresponds to 1995 in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "1995",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Historical battles and their years",
+    "question": "Battle of Hastings : 1066 :: Battle of Waterloo : ?",
+    "reasoning_steps": [
+      "The Battle of Hastings occurred in 1066.",
+      "The Battle of Waterloo occurred in 1815.",
+      "Therefore, Battle of Waterloo corresponds to 1815 in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "1815",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Biological cycles and their durations",
+    "question": "Cell Cycle : 24 hours :: Carbon Cycle : ?",
+    "reasoning_steps": [
+      "The typical cell cycle takes about 24 hours.",
+      "The carbon cycle operates over hundreds to millions of years.",
+      "Therefore, Carbon Cycle corresponds to Long-term in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Long-term",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Art techniques and their inventors",
+    "question": "Pointillism : Georges Seurat :: Cubism : ?",
+    "reasoning_steps": [
+      "Pointillism was developed by Georges Seurat.",
+      "Cubism was developed by Pablo Picasso and Georges Braque.",
+      "Therefore, Cubism corresponds to Picasso in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Picasso",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Physics laws and their discoverers",
+    "question": "Law of Gravity : Newton :: Theory of Relativity : ?",
+    "reasoning_steps": [
+      "The Law of Gravity was discovered by Newton.",
+      "The Theory of Relativity was discovered by Einstein.",
+      "Therefore, Theory of Relativity corresponds to Einstein in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Einstein",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Medical discoveries and their discoverers",
+    "question": "Penicillin : Alexander Fleming :: Insulin : ?",
+    "reasoning_steps": [
+      "Penicillin was discovered by Alexander Fleming.",
+      "Insulin was discovered by Frederick Banting and Charles Best.",
+      "Therefore, Insulin corresponds to Banting in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Banting",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Economic theories and their proponents",
+    "question": "Capitalism : Adam Smith :: Communism : ?",
+    "reasoning_steps": [
+      "Capitalism was famously advocated by Adam Smith.",
+      "Communism was famously advocated by Karl Marx.",
+      "Therefore, Communism corresponds to Karl Marx in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Karl Marx",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Astronomical objects and their discoverers",
+    "question": "Uranus : William Herschel :: Pluto : ?",
+    "reasoning_steps": [
+      "Uranus was discovered by William Herschel.",
+      "Pluto was discovered by Clyde Tombaugh.",
+      "Therefore, Pluto corresponds to Clyde Tombaugh in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Clyde Tombaugh",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Literary periods and their representatives",
+    "question": "Romanticism : William Wordsworth :: Modernism : ?",
+    "reasoning_steps": [
+      "William Wordsworth was a key figure in Romanticism.",
+      "T.S. Eliot was a key figure in Modernism.",
+      "Therefore, Modernism corresponds to T.S. Eliot in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "T.S. Eliot",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Computer protocols and their uses",
+    "question": "HTTP : Web Browsing :: FTP : ?",
+    "reasoning_steps": [
+      "HTTP is used for web browsing and transferring web pages.",
+      "FTP is used for file transfers between computers.",
+      "Therefore, FTP corresponds to File Transfer in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "File Transfer",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Chemical reactions and their types",
+    "question": "Photosynthesis : Endothermic :: Combustion : ?",
+    "reasoning_steps": [
+      "Photosynthesis is an endothermic reaction (absorbs energy).",
+      "Combustion is an exothermic reaction (releases energy).",
+      "Therefore, Combustion corresponds to Exothermic in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Exothermic",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Musical forms and their structures",
+    "question": "Sonata : Exposition-Development-Recapitulation :: Rondo : ?",
+    "reasoning_steps": [
+      "Sonata form has Exposition-Development-Recapitulation structure.",
+      "Rondo form has a recurring main theme (ABACA pattern).",
+      "Therefore, Rondo corresponds to Recurring Theme in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Recurring Theme",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Geological eras and their characteristics",
+    "question": "Mesozoic : Age of Dinosaurs :: Cenozoic : ?",
+    "reasoning_steps": [
+      "The Mesozoic era is known as the Age of Dinosaurs.",
+      "The Cenozoic era is known as the Age of Mammals.",
+      "Therefore, Cenozoic corresponds to Age of Mammals in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Age of Mammals",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Psychological concepts and their founders",
+    "question": "Psychoanalysis : Sigmund Freud :: Behaviorism : ?",
+    "reasoning_steps": [
+      "Psychoanalysis was founded by Sigmund Freud.",
+      "Behaviorism was founded by John B. Watson.",
+      "Therefore, Behaviorism corresponds to John B. Watson in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "John B. Watson",
+    "final_answer_correct": 1
+  }
 ]
