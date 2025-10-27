@@ -8,6 +8,7 @@ import json
 import random
 from models.detection.lstm_with_embedding.model import LSTM_Based_Detector
 from models.detection.lstm_with_embedding.tokenization import build_vocab, ReasoningDataset, collate_fn
+from config import VOCAB_PATH
 
 random.seed(42)
 
@@ -71,6 +72,8 @@ def main_training_loop(data, glove_path, save_path):
 
     train_data, test_data = train_test_split(data)
     vocab = build_vocab(train_data)
+    with open(VOCAB_PATH, "w") as f:
+        json.dump(vocab, f)
     embedding_dim = 100
     pretrained_embeddings = load_glove_embeddings(glove_path, vocab, embedding_dim)
 

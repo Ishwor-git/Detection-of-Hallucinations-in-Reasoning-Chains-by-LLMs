@@ -4,6 +4,10 @@ from torch.utils.data import Dataset
 import torch
 from torch.nn.utils.rnn import pad_sequence
 
+from models.common import load_data
+from config import DATA_PAATH, VOCAB_PATH
+import json
+
 PAD_IDX = 0
 UNK_IDX = 1
 
@@ -88,3 +92,10 @@ def collate_fn(batch):
         step_labels_padded[i, :len(l)] = l
 
     return cq_padded, final_steps, step_labels_padded
+
+if __name__ == "__main__":
+    data =  load_data(DATA_PAATH)
+    vocab = build_vocab(data)
+
+    with open(VOCAB_PATH, "w") as f:
+        json.dump(vocab, f)

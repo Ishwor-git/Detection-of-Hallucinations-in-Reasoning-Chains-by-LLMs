@@ -25,8 +25,10 @@ if __name__ == "__main__":
         print("couldn't find the pre injected data\ncreating injected data from annotated data")
         data = load_data(DATA_PAATH)
         data = check_data_integrity(data)
-        data = generate_pure_dataset(data,output_file=injection_save_path, save_output=True)
-        print("created hallucination injected dataset of length :", len(data))
+        data += generate_pure_dataset(data,output_file=injection_save_path, save_output=True)
+        with open(injection_save_path, 'w') as f:
+            json.dump(data, f, indent=2)
+            print(f"saved to {injection_save_path}")
 
 
     main_training_loop(data,GLOVE_PATH,detection_save_path)
