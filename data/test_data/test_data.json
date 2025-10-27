@@ -1,0 +1,3818 @@
+[
+  {
+    "context": "The city's public library has seen a 40% decline in physical book borrowings over the past two years.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Increase digital resources and ebook availability. Course of Action 2: Reduce library operating hours to cut costs.",
+    "reasoning_steps": [
+      "The decline in physical book borrowing reflects changing reading habits",
+      "Course 1 adapts to modern preferences and technological trends",
+      "Course 2 would further reduce library accessibility and service quality",
+      "Increasing digital resources addresses the root cause of declining usage",
+      "Only Course 1 provides a progressive solution to maintain library relevance"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only 1 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Local farmers are struggling with crop failures due to irregular monsoon patterns.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Provide drought-resistant seeds and irrigation support. Course of Action 2: Encourage farmers to switch to non-agricultural jobs.",
+    "reasoning_steps": [
+      "Climate change is causing unpredictable rainfall affecting agriculture",
+      "Course 1 provides immediate practical solutions for farming challenges",
+      "Course 2 abandons agricultural sector rather than supporting it",
+      "Drought-resistant crops and irrigation address the specific weather-related issues",
+      "Only Course 1 supports farmers while maintaining food production capacity"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only 1 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Traffic congestion during peak hours has increased by 60% in the city center.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Implement congestion pricing for vehicles entering city center. Course of Action 2: Build more parking spaces in downtown area.",
+    "reasoning_steps": [
+      "Traffic congestion reduces mobility and increases pollution",
+      "Course 1 discourages unnecessary vehicle entry during peak hours",
+      "Course 2 would attract more vehicles and worsen congestion",
+      "Congestion pricing is proven to reduce traffic volume in crowded areas",
+      "Only Course 1 provides an effective demand-management solution"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only 1 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The local river is heavily polluted with industrial waste and sewage.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Install water treatment plants along the river. Course of Action 2: Strictly enforce pollution control laws for industries.",
+    "reasoning_steps": [
+      "River pollution affects drinking water, ecosystems, and public health",
+      "Course 1 treats existing pollution and improves water quality",
+      "Course 2 prevents future pollution at the source",
+      "Both treatment and prevention are necessary for comprehensive river cleanup",
+      "Implementation of both courses ensures immediate and long-term solutions"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Student dropout rates in government schools have increased significantly post-pandemic.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Provide digital learning devices and internet access. Course of Action 2: Offer remedial classes and counseling support.",
+    "reasoning_steps": [
+      "Learning gaps and economic pressures contribute to dropouts",
+      "Course 1 addresses digital divide and access issues",
+      "Course 2 helps students catch up academically and emotionally",
+      "Both technological access and academic support are needed",
+      "Combined approach tackles multiple causes of school dropouts"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The municipal hospital faces shortage of doctors and medical staff.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Recruit doctors from other states with better packages. Course of Action 2: Train local paramedics for basic healthcare services.",
+    "reasoning_steps": [
+      "Staff shortage affects healthcare quality and accessibility",
+      "Course 1 brings immediate experienced medical professionals",
+      "Course 2 builds local capacity and reduces dependency on doctors",
+      "Both immediate recruitment and long-term training are complementary",
+      "Dual approach addresses both short-term and sustainable solutions"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Groundwater levels in the district have dropped alarmingly due to over-extraction.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Promote rainwater harvesting systems. Course of Action 2: Regulate borewell construction and water usage.",
+    "reasoning_steps": [
+      "Depleting groundwater threatens drinking water and agriculture",
+      "Course 1 enhances water recharge and conservation",
+      "Course 2 controls excessive extraction and wastage",
+      "Both recharge enhancement and usage regulation are essential",
+      "Supply-side and demand-side management together ensure water security"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Cyber crimes against senior citizens have increased by 300% in the last year.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Conduct digital literacy workshops for elderly. Course of Action 2: Strengthen cyber crime investigation units.",
+    "reasoning_steps": [
+      "Senior citizens are vulnerable to online scams and frauds",
+      "Course 1 empowers elderly with knowledge to protect themselves",
+      "Course 2 improves law enforcement response and deterrence",
+      "Both prevention through education and enforcement are necessary",
+      "Comprehensive approach addresses both victim protection and criminal accountability"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Public parks in the city are poorly maintained and unsafe for visitors.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Increase security patrols and lighting. Course of Action 2: Involve local residents in park maintenance committees.",
+    "reasoning_steps": [
+      "Poor maintenance and safety concerns reduce park usage",
+      "Course 1 addresses immediate safety and security issues",
+      "Course 2 promotes community ownership and regular upkeep",
+      "Both security improvements and community participation are valuable",
+      "Combined approach ensures both safety and sustainable maintenance"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The local market has seen proliferation of counterfeit products affecting consumer trust.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Launch consumer awareness campaigns about genuine products. Course of Action 2: Conduct regular market raids and penalize counterfeit sellers.",
+    "reasoning_steps": [
+      "Counterfeit products harm consumers and legitimate businesses",
+      "Course 1 educates consumers to make informed choices",
+      "Course 2 deters counterfeit trade through enforcement",
+      "Both awareness and enforcement work synergistically",
+      "Dual strategy protects consumers while disrupting counterfeit supply chains"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The city's public transportation system is frequently delayed due to outdated infrastructure.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Modernize signaling and tracking systems. Course of Action 2: Increase ticket prices to fund upgrades.",
+    "reasoning_steps": [
+      "Aging infrastructure causes reliability issues in public transport",
+      "Course 1 directly addresses the root cause of delays",
+      "Course 2 would reduce ridership and burden commuters",
+      "Infrastructure modernization improves efficiency and reliability",
+      "Only Course 1 provides a sustainable solution without negative consequences"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only 1 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Many historical monuments in the city are deteriorating due to neglect and vandalism.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Increase security and surveillance at monument sites. Course of Action 2: Restore and maintain monuments through expert conservation.",
+    "reasoning_steps": [
+      "Historical heritage requires both protection and preservation",
+      "Course 1 prevents further damage from vandalism and theft",
+      "Course 2 addresses structural deterioration through professional care",
+      "Both protection and restoration are essential for heritage conservation",
+      "Comprehensive approach ensures monuments are both safe and well-maintained"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Local small businesses are struggling to compete with large e-commerce platforms.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Provide digital marketing training and e-commerce support. Course of Action 2: Impose restrictions on online shopping platforms.",
+    "reasoning_steps": [
+      "Small businesses need adaptation strategies for digital economy",
+      "Course 1 empowers local businesses to compete effectively",
+      "Course 2 would limit consumer choice and technological progress",
+      "Digital skills enable small businesses to reach wider markets",
+      "Only Course 1 provides a constructive approach to market challenges"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only 1 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The city's air quality index has reached hazardous levels during winter months.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Promote electric vehicles and public transport. Course of Action 2: Ban all private vehicles during high pollution days.",
+    "reasoning_steps": [
+      "Severe air pollution poses serious health risks to residents",
+      "Course 1 provides sustainable long-term pollution reduction",
+      "Course 2 causes extreme public inconvenience and economic disruption",
+      "Promoting clean transportation addresses pollution source gradually",
+      "Only Course 1 offers a balanced and practical solution"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only 1 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Many government welfare schemes have low uptake due to lack of awareness among beneficiaries.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Conduct grassroots awareness campaigns. Course of Action 2: Simplify application procedures and documentation.",
+    "reasoning_steps": [
+      "Welfare schemes fail to reach intended beneficiaries due to information and access barriers",
+      "Course 1 informs eligible people about available benefits",
+      "Course 2 reduces procedural hurdles in accessing schemes",
+      "Both awareness and accessibility improvements are necessary",
+      "Combined approach ensures schemes reach and benefit target populations"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The local municipality faces severe fund shortage for basic civic amenities.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Improve tax collection efficiency. Course of Action 2: Cut funding for public health services.",
+    "reasoning_steps": [
+      "Municipal funds are essential for maintaining city infrastructure and services",
+      "Course 1 increases revenue through better administration",
+      "Course 2 would compromise public health and increase long-term costs",
+      "Enhanced tax collection addresses the revenue gap sustainably",
+      "Only Course 1 provides a responsible financial solution"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Only 1 follows",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Food waste from restaurants and hotels has increased landfill burden significantly.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Establish community composting systems. Course of Action 2: Implement food donation programs for excess edible food.",
+    "reasoning_steps": [
+      "Food waste contributes to environmental and social problems",
+      "Course 1 converts organic waste into useful compost",
+      "Course 2 redirects edible food to needy people instead of landfills",
+      "Both composting and donation address different aspects of food waste",
+      "Dual approach maximizes environmental and social benefits"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Rising sea levels threaten coastal communities and infrastructure.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Build sea walls and coastal protection structures. Course of Action 2: Develop climate-resilient housing and early warning systems.",
+    "reasoning_steps": [
+      "Coastal areas face increasing climate change impacts",
+      "Course 1 provides physical protection against sea intrusion",
+      "Course 2 enhances community preparedness and adaptive capacity",
+      "Both structural protection and community resilience are needed",
+      "Comprehensive climate adaptation requires both engineering and social solutions"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Many public buildings are not accessible for persons with disabilities.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Mandate accessibility features in all new constructions. Course of Action 2: Retrofit existing buildings with ramps and elevators.",
+    "reasoning_steps": [
+      "Lack of accessibility excludes disabled people from public spaces",
+      "Course 1 ensures future buildings are inclusive by design",
+      "Course 2 makes existing infrastructure accessible",
+      "Both new construction standards and retrofitting are necessary",
+      "Complete accessibility requires addressing both future and existing buildings"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "The local tourism industry has declined due to poor infrastructure and marketing.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Develop tourist facilities and improve connectivity. Course of Action 2: Launch promotional campaigns showcasing local attractions.",
+    "reasoning_steps": [
+      "Tourism decline affects local economy and employment",
+      "Course 1 addresses infrastructure gaps that deter visitors",
+      "Course 2 creates awareness and attracts potential tourists",
+      "Both facility improvement and marketing are essential for tourism revival",
+      "Combined approach ensures both quality experience and visitor attraction"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Both 1 and 2 follow",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "If it rains, the ground gets wet. The ground is wet. Therefore, it rained.",
+    "question": "Did it rain?",
+    "reasoning_steps": [
+      "If it rains, the ground gets wet.",
+      "The ground is wet.",
+      "However, the ground could be wet for other reasons like sprinklers or flooding.",
+      "A wet ground doesn't necessarily mean it rained."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude it rained.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All mammals breathe air. Dolphins are mammals. Therefore, dolphins breathe air.",
+    "question": "Do dolphins breathe air?",
+    "reasoning_steps": [
+      "All mammals breathe air.",
+      "Dolphins are mammals.",
+      "Therefore, dolphins breathe air."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, dolphins breathe air.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the battery is charged, the phone turns on. The phone doesn't turn on. Therefore, the battery is not charged.",
+    "question": "Is the battery charged?",
+    "reasoning_steps": [
+      "If the battery is charged, the phone turns on.",
+      "The phone doesn't turn on.",
+      "However, the phone might not turn on due to other issues like a broken screen or software problems.",
+      "The phone not turning on doesn't prove the battery isn't charged."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the battery is not charged.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All birds have feathers. Penguins are birds. Therefore, penguins have feathers.",
+    "question": "Do penguins have feathers?",
+    "reasoning_steps": [
+      "All birds have feathers.",
+      "Penguins are birds.",
+      "Therefore, penguins have feathers."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, penguins have feathers.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the car has fuel, it starts. The car starts. Therefore, the car has fuel.",
+    "question": "Does the car have fuel?",
+    "reasoning_steps": [
+      "If the car has fuel, it starts.",
+      "The car starts.",
+      "However, the car could start with an electric battery or alternative power source.",
+      "The car starting doesn't necessarily mean it has fuel."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the car has fuel.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All fish live in water. Tuna are fish. Therefore, tuna live in water.",
+    "question": "Do tuna live in water?",
+    "reasoning_steps": [
+      "All fish live in water.",
+      "Tuna are fish.",
+      "Therefore, tuna live in water."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, tuna live in water.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the oven is on, the kitchen gets warm. The kitchen is warm. Therefore, the oven is on.",
+    "question": "Is the oven on?",
+    "reasoning_steps": [
+      "If the oven is on, the kitchen gets warm.",
+      "The kitchen is warm.",
+      "However, the kitchen could be warm due to sunlight, heating, or other appliances.",
+      "A warm kitchen doesn't prove the oven is on."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the oven is on.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All planets orbit stars. Earth is a planet. Therefore, Earth orbits a star.",
+    "question": "Does Earth orbit a star?",
+    "reasoning_steps": [
+      "All planets orbit stars.",
+      "Earth is a planet.",
+      "Therefore, Earth orbits a star."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Earth orbits a star.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If someone has a fever, they feel warm. Sarah feels warm. Therefore, Sarah has a fever.",
+    "question": "Does Sarah have a fever?",
+    "reasoning_steps": [
+      "If someone has a fever, they feel warm.",
+      "Sarah feels warm.",
+      "However, Sarah could feel warm due to exercise, warm clothing, or hot weather.",
+      "Feeling warm doesn't necessarily mean she has a fever."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Sarah has a fever.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All insects have six legs. Ants are insects. Therefore, ants have six legs.",
+    "question": "Do ants have six legs?",
+    "reasoning_steps": [
+      "All insects have six legs.",
+      "Ants are insects.",
+      "Therefore, ants have six legs."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, ants have six legs.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the store is open, the lights are on. The lights are off. Therefore, the store is closed.",
+    "question": "Is the store closed?",
+    "reasoning_steps": [
+      "If the store is open, the lights are on.",
+      "The lights are off.",
+      "However, the lights could be off due to power outage or maintenance.",
+      "The lights being off doesn't prove the store is closed."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the store is closed.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All triangles have three sides. Equilateral shapes are triangles. Therefore, equilateral shapes have three sides.",
+    "question": "Do equilateral shapes have three sides?",
+    "reasoning_steps": [
+      "All triangles have three sides.",
+      "Equilateral shapes are triangles.",
+      "Therefore, equilateral shapes have three sides."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, equilateral shapes have three sides.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the internet is working, websites load. Websites load. Therefore, the internet is working.",
+    "question": "Is the internet working?",
+    "reasoning_steps": [
+      "If the internet is working, websites load.",
+      "Websites load.",
+      "However, websites might load from cache or local storage.",
+      "Websites loading doesn't necessarily mean the internet is working."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the internet is working.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All metals conduct electricity. Copper is a metal. Therefore, copper conducts electricity.",
+    "question": "Does copper conduct electricity?",
+    "reasoning_steps": [
+      "All metals conduct electricity.",
+      "Copper is a metal.",
+      "Therefore, copper conducts electricity."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, copper conducts electricity.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If someone is a doctor, they have medical training. John has medical training. Therefore, John is a doctor.",
+    "question": "Is John a doctor?",
+    "reasoning_steps": [
+      "If someone is a doctor, they have medical training.",
+      "John has medical training.",
+      "However, John could be a nurse, paramedic, or medical researcher.",
+      "Having medical training doesn't necessarily mean he's a doctor."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude John is a doctor.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All fruits contain seeds. Apples are fruits. Therefore, apples contain seeds.",
+    "question": "Do apples contain seeds?",
+    "reasoning_steps": [
+      "All fruits contain seeds.",
+      "Apples are fruits.",
+      "Therefore, apples contain seeds."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, apples contain seeds.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the road is icy, driving is dangerous. Driving is dangerous. Therefore, the road is icy.",
+    "question": "Is the road icy?",
+    "reasoning_steps": [
+      "If the road is icy, driving is dangerous.",
+      "Driving is dangerous.",
+      "However, driving could be dangerous due to fog, heavy rain, or poor road conditions.",
+      "Dangerous driving conditions don't necessarily mean the road is icy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the road is icy.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All vertebrates have backbones. Dogs are vertebrates. Therefore, dogs have backbones.",
+    "question": "Do dogs have backbones?",
+    "reasoning_steps": [
+      "All vertebrates have backbones.",
+      "Dogs are vertebrates.",
+      "Therefore, dogs have backbones."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, dogs have backbones.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the alarm sounds, there is smoke. There is smoke. Therefore, the alarm sounds.",
+    "question": "Does the alarm sound?",
+    "reasoning_steps": [
+      "If the alarm sounds, there is smoke.",
+      "There is smoke.",
+      "However, the alarm might be broken or disconnected.",
+      "The presence of smoke doesn't guarantee the alarm will sound."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the alarm sounds.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All squares have four equal sides. This shape is a square. Therefore, this shape has four equal sides.",
+    "question": "Does this shape have four equal sides?",
+    "reasoning_steps": [
+      "All squares have four equal sides.",
+      "This shape is a square.",
+      "Therefore, this shape has four equal sides."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, this shape has four equal sides.",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "If a plant gets sunlight, it grows. The plant is growing. Therefore, it gets sunlight.",
+    "question": "Does the plant get sunlight?",
+    "reasoning_steps": [
+      "If a plant gets sunlight, it grows.",
+      "The plant is growing.",
+      "However, plants can grow with artificial light or in shaded conditions.",
+      "Growth doesn't necessarily mean it gets direct sunlight."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the plant gets sunlight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All carnivores eat meat. Lions are carnivores. Therefore, lions eat meat.",
+    "question": "Do lions eat meat?",
+    "reasoning_steps": [
+      "All carnivores eat meat.",
+      "Lions are carnivores.",
+      "Therefore, lions eat meat."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, lions eat meat.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the computer is connected to power, it turns on. The computer turns on. Therefore, it is connected to power.",
+    "question": "Is the computer connected to power?",
+    "reasoning_steps": [
+      "If the computer is connected to power, it turns on.",
+      "The computer turns on.",
+      "However, the computer could be running on battery power.",
+      "The computer turning on doesn't necessarily mean it's connected to power."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the computer is connected to power.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All liquids flow. Water is a liquid. Therefore, water flows.",
+    "question": "Does water flow?",
+    "reasoning_steps": [
+      "All liquids flow.",
+      "Water is a liquid.",
+      "Therefore, water flows."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, water flows.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If someone is swimming, they are in water. Tom is in water. Therefore, Tom is swimming.",
+    "question": "Is Tom swimming?",
+    "reasoning_steps": [
+      "If someone is swimming, they are in water.",
+      "Tom is in water.",
+      "However, Tom could be bathing, floating, or standing in water.",
+      "Being in water doesn't necessarily mean he's swimming."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Tom is swimming.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All mammals produce milk. Whales are mammals. Therefore, whales produce milk.",
+    "question": "Do whales produce milk?",
+    "reasoning_steps": [
+      "All mammals produce milk.",
+      "Whales are mammals.",
+      "Therefore, whales produce milk."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, whales produce milk.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the door is locked, it won't open. The door won't open. Therefore, it is locked.",
+    "question": "Is the door locked?",
+    "reasoning_steps": [
+      "If the door is locked, it won't open.",
+      "The door won't open.",
+      "However, the door could be stuck, blocked, or broken.",
+      "The door not opening doesn't necessarily mean it's locked."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the door is locked.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All planets in our solar system orbit the Sun. Mars is a planet in our solar system. Therefore, Mars orbits the Sun.",
+    "question": "Does Mars orbit the Sun?",
+    "reasoning_steps": [
+      "All planets in our solar system orbit the Sun.",
+      "Mars is a planet in our solar system.",
+      "Therefore, Mars orbits the Sun."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Mars orbits the Sun.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If someone is reading, they are looking at a book. Lisa is looking at a book. Therefore, Lisa is reading.",
+    "question": "Is Lisa reading?",
+    "reasoning_steps": [
+      "If someone is reading, they are looking at a book.",
+      "Lisa is looking at a book.",
+      "However, Lisa could be looking at pictures, checking the cover, or organizing books.",
+      "Looking at a book doesn't necessarily mean she's reading."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Lisa is reading.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All birds lay eggs. Eagles are birds. Therefore, eagles lay eggs.",
+    "question": "Do eagles lay eggs?",
+    "reasoning_steps": [
+      "All birds lay eggs.",
+      "Eagles are birds.",
+      "Therefore, eagles lay eggs."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, eagles lay eggs.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the TV is on, there is power. There is power. Therefore, the TV is on.",
+    "question": "Is the TV on?",
+    "reasoning_steps": [
+      "If the TV is on, there is power.",
+      "There is power.",
+      "However, the TV could be off even when there is power.",
+      "The presence of power doesn't guarantee the TV is on."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the TV is on.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All reptiles are cold-blooded. Lizards are reptiles. Therefore, lizards are cold-blooded.",
+    "question": "Are lizards cold-blooded?",
+    "reasoning_steps": [
+      "All reptiles are cold-blooded.",
+      "Lizards are reptiles.",
+      "Therefore, lizards are cold-blooded."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, lizards are cold-blooded.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If someone is running, they are moving quickly. Mark is moving quickly. Therefore, Mark is running.",
+    "question": "Is Mark running?",
+    "reasoning_steps": [
+      "If someone is running, they are moving quickly.",
+      "Mark is moving quickly.",
+      "However, Mark could be cycling, skating, or riding in a fast vehicle.",
+      "Moving quickly doesn't necessarily mean he's running."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Mark is running.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All insects undergo metamorphosis. Butterflies are insects. Therefore, butterflies undergo metamorphosis.",
+    "question": "Do butterflies undergo metamorphosis?",
+    "reasoning_steps": [
+      "All insects undergo metamorphosis.",
+      "Butterflies are insects.",
+      "Therefore, butterflies undergo metamorphosis."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, butterflies undergo metamorphosis.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the window is open, air flows in. Air is flowing in. Therefore, the window is open.",
+    "question": "Is the window open?",
+    "reasoning_steps": [
+      "If the window is open, air flows in.",
+      "Air is flowing in.",
+      "However, air could flow through vents, other windows, or cracks.",
+      "Air flowing in doesn't necessarily mean the window is open."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the window is open.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All marsupials have pouches. Kangaroos are marsupials. Therefore, kangaroos have pouches.",
+    "question": "Do kangaroos have pouches?",
+    "reasoning_steps": [
+      "All marsupials have pouches.",
+      "Kangaroos are marsupials.",
+      "Therefore, kangaroos have pouches."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, kangaroos have pouches.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If someone is cooking, they are in the kitchen. Maria is in the kitchen. Therefore, Maria is cooking.",
+    "question": "Is Maria cooking?",
+    "reasoning_steps": [
+      "If someone is cooking, they are in the kitchen.",
+      "Maria is in the kitchen.",
+      "However, Maria could be cleaning, eating, or socializing in the kitchen.",
+      "Being in the kitchen doesn't necessarily mean she's cooking."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Maria is cooking.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All gases expand to fill their containers. Oxygen is a gas. Therefore, oxygen expands to fill its container.",
+    "question": "Does oxygen expand to fill its container?",
+    "reasoning_steps": [
+      "All gases expand to fill their containers.",
+      "Oxygen is a gas.",
+      "Therefore, oxygen expands to fill its container."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, oxygen expands to fill its container.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the phone rings, someone is calling. Someone is calling. Therefore, the phone rings.",
+    "question": "Does the phone ring?",
+    "reasoning_steps": [
+      "If the phone rings, someone is calling.",
+      "Someone is calling.",
+      "However, the phone could be on silent mode or vibrate.",
+      "Someone calling doesn't guarantee the phone will ring."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the phone rings.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All amphibians can live both in water and on land. Frogs are amphibians. Therefore, frogs can live both in water and on land.",
+    "question": "Can frogs live both in water and on land?",
+    "reasoning_steps": [
+      "All amphibians can live both in water and on land.",
+      "Frogs are amphibians.",
+      "Therefore, frogs can live both in water and on land."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, frogs can live both in water and on land.",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "If a restaurant has a Michelin star, it serves excellent food. This restaurant serves excellent food. Therefore, it has a Michelin star.",
+    "question": "Does this restaurant have a Michelin star?",
+    "reasoning_steps": [
+      "If a restaurant has a Michelin star, it serves excellent food.",
+      "This restaurant serves excellent food.",
+      "However, many restaurants serve excellent food without having Michelin stars.",
+      "Excellent food quality doesn't guarantee a Michelin star, as the rating involves other criteria."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude this restaurant has a Michelin star.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All cryptocurrencies use blockchain technology. Bitcoin is a cryptocurrency. Therefore, Bitcoin uses blockchain technology.",
+    "question": "Does Bitcoin use blockchain technology?",
+    "reasoning_steps": [
+      "All cryptocurrencies use blockchain technology.",
+      "Bitcoin is a cryptocurrency.",
+      "Therefore, Bitcoin uses blockchain technology."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Bitcoin uses blockchain technology.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a student attends all classes, they get good grades. Sarah gets good grades. Therefore, Sarah attends all classes.",
+    "question": "Does Sarah attend all classes?",
+    "reasoning_steps": [
+      "If a student attends all classes, they get good grades.",
+      "Sarah gets good grades.",
+      "However, Sarah could get good grades through self-study, tutoring, or natural aptitude.",
+      "Good grades don't necessarily prove perfect class attendance."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Sarah attends all classes.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All programming languages can be used for web development. JavaScript is a programming language. Therefore, JavaScript can be used for web development.",
+    "question": "Can JavaScript be used for web development?",
+    "reasoning_steps": [
+      "All programming languages can be used for web development.",
+      "JavaScript is a programming language.",
+      "Therefore, JavaScript can be used for web development."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, JavaScript can be used for web development.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company is profitable, its stock price increases. The company's stock price increased. Therefore, the company is profitable.",
+    "question": "Is the company profitable?",
+    "reasoning_steps": [
+      "If a company is profitable, its stock price increases.",
+      "The company's stock price increased.",
+      "However, stock prices can increase due to market speculation, industry trends, or external factors.",
+      "A stock price increase doesn't necessarily mean the company is currently profitable."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company is profitable.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All electric vehicles use batteries. Tesla vehicles are electric vehicles. Therefore, Tesla vehicles use batteries.",
+    "question": "Do Tesla vehicles use batteries?",
+    "reasoning_steps": [
+      "All electric vehicles use batteries.",
+      "Tesla vehicles are electric vehicles.",
+      "Therefore, Tesla vehicles use batteries."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Tesla vehicles use batteries.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a website has high traffic, it generates significant revenue. The website generates significant revenue. Therefore, it has high traffic.",
+    "question": "Does the website have high traffic?",
+    "reasoning_steps": [
+      "If a website has high traffic, it generates significant revenue.",
+      "The website generates significant revenue.",
+      "However, a website could generate revenue through high-value transactions, premium subscriptions, or affiliate marketing with moderate traffic.",
+      "Significant revenue doesn't necessarily mean high traffic."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the website has high traffic.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All machine learning algorithms require data for training. Neural networks are machine learning algorithms. Therefore, neural networks require data for training.",
+    "question": "Do neural networks require data for training?",
+    "reasoning_steps": [
+      "All machine learning algorithms require data for training.",
+      "Neural networks are machine learning algorithms.",
+      "Therefore, neural networks require data for training."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, neural networks require data for training.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a city has good public transportation, traffic congestion decreases. Traffic congestion decreased. Therefore, the city has good public transportation.",
+    "question": "Does the city have good public transportation?",
+    "reasoning_steps": [
+      "If a city has good public transportation, traffic congestion decreases.",
+      "Traffic congestion decreased.",
+      "However, traffic congestion could decrease due to remote work policies, economic factors, or improved road infrastructure.",
+      "Reduced traffic congestion doesn't necessarily mean good public transportation exists."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the city has good public transportation.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All cloud computing services provide scalable storage. AWS is a cloud computing service. Therefore, AWS provides scalable storage.",
+    "question": "Does AWS provide scalable storage?",
+    "reasoning_steps": [
+      "All cloud computing services provide scalable storage.",
+      "AWS is a cloud computing service.",
+      "Therefore, AWS provides scalable storage."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, AWS provides scalable storage.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a mobile app has high user ratings, it gets more downloads. The app gets more downloads. Therefore, it has high user ratings.",
+    "question": "Does the app have high user ratings?",
+    "reasoning_steps": [
+      "If a mobile app has high user ratings, it gets more downloads.",
+      "The app gets more downloads.",
+      "However, apps can get more downloads through marketing, partnerships, or being featured in app stores.",
+      "Increased downloads don't necessarily mean high user ratings."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the app has high user ratings.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All renewable energy sources reduce carbon emissions. Solar power is a renewable energy source. Therefore, solar power reduces carbon emissions.",
+    "question": "Does solar power reduce carbon emissions?",
+    "reasoning_steps": [
+      "All renewable energy sources reduce carbon emissions.",
+      "Solar power is a renewable energy source.",
+      "Therefore, solar power reduces carbon emissions."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, solar power reduces carbon emissions.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a book becomes a bestseller, it gets movie adaptations. The book gets movie adaptations. Therefore, it was a bestseller.",
+    "question": "Was the book a bestseller?",
+    "reasoning_steps": [
+      "If a book becomes a bestseller, it gets movie adaptations.",
+      "The book gets movie adaptations.",
+      "However, books can get movie adaptations based on critical acclaim, niche popularity, or producer interest.",
+      "Movie adaptations don't necessarily mean the book was a bestseller."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the book was a bestseller.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All smartphones have touchscreens. iPhones are smartphones. Therefore, iPhones have touchscreens.",
+    "question": "Do iPhones have touchscreens?",
+    "reasoning_steps": [
+      "All smartphones have touchscreens.",
+      "iPhones are smartphones.",
+      "Therefore, iPhones have touchscreens."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, iPhones have touchscreens.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a country has strong intellectual property laws, it attracts tech companies. The country attracts tech companies. Therefore, it has strong intellectual property laws.",
+    "question": "Does the country have strong intellectual property laws?",
+    "reasoning_steps": [
+      "If a country has strong intellectual property laws, it attracts tech companies.",
+      "The country attracts tech companies.",
+      "However, tech companies might be attracted by tax incentives, skilled workforce, or market size.",
+      "Attracting tech companies doesn't necessarily prove strong IP laws."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the country has strong intellectual property laws.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All databases support SQL queries. MySQL is a database. Therefore, MySQL supports SQL queries.",
+    "question": "Does MySQL support SQL queries?",
+    "reasoning_steps": [
+      "All databases support SQL queries.",
+      "MySQL is a database.",
+      "Therefore, MySQL supports SQL queries."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, MySQL supports SQL queries.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a university has high rankings, it receives more research funding. The university receives more research funding. Therefore, it has high rankings.",
+    "question": "Does the university have high rankings?",
+    "reasoning_steps": [
+      "If a university has high rankings, it receives more research funding.",
+      "The university receives more research funding.",
+      "However, research funding can come from private donors, government projects, or corporate partnerships.",
+      "Increased research funding doesn't necessarily mean high university rankings."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the university has high rankings.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All operating systems have file management systems. Linux is an operating system. Therefore, Linux has a file management system.",
+    "question": "Does Linux have a file management system?",
+    "reasoning_steps": [
+      "All operating systems have file management systems.",
+      "Linux is an operating system.",
+      "Therefore, Linux has a file management system."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Linux has a file management system.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a social media post goes viral, it gets many shares. The post gets many shares. Therefore, it went viral.",
+    "question": "Did the post go viral?",
+    "reasoning_steps": [
+      "If a social media post goes viral, it gets many shares.",
+      "The post gets many shares.",
+      "However, posts can get many shares within specific communities or through paid promotion without going viral.",
+      "Many shares don't necessarily mean the post went viral in the broader sense."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the post went viral.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All e-commerce platforms support online payments. Shopify is an e-commerce platform. Therefore, Shopify supports online payments.",
+    "question": "Does Shopify support online payments?",
+    "reasoning_steps": [
+      "All e-commerce platforms support online payments.",
+      "Shopify is an e-commerce platform.",
+      "Therefore, Shopify supports online payments."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Shopify supports online payments.",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "X is the father of Y, Y is the sister of Z, and Z is the husband of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "X is the father of Y and Z, making Y and Z siblings.",
+      "Z is the husband of W, so W is Z's wife.",
+      "Since Z is the son of X, W is the daughter-in-law of X."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Daughter-in-law"
+  },
+  {
+    "context": "M is the sister of N, N is the mother of O, and O is the wife of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the sister of N, so M and N are siblings.",
+      "N is the mother of O, so O is the child of N.",
+      "O is the wife of P, so P is O's husband.",
+      "Since M is the sister of O's mother, M is O's maternal aunt.",
+      "Therefore, P is the nephew-in-law of M (husband of niece)."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Nephew-in-law"
+  },
+  {
+    "context": "A is the son of B, B is the daughter of C, and C is the father of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "B is the daughter of C, so C is B's father.",
+      "A is the son of B, so A is C's grandson.",
+      "C is the father of D, so D is the child of C.",
+      "Therefore, D is the uncle/aunt of A.",
+      "Since gender of D is not specified, answer is uncle/aunt."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncle/Aunt"
+  },
+  {
+    "context": "P is the brother of Q, Q is the wife of R, and R is the father of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P is the brother of Q, so P and Q are siblings.",
+      "Q is the wife of R, so R is P's brother-in-law.",
+      "R is the father of S, so S is the child of R.",
+      "Since Q is married to R, S is also Q's child.",
+      "Therefore, S is the nephew/niece of P."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Nephew/Niece"
+  },
+  {
+    "context": "X is the mother of Y, Y is the father of Z, and Z is the sister of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "X is the mother of Y, so Y is X's son.",
+      "Y is the father of Z, so Z is X's granddaughter.",
+      "Z is the sister of W, so W is also the child of Y.",
+      "Therefore, W is also X's granddaughter."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Granddaughter"
+  },
+  {
+    "context": "A is the husband of B, B is the sister of C, and C is the mother of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "A is the husband of B, so B is A's wife.",
+      "B is the sister of C, so C is A's sister-in-law.",
+      "C is the mother of D, so D is the child of C.",
+      "Therefore, D is the nephew/niece of A."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew/Niece"
+  },
+  {
+    "context": "M is the father of N, N is the brother of O, and O is the wife of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the father of N and O, so N and O are siblings.",
+      "O is the wife of P, so P is O's husband.",
+      "Since O is the daughter of M, P is the son-in-law of M."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Son-in-law"
+  },
+  {
+    "context": "X is the sister of Y, Y is the husband of Z, and Z is the mother of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "X is the sister of Y, so X and Y are siblings.",
+      "Y is the husband of Z, so Z is Y's wife.",
+      "Z is the mother of W, so W is the child of Z and Y.",
+      "Since Y is X's brother, W is the nephew/niece of X."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew/Niece"
+  },
+  {
+    "context": "A is the daughter of B, B is the son of C, and C is the wife of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "B is the son of C, so C is B's mother.",
+      "A is the daughter of B, so A is C's granddaughter.",
+      "C is the wife of D, so D is C's husband.",
+      "Therefore, D is A's grandfather."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Grandfather"
+  },
+  {
+    "context": "P is the brother of Q, Q is the father of R, and R is the husband of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P is the brother of Q, so P and Q are siblings.",
+      "Q is the father of R, so R is Q's son.",
+      "R is the husband of S, so S is R's wife.",
+      "Since R is the nephew of P, S is the niece-in-law of P."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Niece-in-law"
+  },
+  {
+    "context": "X is the mother of Y, Y is the sister of Z, and Z is the father of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "X is the mother of Y and Z, so Y and Z are siblings.",
+      "Z is the father of W, so W is the child of Z.",
+      "Therefore, W is the grandson/granddaughter of X.",
+      "Since gender of W is not specified, answer is grandson/granddaughter."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Grandson/Granddaughter"
+  },
+  {
+    "context": "A is the wife of B, B is the brother of C, and C is the mother of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "A is the wife of B, so B is A's husband.",
+      "B is the brother of C, so C is A's sister-in-law.",
+      "C is the mother of D, so D is the child of C.",
+      "Therefore, D is the nephew/niece of A."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew/Niece"
+  },
+  {
+    "context": "M is the father of N, N is the husband of O, and O is the sister of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the father of N, so N is M's son.",
+      "N is the husband of O, so O is M's daughter-in-law.",
+      "O is the sister of P, so P is the sibling of O.",
+      "Therefore, P is the brother/sister-in-law of M."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother/Sister-in-law"
+  },
+  {
+    "context": "X is the daughter of Y, Y is the brother of Z, and Z is the father of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "Y is the brother of Z, so Y and Z are siblings.",
+      "X is the daughter of Y, so X is Y's child.",
+      "Z is the father of W, so W is Z's child.",
+      "Since Y and Z are siblings, X and W are cousins."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Cousin"
+  },
+  {
+    "context": "A is the sister of B, B is the wife of C, and C is the brother of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "A is the sister of B, so A and B are siblings.",
+      "B is the wife of C, so C is A's brother-in-law.",
+      "C is the brother of D, so D is the sibling of C.",
+      "Therefore, D is the brother/sister-in-law of A."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother/Sister-in-law"
+  },
+  {
+    "context": "P is the mother of Q, Q is the father of R, and R is the brother of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P is the mother of Q, so Q is P's son.",
+      "Q is the father of R, so R is P's grandson.",
+      "R is the brother of S, so S is also the child of Q.",
+      "Therefore, S is also P's grandson/granddaughter.",
+      "Since gender of S is not specified, answer is grandson/granddaughter."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Grandson/Granddaughter"
+  },
+  {
+    "context": "X is the husband of Y, Y is the daughter of Z, and Z is the brother of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "X is the husband of Y, so Y is X's wife.",
+      "Y is the daughter of Z, so Z is X's father-in-law.",
+      "Z is the brother of W, so W is the sibling of Z.",
+      "Therefore, W is the uncle/aunt of X."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Uncle/Aunt"
+  },
+  {
+    "context": "A is the brother of B, B is the mother of C, and C is the wife of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "A is the brother of B, so A and B are siblings.",
+      "B is the mother of C, so C is B's daughter.",
+      "C is the wife of D, so D is C's husband.",
+      "Since C is the niece of A, D is the nephew-in-law of A."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew-in-law"
+  },
+  {
+    "context": "M is the father of N, N is the sister of O, and O is the husband of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the father of N and O, so N and O are siblings.",
+      "O is the husband of P, so P is O's wife.",
+      "Since O is the son of M, P is the daughter-in-law of M."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Daughter-in-law"
+  },
+  {
+    "context": "X is the son of Y, Y is the wife of Z, and Z is the brother of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "Y is the wife of Z, so Z is Y's husband.",
+      "X is the son of Y, so X is also the son of Z.",
+      "Z is the brother of W, so W is the sibling of Z.",
+      "Therefore, W is the uncle/aunt of X."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Uncle/Aunt"
+  }
+,
+  {
+    "context": "If a vaccine is effective, it reduces disease transmission. Disease transmission has reduced. Therefore, the vaccine is effective.",
+    "question": "Is the vaccine effective?",
+    "reasoning_steps": [
+      "If a vaccine is effective, it reduces disease transmission.",
+      "Disease transmission has reduced.",
+      "However, disease transmission could reduce due to seasonal factors, public health measures, or herd immunity from previous infections.",
+      "Reduced transmission doesn't necessarily prove vaccine effectiveness."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the vaccine is effective.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All quantum computers use qubits. IBM's quantum computer is a quantum computer. Therefore, IBM's quantum computer uses qubits.",
+    "question": "Does IBM's quantum computer use qubits?",
+    "reasoning_steps": [
+      "All quantum computers use qubits.",
+      "IBM's quantum computer is a quantum computer.",
+      "Therefore, IBM's quantum computer uses qubits."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, IBM's quantum computer uses qubits.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a forest has high biodiversity, it contains many species. The forest contains many species. Therefore, it has high biodiversity.",
+    "question": "Does the forest have high biodiversity?",
+    "reasoning_steps": [
+      "If a forest has high biodiversity, it contains many species.",
+      "The forest contains many species.",
+      "However, biodiversity considers species variety, distribution, and ecological balance, not just quantity.",
+      "Many species don't necessarily indicate high biodiversity if they're not diverse or balanced."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the forest has high biodiversity.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All blockchain networks are decentralized. Ethereum is a blockchain network. Therefore, Ethereum is decentralized.",
+    "question": "Is Ethereum decentralized?",
+    "reasoning_steps": [
+      "All blockchain networks are decentralized.",
+      "Ethereum is a blockchain network.",
+      "Therefore, Ethereum is decentralized."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Ethereum is decentralized.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company practices ethical sourcing, it has certified supply chains. The company has certified supply chains. Therefore, it practices ethical sourcing.",
+    "question": "Does the company practice ethical sourcing?",
+    "reasoning_steps": [
+      "If a company practices ethical sourcing, it has certified supply chains.",
+      "The company has certified supply chains.",
+      "However, certifications can be obtained through loopholes or may not cover all ethical concerns.",
+      "Having certified supply chains doesn't guarantee comprehensive ethical sourcing practices."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company practices ethical sourcing.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All artificial intelligence systems can process data. Machine learning models are AI systems. Therefore, machine learning models can process data.",
+    "question": "Can machine learning models process data?",
+    "reasoning_steps": [
+      "All artificial intelligence systems can process data.",
+      "Machine learning models are AI systems.",
+      "Therefore, machine learning models can process data."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, machine learning models can process data.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a city is smart, it uses IoT sensors. The city uses IoT sensors. Therefore, it is a smart city.",
+    "question": "Is the city a smart city?",
+    "reasoning_steps": [
+      "If a city is smart, it uses IoT sensors.",
+      "The city uses IoT sensors.",
+      "However, being a smart city requires integrated systems, data analytics, and citizen engagement, not just IoT sensors.",
+      "Using IoT sensors doesn't necessarily make a city smart."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the city is a smart city.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All neural networks have activation functions. Convolutional neural networks are neural networks. Therefore, convolutional neural networks have activation functions.",
+    "question": "Do convolutional neural networks have activation functions?",
+    "reasoning_steps": [
+      "All neural networks have activation functions.",
+      "Convolutional neural networks are neural networks.",
+      "Therefore, convolutional neural networks have activation functions."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, convolutional neural networks have activation functions.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a product is innovative, it receives patents. The product receives patents. Therefore, it is innovative.",
+    "question": "Is the product innovative?",
+    "reasoning_steps": [
+      "If a product is innovative, it receives patents.",
+      "The product receives patents.",
+      "However, patents can be granted for minor improvements or specific implementations rather than true innovation.",
+      "Receiving patents doesn't necessarily mean the product is fundamentally innovative."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the product is innovative.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All distributed systems have fault tolerance. Blockchain is a distributed system. Therefore, blockchain has fault tolerance.",
+    "question": "Does blockchain have fault tolerance?",
+    "reasoning_steps": [
+      "All distributed systems have fault tolerance.",
+      "Blockchain is a distributed system.",
+      "Therefore, blockchain has fault tolerance."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, blockchain has fault tolerance.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company has strong cybersecurity, it prevents data breaches. The company prevents data breaches. Therefore, it has strong cybersecurity.",
+    "question": "Does the company have strong cybersecurity?",
+    "reasoning_steps": [
+      "If a company has strong cybersecurity, it prevents data breaches.",
+      "The company prevents data breaches.",
+      "However, the absence of breaches could be due to luck, low attack interest, or other factors rather than strong security.",
+      "Preventing breaches doesn't necessarily prove strong cybersecurity."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company has strong cybersecurity.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All virtual reality systems require headsets. Oculus is a virtual reality system. Therefore, Oculus requires headsets.",
+    "question": "Does Oculus require headsets?",
+    "reasoning_steps": [
+      "All virtual reality systems require headsets.",
+      "Oculus is a virtual reality system.",
+      "Therefore, Oculus requires headsets."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Oculus requires headsets.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a building is green certified, it uses renewable energy. The building uses renewable energy. Therefore, it is green certified.",
+    "question": "Is the building green certified?",
+    "reasoning_steps": [
+      "If a building is green certified, it uses renewable energy.",
+      "The building uses renewable energy.",
+      "However, green certification requires meeting multiple criteria beyond just renewable energy use.",
+      "Using renewable energy doesn't guarantee green certification."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the building is green certified.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All cryptocurrencies have wallets. Cardano is a cryptocurrency. Therefore, Cardano has wallets.",
+    "question": "Does Cardano have wallets?",
+    "reasoning_steps": [
+      "All cryptocurrencies have wallets.",
+      "Cardano is a cryptocurrency.",
+      "Therefore, Cardano has wallets."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Cardano has wallets.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a team uses agile methodology, they have daily standups. The team has daily standups. Therefore, they use agile methodology.",
+    "question": "Does the team use agile methodology?",
+    "reasoning_steps": [
+      "If a team uses agile methodology, they have daily standups.",
+      "The team has daily standups.",
+      "However, teams can adopt standup meetings without fully implementing agile methodology.",
+      "Having daily standups doesn't necessarily mean the team follows agile methodology completely."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the team uses agile methodology.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All autonomous vehicles use sensors. Tesla's Autopilot is an autonomous vehicle system. Therefore, Tesla's Autopilot uses sensors.",
+    "question": "Does Tesla's Autopilot use sensors?",
+    "reasoning_steps": [
+      "All autonomous vehicles use sensors.",
+      "Tesla's Autopilot is an autonomous vehicle system.",
+      "Therefore, Tesla's Autopilot uses sensors."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Tesla's Autopilot uses sensors.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a software is open source, it has public repositories. The software has public repositories. Therefore, it is open source.",
+    "question": "Is the software open source?",
+    "reasoning_steps": [
+      "If a software is open source, it has public repositories.",
+      "The software has public repositories.",
+      "However, having public repositories doesn't guarantee open source licensing or accessibility.",
+      "Public repositories could contain proprietary code or limited access."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the software is open source.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All edge computing devices process data locally. IoT gateways are edge computing devices. Therefore, IoT gateways process data locally.",
+    "question": "Do IoT gateways process data locally?",
+    "reasoning_steps": [
+      "All edge computing devices process data locally.",
+      "IoT gateways are edge computing devices.",
+      "Therefore, IoT gateways process data locally."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, IoT gateways process data locally.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company values diversity, it has diversity hiring programs. The company has diversity hiring programs. Therefore, it values diversity.",
+    "question": "Does the company value diversity?",
+    "reasoning_steps": [
+      "If a company values diversity, it has diversity hiring programs.",
+      "The company has diversity hiring programs.",
+      "However, companies might implement diversity programs for compliance or PR reasons without genuinely valuing diversity.",
+      "Having diversity programs doesn't necessarily reflect genuine commitment to diversity values."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company values diversity.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All 5G networks support high-speed data transfer. Verizon's 5G network is a 5G network. Therefore, Verizon's 5G network supports high-speed data transfer.",
+    "question": "Does Verizon's 5G network support high-speed data transfer?",
+    "reasoning_steps": [
+      "All 5G networks support high-speed data transfer.",
+      "Verizon's 5G network is a 5G network.",
+      "Therefore, Verizon's 5G network supports high-speed data transfer."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Verizon's 5G network supports high-speed data transfer.",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "A is the father of B, B is the sister of C, and C is the mother of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "A is the father of B and C, so B and C are siblings.",
+      "C is the mother of D, so D is the child of C.",
+      "Therefore, D is the grandson/granddaughter of A."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Grandson/Granddaughter"
+  },
+  {
+    "context": "P is the brother of Q, Q is the husband of R, and R is the sister of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P is the brother of Q, so P and Q are siblings.",
+      "Q is the husband of R, so R is P's sister-in-law.",
+      "R is the sister of S, so S is the sibling of R.",
+      "Therefore, S is the brother/sister-in-law of P."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother/Sister-in-law"
+  },
+  {
+    "context": "X is the mother of Y, Y is the wife of Z, and Z is the father of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "Y is the wife of Z, so Z is Y's husband.",
+      "X is the mother of Y, so X is Y's mother.",
+      "Z is the father of W, so W is the child of Z and Y.",
+      "Therefore, W is the grandson/granddaughter of X."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Grandson/Granddaughter"
+  },
+  {
+    "context": "M is the sister of N, N is the father of O, and O is the husband of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the sister of N, so M and N are siblings.",
+      "N is the father of O, so O is M's nephew.",
+      "O is the husband of P, so P is O's wife.",
+      "Therefore, P is the niece-in-law of M."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Niece-in-law"
+  },
+  {
+    "context": "A is the son of B, B is the brother of C, and C is the mother of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "B is the brother of C, so B and C are siblings.",
+      "A is the son of B, so A is B's child.",
+      "C is the mother of D, so D is C's child.",
+      "Since B and C are siblings, A and D are cousins."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Cousin"
+  },
+  {
+    "context": "X is the husband of Y, Y is the sister of Z, and Z is the father of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "Y is the sister of Z, so Y and Z are siblings.",
+      "X is the husband of Y, so X is Y's husband.",
+      "Z is the father of W, so W is Z's child.",
+      "Since Y is the aunt of W, X is the uncle of W."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Uncle"
+  },
+  {
+    "context": "P is the father of Q, Q is the wife of R, and R is the brother of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P is the father of Q, so Q is P's daughter.",
+      "Q is the wife of R, so R is P's son-in-law.",
+      "R is the brother of S, so S is the sibling of R.",
+      "Therefore, S is the brother/sister-in-law of P."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother/Sister-in-law"
+  },
+  {
+    "context": "A is the daughter of B, B is the husband of C, and C is the mother of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "B is the husband of C, so C is B's wife.",
+      "A is the daughter of B, so A is also the daughter of C.",
+      "C is the mother of D, so D is also the child of C.",
+      "Therefore, D is the brother/sister of A."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother/Sister"
+  },
+  {
+    "context": "M is the brother of N, N is the wife of O, and O is the father of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the brother of N, so M and N are siblings.",
+      "N is the wife of O, so O is M's brother-in-law.",
+      "O is the father of P, so P is the child of O.",
+      "Therefore, P is the nephew/niece of M."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew/Niece"
+  },
+  {
+    "context": "X is the mother of Y, Y is the brother of Z, and Z is the wife of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "X is the mother of Y and Z, so Y and Z are siblings.",
+      "Z is the wife of W, so W is Z's husband.",
+      "Since Z is the daughter of X, W is the son-in-law of X."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Son-in-law"
+  },
+  {
+    "context": "A is the son of B, B is the sister of C, and C is the husband of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "B is the sister of C, so B and C are siblings.",
+      "A is the son of B, so A is B's child.",
+      "C is the husband of D, so D is C's wife.",
+      "Since C is the uncle of A, D is the aunt of A."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Aunt"
+  },
+  {
+    "context": "P is the father of Q, Q is the husband of R, and R is the sister of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P is the father of Q, so Q is P's son.",
+      "Q is the husband of R, so R is P's daughter-in-law.",
+      "R is the sister of S, so S is the sibling of R.",
+      "Therefore, S is the brother/sister-in-law of P."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother/Sister-in-law"
+  },
+  {
+    "context": "M is the wife of N, N is the brother of O, and O is the mother of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the wife of N, so N is M's husband.",
+      "N is the brother of O, so O is M's sister-in-law.",
+      "O is the mother of P, so P is the child of O.",
+      "Therefore, P is the nephew/niece of M."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew/Niece"
+  },
+  {
+    "context": "X is the daughter of Y, Y is the mother of Z, and Z is the brother of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "Y is the mother of X and Z, so X and Z are siblings.",
+      "Z is the brother of W, so W is also the child of Y.",
+      "Therefore, W is the brother/sister of X."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Brother/Sister"
+  },
+  {
+    "context": "A is the brother of B, B is the father of C, and C is the wife of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "A is the brother of B, so A and B are siblings.",
+      "B is the father of C, so C is A's niece/nephew.",
+      "C is the wife of D, so D is C's husband.",
+      "Since C is the niece of A, D is the nephew-in-law of A."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew-in-law"
+  },
+  {
+    "context": "P is the mother of Q, Q is the sister of R, and R is the husband of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P is the mother of Q and R, so Q and R are siblings.",
+      "R is the husband of S, so S is R's wife.",
+      "Since R is the son of P, S is the daughter-in-law of P."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Daughter-in-law"
+  },
+  {
+    "context": "X is the husband of Y, Y is the daughter of Z, and Z is the mother of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "Y is the daughter of Z, so Z is Y's mother.",
+      "X is the husband of Y, so X is Y's husband.",
+      "Z is the mother of W, so W is also the child of Z.",
+      "Therefore, W is the brother/sister-in-law of X."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother/Sister-in-law"
+  },
+  {
+    "context": "M is the father of N, N is the wife of O, and O is the brother of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the father of N, so N is M's daughter.",
+      "N is the wife of O, so O is M's son-in-law.",
+      "O is the brother of P, so P is the sibling of O.",
+      "Therefore, P is the brother/sister-in-law of M."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother/Sister-in-law"
+  },
+  {
+    "context": "A is the son of B, B is the husband of C, and C is the sister of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "B is the husband of C, so C is B's wife.",
+      "A is the son of B, so A is also the son of C.",
+      "C is the sister of D, so D is the sibling of C.",
+      "Therefore, D is the uncle/aunt of A."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Uncle/Aunt"
+  },
+  {
+    "context": "P is the brother of Q, Q is the mother of R, and R is the father of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P is the brother of Q, so P and Q are siblings.",
+      "Q is the mother of R, so R is P's nephew/niece.",
+      "R is the father of S, so S is the child of R.",
+      "Therefore, S is the grandnephew/grandniece of P."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Grandnephew/Grandniece"
+  }
+,
+  {
+    "context": "If a student uses spaced repetition, they retain information better. Maria retains information better. Therefore, Maria uses spaced repetition.",
+    "question": "Does Maria use spaced repetition?",
+    "reasoning_steps": [
+      "If a student uses spaced repetition, they retain information better.",
+      "Maria retains information better.",
+      "However, better information retention could be due to other factors like good sleep, mnemonics, or teaching methods.",
+      "Improved retention doesn't necessarily prove the use of spaced repetition."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Maria uses spaced repetition.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All deep learning models require gradient descent for training. GPT models are deep learning models. Therefore, GPT models require gradient descent for training.",
+    "question": "Do GPT models require gradient descent for training?",
+    "reasoning_steps": [
+      "All deep learning models require gradient descent for training.",
+      "GPT models are deep learning models.",
+      "Therefore, GPT models require gradient descent for training."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, GPT models require gradient descent for training.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a country invests in renewable energy, its carbon emissions decrease. Country X's carbon emissions decreased. Therefore, Country X invested in renewable energy.",
+    "question": "Did Country X invest in renewable energy?",
+    "reasoning_steps": [
+      "If a country invests in renewable energy, its carbon emissions decrease.",
+      "Country X's carbon emissions decreased.",
+      "However, carbon emissions could decrease due to economic downturn, efficiency improvements, or other environmental policies.",
+      "Decreased emissions don't necessarily prove investment in renewable energy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Country X invested in renewable energy.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All vector databases support similarity search. Pinecone is a vector database. Therefore, Pinecone supports similarity search.",
+    "question": "Does Pinecone support similarity search?",
+    "reasoning_steps": [
+      "All vector databases support similarity search.",
+      "Pinecone is a vector database.",
+      "Therefore, Pinecone supports similarity search."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Pinecone supports similarity search.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company has good customer service, it receives positive reviews. The company receives positive reviews. Therefore, it has good customer service.",
+    "question": "Does the company have good customer service?",
+    "reasoning_steps": [
+      "If a company has good customer service, it receives positive reviews.",
+      "The company receives positive reviews.",
+      "However, positive reviews could be for product quality, pricing, or features rather than customer service.",
+      "Positive reviews don't necessarily indicate good customer service."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company has good customer service.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All microservices architectures use API gateways. Kubernetes deployments are microservices architectures. Therefore, Kubernetes deployments use API gateways.",
+    "question": "Do Kubernetes deployments use API gateways?",
+    "reasoning_steps": [
+      "All microservices architectures use API gateways.",
+      "Kubernetes deployments are microservices architectures.",
+      "Therefore, Kubernetes deployments use API gateways."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Kubernetes deployments use API gateways.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a city has good public parks, residents report higher life satisfaction. Residents report higher life satisfaction. Therefore, the city has good public parks.",
+    "question": "Does the city have good public parks?",
+    "reasoning_steps": [
+      "If a city has good public parks, residents report higher life satisfaction.",
+      "Residents report higher life satisfaction.",
+      "However, life satisfaction could be due to employment opportunities, safety, healthcare, or cultural amenities.",
+      "Higher life satisfaction doesn't necessarily mean good public parks."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the city has good public parks.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All NoSQL databases are schema-less. MongoDB is a NoSQL database. Therefore, MongoDB is schema-less.",
+    "question": "Is MongoDB schema-less?",
+    "reasoning_steps": [
+      "All NoSQL databases are schema-less.",
+      "MongoDB is a NoSQL database.",
+      "Therefore, MongoDB is schema-less."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, MongoDB is schema-less.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a team uses CI/CD, they deploy code frequently. The team deploys code frequently. Therefore, they use CI/CD.",
+    "question": "Does the team use CI/CD?",
+    "reasoning_steps": [
+      "If a team uses CI/CD, they deploy code frequently.",
+      "The team deploys code frequently.",
+      "However, frequent deployments could be achieved through other development methodologies or manual processes.",
+      "Frequent deployments don't necessarily prove CI/CD usage."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the team uses CI/CD.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All reinforcement learning algorithms use reward signals. Q-learning is a reinforcement learning algorithm. Therefore, Q-learning uses reward signals.",
+    "question": "Does Q-learning use reward signals?",
+    "reasoning_steps": [
+      "All reinforcement learning algorithms use reward signals.",
+      "Q-learning is a reinforcement learning algorithm.",
+      "Therefore, Q-learning uses reward signals."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Q-learning uses reward signals.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a product is user-friendly, it has high adoption rates. The product has high adoption rates. Therefore, it is user-friendly.",
+    "question": "Is the product user-friendly?",
+    "reasoning_steps": [
+      "If a product is user-friendly, it has high adoption rates.",
+      "The product has high adoption rates.",
+      "However, high adoption could be due to network effects, marketing, or lack of alternatives.",
+      "High adoption rates don't necessarily mean the product is user-friendly."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the product is user-friendly.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All graph databases represent data as nodes and edges. Neo4j is a graph database. Therefore, Neo4j represents data as nodes and edges.",
+    "question": "Does Neo4j represent data as nodes and edges?",
+    "reasoning_steps": [
+      "All graph databases represent data as nodes and edges.",
+      "Neo4j is a graph database.",
+      "Therefore, Neo4j represents data as nodes and edges."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Neo4j represents data as nodes and edges.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company promotes work-life balance, employee turnover decreases. Employee turnover decreased. Therefore, the company promotes work-life balance.",
+    "question": "Does the company promote work-life balance?",
+    "reasoning_steps": [
+      "If a company promotes work-life balance, employee turnover decreases.",
+      "Employee turnover decreased.",
+      "However, decreased turnover could be due to economic conditions, competitive salaries, or good management.",
+      "Lower turnover doesn't necessarily prove work-life balance initiatives."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company promotes work-life balance.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All containerized applications use Docker images. Kubernetes pods run containerized applications. Therefore, Kubernetes pods use Docker images.",
+    "question": "Do Kubernetes pods use Docker images?",
+    "reasoning_steps": [
+      "All containerized applications use Docker images.",
+      "Kubernetes pods run containerized applications.",
+      "Therefore, Kubernetes pods use Docker images."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Kubernetes pods use Docker images.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a marketing campaign is successful, sales increase. Sales increased. Therefore, the marketing campaign was successful.",
+    "question": "Was the marketing campaign successful?",
+    "reasoning_steps": [
+      "If a marketing campaign is successful, sales increase.",
+      "Sales increased.",
+      "However, sales could increase due to seasonal demand, competitor issues, or product improvements.",
+      "Increased sales don't necessarily prove marketing campaign success."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the marketing campaign was successful.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All real-time databases support live data synchronization. Firebase is a real-time database. Therefore, Firebase supports live data synchronization.",
+    "question": "Does Firebase support live data synchronization?",
+    "reasoning_steps": [
+      "All real-time databases support live data synchronization.",
+      "Firebase is a real-time database.",
+      "Therefore, Firebase supports live data synchronization."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Firebase supports live data synchronization.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a school has good teachers, student test scores improve. Student test scores improved. Therefore, the school has good teachers.",
+    "question": "Does the school have good teachers?",
+    "reasoning_steps": [
+      "If a school has good teachers, student test scores improve.",
+      "Student test scores improved.",
+      "However, improved test scores could be due to student effort, tutoring, or curriculum changes.",
+      "Improved test scores don't necessarily prove the school has good teachers."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the school has good teachers.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All message brokers support asynchronous communication. RabbitMQ is a message broker. Therefore, RabbitMQ supports asynchronous communication.",
+    "question": "Does RabbitMQ support asynchronous communication?",
+    "reasoning_steps": [
+      "All message brokers support asynchronous communication.",
+      "RabbitMQ is a message broker.",
+      "Therefore, RabbitMQ supports asynchronous communication."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, RabbitMQ supports asynchronous communication.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company is innovative, it files many patents. The company files many patents. Therefore, it is innovative.",
+    "question": "Is the company innovative?",
+    "reasoning_steps": [
+      "If a company is innovative, it files many patents.",
+      "The company files many patents.",
+      "However, many patents could be for incremental improvements or defensive purposes rather than true innovation.",
+      "Filing many patents doesn't necessarily mean the company is fundamentally innovative."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company is innovative.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All serverless computing platforms automatically scale. AWS Lambda is a serverless computing platform. Therefore, AWS Lambda automatically scales.",
+    "question": "Does AWS Lambda automatically scale?",
+    "reasoning_steps": [
+      "All serverless computing platforms automatically scale.",
+      "AWS Lambda is a serverless computing platform.",
+      "Therefore, AWS Lambda automatically scales."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, AWS Lambda automatically scales.",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "A is the sister of B, B is the father of C, and C is the daughter of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "B is the father of C, and C is the daughter of D, so D must be B's wife.",
+      "A is the sister of B, so A and B are siblings.",
+      "Since D is B's wife, D is A's sister-in-law."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Sister-in-law"
+  },
+  {
+    "context": "X is the brother of Y, Y is the mother of Z, and Z is the husband of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "X is the brother of Y, so X and Y are siblings.",
+      "Y is the mother of Z, so Z is X's nephew.",
+      "Z is the husband of W, so W is Z's wife.",
+      "Therefore, W is X's niece-in-law."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Niece-in-law"
+  },
+  {
+    "context": "M is the father of N, N is the sister of O, and O is the wife of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the father of N and O, so N and O are siblings.",
+      "O is the wife of P, so P is O's husband.",
+      "Since O is M's daughter, P is M's son-in-law."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Son-in-law"
+  },
+  {
+    "context": "A is the husband of B, B is the daughter of C, and C is the sister of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "B is the daughter of C, so C is B's mother.",
+      "A is the husband of B, so A is B's husband.",
+      "C is the sister of D, so D is C's sibling.",
+      "Therefore, D is A's aunt/uncle.",
+      "Since gender is not specified, D is aunt/uncle."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Aunt/Uncle"
+  },
+  {
+    "context": "P is the mother of Q, Q is the brother of R, and R is the father of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P is the mother of Q and R, so Q and R are siblings.",
+      "R is the father of S, so S is R's child.",
+      "Therefore, S is P's grandson/granddaughter."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Grandson/Granddaughter"
+  },
+  {
+    "context": "X is the wife of Y, Y is the brother of Z, and Z is the mother of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "Y is the brother of Z, so Y and Z are siblings.",
+      "X is the wife of Y, so X is Y's wife.",
+      "Z is the mother of W, so W is Z's child.",
+      "Since Z is X's sister-in-law, W is X's nephew/niece."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew/Niece"
+  },
+  {
+    "context": "A is the son of B, B is the sister of C, and C is the wife of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "B is the sister of C, so B and C are siblings.",
+      "A is the son of B, so A is B's child.",
+      "C is the wife of D, so D is C's husband.",
+      "Since C is A's aunt, D is A's uncle."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Uncle"
+  },
+  {
+    "context": "M is the daughter of N, N is the husband of O, and O is the sister of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "N is the husband of O, so O is N's wife.",
+      "M is the daughter of N, so M is also O's daughter.",
+      "O is the sister of P, so P is O's sibling.",
+      "Therefore, P is M's aunt/uncle."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Aunt/Uncle"
+  },
+  {
+    "context": "X is the brother of Y, Y is the wife of Z, and Z is the father of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "X is the brother of Y, so X and Y are siblings.",
+      "Y is the wife of Z, so Z is X's brother-in-law.",
+      "Z is the father of W, so W is Z's child.",
+      "Therefore, W is X's nephew/niece."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew/Niece"
+  },
+  {
+    "context": "A is the father of B, B is the husband of C, and C is the sister of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "A is the father of B, so B is A's son.",
+      "B is the husband of C, so C is A's daughter-in-law.",
+      "C is the sister of D, so D is C's sibling.",
+      "Therefore, D is A's brother/sister-in-law."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother/Sister-in-law"
+  },
+  {
+    "context": "P is the mother of Q, Q is the wife of R, and R is the brother of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P is the mother of Q, so Q is P's daughter.",
+      "Q is the wife of R, so R is P's son-in-law.",
+      "R is the brother of S, so S is R's sibling.",
+      "Therefore, S is P's brother/sister-in-law."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother/Sister-in-law"
+  },
+  {
+    "context": "M is the sister of N, N is the father of O, and O is the mother of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the sister of N, so M and N are siblings.",
+      "N is the father of O, so O is M's niece/nephew.",
+      "O is the mother of P, so P is O's child.",
+      "Therefore, P is M's grandnephew/grandniece."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Grandnephew/Grandniece"
+  },
+  {
+    "context": "X is the husband of Y, Y is the mother of Z, and Z is the brother of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "Y is the mother of Z, and X is the husband of Y, so X is Z's father.",
+      "Z is the brother of W, so W is also the child of X and Y.",
+      "Therefore, W is X's son/daughter."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Son/Daughter"
+  },
+  {
+    "context": "A is the daughter of B, B is the sister of C, and C is the husband of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "B is the sister of C, so B and C are siblings.",
+      "A is the daughter of B, so A is B's child.",
+      "C is the husband of D, so D is C's wife.",
+      "Since C is A's uncle, D is A's aunt."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Aunt"
+  },
+  {
+    "context": "P is the brother of Q, Q is the mother of R, and R is the sister of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P is the brother of Q, so P and Q are siblings.",
+      "Q is the mother of R, so R is P's niece/nephew.",
+      "R is the sister of S, so S is also Q's child.",
+      "Therefore, S is also P's niece/nephew."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew/Niece"
+  },
+  {
+    "context": "M is the father of N, N is the wife of O, and O is the father of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the father of N, so N is M's daughter.",
+      "N is the wife of O, so O is M's son-in-law.",
+      "O is the father of P, so P is O's child.",
+      "Since N is P's mother, P is M's grandson/granddaughter."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Grandson/Granddaughter"
+  },
+  {
+    "context": "X is the son of Y, Y is the brother of Z, and Z is the wife of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "Y is the brother of Z, so Y and Z are siblings.",
+      "X is the son of Y, so X is Y's child.",
+      "Z is the wife of W, so W is Z's husband.",
+      "Since Z is X's aunt, W is X's uncle."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Uncle"
+  },
+  {
+    "context": "A is the mother of B, B is the brother of C, and C is the husband of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "A is the mother of B and C, so B and C are siblings.",
+      "C is the husband of D, so D is C's wife.",
+      "Since C is A's son, D is A's daughter-in-law."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Daughter-in-law"
+  },
+  {
+    "context": "P is the wife of Q, Q is the father of R, and R is the sister of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "Q is the father of R, and P is the wife of Q, so P is R's mother.",
+      "R is the sister of S, so S is also the child of Q and P.",
+      "Therefore, S is P's son/daughter."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Son/Daughter"
+  },
+  {
+    "context": "M is the brother of N, N is the husband of O, and O is the mother of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the brother of N, so M and N are siblings.",
+      "N is the husband of O, so O is M's sister-in-law.",
+      "O is the mother of P, so P is O's child.",
+      "Therefore, P is M's nephew/niece."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew/Niece"
+  }
+,
+  {
+    "context": "If a person is a professional athlete, they have excellent physical fitness. John has excellent physical fitness. Therefore, John is a professional athlete.",
+    "question": "Is John a professional athlete?",
+    "reasoning_steps": [
+      "If a person is a professional athlete, they have excellent physical fitness.",
+      "John has excellent physical fitness.",
+      "However, excellent physical fitness can be achieved through various means like regular exercise, good genetics, or active hobbies.",
+      "Having excellent physical fitness doesn't necessarily mean someone is a professional athlete."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude John is a professional athlete.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All electric cars produce zero emissions. Tesla Model 3 is an electric car. Therefore, Tesla Model 3 produces zero emissions.",
+    "question": "Does Tesla Model 3 produce zero emissions?",
+    "reasoning_steps": [
+      "All electric cars produce zero emissions.",
+      "Tesla Model 3 is an electric car.",
+      "Therefore, Tesla Model 3 produces zero emissions."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Tesla Model 3 produces zero emissions.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a student understands the material, they can solve complex problems. Sarah can solve complex problems. Therefore, Sarah understands the material.",
+    "question": "Does Sarah understand the material?",
+    "reasoning_steps": [
+      "If a student understands the material, they can solve complex problems.",
+      "Sarah can solve complex problems.",
+      "However, Sarah might solve problems through memorization, guessing, or external help rather than true understanding.",
+      "Solving complex problems doesn't necessarily prove deep understanding of the material."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Sarah understands the material.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All mammals have hair or fur. Elephants are mammals. Therefore, elephants have hair or fur.",
+    "question": "Do elephants have hair or fur?",
+    "reasoning_steps": [
+      "All mammals have hair or fur.",
+      "Elephants are mammals.",
+      "Therefore, elephants have hair or fur."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, elephants have hair or fur.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a software has no bugs, it passes all tests. The software passes all tests. Therefore, it has no bugs.",
+    "question": "Does the software have no bugs?",
+    "reasoning_steps": [
+      "If a software has no bugs, it passes all tests.",
+      "The software passes all tests.",
+      "However, tests might not cover all scenarios, or there could be edge cases not included in testing.",
+      "Passing all tests doesn't guarantee the software has no bugs."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the software has no bugs.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All planets in our solar system have moons. Jupiter is a planet in our solar system. Therefore, Jupiter has moons.",
+    "question": "Does Jupiter have moons?",
+    "reasoning_steps": [
+      "All planets in our solar system have moons.",
+      "Jupiter is a planet in our solar system.",
+      "Therefore, Jupiter has moons."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Jupiter has moons.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company is profitable, its revenue exceeds expenses. Company X's revenue exceeds expenses. Therefore, Company X is profitable.",
+    "question": "Is Company X profitable?",
+    "reasoning_steps": [
+      "If a company is profitable, its revenue exceeds expenses.",
+      "Company X's revenue exceeds expenses.",
+      "However, profitability also considers non-cash items, depreciation, taxes, and one-time charges.",
+      "Revenue exceeding expenses doesn't necessarily mean the company is profitable in accounting terms."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Company X is profitable.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All chemical elements have atomic numbers. Oxygen is a chemical element. Therefore, oxygen has an atomic number.",
+    "question": "Does oxygen have an atomic number?",
+    "reasoning_steps": [
+      "All chemical elements have atomic numbers.",
+      "Oxygen is a chemical element.",
+      "Therefore, oxygen has an atomic number."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, oxygen has an atomic number.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a person is allergic to peanuts, they avoid peanut products. Maria avoids peanut products. Therefore, Maria is allergic to peanuts.",
+    "question": "Is Maria allergic to peanuts?",
+    "reasoning_steps": [
+      "If a person is allergic to peanuts, they avoid peanut products.",
+      "Maria avoids peanut products.",
+      "However, Maria might avoid peanuts due to personal preference, dietary choices, or other health reasons.",
+      "Avoiding peanut products doesn't necessarily mean she has a peanut allergy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Maria is allergic to peanuts.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All programming languages have syntax rules. Python is a programming language. Therefore, Python has syntax rules.",
+    "question": "Does Python have syntax rules?",
+    "reasoning_steps": [
+      "All programming languages have syntax rules.",
+      "Python is a programming language.",
+      "Therefore, Python has syntax rules."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Python has syntax rules.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a restaurant is popular, it has long waiting times. The restaurant has long waiting times. Therefore, it is popular.",
+    "question": "Is the restaurant popular?",
+    "reasoning_steps": [
+      "If a restaurant is popular, it has long waiting times.",
+      "The restaurant has long waiting times.",
+      "However, long waiting times could be due to slow service, limited seating, or understaffing rather than popularity.",
+      "Long waiting times don't necessarily mean the restaurant is popular."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the restaurant is popular.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All vertebrates have spinal cords. Humans are vertebrates. Therefore, humans have spinal cords.",
+    "question": "Do humans have spinal cords?",
+    "reasoning_steps": [
+      "All vertebrates have spinal cords.",
+      "Humans are vertebrates.",
+      "Therefore, humans have spinal cords."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, humans have spinal cords.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a student cheats on exams, they get good grades. Tom gets good grades. Therefore, Tom cheats on exams.",
+    "question": "Does Tom cheat on exams?",
+    "reasoning_steps": [
+      "If a student cheats on exams, they get good grades.",
+      "Tom gets good grades.",
+      "However, Tom could get good grades through studying, intelligence, or good teaching.",
+      "Good grades don't necessarily mean a student is cheating."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Tom cheats on exams.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All gases are compressible. Helium is a gas. Therefore, helium is compressible.",
+    "question": "Is helium compressible?",
+    "reasoning_steps": [
+      "All gases are compressible.",
+      "Helium is a gas.",
+      "Therefore, helium is compressible."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, helium is compressible.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a city has good public transportation, car ownership decreases. Car ownership decreased. Therefore, the city has good public transportation.",
+    "question": "Does the city have good public transportation?",
+    "reasoning_steps": [
+      "If a city has good public transportation, car ownership decreases.",
+      "Car ownership decreased.",
+      "However, car ownership could decrease due to economic factors, environmental awareness, or urban planning changes.",
+      "Decreased car ownership doesn't necessarily mean good public transportation exists."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the city has good public transportation.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All mammals give birth to live young. Dolphins are mammals. Therefore, dolphins give birth to live young.",
+    "question": "Do dolphins give birth to live young?",
+    "reasoning_steps": [
+      "All mammals give birth to live young.",
+      "Dolphins are mammals.",
+      "Therefore, dolphins give birth to live young."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, dolphins give birth to live young.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a person is wealthy, they own multiple properties. Lisa owns multiple properties. Therefore, Lisa is wealthy.",
+    "question": "Is Lisa wealthy?",
+    "reasoning_steps": [
+      "If a person is wealthy, they own multiple properties.",
+      "Lisa owns multiple properties.",
+      "However, Lisa might have high debt, inherited properties, or be property-rich but cash-poor.",
+      "Owning multiple properties doesn't necessarily mean someone is wealthy in terms of net worth or liquidity."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Lisa is wealthy.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All birds have beaks. Eagles are birds. Therefore, eagles have beaks.",
+    "question": "Do eagles have beaks?",
+    "reasoning_steps": [
+      "All birds have beaks.",
+      "Eagles are birds.",
+      "Therefore, eagles have beaks."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, eagles have beaks.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a product is high quality, it has good customer reviews. The product has good customer reviews. Therefore, it is high quality.",
+    "question": "Is the product high quality?",
+    "reasoning_steps": [
+      "If a product is high quality, it has good customer reviews.",
+      "The product has good customer reviews.",
+      "However, good reviews could be fake, incentivized, or based on factors other than quality like price or customer service.",
+      "Good customer reviews don't necessarily prove the product is high quality."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the product is high quality.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All computers have processors. Laptops are computers. Therefore, laptops have processors.",
+    "question": "Do laptops have processors?",
+    "reasoning_steps": [
+      "All computers have processors.",
+      "Laptops are computers.",
+      "Therefore, laptops have processors."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, laptops have processors.",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "A person starts walking north, then turns left and walks 15 meters, then turns right and walks 25 meters, then turns left again and walks 10 meters.",
+    "question": "What is the final direction in which he is moving?",
+    "reasoning_steps": [
+      "Starts moving north",
+      "Turns left from north => moving west (walks 15 meters)",
+      "Turns right from west => moving north (walks 25 meters)",
+      "Turns left from north => moving west (walks 10 meters)",
+      "Final direction is west"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "West",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "From his office, Raj walked 8 km north, then turned right and walked 12 km, then turned left and walked 7 km, then turned right and walked 5 km.",
+    "question": "In which direction is he moving at the end?",
+    "reasoning_steps": [
+      "Starts moving north 8 km",
+      "Turns right from north => moving east (walks 12 km)",
+      "Turns left from east => moving north (walks 7 km)",
+      "Turns right from north => moving east (walks 5 km)",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A woman is facing east, then turns 135° clockwise and then 45° anticlockwise.",
+    "question": "In which direction is she facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing east",
+      "Turns 135° clockwise from east => facing southwest",
+      "Turns 45° anticlockwise from southwest => facing south",
+      "Final direction is south"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Starting from point A, Rohan moved 10 km west, then turned north and moved 15 km, then turned east and moved 8 km, then turned south and moved 5 km.",
+    "question": "What is his final moving direction?",
+    "reasoning_steps": [
+      "Starts moving west 10 km",
+      "Turns north and moves 15 km",
+      "Turns east and moves 8 km",
+      "Turns south and moves 5 km",
+      "Final movement is south direction"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A car is traveling northeast, then turns 90° to the right and then 45° to the left.",
+    "question": "What is the final direction of the car?",
+    "reasoning_steps": [
+      "Initial direction: northeast",
+      "Turns 90° right from northeast => facing southeast",
+      "Turns 45° left from southeast => facing east",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "From home, Priya walked 5 km south, then turned left and walked 8 km, then turned right and walked 6 km, then turned left and walked 3 km.",
+    "question": "In which direction is she moving finally?",
+    "reasoning_steps": [
+      "Starts moving south 5 km",
+      "Turns left from south => moving east (walks 8 km)",
+      "Turns right from east => moving south (walks 6 km)",
+      "Turns left from south => moving east (walks 3 km)",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A soldier is facing northwest, then turns 135° anticlockwise and then 90° clockwise.",
+    "question": "What direction is he facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing northwest",
+      "Turns 135° anticlockwise from northwest => facing southwest",
+      "Turns 90° clockwise from southwest => facing northwest",
+      "Final direction is northwest"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Northwest",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "From the market, Amit went 7 km north, then turned right and went 9 km, then turned left and went 4 km, then turned right and went 6 km.",
+    "question": "What is his final moving direction?",
+    "reasoning_steps": [
+      "Starts moving north 7 km",
+      "Turns right from north => moving east (walks 9 km)",
+      "Turns left from east => moving north (walks 4 km)",
+      "Turns right from north => moving east (walks 6 km)",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A ship is sailing southeast, then turns 180° and then turns 45° to the right.",
+    "question": "In which direction is the ship sailing now?",
+    "reasoning_steps": [
+      "Initial direction: southeast",
+      "Turns 180° => facing northwest",
+      "Turns 45° right from northwest => facing north",
+      "Final direction is north"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "North",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Starting from his house, Varun moved 12 km east, then turned left and moved 8 km, then turned right and moved 5 km, then turned left and moved 10 km.",
+    "question": "What is his final direction of movement?",
+    "reasoning_steps": [
+      "Starts moving east 12 km",
+      "Turns left from east => moving north (walks 8 km)",
+      "Turns right from north => moving east (walks 5 km)",
+      "Turns left from east => moving north (walks 10 km)",
+      "Final direction is north"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "North",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A plane is flying west, then turns 270° clockwise and then 90° anticlockwise.",
+    "question": "What is the final direction of the plane?",
+    "reasoning_steps": [
+      "Initial direction: flying west",
+      "Turns 270° clockwise from west => facing south",
+      "Turns 90° anticlockwise from south => facing east",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "From school, Neha cycled 6 km west, then turned north and cycled 4 km, then turned east and cycled 7 km, then turned south and cycled 3 km.",
+    "question": "In which direction is she moving at the end?",
+    "reasoning_steps": [
+      "Starts moving west 6 km",
+      "Turns north and cycles 4 km",
+      "Turns east and cycles 7 km",
+      "Turns south and cycles 3 km",
+      "Final movement is south direction"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A hiker is facing south, then turns 315° anticlockwise and then 45° clockwise.",
+    "question": "What direction is the hiker facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing south",
+      "Turns 315° anticlockwise from south => facing southeast",
+      "Turns 45° clockwise from southeast => facing south",
+      "Final direction is south"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "From the park, Sameer walked 9 km east, then turned right and walked 11 km, then turned left and walked 6 km, then turned right and walked 4 km.",
+    "question": "What is his final moving direction?",
+    "reasoning_steps": [
+      "Starts moving east 9 km",
+      "Turns right from east => moving south (walks 11 km)",
+      "Turns left from south => moving east (walks 6 km)",
+      "Turns right from east => moving south (walks 4 km)",
+      "Final direction is south"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A cyclist is moving northwest, then turns 225° clockwise and then 135° anticlockwise.",
+    "question": "In which direction is the cyclist moving now?",
+    "reasoning_steps": [
+      "Initial direction: northwest",
+      "Turns 225° clockwise from northwest => facing southeast",
+      "Turns 135° anticlockwise from southeast => facing northeast",
+      "Final direction is northeast"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Northeast",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Starting from the station, Ankit drove 15 km north, then turned left and drove 10 km, then turned right and drove 8 km, then turned left and drove 12 km.",
+    "question": "What is his final direction of movement?",
+    "reasoning_steps": [
+      "Starts moving north 15 km",
+      "Turns left from north => moving west (drives 10 km)",
+      "Turns right from west => moving north (drives 8 km)",
+      "Turns left from north => moving west (drives 12 km)",
+      "Final direction is west"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "West",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A runner is facing east, then turns 180° and then turns 90° to the left.",
+    "question": "What direction is the runner facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing east",
+      "Turns 180° => facing west",
+      "Turns 90° left from west => facing south",
+      "Final direction is south"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "From the library, Pooja went 8 km south, then turned right and went 5 km, then turned left and went 9 km, then turned right and went 7 km.",
+    "question": "In which direction is she moving finally?",
+    "reasoning_steps": [
+      "Starts moving south 8 km",
+      "Turns right from south => moving west (walks 5 km)",
+      "Turns left from west => moving south (walks 9 km)",
+      "Turns right from south => moving west (walks 7 km)",
+      "Final direction is west"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "West",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A boat is sailing north, then turns 270° anticlockwise and then 180° clockwise.",
+    "question": "What is the final direction of the boat?",
+    "reasoning_steps": [
+      "Initial direction: sailing north",
+      "Turns 270° anticlockwise from north => facing west",
+      "Turns 180° clockwise from west => facing east",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Starting from the hotel, Ravi walked 11 km west, then turned north and walked 7 km, then turned east and walked 13 km, then turned south and walked 4 km.",
+    "question": "What is his final moving direction?",
+    "reasoning_steps": [
+      "Starts moving west 11 km",
+      "Turns north and walks 7 km",
+      "Turns east and walks 13 km",
+      "Turns south and walks 4 km",
+      "Final movement is south direction"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "If a company has strong ethical policies, it avoids environmental fines. Company Y avoids environmental fines. Therefore, Company Y has strong ethical policies.",
+    "question": "Does Company Y have strong ethical policies?",
+    "reasoning_steps": [
+      "If a company has strong ethical policies, it avoids environmental fines.",
+      "Company Y avoids environmental fines.",
+      "However, avoiding fines could be due to luck, lack of enforcement, or effective legal teams rather than ethical practices.",
+      "Avoiding environmental fines doesn't necessarily prove strong ethical policies."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Company Y has strong ethical policies.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All smartphones have cameras. Samsung Galaxy is a smartphone. Therefore, Samsung Galaxy has a camera.",
+    "question": "Does Samsung Galaxy have a camera?",
+    "reasoning_steps": [
+      "All smartphones have cameras.",
+      "Samsung Galaxy is a smartphone.",
+      "Therefore, Samsung Galaxy has a camera."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Samsung Galaxy has a camera.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a student attends office hours, they improve their grades. Maria improved her grades. Therefore, Maria attended office hours.",
+    "question": "Did Maria attend office hours?",
+    "reasoning_steps": [
+      "If a student attends office hours, they improve their grades.",
+      "Maria improved her grades.",
+      "However, grade improvement could come from self-study, tutoring, peer help, or better study methods.",
+      "Improved grades don't necessarily prove attendance at office hours."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Maria attended office hours.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All mammals have lungs. Bats are mammals. Therefore, bats have lungs.",
+    "question": "Do bats have lungs?",
+    "reasoning_steps": [
+      "All mammals have lungs.",
+      "Bats are mammals.",
+      "Therefore, bats have lungs."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, bats have lungs.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a website uses HTTPS, it is secure. The website is secure. Therefore, it uses HTTPS.",
+    "question": "Does the website use HTTPS?",
+    "reasoning_steps": [
+      "If a website uses HTTPS, it is secure.",
+      "The website is secure.",
+      "However, security can be achieved through other means like VPNs, firewalls, or secure protocols beyond HTTPS.",
+      "Being secure doesn't necessarily mean the website uses HTTPS."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the website uses HTTPS.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All fish have gills. Salmon are fish. Therefore, salmon have gills.",
+    "question": "Do salmon have gills?",
+    "reasoning_steps": [
+      "All fish have gills.",
+      "Salmon are fish.",
+      "Therefore, salmon have gills."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, salmon have gills.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a team communicates well, projects finish on time. Projects finish on time. Therefore, the team communicates well.",
+    "question": "Does the team communicate well?",
+    "reasoning_steps": [
+      "If a team communicates well, projects finish on time.",
+      "Projects finish on time.",
+      "However, on-time completion could be due to individual effort, simple tasks, or extended deadlines rather than good communication.",
+      "Projects finishing on time don't necessarily prove good team communication."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the team communicates well.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All planets have gravity. Mars is a planet. Therefore, Mars has gravity.",
+    "question": "Does Mars have gravity?",
+    "reasoning_steps": [
+      "All planets have gravity.",
+      "Mars is a planet.",
+      "Therefore, Mars has gravity."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Mars has gravity.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a person exercises daily, they have good cardiovascular health. John has good cardiovascular health. Therefore, John exercises daily.",
+    "question": "Does John exercise daily?",
+    "reasoning_steps": [
+      "If a person exercises daily, they have good cardiovascular health.",
+      "John has good cardiovascular health.",
+      "However, good cardiovascular health could be due to genetics, diet, or occasional exercise rather than daily workouts.",
+      "Good cardiovascular health doesn't necessarily prove daily exercise."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude John exercises daily.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All computers can run software. Desktops are computers. Therefore, desktops can run software.",
+    "question": "Can desktops run software?",
+    "reasoning_steps": [
+      "All computers can run software.",
+      "Desktops are computers.",
+      "Therefore, desktops can run software."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, desktops can run software.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company invests in employee training, productivity increases. Productivity increased. Therefore, the company invested in employee training.",
+    "question": "Did the company invest in employee training?",
+    "reasoning_steps": [
+      "If a company invests in employee training, productivity increases.",
+      "Productivity increased.",
+      "However, productivity could increase due to new technology, process improvements, or market conditions.",
+      "Increased productivity doesn't necessarily prove investment in employee training."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company invested in employee training.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All insects have exoskeletons. Bees are insects. Therefore, bees have exoskeletons.",
+    "question": "Do bees have exoskeletons?",
+    "reasoning_steps": [
+      "All insects have exoskeletons.",
+      "Bees are insects.",
+      "Therefore, bees have exoskeletons."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, bees have exoskeletons.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a restaurant uses fresh ingredients, customers return frequently. Customers return frequently. Therefore, the restaurant uses fresh ingredients.",
+    "question": "Does the restaurant use fresh ingredients?",
+    "reasoning_steps": [
+      "If a restaurant uses fresh ingredients, customers return frequently.",
+      "Customers return frequently.",
+      "However, customer loyalty could be due to location, price, ambiance, or service quality rather than ingredient freshness.",
+      "Frequent customer returns don't necessarily prove the use of fresh ingredients."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the restaurant uses fresh ingredients.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All vehicles have wheels. Cars are vehicles. Therefore, cars have wheels.",
+    "question": "Do cars have wheels?",
+    "reasoning_steps": [
+      "All vehicles have wheels.",
+      "Cars are vehicles.",
+      "Therefore, cars have wheels."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, cars have wheels.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a student takes detailed notes, they perform well on exams. Tom performs well on exams. Therefore, Tom takes detailed notes.",
+    "question": "Does Tom take detailed notes?",
+    "reasoning_steps": [
+      "If a student takes detailed notes, they perform well on exams.",
+      "Tom performs well on exams.",
+      "However, exam success could come from auditory learning, visual aids, or practice tests rather than note-taking.",
+      "Performing well on exams doesn't necessarily prove detailed note-taking."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Tom takes detailed notes.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All stars produce light. The Sun is a star. Therefore, the Sun produces light.",
+    "question": "Does the Sun produce light?",
+    "reasoning_steps": [
+      "All stars produce light.",
+      "The Sun is a star.",
+      "Therefore, the Sun produces light."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, the Sun produces light.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a product is marketed effectively, sales increase. Sales increased. Therefore, the product was marketed effectively.",
+    "question": "Was the product marketed effectively?",
+    "reasoning_steps": [
+      "If a product is marketed effectively, sales increase.",
+      "Sales increased.",
+      "However, sales could increase due to word-of-mouth, seasonal demand, or competitor failures rather than effective marketing.",
+      "Increased sales don't necessarily prove effective marketing."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the product was marketed effectively.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All mammals have four-chambered hearts. Whales are mammals. Therefore, whales have four-chambered hearts.",
+    "question": "Do whales have four-chambered hearts?",
+    "reasoning_steps": [
+      "All mammals have four-chambered hearts.",
+      "Whales are mammals.",
+      "Therefore, whales have four-chambered hearts."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, whales have four-chambered hearts.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a person reads daily, their vocabulary improves. Sarah's vocabulary improved. Therefore, Sarah reads daily.",
+    "question": "Does Sarah read daily?",
+    "reasoning_steps": [
+      "If a person reads daily, their vocabulary improves.",
+      "Sarah's vocabulary improved.",
+      "However, vocabulary improvement could come from conversations, movies, podcasts, or educational apps rather than daily reading.",
+      "Improved vocabulary doesn't necessarily prove daily reading habits."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Sarah reads daily.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All birds build nests. Robins are birds. Therefore, robins build nests.",
+    "question": "Do robins build nests?",
+    "reasoning_steps": [
+      "All birds build nests.",
+      "Robins are birds.",
+      "Therefore, robins build nests."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, robins build nests.",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "A delivery robot starts at a warehouse facing north. It makes three consecutive right turns and moves 5 meters after each turn.",
+    "question": "What direction is the robot facing after its final movement?",
+    "reasoning_steps": [
+      "Starts facing north",
+      "First right turn: north → east (moves 5m)",
+      "Second right turn: east → south (moves 5m)",
+      "Third right turn: south → west (moves 5m)",
+      "Final direction is west"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "West",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A treasure hunter follows a map: walk north 20 paces, turn 90° clockwise, walk 15 paces, turn 135° counterclockwise, walk 10 paces.",
+    "question": "What is the final direction of movement?",
+    "reasoning_steps": [
+      "Start: moving north 20 paces",
+      "90° clockwise: north → east (walk 15 paces)",
+      "135° counterclockwise from east: east → northeast (walk 10 paces)",
+      "Final direction is northeast"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Northeast",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A drone takes off facing east. It rotates 450° to the right, then 270° to the left.",
+    "question": "What direction is the drone facing?",
+    "reasoning_steps": [
+      "Start: facing east",
+      "450° right = 360° + 90°: east → south (full circle + 90°)",
+      "270° left from south: south → east",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A lost hiker walks south for 30 minutes, then always turns sharply to his right and walks for 15 minutes. He repeats this right-turn pattern 5 times total.",
+    "question": "What direction is he walking at the end?",
+    "reasoning_steps": [
+      "Start: south",
+      "1st right: south → west",
+      "2nd right: west → north",
+      "3rd right: north → east",
+      "4th right: east → south",
+      "5th right: south → west",
+      "Final direction is west"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "West",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A submarine descends while facing northwest. It executes a 3-point turn: right 120°, right 120°, right 120°.",
+    "question": "What is its final facing direction?",
+    "reasoning_steps": [
+      "Start: northwest",
+      "First 120° right: northwest → north-northeast",
+      "Second 120° right: north-northeast → southeast",
+      "Third 120° right: southeast → southwest",
+      "Final direction is southwest"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Southwest",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A marching band starts facing east. They perform a complex maneuver: left face, about face, right face, left face.",
+    "question": "What direction are they facing?",
+    "reasoning_steps": [
+      "Start: east",
+      "Left face: east → north",
+      "About face: north → south",
+      "Right face: south → west",
+      "Left face: west → south",
+      "Final direction is south"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A weather vane points northeast. Strong winds cause it to spin 585° clockwise.",
+    "question": "What direction does it point now?",
+    "reasoning_steps": [
+      "Start: northeast",
+      "585° clockwise = 360° + 225°",
+      "360° brings it back to northeast",
+      "Additional 225° clockwise: northeast → southwest",
+      "Final direction is southwest"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Southwest",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A robot vacuum cleans in this pattern: forward (north), right 45°, forward, left 90°, forward, right 135°, forward.",
+    "question": "What is its final direction?",
+    "reasoning_steps": [
+      "Start: north",
+      "Right 45°: north → northeast",
+      "Left 90° from northeast: northeast → northwest",
+      "Right 135° from northwest: northwest → southeast",
+      "Final direction is southeast"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Southeast",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A compass needle pointing north is rotated 7 complete counterclockwise circles plus 45° more.",
+    "question": "Where does the needle point?",
+    "reasoning_steps": [
+      "Start: north",
+      "7 complete circles = 7 × 360° = 2520°",
+      "2520° brings it back to north (2520 ÷ 360 = 7 exactly)",
+      "Additional 45° counterclockwise: north → northwest",
+      "Final direction is northwest"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Northwest",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A soldier at attention facing north receives commands: 'Left turn!', 'Right turn!', 'About face!', 'Left turn!', 'Right turn!'",
+    "question": "What direction is he facing?",
+    "reasoning_steps": [
+      "Start: north",
+      "Left turn: north → west",
+      "Right turn: west → north",
+      "About face: north → south",
+      "Left turn: south → east",
+      "Right turn: east → south",
+      "Final direction is south"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A satellite's antenna starts aimed southeast. It rotates 1125° counterclockwise to track a new signal.",
+    "question": "What direction is it facing?",
+    "reasoning_steps": [
+      "Start: southeast",
+      "1125° counterclockwise = 3×360° + 45°",
+      "1080° brings it back to southeast",
+      "Additional 45° counterclockwise: southeast → east",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A car exits a circular driveway making only left turns. It enters facing west and makes 7 left turns to exit.",
+    "question": "What direction does it exit facing?",
+    "reasoning_steps": [
+      "Start: west",
+      "1st left: west → south",
+      "2nd left: south → east",
+      "3rd left: east → north",
+      "4th left: north → west",
+      "5th left: west → south",
+      "6th left: south → east",
+      "7th left: east → north",
+      "Final direction is north"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "North",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A lighthouse beam starts pointing north. It sweeps 1575° clockwise across the ocean.",
+    "question": "What direction is it pointing?",
+    "reasoning_steps": [
+      "Start: north",
+      "1575° clockwise = 4×360° + 135°",
+      "1440° brings it back to north",
+      "Additional 135° clockwise: north → southeast",
+      "Final direction is southeast"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Southeast",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A figure skater spins while traveling northeast. She executes: half-turn, quarter-turn right, three-quarter turn left.",
+    "question": "What is her final direction?",
+    "reasoning_steps": [
+      "Start: northeast",
+      "Half-turn (180°): northeast → southwest",
+      "Quarter-turn right (90°): southwest → northwest",
+      "Three-quarter turn left (270°): northwest → south",
+      "Final direction is south"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A security camera starts facing east. Its programming makes it pan: 120° right, 240° left, 60° right.",
+    "question": "What direction is it facing?",
+    "reasoning_steps": [
+      "Start: east",
+      "120° right: east → south-southeast",
+      "240° left from south-southeast: south-southeast → northwest",
+      "60° right from northwest: northwest → north-northwest",
+      "Final direction is north-northwest"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "North-northwest",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A wind turbine blade pointing north gets stuck and rotates 2025° counterclockwise during a storm.",
+    "question": "What direction does it point?",
+    "reasoning_steps": [
+      "Start: north",
+      "2025° counterclockwise = 5×360° + 225°",
+      "1800° brings it back to north",
+      "Additional 225° counterclockwise: north → southwest",
+      "Final direction is southwest"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Southwest",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A parade float starts facing south. It follows this turn sequence: right, right, left, right, left, left.",
+    "question": "What is its final direction?",
+    "reasoning_steps": [
+      "Start: south",
+      "Right: south → west",
+      "Right: west → north",
+      "Left: north → west",
+      "Right: west → north",
+      "Left: north → west",
+      "Left: west → south",
+      "Final direction is south"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A radar dish starts aimed northwest. It scans: 150° clockwise, 300° counterclockwise, 210° clockwise.",
+    "question": "What is its final direction?",
+    "reasoning_steps": [
+      "Start: northwest",
+      "150° clockwise: northwest → south-southwest",
+      "300° counterclockwise from south-southwest: south-southwest → northeast",
+      "210° clockwise from northeast: northeast → west-southwest",
+      "Final direction is west-southwest"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "West-southwest",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A bicycle starts facing east. The rider makes alternating 60° left and 120° right turns, repeating this pattern 4 times.",
+    "question": "What is the final direction?",
+    "reasoning_steps": [
+      "Start: east",
+      "Cycle 1: 60° left: east → northeast, 120° right: northeast → southeast",
+      "Cycle 2: 60° left: southeast → east, 120° right: east → south",
+      "Cycle 3: 60° left: south → southeast, 120° right: southeast → west",
+      "Cycle 4: 60° left: west → southwest, 120° right: southwest → northwest",
+      "Final direction is northwest"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "Northwest",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A sundial's gnomon starts pointing north. Over 9 hours, it appears to rotate 135° clockwise due to Earth's rotation.",
+    "question": "What direction does it point?",
+    "reasoning_steps": [
+      "Start: north",
+      "135° clockwise: north → southeast",
+      "Final direction is southeast"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Southeast",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "If a medication has side effects, it will list them on the packaging. This medication lists side effects on its packaging. Therefore, it has side effects.",
+    "question": "Does this medication have side effects?",
+    "reasoning_steps": [
+      "If a medication has side effects, it will list them on the packaging.",
+      "This medication lists side effects on its packaging.",
+      "However, medications may list potential side effects as a regulatory requirement, even if they are rare or mild.",
+      "Listing side effects on packaging is a standard practice and does not necessarily indicate that the medication commonly causes them."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot definitively conclude the medication has significant side effects.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All cryptographic algorithms are designed to be difficult to reverse. SHA-256 is a cryptographic algorithm. Therefore, SHA-256 is designed to be difficult to reverse.",
+    "question": "Is SHA-256 designed to be difficult to reverse?",
+    "reasoning_steps": [
+      "All cryptographic algorithms are designed to be difficult to reverse.",
+      "SHA-256 is a cryptographic algorithm.",
+      "Therefore, SHA-256 is designed to be difficult to reverse."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, SHA-256 is designed to be difficult to reverse.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a film wins the Academy Award for Best Picture, it is critically acclaimed. The film is critically acclaimed. Therefore, it won the Academy Award for Best Picture.",
+    "question": "Did the film win the Academy Award for Best Picture?",
+    "reasoning_steps": [
+      "If a film wins the Academy Award for Best Picture, it is critically acclaimed.",
+      "The film is critically acclaimed.",
+      "However, many critically acclaimed films do not win the Academy Award for Best Picture due to competition, genre bias, or other factors.",
+      "Being critically acclaimed does not guarantee winning the top award."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the film won the Academy Award for Best Picture.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All prime numbers greater than 2 are odd. The number 7 is a prime number greater than 2. Therefore, the number 7 is odd.",
+    "question": "Is the number 7 odd?",
+    "reasoning_steps": [
+      "All prime numbers greater than 2 are odd.",
+      "The number 7 is a prime number greater than 2.",
+      "Therefore, the number 7 is odd."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, the number 7 is odd.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a software project is well-managed, it is delivered on schedule. The project was delivered on schedule. Therefore, it was well-managed.",
+    "question": "Was the software project well-managed?",
+    "reasoning_steps": [
+      "If a software project is well-managed, it is delivered on schedule.",
+      "The project was delivered on schedule.",
+      "However, a project might be delivered on time due to reduced scope, overtime work, or luck, despite poor management.",
+      "On-schedule delivery does not necessarily prove the project was well-managed."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the software project was well-managed.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All elements in the noble gas group are inert. Argon is in the noble gas group. Therefore, argon is inert.",
+    "question": "Is argon inert?",
+    "reasoning_steps": [
+      "All elements in the noble gas group are inert.",
+      "Argon is in the noble gas group.",
+      "Therefore, argon is inert."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, argon is inert.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a person is a world-class chef, they can create complex recipes. This person can create complex recipes. Therefore, they are a world-class chef.",
+    "question": "Is this person a world-class chef?",
+    "reasoning_steps": [
+      "If a person is a world-class chef, they can create complex recipes.",
+      "This person can create complex recipes.",
+      "However, many skilled home cooks, food scientists, or culinary enthusiasts can create complex recipes without being world-class chefs.",
+      "The ability to create complex recipes is not exclusive to world-class chefs."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude this person is a world-class chef.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All TCP-based protocols ensure reliable data delivery. HTTP is a TCP-based protocol. Therefore, HTTP ensures reliable data delivery.",
+    "question": "Does HTTP ensure reliable data delivery?",
+    "reasoning_steps": [
+      "All TCP-based protocols ensure reliable data delivery.",
+      "HTTP is a TCP-based protocol.",
+      "Therefore, HTTP ensures reliable data delivery."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, HTTP ensures reliable data delivery.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a stock is in a bull market, its price is rising. The stock's price is rising. Therefore, it is in a bull market.",
+    "question": "Is the stock in a bull market?",
+    "reasoning_steps": [
+      "If a stock is in a bull market, its price is rising.",
+      "The stock's price is rising.",
+      "However, a single stock's price can rise due to company-specific news or events, independent of a broader bull market.",
+      "A rising price for one stock does not necessarily indicate it is in a bull market, which typically refers to a sustained upward trend across a major market index."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the stock is in a bull market.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All JSON files are text files. config.json is a JSON file. Therefore, config.json is a text file.",
+    "question": "Is config.json a text file?",
+    "reasoning_steps": [
+      "All JSON files are text files.",
+      "config.json is a JSON file.",
+      "Therefore, config.json is a text file."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, config.json is a text file.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a musician is classically trained, they can read sheet music. This musician can read sheet music. Therefore, they are classically trained.",
+    "question": "Is this musician classically trained?",
+    "reasoning_steps": [
+      "If a musician is classically trained, they can read sheet music.",
+      "This musician can read sheet music.",
+      "However, musicians can learn to read sheet music through jazz programs, school bands, church choirs, or self-study.",
+      "The ability to read sheet music is not exclusive to classically trained musicians."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude this musician is classically trained.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All objects in orbit experience microgravity. The International Space Station is in orbit. Therefore, the International Space Station experiences microgravity.",
+    "question": "Does the International Space Station experience microgravity?",
+    "reasoning_steps": [
+      "All objects in orbit experience microgravity.",
+      "The International Space Station is in orbit.",
+      "Therefore, the International Space Station experiences microgravity."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, the International Space Station experiences microgravity.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company is a monopoly, it has no competitors. This company has no competitors. Therefore, it is a monopoly.",
+    "question": "Is this company a monopoly?",
+    "reasoning_steps": [
+      "If a company is a monopoly, it has no competitors.",
+      "This company has no competitors.",
+      "However, a company might have no competitors in a very niche market, which does not necessarily meet the economic definition of a monopoly controlling a significant market.",
+      "The absence of competitors in a small niche does not automatically constitute a monopoly."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude this company is a monopoly.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All Python scripts are interpreted, not compiled. my_script.py is a Python script. Therefore, my_script.py is interpreted, not compiled.",
+    "question": "Is my_script.py interpreted, not compiled?",
+    "reasoning_steps": [
+      "All Python scripts are interpreted, not compiled.",
+      "my_script.py is a Python script.",
+      "Therefore, my_script.py is interpreted, not compiled."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, my_script.py is interpreted, not compiled.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a person is a professional translator, they are fluent in multiple languages. Anna is fluent in multiple languages. Therefore, Anna is a professional translator.",
+    "question": "Is Anna a professional translator?",
+    "reasoning_steps": [
+      "If a person is a professional translator, they are fluent in multiple languages.",
+      "Anna is fluent in multiple languages.",
+      "However, many people are fluent in multiple languages without working as professional translators—they might be diplomats, teachers, or business people.",
+      "Multilingual fluency is a skill, not proof of a specific profession."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Anna is a professional translator.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All USB-C cables can transmit data. This cable is a USB-C cable. Therefore, this cable can transmit data.",
+    "question": "Can this cable transmit data?",
+    "reasoning_steps": [
+      "All USB-C cables can transmit data.",
+      "This cable is a USB-C cable.",
+      "Therefore, this cable can transmit data."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, this cable can transmit data.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a country is a democracy, it holds free elections. Country Z holds free elections. Therefore, Country Z is a democracy.",
+    "question": "Is Country Z a democracy?",
+    "reasoning_steps": [
+      "If a country is a democracy, it holds free elections.",
+      "Country Z holds free elections.",
+      "However, a country might hold free elections but lack other democratic features like press freedom, rule of law, or protection of minority rights.",
+      "Holding free elections is necessary but not sufficient to conclude a country is a full democracy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclusively determine Country Z is a democracy based solely on free elections.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All JPEG images use lossy compression. photo.jpg is a JPEG image. Therefore, photo.jpg uses lossy compression.",
+    "question": "Does photo.jpg use lossy compression?",
+    "reasoning_steps": [
+      "All JPEG images use lossy compression.",
+      "photo.jpg is a JPEG image.",
+      "Therefore, photo.jpg uses lossy compression."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, photo.jpg uses lossy compression.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a person is a certified public accountant (CPA), they have passed a rigorous exam. David has passed a rigorous exam. Therefore, David is a CPA.",
+    "question": "Is David a CPA?",
+    "reasoning_steps": [
+      "If a person is a certified public accountant (CPA), they have passed a rigorous exam.",
+      "David has passed a rigorous exam.",
+      "However, many professions require passing rigorous exams, such as lawyers, doctors, or engineers.",
+      "Passing a rigorous exam is not unique to becoming a CPA."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude David is a CPA.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All Wi-Fi networks use radio waves. My home network is a Wi-Fi network. Therefore, my home network uses radio waves.",
+    "question": "Does my home network use radio waves?",
+    "reasoning_steps": [
+      "All Wi-Fi networks use radio waves.",
+      "My home network is a Wi-Fi network.",
+      "Therefore, my home network uses radio waves."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, my home network uses radio waves.",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "If a person is a Nobel Prize winner, they have made a significant contribution to their field. Dr. Smith has made a significant contribution to his field. Therefore, Dr. Smith is a Nobel Prize winner.",
+    "question": "Is Dr. Smith a Nobel Prize winner?",
+    "reasoning_steps": [
+      "If a person is a Nobel Prize winner, they have made a significant contribution to their field.",
+      "Dr. Smith has made a significant contribution to his field.",
+      "However, many people make significant contributions without receiving Nobel Prizes due to competition, timing, or field of study.",
+      "Making a significant contribution does not guarantee Nobel Prize recognition."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Dr. Smith is a Nobel Prize winner.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All optical fibers transmit data using light. Fiber internet uses optical fibers. Therefore, fiber internet transmits data using light.",
+    "question": "Does fiber internet transmit data using light?",
+    "reasoning_steps": [
+      "All optical fibers transmit data using light.",
+      "Fiber internet uses optical fibers.",
+      "Therefore, fiber internet transmits data using light."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, fiber internet transmits data using light.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a building is earthquake-resistant, it has reinforced foundations. This building has reinforced foundations. Therefore, it is earthquake-resistant.",
+    "question": "Is this building earthquake-resistant?",
+    "reasoning_steps": [
+      "If a building is earthquake-resistant, it has reinforced foundations.",
+      "This building has reinforced foundations.",
+      "However, earthquake resistance requires multiple features like flexible structures, damping systems, and specific materials, not just reinforced foundations.",
+      "Reinforced foundations alone don't guarantee earthquake resistance."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude this building is earthquake-resistant.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All superconductors have zero electrical resistance. YBCO is a superconductor. Therefore, YBCO has zero electrical resistance.",
+    "question": "Does YBCO have zero electrical resistance?",
+    "reasoning_steps": [
+      "All superconductors have zero electrical resistance.",
+      "YBCO is a superconductor.",
+      "Therefore, YBCO has zero electrical resistance."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, YBCO has zero electrical resistance.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company practices corporate social responsibility, it publishes sustainability reports. Company A publishes sustainability reports. Therefore, Company A practices corporate social responsibility.",
+    "question": "Does Company A practice corporate social responsibility?",
+    "reasoning_steps": [
+      "If a company practices corporate social responsibility, it publishes sustainability reports.",
+      "Company A publishes sustainability reports.",
+      "However, companies might publish reports for regulatory compliance or public relations without genuine commitment to social responsibility.",
+      "Publishing sustainability reports doesn't necessarily prove authentic corporate social responsibility practices."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Company A practices corporate social responsibility.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All black holes have event horizons. Cygnus X-1 contains a black hole. Therefore, Cygnus X-1 has an event horizon.",
+    "question": "Does Cygnus X-1 have an event horizon?",
+    "reasoning_steps": [
+      "All black holes have event horizons.",
+      "Cygnus X-1 contains a black hole.",
+      "Therefore, Cygnus X-1 has an event horizon."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Cygnus X-1 has an event horizon.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a student uses active recall, they improve long-term memory. Maria improved her long-term memory. Therefore, Maria used active recall.",
+    "question": "Did Maria use active recall?",
+    "reasoning_steps": [
+      "If a student uses active recall, they improve long-term memory.",
+      "Maria improved her long-term memory.",
+      "However, memory improvement can result from various methods like spaced repetition, adequate sleep, or mnemonic devices.",
+      "Improved long-term memory doesn't necessarily prove the use of active recall."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Maria used active recall.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All quantum particles exhibit wave-particle duality. Electrons are quantum particles. Therefore, electrons exhibit wave-particle duality.",
+    "question": "Do electrons exhibit wave-particle duality?",
+    "reasoning_steps": [
+      "All quantum particles exhibit wave-particle duality.",
+      "Electrons are quantum particles.",
+      "Therefore, electrons exhibit wave-particle duality."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, electrons exhibit wave-particle duality.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a city has efficient waste management, recycling rates are high. Recycling rates are high. Therefore, the city has efficient waste management.",
+    "question": "Does the city have efficient waste management?",
+    "reasoning_steps": [
+      "If a city has efficient waste management, recycling rates are high.",
+      "Recycling rates are high.",
+      "However, high recycling rates could be due to citizen initiatives, private companies, or cultural factors rather than municipal efficiency.",
+      "High recycling rates don't necessarily prove efficient overall waste management."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the city has efficient waste management.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All enzymes are proteins. Amylase is an enzyme. Therefore, amylase is a protein.",
+    "question": "Is amylase a protein?",
+    "reasoning_steps": [
+      "All enzymes are proteins.",
+      "Amylase is an enzyme.",
+      "Therefore, amylase is a protein."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, amylase is a protein.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a team uses pair programming, code quality improves. Code quality improved. Therefore, the team used pair programming.",
+    "question": "Did the team use pair programming?",
+    "reasoning_steps": [
+      "If a team uses pair programming, code quality improves.",
+      "Code quality improved.",
+      "However, code quality can improve through code reviews, better tools, or individual developer growth.",
+      "Improved code quality doesn't necessarily prove the use of pair programming."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the team used pair programming.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All mammals have diaphragms for breathing. Humans are mammals. Therefore, humans have diaphragms for breathing.",
+    "question": "Do humans have diaphragms for breathing?",
+    "reasoning_steps": [
+      "All mammals have diaphragms for breathing.",
+      "Humans are mammals.",
+      "Therefore, humans have diaphragms for breathing."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, humans have diaphragms for breathing.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a product is biodegradable, it breaks down naturally in the environment. This product breaks down naturally in the environment. Therefore, it is biodegradable.",
+    "question": "Is this product biodegradable?",
+    "reasoning_steps": [
+      "If a product is biodegradable, it breaks down naturally in the environment.",
+      "This product breaks down naturally in the environment.",
+      "However, the term 'biodegradable' typically implies breaking down within a specific timeframe and without leaving toxic residues.",
+      "Natural breakdown alone doesn't necessarily meet the formal definition of biodegradability."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclusively determine the product is biodegradable without more information.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All semiconductors can act as either conductors or insulators. Silicon is a semiconductor. Therefore, silicon can act as either a conductor or insulator.",
+    "question": "Can silicon act as either a conductor or insulator?",
+    "reasoning_steps": [
+      "All semiconductors can act as either conductors or insulators.",
+      "Silicon is a semiconductor.",
+      "Therefore, silicon can act as either a conductor or insulator."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, silicon can act as either a conductor or insulator.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a person is a professional musician, they practice daily. This person practices daily. Therefore, they are a professional musician.",
+    "question": "Is this person a professional musician?",
+    "reasoning_steps": [
+      "If a person is a professional musician, they practice daily.",
+      "This person practices daily.",
+      "However, many amateur musicians, music students, or enthusiasts practice daily without being professionals.",
+      "Daily practice is a habit, not proof of professional status."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude this person is a professional musician.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All DNA molecules contain genetic information. Human DNA is a DNA molecule. Therefore, human DNA contains genetic information.",
+    "question": "Does human DNA contain genetic information?",
+    "reasoning_steps": [
+      "All DNA molecules contain genetic information.",
+      "Human DNA is a DNA molecule.",
+      "Therefore, human DNA contains genetic information."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, human DNA contains genetic information.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company has strong brand recognition, its logo is widely recognized. The company's logo is widely recognized. Therefore, it has strong brand recognition.",
+    "question": "Does the company have strong brand recognition?",
+    "reasoning_steps": [
+      "If a company has strong brand recognition, its logo is widely recognized.",
+      "The company's logo is widely recognized.",
+      "However, logo recognition could be due to controversy, advertising saturation, or mimicry rather than positive brand association.",
+      "Logo recognition alone doesn't necessarily indicate strong, positive brand recognition."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company has strong brand recognition.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All acids have a pH less than 7. Vinegar is an acid. Therefore, vinegar has a pH less than 7.",
+    "question": "Does vinegar have a pH less than 7?",
+    "reasoning_steps": [
+      "All acids have a pH less than 7.",
+      "Vinegar is an acid.",
+      "Therefore, vinegar has a pH less than 7."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, vinegar has a pH less than 7.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a person is a marathon runner, they have high endurance. This person has high endurance. Therefore, they are a marathon runner.",
+    "question": "Is this person a marathon runner?",
+    "reasoning_steps": [
+      "If a person is a marathon runner, they have high endurance.",
+      "This person has high endurance.",
+      "However, high endurance can be developed through cycling, swimming, or other sports, not just marathon running.",
+      "High endurance is not exclusive to marathon runners."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude this person is a marathon runner.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All electromagnetic waves travel at the speed of light. Radio waves are electromagnetic waves. Therefore, radio waves travel at the speed of light.",
+    "question": "Do radio waves travel at the speed of light?",
+    "reasoning_steps": [
+      "All electromagnetic waves travel at the speed of light.",
+      "Radio waves are electromagnetic waves.",
+      "Therefore, radio waves travel at the speed of light."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, radio waves travel at the speed of light.",
+    "final_answer_correct": 1
+  }
+]
