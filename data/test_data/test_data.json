@@ -3815,4 +3815,2459 @@
     "final_answer": "Yes, radio waves travel at the speed of light.",
     "final_answer_correct": 1
   }
+,
+  {
+    "context": "If a person is a licensed pilot, they have passed flight training. Captain Jones has passed flight training. Therefore, Captain Jones is a licensed pilot.",
+    "question": "Is Captain Jones a licensed pilot?",
+    "reasoning_steps": [
+      "If a person is a licensed pilot, they have passed flight training.",
+      "Captain Jones has passed flight training.",
+      "However, passing flight training is necessary but not sufficient for a pilot's license; one must also pass written exams, medical tests, and flight checks.",
+      "Passing flight training alone doesn't guarantee a pilot's license."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Captain Jones is a licensed pilot.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All fractals exhibit self-similarity at different scales. The Mandelbrot set is a fractal. Therefore, the Mandelbrot set exhibits self-similarity at different scales.",
+    "question": "Does the Mandelbrot set exhibit self-similarity at different scales?",
+    "reasoning_steps": [
+      "All fractals exhibit self-similarity at different scales.",
+      "The Mandelbrot set is a fractal.",
+      "Therefore, the Mandelbrot set exhibits self-similarity at different scales."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, the Mandelbrot set exhibits self-similarity at different scales.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company follows lean manufacturing principles, it minimizes waste. The company minimizes waste. Therefore, it follows lean manufacturing principles.",
+    "question": "Does the company follow lean manufacturing principles?",
+    "reasoning_steps": [
+      "If a company follows lean manufacturing principles, it minimizes waste.",
+      "The company minimizes waste.",
+      "However, waste minimization can be achieved through various methods like automation, recycling programs, or efficient supply chains without following lean principles specifically.",
+      "Minimizing waste doesn't necessarily mean the company follows lean manufacturing principles."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company follows lean manufacturing principles.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All mammals have neocortex regions in their brains. Dolphins are mammals. Therefore, dolphins have neocortex regions in their brains.",
+    "question": "Do dolphins have neocortex regions in their brains?",
+    "reasoning_steps": [
+      "All mammals have neocortex regions in their brains.",
+      "Dolphins are mammals.",
+      "Therefore, dolphins have neocortex regions in their brains."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, dolphins have neocortex regions in their brains.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a software uses end-to-end encryption, user data is secure. User data is secure. Therefore, the software uses end-to-end encryption.",
+    "question": "Does the software use end-to-end encryption?",
+    "reasoning_steps": [
+      "If a software uses end-to-end encryption, user data is secure.",
+      "User data is secure.",
+      "However, data security can be achieved through other means like VPNs, secure servers, or access controls.",
+      "Secure user data doesn't necessarily prove the use of end-to-end encryption."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the software uses end-to-end encryption.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All prime numbers are integers greater than 1. 17 is a prime number. Therefore, 17 is an integer greater than 1.",
+    "question": "Is 17 an integer greater than 1?",
+    "reasoning_steps": [
+      "All prime numbers are integers greater than 1.",
+      "17 is a prime number.",
+      "Therefore, 17 is an integer greater than 1."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, 17 is an integer greater than 1.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a student uses the Feynman technique, they can explain concepts simply. Maria can explain concepts simply. Therefore, Maria uses the Feynman technique.",
+    "question": "Does Maria use the Feynman technique?",
+    "reasoning_steps": [
+      "If a student uses the Feynman technique, they can explain concepts simply.",
+      "Maria can explain concepts simply.",
+      "However, simple explanation ability can come from natural communication skills, teaching experience, or other learning methods.",
+      "Being able to explain concepts simply doesn't necessarily mean using the Feynman technique."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Maria uses the Feynman technique.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All metals are good conductors of heat. Copper is a metal. Therefore, copper is a good conductor of heat.",
+    "question": "Is copper a good conductor of heat?",
+    "reasoning_steps": [
+      "All metals are good conductors of heat.",
+      "Copper is a metal.",
+      "Therefore, copper is a good conductor of heat."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, copper is a good conductor of heat.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a city has comprehensive bike lanes, cycling accidents decrease. Cycling accidents decreased. Therefore, the city has comprehensive bike lanes.",
+    "question": "Does the city have comprehensive bike lanes?",
+    "reasoning_steps": [
+      "If a city has comprehensive bike lanes, cycling accidents decrease.",
+      "Cycling accidents decreased.",
+      "However, cycling accidents could decrease due to fewer cyclists, better helmet usage, or lower speed limits rather than bike lanes.",
+      "Decreased cycling accidents don't necessarily prove comprehensive bike lanes exist."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the city has comprehensive bike lanes.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All Python packages can be installed using pip. NumPy is a Python package. Therefore, NumPy can be installed using pip.",
+    "question": "Can NumPy be installed using pip?",
+    "reasoning_steps": [
+      "All Python packages can be installed using pip.",
+      "NumPy is a Python package.",
+      "Therefore, NumPy can be installed using pip."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, NumPy can be installed using pip.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a person is a certified scuba diver, they have completed diving certification. Alex has completed diving certification. Therefore, Alex is a certified scuba diver.",
+    "question": "Is Alex a certified scuba diver?",
+    "reasoning_steps": [
+      "If a person is a certified scuba diver, they have completed diving certification.",
+      "Alex has completed diving certification.",
+      "However, completing certification is exactly what makes someone a certified diver in this context.",
+      "This reasoning is valid as completing certification is both necessary and sufficient for being certified."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Yes, Alex is a certified scuba diver.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All birds have hollow bones. Sparrows are birds. Therefore, sparrows have hollow bones.",
+    "question": "Do sparrows have hollow bones?",
+    "reasoning_steps": [
+      "All birds have hollow bones.",
+      "Sparrows are birds.",
+      "Therefore, sparrows have hollow bones."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, sparrows have hollow bones.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company uses agile methodology, they have sprint retrospectives. The company has sprint retrospectives. Therefore, they use agile methodology.",
+    "question": "Does the company use agile methodology?",
+    "reasoning_steps": [
+      "If a company uses agile methodology, they have sprint retrospectives.",
+      "The company has sprint retrospectives.",
+      "However, sprint retrospectives could be adopted by teams using hybrid methodologies or just this one practice from agile.",
+      "Having sprint retrospectives doesn't necessarily mean full agile methodology implementation."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company uses agile methodology.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All chemical reactions involve energy changes. Combustion is a chemical reaction. Therefore, combustion involves energy changes.",
+    "question": "Does combustion involve energy changes?",
+    "reasoning_steps": [
+      "All chemical reactions involve energy changes.",
+      "Combustion is a chemical reaction.",
+      "Therefore, combustion involves energy changes."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, combustion involves energy changes.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a student studies abroad, they gain cultural awareness. Lisa gained cultural awareness. Therefore, Lisa studied abroad.",
+    "question": "Did Lisa study abroad?",
+    "reasoning_steps": [
+      "If a student studies abroad, they gain cultural awareness.",
+      "Lisa gained cultural awareness.",
+      "However, cultural awareness can be gained through diverse friendships, travel, reading, or multicultural experiences at home.",
+      "Gaining cultural awareness doesn't necessarily mean studying abroad."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Lisa studied abroad.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All glaciers are composed of ice. The Greenland ice sheet contains glaciers. Therefore, the Greenland ice sheet contains ice.",
+    "question": "Does the Greenland ice sheet contain ice?",
+    "reasoning_steps": [
+      "All glaciers are composed of ice.",
+      "The Greenland ice sheet contains glaciers.",
+      "Therefore, the Greenland ice sheet contains ice."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, the Greenland ice sheet contains ice.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a person is a professional photographer, they own professional camera equipment. Sarah owns professional camera equipment. Therefore, Sarah is a professional photographer.",
+    "question": "Is Sarah a professional photographer?",
+    "reasoning_steps": [
+      "If a person is a professional photographer, they own professional camera equipment.",
+      "Sarah owns professional camera equipment.",
+      "However, many enthusiasts, hobbyists, and students own professional equipment without being professionals.",
+      "Owning professional equipment doesn't necessarily make someone a professional photographer."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Sarah is a professional photographer.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All websites using React are JavaScript applications. My portfolio uses React. Therefore, my portfolio is a JavaScript application.",
+    "question": "Is my portfolio a JavaScript application?",
+    "reasoning_steps": [
+      "All websites using React are JavaScript applications.",
+      "My portfolio uses React.",
+      "Therefore, my portfolio is a JavaScript application."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, my portfolio is a JavaScript application.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company has high employee satisfaction, turnover rates are low. Turnover rates are low. Therefore, the company has high employee satisfaction.",
+    "question": "Does the company have high employee satisfaction?",
+    "reasoning_steps": [
+      "If a company has high employee satisfaction, turnover rates are low.",
+      "Turnover rates are low.",
+      "However, low turnover could be due to economic conditions, lack of alternatives, or golden handcuffs rather than genuine satisfaction.",
+      "Low turnover rates don't necessarily prove high employee satisfaction."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company has high employee satisfaction.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All mammals produce milk for their young. Kangaroos are mammals. Therefore, kangaroos produce milk for their young.",
+    "question": "Do kangaroos produce milk for their young?",
+    "reasoning_steps": [
+      "All mammals produce milk for their young.",
+      "Kangaroos are mammals.",
+      "Therefore, kangaroos produce milk for their young."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, kangaroos produce milk for their young.",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "Programming languages and their primary developers",
+    "question": "Python : Guido van Rossum :: Java : ?",
+    "reasoning_steps": [
+      "Python was created by Guido van Rossum.",
+      "Java was created by James Gosling.",
+      "Therefore, Java corresponds to James Gosling in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "James Gosling",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Planets and their moons",
+    "question": "Earth : Moon :: Mars : ?",
+    "reasoning_steps": [
+      "The Moon is the natural satellite of Earth.",
+      "Phobos and Deimos are the natural satellites of Mars.",
+      "Mars has two moons, with Phobos being the larger and more well-known.",
+      "Therefore, Mars corresponds to Phobos in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Phobos",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Inventors and their inventions",
+    "question": "Telephone : Alexander Graham Bell :: Light Bulb : ?",
+    "reasoning_steps": [
+      "Alexander Graham Bell invented the telephone.",
+      "Thomas Edison invented the practical incandescent light bulb.",
+      "Therefore, Light Bulb corresponds to Thomas Edison in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Thomas Edison",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Sports and their playing surfaces",
+    "question": "Tennis : Court :: Ice Hockey : ?",
+    "reasoning_steps": [
+      "Tennis is played on a court.",
+      "Ice hockey is played on a rink.",
+      "Therefore, Ice Hockey corresponds to Rink in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Rink",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Musical instruments and their classifications",
+    "question": "Violin : String :: Trumpet : ?",
+    "reasoning_steps": [
+      "Violin is a string instrument.",
+      "Trumpet is a brass instrument.",
+      "Therefore, Trumpet corresponds to Brass in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Brass",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Companies and their founders",
+    "question": "Microsoft : Bill Gates :: Amazon : ?",
+    "reasoning_steps": [
+      "Microsoft was founded by Bill Gates.",
+      "Amazon was founded by Jeff Bezos.",
+      "Therefore, Amazon corresponds to Jeff Bezos in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Jeff Bezos",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Animals and their collective nouns",
+    "question": "Lions : Pride :: Whales : ?",
+    "reasoning_steps": [
+      "A group of lions is called a pride.",
+      "A group of whales is called a pod.",
+      "Therefore, Whales corresponds to Pod in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Pod",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Elements and their chemical symbols",
+    "question": "Gold : Au :: Silver : ?",
+    "reasoning_steps": [
+      "The chemical symbol for Gold is Au.",
+      "The chemical symbol for Silver is Ag.",
+      "Therefore, Silver corresponds to Ag in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Ag",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Books and their authors",
+    "question": "Harry Potter : J.K. Rowling :: The Hobbit : ?",
+    "reasoning_steps": [
+      "Harry Potter was written by J.K. Rowling.",
+      "The Hobbit was written by J.R.R. Tolkien.",
+      "Therefore, The Hobbit corresponds to J.R.R. Tolkien in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "J.R.R. Tolkien",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Countries and their currencies",
+    "question": "USA : Dollar :: Japan : ?",
+    "reasoning_steps": [
+      "The currency of USA is Dollar.",
+      "The currency of Japan is Yen.",
+      "Therefore, Japan corresponds to Yen in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yen",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Professions and their tools",
+    "question": "Chef : Knife :: Carpenter : ?",
+    "reasoning_steps": [
+      "A chef primarily uses a knife.",
+      "A carpenter primarily uses a saw.",
+      "Therefore, Carpenter corresponds to Saw in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Saw",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Sports and their trophies",
+    "question": "Tennis : Wimbledon Trophy :: Football : ?",
+    "reasoning_steps": [
+      "Wimbledon Trophy is associated with tennis.",
+      "World Cup Trophy is associated with football.",
+      "Therefore, Football corresponds to World Cup in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "World Cup",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Animals and their habitats",
+    "question": "Camel : Desert :: Penguin : ?",
+    "reasoning_steps": [
+      "Camels are typically found in deserts.",
+      "Penguins are typically found in Antarctica.",
+      "Therefore, Penguin corresponds to Antarctica in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Antarctica",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Scientists and their discoveries",
+    "question": "Gravity : Isaac Newton :: Radioactivity : ?",
+    "reasoning_steps": [
+      "Isaac Newton discovered the laws of gravity.",
+      "Marie Curie discovered radioactivity.",
+      "Therefore, Radioactivity corresponds to Marie Curie in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Marie Curie",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Vehicles and their propulsion methods",
+    "question": "Car : Internal Combustion :: Train : ?",
+    "reasoning_steps": [
+      "Cars typically use internal combustion engines.",
+      "Trains typically run on electric or diesel-electric systems.",
+      "Electric trains are common, so electric propulsion is appropriate.",
+      "Therefore, Train corresponds to Electric in this analogy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Electric",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Computer components and their functions",
+    "question": "CPU : Processing :: RAM : ?",
+    "reasoning_steps": [
+      "CPU handles processing in a computer.",
+      "RAM provides temporary memory storage.",
+      "Therefore, RAM corresponds to Memory in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Memory",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Flowers and their symbolic meanings",
+    "question": "Rose : Love :: Lily : ?",
+    "reasoning_steps": [
+      "Rose symbolizes love and romance.",
+      "Lily symbolizes purity and renewal.",
+      "Therefore, Lily corresponds to Purity in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Purity",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Languages and their countries of origin",
+    "question": "English : England :: Spanish : ?",
+    "reasoning_steps": [
+      "English originated in England.",
+      "Spanish originated in Spain.",
+      "Therefore, Spanish corresponds to Spain in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Spain",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Measurement units and their quantities",
+    "question": "Meter : Length :: Kilogram : ?",
+    "reasoning_steps": [
+      "Meter is a unit of length.",
+      "Kilogram is a unit of mass.",
+      "Therefore, Kilogram corresponds to Mass in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Mass",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Colors and their primary associations",
+    "question": "Red : Danger :: Green : ?",
+    "reasoning_steps": [
+      "Red is commonly associated with danger or stop.",
+      "Green is commonly associated with safety or go.",
+      "Therefore, Green corresponds to Safety in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Safety",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "If a person is a certified financial planner, they have passed the CFP exam. Mr. Thompson has passed the CFP exam. Therefore, Mr. Thompson is a certified financial planner.",
+    "question": "Is Mr. Thompson a certified financial planner?",
+    "reasoning_steps": [
+      "If a person is a certified financial planner, they have passed the CFP exam.",
+      "Mr. Thompson has passed the CFP exam.",
+      "However, certification also requires meeting experience requirements, adhering to ethical standards, and completing ongoing education.",
+      "Passing the exam alone doesn't guarantee current certification status."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Mr. Thompson is a certified financial planner.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All neural networks require training data. Convolutional neural networks are neural networks. Therefore, convolutional neural networks require training data.",
+    "question": "Do convolutional neural networks require training data?",
+    "reasoning_steps": [
+      "All neural networks require training data.",
+      "Convolutional neural networks are neural networks.",
+      "Therefore, convolutional neural networks require training data."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, convolutional neural networks require training data.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a city has excellent public schools, property values increase. Property values increased. Therefore, the city has excellent public schools.",
+    "question": "Does the city have excellent public schools?",
+    "reasoning_steps": [
+      "If a city has excellent public schools, property values increase.",
+      "Property values increased.",
+      "However, property values can increase due to economic growth, infrastructure development, or location desirability independent of school quality.",
+      "Rising property values don't necessarily prove excellent public schools."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the city has excellent public schools.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All mammals have three middle ear bones. Humans are mammals. Therefore, humans have three middle ear bones.",
+    "question": "Do humans have three middle ear bones?",
+    "reasoning_steps": [
+      "All mammals have three middle ear bones.",
+      "Humans are mammals.",
+      "Therefore, humans have three middle ear bones."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, humans have three middle ear bones.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company implements zero-trust security, all access requests are verified. All access requests are verified. Therefore, the company implements zero-trust security.",
+    "question": "Does the company implement zero-trust security?",
+    "reasoning_steps": [
+      "If a company implements zero-trust security, all access requests are verified.",
+      "All access requests are verified.",
+      "However, access verification can be part of traditional security models too; zero-trust requires continuous verification and least-privilege access.",
+      "Verifying access requests doesn't necessarily mean zero-trust implementation."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company implements zero-trust security.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All planets in the habitable zone could support liquid water. Kepler-452b is in the habitable zone. Therefore, Kepler-452b could support liquid water.",
+    "question": "Could Kepler-452b support liquid water?",
+    "reasoning_steps": [
+      "All planets in the habitable zone could support liquid water.",
+      "Kepler-452b is in the habitable zone.",
+      "Therefore, Kepler-452b could support liquid water."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Kepler-452b could support liquid water.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a student uses the Pomodoro technique, they take regular breaks. Maria takes regular breaks. Therefore, Maria uses the Pomodoro technique.",
+    "question": "Does Maria use the Pomodoro technique?",
+    "reasoning_steps": [
+      "If a student uses the Pomodoro technique, they take regular breaks.",
+      "Maria takes regular breaks.",
+      "However, taking regular breaks can be part of various study methods or personal habits.",
+      "Taking regular breaks doesn't necessarily mean using the Pomodoro technique specifically."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Maria uses the Pomodoro technique.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All cryptocurrencies use cryptographic principles. Bitcoin is a cryptocurrency. Therefore, Bitcoin uses cryptographic principles.",
+    "question": "Does Bitcoin use cryptographic principles?",
+    "reasoning_steps": [
+      "All cryptocurrencies use cryptographic principles.",
+      "Bitcoin is a cryptocurrency.",
+      "Therefore, Bitcoin uses cryptographic principles."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Bitcoin uses cryptographic principles.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a building is LEED certified, it meets green building standards. The building meets green building standards. Therefore, it is LEED certified.",
+    "question": "Is the building LEED certified?",
+    "reasoning_steps": [
+      "If a building is LEED certified, it meets green building standards.",
+      "The building meets green building standards.",
+      "However, there are multiple green building certification systems besides LEED.",
+      "Meeting green standards doesn't necessarily mean LEED certification specifically."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the building is LEED certified.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All birds have feathers for insulation. Penguins are birds. Therefore, penguins have feathers for insulation.",
+    "question": "Do penguins have feathers for insulation?",
+    "reasoning_steps": [
+      "All birds have feathers for insulation.",
+      "Penguins are birds.",
+      "Therefore, penguins have feathers for insulation."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, penguins have feathers for insulation.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a team uses test-driven development, they write tests before code. The team writes tests before code. Therefore, they use test-driven development.",
+    "question": "Does the team use test-driven development?",
+    "reasoning_steps": [
+      "If a team uses test-driven development, they write tests before code.",
+      "The team writes tests before code.",
+      "However, writing tests before code could be part of other methodologies or occasional practice rather than full TDD.",
+      "Writing tests first doesn't necessarily mean the team follows test-driven development completely."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the team uses test-driven development.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All mammals have specialized teeth for different functions. Lions are mammals. Therefore, lions have specialized teeth for different functions.",
+    "question": "Do lions have specialized teeth for different functions?",
+    "reasoning_steps": [
+      "All mammals have specialized teeth for different functions.",
+      "Lions are mammals.",
+      "Therefore, lions have specialized teeth for different functions."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, lions have specialized teeth for different functions.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a person is a professional athlete, they follow a strict training regimen. John follows a strict training regimen. Therefore, John is a professional athlete.",
+    "question": "Is John a professional athlete?",
+    "reasoning_steps": [
+      "If a person is a professional athlete, they follow a strict training regimen.",
+      "John follows a strict training regimen.",
+      "However, many amateur athletes, fitness enthusiasts, and military personnel follow strict training regimens.",
+      "Following a strict training regimen doesn't necessarily mean someone is a professional athlete."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude John is a professional athlete.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All databases support CRUD operations. PostgreSQL is a database. Therefore, PostgreSQL supports CRUD operations.",
+    "question": "Does PostgreSQL support CRUD operations?",
+    "reasoning_steps": [
+      "All databases support CRUD operations.",
+      "PostgreSQL is a database.",
+      "Therefore, PostgreSQL supports CRUD operations."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, PostgreSQL supports CRUD operations.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company has strong cybersecurity, it conducts regular penetration testing. The company conducts regular penetration testing. Therefore, it has strong cybersecurity.",
+    "question": "Does the company have strong cybersecurity?",
+    "reasoning_steps": [
+      "If a company has strong cybersecurity, it conducts regular penetration testing.",
+      "The company conducts regular penetration testing.",
+      "However, penetration testing is just one component of cybersecurity; strong security requires multiple layers of protection.",
+      "Conducting penetration testing doesn't guarantee overall strong cybersecurity."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company has strong cybersecurity.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All mammals have a four-chambered heart. Whales are mammals. Therefore, whales have a four-chambered heart.",
+    "question": "Do whales have a four-chambered heart?",
+    "reasoning_steps": [
+      "All mammals have a four-chambered heart.",
+      "Whales are mammals.",
+      "Therefore, whales have a four-chambered heart."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, whales have a four-chambered heart.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a student participates in class discussions, they understand the material better. Sarah understands the material better. Therefore, Sarah participates in class discussions.",
+    "question": "Does Sarah participate in class discussions?",
+    "reasoning_steps": [
+      "If a student participates in class discussions, they understand the material better.",
+      "Sarah understands the material better.",
+      "However, better understanding could come from reading, homework, or private study rather than class participation.",
+      "Understanding material better doesn't necessarily mean participating in class discussions."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Sarah participates in class discussions.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All programming languages have control structures. Java is a programming language. Therefore, Java has control structures.",
+    "question": "Does Java have control structures?",
+    "reasoning_steps": [
+      "All programming languages have control structures.",
+      "Java is a programming language.",
+      "Therefore, Java has control structures."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Java has control structures.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a city has efficient public transportation, rush hour traffic decreases. Rush hour traffic decreased. Therefore, the city has efficient public transportation.",
+    "question": "Does the city have efficient public transportation?",
+    "reasoning_steps": [
+      "If a city has efficient public transportation, rush hour traffic decreases.",
+      "Rush hour traffic decreased.",
+      "However, traffic reduction could be due to remote work policies, economic factors, or improved road infrastructure.",
+      "Decreased rush hour traffic doesn't necessarily prove efficient public transportation."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the city has efficient public transportation.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All mammals have hair at some stage of development. Dolphins are mammals. Therefore, dolphins have hair at some stage of development.",
+    "question": "Do dolphins have hair at some stage of development?",
+    "reasoning_steps": [
+      "All mammals have hair at some stage of development.",
+      "Dolphins are mammals.",
+      "Therefore, dolphins have hair at some stage of development."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, dolphins have hair at some stage of development.",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "Human body parts and their functions",
+    "question": "Heart : Circulation :: Lungs : ?",
+    "reasoning_steps": [
+      "The heart is responsible for blood circulation.",
+      "The lungs are responsible for respiration.",
+      "Therefore, Lungs corresponds to Respiration in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Respiration",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Famous buildings and their locations",
+    "question": "Eiffel Tower : Paris :: Colosseum : ?",
+    "reasoning_steps": [
+      "The Eiffel Tower is located in Paris, France.",
+      "The Colosseum is located in Rome, Italy.",
+      "Therefore, Colosseum corresponds to Rome in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Rome",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Computer software and their developers",
+    "question": "Windows : Microsoft :: macOS : ?",
+    "reasoning_steps": [
+      "Windows operating system is developed by Microsoft.",
+      "macOS operating system is developed by Apple.",
+      "Therefore, macOS corresponds to Apple in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Apple",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Animals and their sounds",
+    "question": "Cat : Meow :: Dog : ?",
+    "reasoning_steps": [
+      "A cat makes a meow sound.",
+      "A dog makes a bark sound.",
+      "Therefore, Dog corresponds to Bark in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Bark",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Fruits and their colors when ripe",
+    "question": "Apple : Red :: Banana : ?",
+    "reasoning_steps": [
+      "A ripe apple is typically red.",
+      "A ripe banana is typically yellow.",
+      "Therefore, Banana corresponds to Yellow in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yellow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Professions and their workplaces",
+    "question": "Doctor : Hospital :: Teacher : ?",
+    "reasoning_steps": [
+      "A doctor typically works in a hospital.",
+      "A teacher typically works in a school.",
+      "Therefore, Teacher corresponds to School in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "School",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Sports and their equipment",
+    "question": "Tennis : Racket :: Soccer : ?",
+    "reasoning_steps": [
+      "In tennis, players use a racket.",
+      "In soccer, players use a ball.",
+      "Therefore, Soccer corresponds to Ball in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Ball",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Countries and their national animals",
+    "question": "USA : Bald Eagle :: India : ?",
+    "reasoning_steps": [
+      "The national animal of USA is the Bald Eagle.",
+      "The national animal of India is the Tiger.",
+      "Therefore, India corresponds to Tiger in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Tiger",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Musical instruments and how they are played",
+    "question": "Piano : Keys :: Guitar : ?",
+    "reasoning_steps": [
+      "A piano is played by pressing keys.",
+      "A guitar is played by strumming strings.",
+      "Therefore, Guitar corresponds to Strings in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Strings",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Seasons and their characteristics",
+    "question": "Winter : Cold :: Summer : ?",
+    "reasoning_steps": [
+      "Winter is characterized by cold weather.",
+      "Summer is characterized by hot weather.",
+      "Therefore, Summer corresponds to Hot in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Hot",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Vehicles and their typical passengers",
+    "question": "Bus : Passengers :: Ambulance : ?",
+    "reasoning_steps": [
+      "A bus typically carries passengers.",
+      "An ambulance typically carries patients.",
+      "Therefore, Ambulance corresponds to Patients in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Patients",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Food items and their main ingredients",
+    "question": "Bread : Flour :: Cheese : ?",
+    "reasoning_steps": [
+      "Bread is primarily made from flour.",
+      "Cheese is primarily made from milk.",
+      "Therefore, Cheese corresponds to Milk in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Milk",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Electronic devices and their power sources",
+    "question": "Laptop : Battery :: Desktop : ?",
+    "reasoning_steps": [
+      "A laptop typically uses a battery for power.",
+      "A desktop computer typically uses direct electricity.",
+      "Therefore, Desktop corresponds to Electricity in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Electricity",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Clothing items and their body parts",
+    "question": "Gloves : Hands :: Socks : ?",
+    "reasoning_steps": [
+      "Gloves are worn on hands.",
+      "Socks are worn on feet.",
+      "Therefore, Socks corresponds to Feet in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Feet",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Natural phenomena and their causes",
+    "question": "Earthquake : Tectonic Plates :: Rainbow : ?",
+    "reasoning_steps": [
+      "Earthquakes are caused by movement of tectonic plates.",
+      "Rainbows are caused by refraction of light through water droplets.",
+      "Therefore, Rainbow corresponds to Light Refraction in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Light Refraction",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Academic subjects and their focus areas",
+    "question": "History : Past :: Geography : ?",
+    "reasoning_steps": [
+      "History studies the past events.",
+      "Geography studies the Earth's features and lands.",
+      "Therefore, Geography corresponds to Earth in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Earth",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Art forms and their primary tools",
+    "question": "Painting : Brush :: Sculpture : ?",
+    "reasoning_steps": [
+      "Painting primarily uses a brush.",
+      "Sculpture primarily uses chisel and other carving tools.",
+      "Therefore, Sculpture corresponds to Chisel in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Chisel",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Weather conditions and their effects",
+    "question": "Rain : Wet :: Wind : ?",
+    "reasoning_steps": [
+      "Rain makes things wet.",
+      "Wind makes things move or blow.",
+      "Therefore, Wind corresponds to Blow in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Blow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Time measurements and their units",
+    "question": "Length : Meter :: Time : ?",
+    "reasoning_steps": [
+      "Length is measured in meters.",
+      "Time is measured in seconds.",
+      "Therefore, Time corresponds to Second in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Second",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Communication methods and their mediums",
+    "question": "Letter : Paper :: Email : ?",
+    "reasoning_steps": [
+      "A letter is communicated through paper.",
+      "An email is communicated through internet.",
+      "Therefore, Email corresponds to Internet in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Internet",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "Whenever a major software update is released, users report bugs. Users are reporting bugs. Therefore, a major software update was released.",
+    "question": "Was a major software update released?",
+    "reasoning_steps": [
+      "Whenever a major software update is released, users report bugs.",
+      "Users are reporting bugs.",
+      "However, users can report bugs for many reasons including hardware issues, user error, or problems with minor updates.",
+      "Bug reports alone do not confirm a major update was released."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude a major software update was released.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Every element in the periodic table has a unique atomic number. Carbon is an element in the periodic table. Therefore, carbon has a unique atomic number.",
+    "question": "Does carbon have a unique atomic number?",
+    "reasoning_steps": [
+      "Every element in the periodic table has a unique atomic number.",
+      "Carbon is an element in the periodic table.",
+      "Therefore, carbon has a unique atomic number."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, carbon has a unique atomic number.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Only employees with security clearance can access the server room. Mr. Johnson accessed the server room. Therefore, Mr. Johnson has security clearance.",
+    "question": "Does Mr. Johnson have security clearance?",
+    "reasoning_steps": [
+      "Only employees with security clearance can access the server room.",
+      "Mr. Johnson accessed the server room.",
+      "However, access could have been gained through tailgating, stolen credentials, or system error.",
+      "Accessing the server room doesn't necessarily prove legitimate security clearance."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Mr. Johnson has security clearance.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Every valid email address contains an @ symbol. This string contains an @ symbol. Therefore, this string is a valid email address.",
+    "question": "Is this string a valid email address?",
+    "reasoning_steps": [
+      "Every valid email address contains an @ symbol.",
+      "This string contains an @ symbol.",
+      "However, many strings with @ symbols are not valid email addresses (e.g., 'user@' or '@domain' or random strings).",
+      "Containing an @ symbol is necessary but not sufficient for a valid email address."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude this string is a valid email address.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All squares are rectangles with equal sides. This shape is a square. Therefore, this shape is a rectangle with equal sides.",
+    "question": "Is this shape a rectangle with equal sides?",
+    "reasoning_steps": [
+      "All squares are rectangles with equal sides.",
+      "This shape is a square.",
+      "Therefore, this shape is a rectangle with equal sides."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, this shape is a rectangle with equal sides.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Whenever the stock market crashes, investors lose money. Investors are losing money. Therefore, the stock market is crashing.",
+    "question": "Is the stock market crashing?",
+    "reasoning_steps": [
+      "Whenever the stock market crashes, investors lose money.",
+      "Investors are losing money.",
+      "However, investors can lose money for many reasons including individual stock performance, sector downturns, or poor investment choices.",
+      "Investors losing money doesn't necessarily mean the entire stock market is crashing."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the stock market is crashing.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Every valid US zip code consists of five digits. This number has five digits. Therefore, this number is a valid US zip code.",
+    "question": "Is this number a valid US zip code?",
+    "reasoning_steps": [
+      "Every valid US zip code consists of five digits.",
+      "This number has five digits.",
+      "However, many five-digit numbers are not valid zip codes (e.g., 00000, 99999, or numbers not assigned to locations).",
+      "Having five digits is necessary but not sufficient for a valid zip code."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude this number is a valid US zip code.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All JavaScript arrays have a length property. This variable is a JavaScript array. Therefore, this variable has a length property.",
+    "question": "Does this variable have a length property?",
+    "reasoning_steps": [
+      "All JavaScript arrays have a length property.",
+      "This variable is a JavaScript array.",
+      "Therefore, this variable has a length property."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, this variable has a length property.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Only customers with reservations get the best tables. The Smiths got the best table. Therefore, the Smiths had a reservation.",
+    "question": "Did the Smiths have a reservation?",
+    "reasoning_steps": [
+      "Only customers with reservations get the best tables.",
+      "The Smiths got the best table.",
+      "However, exceptions could be made for VIPs, during slow hours, or due to staff error.",
+      "Getting the best table doesn't necessarily prove they had a reservation."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the Smiths had a reservation.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Every HTML document has a <html> tag. This file is an HTML document. Therefore, this file has a <html> tag.",
+    "question": "Does this file have a <html> tag?",
+    "reasoning_steps": [
+      "Every HTML document has a <html> tag.",
+      "This file is an HTML document.",
+      "Therefore, this file has a <html> tag."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, this file has a <html> tag.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Whenever a company announces layoffs, its stock price drops. The company's stock price dropped. Therefore, the company announced layoffs.",
+    "question": "Did the company announce layoffs?",
+    "reasoning_steps": [
+      "Whenever a company announces layoffs, its stock price drops.",
+      "The company's stock price dropped.",
+      "However, stock prices can drop for many reasons including poor earnings, market conditions, or industry trends.",
+      "A stock price drop doesn't necessarily mean layoffs were announced."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company announced layoffs.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All Python dictionaries have key-value pairs. This object is a Python dictionary. Therefore, this object has key-value pairs.",
+    "question": "Does this object have key-value pairs?",
+    "reasoning_steps": [
+      "All Python dictionaries have key-value pairs.",
+      "This object is a Python dictionary.",
+      "Therefore, this object has key-value pairs."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, this object has key-value pairs.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Only students with perfect attendance qualify for the scholarship. Maria qualified for the scholarship. Therefore, Maria had perfect attendance.",
+    "question": "Did Maria have perfect attendance?",
+    "reasoning_steps": [
+      "Only students with perfect attendance qualify for the scholarship.",
+      "Maria qualified for the scholarship.",
+      "However, there might be multiple scholarships or exceptions made for special circumstances.",
+      "Qualifying for a scholarship doesn't necessarily prove perfect attendance."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Maria had perfect attendance.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Every valid credit card number passes the Luhn check. This number passes the Luhn check. Therefore, this number is a valid credit card number.",
+    "question": "Is this number a valid credit card number?",
+    "reasoning_steps": [
+      "Every valid credit card number passes the Luhn check.",
+      "This number passes the Luhn check.",
+      "However, many numbers that pass the Luhn check are not actual credit card numbers (test numbers, random valid patterns).",
+      "Passing the Luhn check is necessary but not sufficient for a valid credit card number."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude this number is a valid credit card number.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All SQL databases support the SELECT statement. MySQL is an SQL database. Therefore, MySQL supports the SELECT statement.",
+    "question": "Does MySQL support the SELECT statement?",
+    "reasoning_steps": [
+      "All SQL databases support the SELECT statement.",
+      "MySQL is an SQL database.",
+      "Therefore, MySQL supports the SELECT statement."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, MySQL supports the SELECT statement.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Whenever the main server goes down, the backup system activates. The backup system activated. Therefore, the main server went down.",
+    "question": "Did the main server go down?",
+    "reasoning_steps": [
+      "Whenever the main server goes down, the backup system activates.",
+      "The backup system activated.",
+      "However, the backup system could activate due to manual testing, false alarms, or maintenance procedures.",
+      "Backup system activation doesn't necessarily mean the main server went down."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the main server went down.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All JSON objects are surrounded by curly braces. This data structure is a JSON object. Therefore, this data structure is surrounded by curly braces.",
+    "question": "Is this data structure surrounded by curly braces?",
+    "reasoning_steps": [
+      "All JSON objects are surrounded by curly braces.",
+      "This data structure is a JSON object.",
+      "Therefore, this data structure is surrounded by curly braces."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, this data structure is surrounded by curly braces.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Only administrators can delete user accounts. Someone deleted a user account. Therefore, that person is an administrator.",
+    "question": "Is that person an administrator?",
+    "reasoning_steps": [
+      "Only administrators can delete user accounts.",
+      "Someone deleted a user account.",
+      "However, the deletion could have occurred due to system bug, hacked credentials, or inherited permissions.",
+      "A user account deletion doesn't necessarily prove the person was a legitimate administrator."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude that person is an administrator.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Every valid URL begins with a protocol. This string begins with a protocol. Therefore, this string is a valid URL.",
+    "question": "Is this string a valid URL?",
+    "reasoning_steps": [
+      "Every valid URL begins with a protocol.",
+      "This string begins with a protocol.",
+      "However, many strings beginning with protocols are not valid URLs (e.g., 'http://', 'ftp://invalid', malformed strings).",
+      "Beginning with a protocol is necessary but not sufficient for a valid URL."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude this string is a valid URL.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All CSS rules contain a selector and declaration block. This code is a CSS rule. Therefore, this code contains a selector and declaration block.",
+    "question": "Does this code contain a selector and declaration block?",
+    "reasoning_steps": [
+      "All CSS rules contain a selector and declaration block.",
+      "This code is a CSS rule.",
+      "Therefore, this code contains a selector and declaration block."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, this code contains a selector and declaration block.",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "Famous leaders and their countries",
+    "question": "Nelson Mandela : South Africa :: Mahatma Gandhi : ?",
+    "reasoning_steps": [
+      "Nelson Mandela was a famous leader of South Africa.",
+      "Mahatma Gandhi was a famous leader of India.",
+      "Therefore, Mahatma Gandhi corresponds to India in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "India",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Chemical elements and their states at room temperature",
+    "question": "Mercury : Liquid :: Iron : ?",
+    "reasoning_steps": [
+      "Mercury is liquid at room temperature.",
+      "Iron is solid at room temperature.",
+      "Therefore, Iron corresponds to Solid in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Solid",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Computer terms and their meanings",
+    "question": "RAM : Temporary Storage :: ROM : ?",
+    "reasoning_steps": [
+      "RAM provides temporary storage that clears when power is off.",
+      "ROM provides permanent storage that retains data without power.",
+      "Therefore, ROM corresponds to Permanent Storage in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Permanent Storage",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Musical terms and their definitions",
+    "question": "Piano : Soft :: Forte : ?",
+    "reasoning_steps": [
+      "Piano in music means to play softly.",
+      "Forte in music means to play loudly.",
+      "Therefore, Forte corresponds to Loud in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Loud",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Geometric shapes and their properties",
+    "question": "Triangle : 3 Sides :: Pentagon : ?",
+    "reasoning_steps": [
+      "A triangle has 3 sides.",
+      "A pentagon has 5 sides.",
+      "Therefore, Pentagon corresponds to 5 Sides in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "5 Sides",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Literary devices and their examples",
+    "question": "Simile : As brave as a lion :: Metaphor : ?",
+    "reasoning_steps": [
+      "\"As brave as a lion\" is an example of simile.",
+      "\"He is a lion in battle\" is an example of metaphor.",
+      "Therefore, Metaphor corresponds to \"He is a lion in battle\" in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "He is a lion in battle",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Mathematical operations and their symbols",
+    "question": "Addition : Plus :: Multiplication : ?",
+    "reasoning_steps": [
+      "Addition is represented by the plus symbol (+).",
+      "Multiplication is represented by the times symbol (×).",
+      "Therefore, Multiplication corresponds to Times in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Times",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Animals and their movement methods",
+    "question": "Fish : Swim :: Bird : ?",
+    "reasoning_steps": [
+      "Fish move by swimming.",
+      "Birds move by flying.",
+      "Therefore, Bird corresponds to Fly in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Fly",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Programming concepts and their purposes",
+    "question": "Variable : Store Data :: Function : ?",
+    "reasoning_steps": [
+      "A variable is used to store data in programming.",
+      "A function is used to perform tasks or operations.",
+      "Therefore, Function corresponds to Perform Tasks in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Perform Tasks",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Medical terms and their definitions",
+    "question": "Cardiology : Heart :: Neurology : ?",
+    "reasoning_steps": [
+      "Cardiology is the study of the heart.",
+      "Neurology is the study of the nervous system.",
+      "Therefore, Neurology corresponds to Nervous System in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Nervous System",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Cooking methods and their descriptions",
+    "question": "Boiling : 100°C Water :: Frying : ?",
+    "reasoning_steps": [
+      "Boiling involves cooking in water at 100°C.",
+      "Frying involves cooking in hot oil.",
+      "Therefore, Frying corresponds to Hot Oil in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Hot Oil",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Astronomical bodies and their characteristics",
+    "question": "Sun : Star :: Moon : ?",
+    "reasoning_steps": [
+      "The Sun is a star.",
+      "The Moon is a natural satellite.",
+      "Therefore, Moon corresponds to Satellite in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Satellite",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Economic terms and their meanings",
+    "question": "Inflation : Rising Prices :: Deflation : ?",
+    "reasoning_steps": [
+      "Inflation means rising prices in an economy.",
+      "Deflation means falling prices in an economy.",
+      "Therefore, Deflation corresponds to Falling Prices in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Falling Prices",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Art movements and their time periods",
+    "question": "Renaissance : 14th-17th Century :: Impressionism : ?",
+    "reasoning_steps": [
+      "Renaissance art flourished in the 14th-17th century.",
+      "Impressionism art flourished in the 19th century.",
+      "Therefore, Impressionism corresponds to 19th Century in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "19th Century",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Psychological concepts and their definitions",
+    "question": "Phobia : Extreme Fear :: Mania : ?",
+    "reasoning_steps": [
+      "Phobia means extreme fear of something.",
+      "Mania means extreme excitement or enthusiasm.",
+      "Therefore, Mania corresponds to Extreme Excitement in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Extreme Excitement",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Legal terms and their meanings",
+    "question": "Plaintiff : Accuser :: Defendant : ?",
+    "reasoning_steps": [
+      "A plaintiff is the person who brings a case in court (accuser).",
+      "A defendant is the person being accused in court.",
+      "Therefore, Defendant corresponds to Accused in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Accused",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Botanical terms and their definitions",
+    "question": "Photosynthesis : Sunlight :: Respiration : ?",
+    "reasoning_steps": [
+      "Photosynthesis uses sunlight to produce energy.",
+      "Respiration uses oxygen to produce energy.",
+      "Therefore, Respiration corresponds to Oxygen in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Oxygen",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Linguistic terms and their definitions",
+    "question": "Noun : Person, Place, Thing :: Verb : ?",
+    "reasoning_steps": [
+      "A noun represents a person, place, or thing.",
+      "A verb represents an action or state.",
+      "Therefore, Verb corresponds to Action in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Action",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Historical events and their years",
+    "question": "World War I : 1914-1918 :: World War II : ?",
+    "reasoning_steps": [
+      "World War I occurred from 1914 to 1918.",
+      "World War II occurred from 1939 to 1945.",
+      "Therefore, World War II corresponds to 1939-1945 in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "1939-1945",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Physical properties and their measurements",
+    "question": "Temperature : Thermometer :: Pressure : ?",
+    "reasoning_steps": [
+      "Temperature is measured with a thermometer.",
+      "Pressure is measured with a barometer.",
+      "Therefore, Pressure corresponds to Barometer in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Barometer",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "Any student who scores above 90% receives an A grade. Michael received an A grade. Therefore, Michael scored above 90%.",
+    "question": "Did Michael score above 90%?",
+    "reasoning_steps": [
+      "Any student who scores above 90% receives an A grade.",
+      "Michael received an A grade.",
+      "However, teachers might award A grades for exceptional class participation, improvement, or other factors beyond just test scores.",
+      "Receiving an A grade does not guarantee a score above 90% if grading includes subjective components."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Michael scored above 90%.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Every web browser can render HTML. Chrome is a web browser. Therefore, Chrome can render HTML.",
+    "question": "Can Chrome render HTML?",
+    "reasoning_steps": [
+      "Every web browser can render HTML.",
+      "Chrome is a web browser.",
+      "Therefore, Chrome can render HTML."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Chrome can render HTML.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Whenever a hurricane approaches, residents are advised to evacuate. Residents are being advised to evacuate. Therefore, a hurricane is approaching.",
+    "question": "Is a hurricane approaching?",
+    "reasoning_steps": [
+      "Whenever a hurricane approaches, residents are advised to evacuate.",
+      "Residents are being advised to evacuate.",
+      "However, evacuation advisories can be issued for other reasons like floods, wildfires, or chemical spills.",
+      "Evacuation advisories alone do not confirm a hurricane is approaching."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude a hurricane is approaching.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All mammals are warm-blooded animals. Bats are mammals. Therefore, bats are warm-blooded animals.",
+    "question": "Are bats warm-blooded animals?",
+    "reasoning_steps": [
+      "All mammals are warm-blooded animals.",
+      "Bats are mammals.",
+      "Therefore, bats are warm-blooded animals."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, bats are warm-blooded animals.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Any vehicle that exceeds the speed limit gets a traffic ticket. Mr. Johnson got a traffic ticket. Therefore, Mr. Johnson exceeded the speed limit.",
+    "question": "Did Mr. Johnson exceed the speed limit?",
+    "reasoning_steps": [
+      "Any vehicle that exceeds the speed limit gets a traffic ticket.",
+      "Mr. Johnson got a traffic ticket.",
+      "However, traffic tickets can be issued for other violations like running red lights, illegal parking, or expired registration.",
+      "Receiving a traffic ticket does not necessarily mean speeding occurred."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Mr. Johnson exceeded the speed limit.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Every programming language that supports object-oriented programming has classes. Java supports object-oriented programming. Therefore, Java has classes.",
+    "question": "Does Java have classes?",
+    "reasoning_steps": [
+      "Every programming language that supports object-oriented programming has classes.",
+      "Java supports object-oriented programming.",
+      "Therefore, Java has classes."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Java has classes.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Whenever the power grid fails, emergency generators activate. The emergency generators activated. Therefore, the power grid failed.",
+    "question": "Did the power grid fail?",
+    "reasoning_steps": [
+      "Whenever the power grid fails, emergency generators activate.",
+      "The emergency generators activated.",
+      "However, generators might activate during scheduled tests, maintenance, or local circuit failures rather than full grid failure.",
+      "Generator activation alone does not confirm a power grid failure."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the power grid failed.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All birds of prey have excellent eyesight. Eagles are birds of prey. Therefore, eagles have excellent eyesight.",
+    "question": "Do eagles have excellent eyesight?",
+    "reasoning_steps": [
+      "All birds of prey have excellent eyesight.",
+      "Eagles are birds of prey.",
+      "Therefore, eagles have excellent eyesight."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, eagles have excellent eyesight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Any employee who works overtime receives bonus pay. Sarah received bonus pay. Therefore, Sarah worked overtime.",
+    "question": "Did Sarah work overtime?",
+    "reasoning_steps": [
+      "Any employee who works overtime receives bonus pay.",
+      "Sarah received bonus pay.",
+      "However, bonus pay can be awarded for performance, special projects, or year-end incentives unrelated to overtime.",
+      "Receiving bonus pay does not necessarily mean overtime was worked."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Sarah worked overtime.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Every computer that has a virus shows slow performance. This computer shows slow performance. Therefore, this computer has a virus.",
+    "question": "Does this computer have a virus?",
+    "reasoning_steps": [
+      "Every computer that has a virus shows slow performance.",
+      "This computer shows slow performance.",
+      "However, slow performance can be caused by many factors like insufficient RAM, too many running programs, or hardware issues.",
+      "Slow performance alone does not confirm a virus infection."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude this computer has a virus.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All electric cars require charging stations. Tesla vehicles are electric cars. Therefore, Tesla vehicles require charging stations.",
+    "question": "Do Tesla vehicles require charging stations?",
+    "reasoning_steps": [
+      "All electric cars require charging stations.",
+      "Tesla vehicles are electric cars.",
+      "Therefore, Tesla vehicles require charging stations."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Tesla vehicles require charging stations.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Whenever a company misses its earnings forecast, its stock price falls. The company's stock price fell. Therefore, the company missed its earnings forecast.",
+    "question": "Did the company miss its earnings forecast?",
+    "reasoning_steps": [
+      "Whenever a company misses its earnings forecast, its stock price falls.",
+      "The company's stock price fell.",
+      "However, stock prices can fall for many reasons including market conditions, competitor news, or geopolitical events.",
+      "A falling stock price does not necessarily mean missed earnings forecasts."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company missed its earnings forecast.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All marine mammals can hold their breath for extended periods. Seals are marine mammals. Therefore, seals can hold their breath for extended periods.",
+    "question": "Can seals hold their breath for extended periods?",
+    "reasoning_steps": [
+      "All marine mammals can hold their breath for extended periods.",
+      "Seals are marine mammals.",
+      "Therefore, seals can hold their breath for extended periods."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, seals can hold their breath for extended periods.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Any student who plagiarizes receives disciplinary action. Mark received disciplinary action. Therefore, Mark plagiarized.",
+    "question": "Did Mark plagiarize?",
+    "reasoning_steps": [
+      "Any student who plagiarizes receives disciplinary action.",
+      "Mark received disciplinary action.",
+      "However, disciplinary action can be given for other offenses like cheating on exams, behavioral issues, or attendance problems.",
+      "Receiving disciplinary action does not necessarily mean plagiarism occurred."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Mark plagiarized.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Every mobile phone with GPS can provide navigation. This phone has GPS. Therefore, this phone can provide navigation.",
+    "question": "Can this phone provide navigation?",
+    "reasoning_steps": [
+      "Every mobile phone with GPS can provide navigation.",
+      "This phone has GPS.",
+      "Therefore, this phone can provide navigation."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, this phone can provide navigation.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Whenever the temperature drops below freezing, pipes risk bursting. The pipes burst. Therefore, the temperature dropped below freezing.",
+    "question": "Did the temperature drop below freezing?",
+    "reasoning_steps": [
+      "Whenever the temperature drops below freezing, pipes risk bursting.",
+      "The pipes burst.",
+      "However, pipes can burst due to age, water pressure issues, physical damage, or corrosion.",
+      "Burst pipes alone do not confirm temperatures dropped below freezing."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the temperature dropped below freezing.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All reptiles are ectothermic. Snakes are reptiles. Therefore, snakes are ectothermic.",
+    "question": "Are snakes ectothermic?",
+    "reasoning_steps": [
+      "All reptiles are ectothermic.",
+      "Snakes are reptiles.",
+      "Therefore, snakes are ectothermic."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, snakes are ectothermic.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Any flight that encounters severe turbulence gets diverted. Flight 237 got diverted. Therefore, Flight 237 encountered severe turbulence.",
+    "question": "Did Flight 237 encounter severe turbulence?",
+    "reasoning_steps": [
+      "Any flight that encounters severe turbulence gets diverted.",
+      "Flight 237 got diverted.",
+      "However, flights can be diverted for medical emergencies, mechanical issues, weather at destination, or security concerns.",
+      "Diversion alone does not confirm severe turbulence was encountered."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Flight 237 encountered severe turbulence.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Every digital camera has an image sensor. This device is a digital camera. Therefore, this device has an image sensor.",
+    "question": "Does this device have an image sensor?",
+    "reasoning_steps": [
+      "Every digital camera has an image sensor.",
+      "This device is a digital camera.",
+      "Therefore, this device has an image sensor."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, this device has an image sensor.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Whenever a website experiences high traffic, it becomes slow to load. The website is slow to load. Therefore, it is experiencing high traffic.",
+    "question": "Is the website experiencing high traffic?",
+    "reasoning_steps": [
+      "Whenever a website experiences high traffic, it becomes slow to load.",
+      "The website is slow to load.",
+      "However, slow loading can be caused by server issues, poor optimization, network problems, or database queries.",
+      "Slow loading alone does not confirm high traffic."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the website is experiencing high traffic.",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "Famous scientists and their fields",
+    "question": "Marie Curie : Radioactivity :: Charles Darwin : ?",
+    "reasoning_steps": [
+      "Marie Curie is famous for her work on radioactivity.",
+      "Charles Darwin is famous for his theory of evolution.",
+      "Therefore, Charles Darwin corresponds to Evolution in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Evolution",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Olympic sports and their equipment",
+    "question": "Archery : Bow :: Fencing : ?",
+    "reasoning_steps": [
+      "In archery, the primary equipment is a bow.",
+      "In fencing, the primary equipment is a sword.",
+      "Therefore, Fencing corresponds to Sword in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Sword",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Computer file formats and their uses",
+    "question": "JPEG : Images :: MP3 : ?",
+    "reasoning_steps": [
+      "JPEG is a file format used for images.",
+      "MP3 is a file format used for audio.",
+      "Therefore, MP3 corresponds to Audio in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Audio",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Mythological figures and their domains",
+    "question": "Poseidon : Sea :: Hades : ?",
+    "reasoning_steps": [
+      "Poseidon is the Greek god of the sea.",
+      "Hades is the Greek god of the underworld.",
+      "Therefore, Hades corresponds to Underworld in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Underworld",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Mathematical constants and their values",
+    "question": "π (Pi) : 3.14159 :: e : ?",
+    "reasoning_steps": [
+      "π (Pi) is approximately 3.14159.",
+      "e (Euler's number) is approximately 2.71828.",
+      "Therefore, e corresponds to 2.71828 in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "2.71828",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Weather phenomena and their formations",
+    "question": "Tornado : Rotating Air :: Hurricane : ?",
+    "reasoning_steps": [
+      "A tornado forms from rotating air columns.",
+      "A hurricane forms from tropical cyclones over warm ocean water.",
+      "Therefore, Hurricane corresponds to Tropical Cyclone in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Tropical Cyclone",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Literary genres and their characteristics",
+    "question": "Mystery : Crime Solving :: Fantasy : ?",
+    "reasoning_steps": [
+      "Mystery genre typically involves crime solving.",
+      "Fantasy genre typically involves magical elements.",
+      "Therefore, Fantasy corresponds to Magical Elements in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Magical Elements",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Chemical processes and their requirements",
+    "question": "Combustion : Oxygen :: Photosynthesis : ?",
+    "reasoning_steps": [
+      "Combustion requires oxygen to occur.",
+      "Photosynthesis requires sunlight to occur.",
+      "Therefore, Photosynthesis corresponds to Sunlight in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Sunlight",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Musical periods and their composers",
+    "question": "Baroque : Bach :: Classical : ?",
+    "reasoning_steps": [
+      "Johann Sebastian Bach was a prominent Baroque composer.",
+      "Wolfgang Amadeus Mozart was a prominent Classical composer.",
+      "Therefore, Classical corresponds to Mozart in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Mozart",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Computer networks and their ranges",
+    "question": "LAN : Local Area :: WAN : ?",
+    "reasoning_steps": [
+      "LAN stands for Local Area Network.",
+      "WAN stands for Wide Area Network.",
+      "Therefore, WAN corresponds to Wide Area in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Wide Area",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Geological formations and their compositions",
+    "question": "Granite : Igneous :: Marble : ?",
+    "reasoning_steps": [
+      "Granite is an igneous rock.",
+      "Marble is a metamorphic rock.",
+      "Therefore, Marble corresponds to Metamorphic in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Metamorphic",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Medical procedures and their purposes",
+    "question": "Vaccination : Disease Prevention :: Surgery : ?",
+    "reasoning_steps": [
+      "Vaccination is for disease prevention.",
+      "Surgery is for treatment or repair of conditions.",
+      "Therefore, Surgery corresponds to Treatment in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Treatment",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Economic systems and their characteristics",
+    "question": "Capitalism : Private Ownership :: Socialism : ?",
+    "reasoning_steps": [
+      "Capitalism features private ownership of means of production.",
+      "Socialism features public or collective ownership.",
+      "Therefore, Socialism corresponds to Public Ownership in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Public Ownership",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Astronomical distances and their units",
+    "question": "Kilometer : Earth Distances :: Light-year : ?",
+    "reasoning_steps": [
+      "Kilometer is used for measuring distances on Earth.",
+      "Light-year is used for measuring interstellar distances.",
+      "Therefore, Light-year corresponds to Interstellar Distances in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Interstellar Distances",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Programming languages and their paradigms",
+    "question": "Java : Object-Oriented :: Haskell : ?",
+    "reasoning_steps": [
+      "Java is primarily an object-oriented programming language.",
+      "Haskell is primarily a functional programming language.",
+      "Therefore, Haskell corresponds to Functional in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Functional",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Art techniques and their mediums",
+    "question": "Oil Painting : Canvas :: Mosaic : ?",
+    "reasoning_steps": [
+      "Oil painting is typically done on canvas.",
+      "Mosaic is typically made with tiles or glass.",
+      "Therefore, Mosaic corresponds to Tiles in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Tiles",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Biological classifications and their examples",
+    "question": "Mammal : Human :: Reptile : ?",
+    "reasoning_steps": [
+      "Human is an example of a mammal.",
+      "Snake is an example of a reptile.",
+      "Therefore, Reptile corresponds to Snake in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Snake",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Political systems and their structures",
+    "question": "Democracy : People's Rule :: Monarchy : ?",
+    "reasoning_steps": [
+      "Democracy is ruled by the people.",
+      "Monarchy is ruled by a single monarch or king/queen.",
+      "Therefore, Monarchy corresponds to Single Ruler in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Single Ruler",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Physical forces and their effects",
+    "question": "Gravity : Attraction :: Magnetism : ?",
+    "reasoning_steps": [
+      "Gravity causes attraction between masses.",
+      "Magnetism causes attraction or repulsion between magnetic materials.",
+      "Therefore, Magnetism corresponds to Magnetic Attraction in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Magnetic Attraction",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Literary awards and their regions",
+    "question": "Pulitzer Prize : United States :: Booker Prize : ?",
+    "reasoning_steps": [
+      "The Pulitzer Prize is associated with the United States.",
+      "The Booker Prize is associated with the United Kingdom.",
+      "Therefore, Booker Prize corresponds to United Kingdom in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "United Kingdom",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "Famous explorers and their discoveries",
+    "question": "Christopher Columbus : Americas :: Vasco da Gama : ?",
+    "reasoning_steps": [
+      "Christopher Columbus is famous for discovering the Americas.",
+      "Vasco da Gama is famous for discovering the sea route to India.",
+      "Therefore, Vasco da Gama corresponds to India in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "India",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Mathematical concepts and their symbols",
+    "question": "Infinity : ∞ :: Summation : ?",
+    "reasoning_steps": [
+      "Infinity is represented by the symbol ∞.",
+      "Summation is represented by the symbol Σ.",
+      "Therefore, Summation corresponds to Σ in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Σ",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Computer storage units and their sizes",
+    "question": "Kilobyte : 1024 Bytes :: Megabyte : ?",
+    "reasoning_steps": [
+      "A Kilobyte equals 1024 Bytes.",
+      "A Megabyte equals 1024 Kilobytes.",
+      "Therefore, Megabyte corresponds to 1024 Kilobytes in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "1024 Kilobytes",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Chemical compounds and their uses",
+    "question": "Sodium Chloride : Table Salt :: Sodium Bicarbonate : ?",
+    "reasoning_steps": [
+      "Sodium Chloride is commonly known as table salt.",
+      "Sodium Bicarbonate is commonly known as baking soda.",
+      "Therefore, Sodium Bicarbonate corresponds to Baking Soda in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Baking Soda",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Literary characters and their authors",
+    "question": "Sherlock Holmes : Arthur Conan Doyle :: Harry Potter : ?",
+    "reasoning_steps": [
+      "Sherlock Holmes was created by Arthur Conan Doyle.",
+      "Harry Potter was created by J.K. Rowling.",
+      "Therefore, Harry Potter corresponds to J.K. Rowling in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "J.K. Rowling",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Musical instruments and their families",
+    "question": "Violin : String :: Flute : ?",
+    "reasoning_steps": [
+      "Violin belongs to the string family of instruments.",
+      "Flute belongs to the woodwind family of instruments.",
+      "Therefore, Flute corresponds to Woodwind in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Woodwind",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Programming concepts and their purposes",
+    "question": "Compiler : Code Translation :: Debugger : ?",
+    "reasoning_steps": [
+      "A compiler translates code from one language to another.",
+      "A debugger helps find and fix errors in code.",
+      "Therefore, Debugger corresponds to Error Finding in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Error Finding",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Historical documents and their countries",
+    "question": "Magna Carta : England :: Declaration of Independence : ?",
+    "reasoning_steps": [
+      "The Magna Carta is a historical document from England.",
+      "The Declaration of Independence is a historical document from the United States.",
+      "Therefore, Declaration of Independence corresponds to United States in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "United States",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Biological processes and their requirements",
+    "question": "Respiration : Oxygen :: Fermentation : ?",
+    "reasoning_steps": [
+      "Respiration requires oxygen to produce energy.",
+      "Fermentation occurs in the absence of oxygen.",
+      "Therefore, Fermentation corresponds to No Oxygen in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "No Oxygen",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Art movements and their characteristics",
+    "question": "Cubism : Geometric Shapes :: Surrealism : ?",
+    "reasoning_steps": [
+      "Cubism is characterized by geometric shapes and fragmented forms.",
+      "Surrealism is characterized by dream-like imagery and unexpected juxtapositions.",
+      "Therefore, Surrealism corresponds to Dream-like Imagery in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Dream-like Imagery",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Physics concepts and their units",
+    "question": "Force : Newton :: Power : ?",
+    "reasoning_steps": [
+      "Force is measured in Newtons.",
+      "Power is measured in Watts.",
+      "Therefore, Power corresponds to Watt in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Watt",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Medical specialties and their focus areas",
+    "question": "Cardiology : Heart :: Dermatology : ?",
+    "reasoning_steps": [
+      "Cardiology focuses on the heart and cardiovascular system.",
+      "Dermatology focuses on the skin, hair, and nails.",
+      "Therefore, Dermatology corresponds to Skin in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Skin",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Economic indicators and their meanings",
+    "question": "GDP : Economic Output :: CPI : ?",
+    "reasoning_steps": [
+      "GDP (Gross Domestic Product) measures a country's economic output.",
+      "CPI (Consumer Price Index) measures inflation and price changes.",
+      "Therefore, CPI corresponds to Inflation in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Inflation",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Astronomical phenomena and their causes",
+    "question": "Solar Eclipse : Moon blocks Sun :: Lunar Eclipse : ?",
+    "reasoning_steps": [
+      "Solar eclipse occurs when the Moon blocks the Sun.",
+      "Lunar eclipse occurs when the Earth blocks sunlight from reaching the Moon.",
+      "Therefore, Lunar Eclipse corresponds to Earth blocks Moon in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Earth blocks Moon",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Literary forms and their characteristics",
+    "question": "Sonnet : 14 Lines :: Haiku : ?",
+    "reasoning_steps": [
+      "A sonnet is a poem with 14 lines.",
+      "A haiku is a poem with 3 lines (5-7-5 syllable pattern).",
+      "Therefore, Haiku corresponds to 3 Lines in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "3 Lines",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Computer hardware and their functions",
+    "question": "CPU : Processing :: GPU : ?",
+    "reasoning_steps": [
+      "CPU (Central Processing Unit) handles general processing tasks.",
+      "GPU (Graphics Processing Unit) handles graphics and parallel processing.",
+      "Therefore, GPU corresponds to Graphics Processing in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Graphics Processing",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Chemical elements and their discovery years",
+    "question": "Oxygen : 1774 :: Radium : ?",
+    "reasoning_steps": [
+      "Oxygen was discovered in 1774.",
+      "Radium was discovered in 1898.",
+      "Therefore, Radium corresponds to 1898 in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "1898",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Musical terms and their meanings",
+    "question": "Allegro : Fast :: Largo : ?",
+    "reasoning_steps": [
+      "Allegro means to play music at a fast tempo.",
+      "Largo means to play music at a very slow, broad tempo.",
+      "Therefore, Largo corresponds to Slow in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Slow",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Geographical features and their formations",
+    "question": "Volcano : Magma :: Glacier : ?",
+    "reasoning_steps": [
+      "A volcano is formed by magma from the Earth's interior.",
+      "A glacier is formed by accumulated snow that compresses into ice.",
+      "Therefore, Glacier corresponds to Ice in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Ice",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Psychological disorders and their characteristics",
+    "question": "Amnesia : Memory Loss :: Aphasia : ?",
+    "reasoning_steps": [
+      "Amnesia involves loss of memory.",
+      "Aphasia involves loss of language ability.",
+      "Therefore, Aphasia corresponds to Language Loss in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Language Loss",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "Famous architects and their buildings",
+    "question": "Frank Lloyd Wright : Fallingwater :: Antoni Gaudí : ?",
+    "reasoning_steps": [
+      "Frank Lloyd Wright designed Fallingwater.",
+      "Antoni Gaudí designed the Sagrada Família.",
+      "Therefore, Antoni Gaudí corresponds to Sagrada Família in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Sagrada Família",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Mathematical theorems and their discoverers",
+    "question": "Pythagorean Theorem : Pythagoras :: Binomial Theorem : ?",
+    "reasoning_steps": [
+      "The Pythagorean Theorem is attributed to Pythagoras.",
+      "The Binomial Theorem is attributed to Isaac Newton.",
+      "Therefore, Binomial Theorem corresponds to Isaac Newton in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Isaac Newton",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Computer algorithms and their applications",
+    "question": "Dijkstra's Algorithm : Shortest Path :: QuickSort : ?",
+    "reasoning_steps": [
+      "Dijkstra's Algorithm finds the shortest path in graphs.",
+      "QuickSort is used for sorting data efficiently.",
+      "Therefore, QuickSort corresponds to Sorting in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Sorting",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Chemical elements and their atomic numbers",
+    "question": "Carbon : 6 :: Oxygen : ?",
+    "reasoning_steps": [
+      "Carbon has atomic number 6.",
+      "Oxygen has atomic number 8.",
+      "Therefore, Oxygen corresponds to 8 in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "8",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Literary awards and their recipients",
+    "question": "Nobel Prize in Literature : Bob Dylan :: Pulitzer Prize for Fiction : ?",
+    "reasoning_steps": [
+      "Bob Dylan won the Nobel Prize in Literature in 2016.",
+      "Donna Tartt won the Pulitzer Prize for Fiction for 'The Goldfinch'.",
+      "Therefore, Pulitzer Prize for Fiction corresponds to Donna Tartt in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Donna Tartt",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Musical compositions and their composers",
+    "question": "The Four Seasons : Vivaldi :: The Planets : ?",
+    "reasoning_steps": [
+      "The Four Seasons was composed by Vivaldi.",
+      "The Planets was composed by Gustav Holst.",
+      "Therefore, The Planets corresponds to Gustav Holst in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Gustav Holst",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Programming languages and their release years",
+    "question": "Python : 1991 :: JavaScript : ?",
+    "reasoning_steps": [
+      "Python was released in 1991.",
+      "JavaScript was released in 1995.",
+      "Therefore, JavaScript corresponds to 1995 in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "1995",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Historical battles and their years",
+    "question": "Battle of Hastings : 1066 :: Battle of Waterloo : ?",
+    "reasoning_steps": [
+      "The Battle of Hastings occurred in 1066.",
+      "The Battle of Waterloo occurred in 1815.",
+      "Therefore, Battle of Waterloo corresponds to 1815 in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "1815",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Biological cycles and their durations",
+    "question": "Cell Cycle : 24 hours :: Carbon Cycle : ?",
+    "reasoning_steps": [
+      "The typical cell cycle takes about 24 hours.",
+      "The carbon cycle operates over hundreds to millions of years.",
+      "Therefore, Carbon Cycle corresponds to Long-term in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Long-term",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Art techniques and their inventors",
+    "question": "Pointillism : Georges Seurat :: Cubism : ?",
+    "reasoning_steps": [
+      "Pointillism was developed by Georges Seurat.",
+      "Cubism was developed by Pablo Picasso and Georges Braque.",
+      "Therefore, Cubism corresponds to Picasso in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Picasso",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Physics laws and their discoverers",
+    "question": "Law of Gravity : Newton :: Theory of Relativity : ?",
+    "reasoning_steps": [
+      "The Law of Gravity was discovered by Newton.",
+      "The Theory of Relativity was discovered by Einstein.",
+      "Therefore, Theory of Relativity corresponds to Einstein in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Einstein",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Medical discoveries and their discoverers",
+    "question": "Penicillin : Alexander Fleming :: Insulin : ?",
+    "reasoning_steps": [
+      "Penicillin was discovered by Alexander Fleming.",
+      "Insulin was discovered by Frederick Banting and Charles Best.",
+      "Therefore, Insulin corresponds to Banting in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Banting",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Economic theories and their proponents",
+    "question": "Capitalism : Adam Smith :: Communism : ?",
+    "reasoning_steps": [
+      "Capitalism was famously advocated by Adam Smith.",
+      "Communism was famously advocated by Karl Marx.",
+      "Therefore, Communism corresponds to Karl Marx in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Karl Marx",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Astronomical objects and their discoverers",
+    "question": "Uranus : William Herschel :: Pluto : ?",
+    "reasoning_steps": [
+      "Uranus was discovered by William Herschel.",
+      "Pluto was discovered by Clyde Tombaugh.",
+      "Therefore, Pluto corresponds to Clyde Tombaugh in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Clyde Tombaugh",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Literary periods and their representatives",
+    "question": "Romanticism : William Wordsworth :: Modernism : ?",
+    "reasoning_steps": [
+      "William Wordsworth was a key figure in Romanticism.",
+      "T.S. Eliot was a key figure in Modernism.",
+      "Therefore, Modernism corresponds to T.S. Eliot in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "T.S. Eliot",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Computer protocols and their uses",
+    "question": "HTTP : Web Browsing :: FTP : ?",
+    "reasoning_steps": [
+      "HTTP is used for web browsing and transferring web pages.",
+      "FTP is used for file transfers between computers.",
+      "Therefore, FTP corresponds to File Transfer in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "File Transfer",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Chemical reactions and their types",
+    "question": "Photosynthesis : Endothermic :: Combustion : ?",
+    "reasoning_steps": [
+      "Photosynthesis is an endothermic reaction (absorbs energy).",
+      "Combustion is an exothermic reaction (releases energy).",
+      "Therefore, Combustion corresponds to Exothermic in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Exothermic",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Musical forms and their structures",
+    "question": "Sonata : Exposition-Development-Recapitulation :: Rondo : ?",
+    "reasoning_steps": [
+      "Sonata form has Exposition-Development-Recapitulation structure.",
+      "Rondo form has a recurring main theme (ABACA pattern).",
+      "Therefore, Rondo corresponds to Recurring Theme in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Recurring Theme",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Geological eras and their characteristics",
+    "question": "Mesozoic : Age of Dinosaurs :: Cenozoic : ?",
+    "reasoning_steps": [
+      "The Mesozoic era is known as the Age of Dinosaurs.",
+      "The Cenozoic era is known as the Age of Mammals.",
+      "Therefore, Cenozoic corresponds to Age of Mammals in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Age of Mammals",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Psychological concepts and their founders",
+    "question": "Psychoanalysis : Sigmund Freud :: Behaviorism : ?",
+    "reasoning_steps": [
+      "Psychoanalysis was founded by Sigmund Freud.",
+      "Behaviorism was founded by John B. Watson.",
+      "Therefore, Behaviorism corresponds to John B. Watson in this analogy."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "John B. Watson",
+    "final_answer_correct": 1
+  }
 ]
