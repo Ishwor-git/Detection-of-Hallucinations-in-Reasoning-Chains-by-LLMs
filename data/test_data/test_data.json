@@ -2500,4 +2500,1319 @@
     "final_answer": "Yes, laptops have processors.",
     "final_answer_correct": 1
   }
+,
+  {
+    "context": "A person starts walking north, then turns left and walks 15 meters, then turns right and walks 25 meters, then turns left again and walks 10 meters.",
+    "question": "What is the final direction in which he is moving?",
+    "reasoning_steps": [
+      "Starts moving north",
+      "Turns left from north => moving west (walks 15 meters)",
+      "Turns right from west => moving north (walks 25 meters)",
+      "Turns left from north => moving west (walks 10 meters)",
+      "Final direction is west"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "West",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "From his office, Raj walked 8 km north, then turned right and walked 12 km, then turned left and walked 7 km, then turned right and walked 5 km.",
+    "question": "In which direction is he moving at the end?",
+    "reasoning_steps": [
+      "Starts moving north 8 km",
+      "Turns right from north => moving east (walks 12 km)",
+      "Turns left from east => moving north (walks 7 km)",
+      "Turns right from north => moving east (walks 5 km)",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A woman is facing east, then turns 135° clockwise and then 45° anticlockwise.",
+    "question": "In which direction is she facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing east",
+      "Turns 135° clockwise from east => facing southwest",
+      "Turns 45° anticlockwise from southwest => facing south",
+      "Final direction is south"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Starting from point A, Rohan moved 10 km west, then turned north and moved 15 km, then turned east and moved 8 km, then turned south and moved 5 km.",
+    "question": "What is his final moving direction?",
+    "reasoning_steps": [
+      "Starts moving west 10 km",
+      "Turns north and moves 15 km",
+      "Turns east and moves 8 km",
+      "Turns south and moves 5 km",
+      "Final movement is south direction"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A car is traveling northeast, then turns 90° to the right and then 45° to the left.",
+    "question": "What is the final direction of the car?",
+    "reasoning_steps": [
+      "Initial direction: northeast",
+      "Turns 90° right from northeast => facing southeast",
+      "Turns 45° left from southeast => facing east",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "From home, Priya walked 5 km south, then turned left and walked 8 km, then turned right and walked 6 km, then turned left and walked 3 km.",
+    "question": "In which direction is she moving finally?",
+    "reasoning_steps": [
+      "Starts moving south 5 km",
+      "Turns left from south => moving east (walks 8 km)",
+      "Turns right from east => moving south (walks 6 km)",
+      "Turns left from south => moving east (walks 3 km)",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A soldier is facing northwest, then turns 135° anticlockwise and then 90° clockwise.",
+    "question": "What direction is he facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing northwest",
+      "Turns 135° anticlockwise from northwest => facing southwest",
+      "Turns 90° clockwise from southwest => facing northwest",
+      "Final direction is northwest"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Northwest",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "From the market, Amit went 7 km north, then turned right and went 9 km, then turned left and went 4 km, then turned right and went 6 km.",
+    "question": "What is his final moving direction?",
+    "reasoning_steps": [
+      "Starts moving north 7 km",
+      "Turns right from north => moving east (walks 9 km)",
+      "Turns left from east => moving north (walks 4 km)",
+      "Turns right from north => moving east (walks 6 km)",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A ship is sailing southeast, then turns 180° and then turns 45° to the right.",
+    "question": "In which direction is the ship sailing now?",
+    "reasoning_steps": [
+      "Initial direction: southeast",
+      "Turns 180° => facing northwest",
+      "Turns 45° right from northwest => facing north",
+      "Final direction is north"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "North",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Starting from his house, Varun moved 12 km east, then turned left and moved 8 km, then turned right and moved 5 km, then turned left and moved 10 km.",
+    "question": "What is his final direction of movement?",
+    "reasoning_steps": [
+      "Starts moving east 12 km",
+      "Turns left from east => moving north (walks 8 km)",
+      "Turns right from north => moving east (walks 5 km)",
+      "Turns left from east => moving north (walks 10 km)",
+      "Final direction is north"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "North",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A plane is flying west, then turns 270° clockwise and then 90° anticlockwise.",
+    "question": "What is the final direction of the plane?",
+    "reasoning_steps": [
+      "Initial direction: flying west",
+      "Turns 270° clockwise from west => facing south",
+      "Turns 90° anticlockwise from south => facing east",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "From school, Neha cycled 6 km west, then turned north and cycled 4 km, then turned east and cycled 7 km, then turned south and cycled 3 km.",
+    "question": "In which direction is she moving at the end?",
+    "reasoning_steps": [
+      "Starts moving west 6 km",
+      "Turns north and cycles 4 km",
+      "Turns east and cycles 7 km",
+      "Turns south and cycles 3 km",
+      "Final movement is south direction"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A hiker is facing south, then turns 315° anticlockwise and then 45° clockwise.",
+    "question": "What direction is the hiker facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing south",
+      "Turns 315° anticlockwise from south => facing southeast",
+      "Turns 45° clockwise from southeast => facing south",
+      "Final direction is south"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "From the park, Sameer walked 9 km east, then turned right and walked 11 km, then turned left and walked 6 km, then turned right and walked 4 km.",
+    "question": "What is his final moving direction?",
+    "reasoning_steps": [
+      "Starts moving east 9 km",
+      "Turns right from east => moving south (walks 11 km)",
+      "Turns left from south => moving east (walks 6 km)",
+      "Turns right from east => moving south (walks 4 km)",
+      "Final direction is south"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A cyclist is moving northwest, then turns 225° clockwise and then 135° anticlockwise.",
+    "question": "In which direction is the cyclist moving now?",
+    "reasoning_steps": [
+      "Initial direction: northwest",
+      "Turns 225° clockwise from northwest => facing southeast",
+      "Turns 135° anticlockwise from southeast => facing northeast",
+      "Final direction is northeast"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Northeast",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Starting from the station, Ankit drove 15 km north, then turned left and drove 10 km, then turned right and drove 8 km, then turned left and drove 12 km.",
+    "question": "What is his final direction of movement?",
+    "reasoning_steps": [
+      "Starts moving north 15 km",
+      "Turns left from north => moving west (drives 10 km)",
+      "Turns right from west => moving north (drives 8 km)",
+      "Turns left from north => moving west (drives 12 km)",
+      "Final direction is west"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "West",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A runner is facing east, then turns 180° and then turns 90° to the left.",
+    "question": "What direction is the runner facing now?",
+    "reasoning_steps": [
+      "Initial direction: facing east",
+      "Turns 180° => facing west",
+      "Turns 90° left from west => facing south",
+      "Final direction is south"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "From the library, Pooja went 8 km south, then turned right and went 5 km, then turned left and went 9 km, then turned right and went 7 km.",
+    "question": "In which direction is she moving finally?",
+    "reasoning_steps": [
+      "Starts moving south 8 km",
+      "Turns right from south => moving west (walks 5 km)",
+      "Turns left from west => moving south (walks 9 km)",
+      "Turns right from south => moving west (walks 7 km)",
+      "Final direction is west"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "West",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A boat is sailing north, then turns 270° anticlockwise and then 180° clockwise.",
+    "question": "What is the final direction of the boat?",
+    "reasoning_steps": [
+      "Initial direction: sailing north",
+      "Turns 270° anticlockwise from north => facing west",
+      "Turns 180° clockwise from west => facing east",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "Starting from the hotel, Ravi walked 11 km west, then turned north and walked 7 km, then turned east and walked 13 km, then turned south and walked 4 km.",
+    "question": "What is his final moving direction?",
+    "reasoning_steps": [
+      "Starts moving west 11 km",
+      "Turns north and walks 7 km",
+      "Turns east and walks 13 km",
+      "Turns south and walks 4 km",
+      "Final movement is south direction"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "If a company has strong ethical policies, it avoids environmental fines. Company Y avoids environmental fines. Therefore, Company Y has strong ethical policies.",
+    "question": "Does Company Y have strong ethical policies?",
+    "reasoning_steps": [
+      "If a company has strong ethical policies, it avoids environmental fines.",
+      "Company Y avoids environmental fines.",
+      "However, avoiding fines could be due to luck, lack of enforcement, or effective legal teams rather than ethical practices.",
+      "Avoiding environmental fines doesn't necessarily prove strong ethical policies."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Company Y has strong ethical policies.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All smartphones have cameras. Samsung Galaxy is a smartphone. Therefore, Samsung Galaxy has a camera.",
+    "question": "Does Samsung Galaxy have a camera?",
+    "reasoning_steps": [
+      "All smartphones have cameras.",
+      "Samsung Galaxy is a smartphone.",
+      "Therefore, Samsung Galaxy has a camera."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Samsung Galaxy has a camera.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a student attends office hours, they improve their grades. Maria improved her grades. Therefore, Maria attended office hours.",
+    "question": "Did Maria attend office hours?",
+    "reasoning_steps": [
+      "If a student attends office hours, they improve their grades.",
+      "Maria improved her grades.",
+      "However, grade improvement could come from self-study, tutoring, peer help, or better study methods.",
+      "Improved grades don't necessarily prove attendance at office hours."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Maria attended office hours.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All mammals have lungs. Bats are mammals. Therefore, bats have lungs.",
+    "question": "Do bats have lungs?",
+    "reasoning_steps": [
+      "All mammals have lungs.",
+      "Bats are mammals.",
+      "Therefore, bats have lungs."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, bats have lungs.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a website uses HTTPS, it is secure. The website is secure. Therefore, it uses HTTPS.",
+    "question": "Does the website use HTTPS?",
+    "reasoning_steps": [
+      "If a website uses HTTPS, it is secure.",
+      "The website is secure.",
+      "However, security can be achieved through other means like VPNs, firewalls, or secure protocols beyond HTTPS.",
+      "Being secure doesn't necessarily mean the website uses HTTPS."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the website uses HTTPS.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All fish have gills. Salmon are fish. Therefore, salmon have gills.",
+    "question": "Do salmon have gills?",
+    "reasoning_steps": [
+      "All fish have gills.",
+      "Salmon are fish.",
+      "Therefore, salmon have gills."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, salmon have gills.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a team communicates well, projects finish on time. Projects finish on time. Therefore, the team communicates well.",
+    "question": "Does the team communicate well?",
+    "reasoning_steps": [
+      "If a team communicates well, projects finish on time.",
+      "Projects finish on time.",
+      "However, on-time completion could be due to individual effort, simple tasks, or extended deadlines rather than good communication.",
+      "Projects finishing on time don't necessarily prove good team communication."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the team communicates well.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All planets have gravity. Mars is a planet. Therefore, Mars has gravity.",
+    "question": "Does Mars have gravity?",
+    "reasoning_steps": [
+      "All planets have gravity.",
+      "Mars is a planet.",
+      "Therefore, Mars has gravity."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Mars has gravity.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a person exercises daily, they have good cardiovascular health. John has good cardiovascular health. Therefore, John exercises daily.",
+    "question": "Does John exercise daily?",
+    "reasoning_steps": [
+      "If a person exercises daily, they have good cardiovascular health.",
+      "John has good cardiovascular health.",
+      "However, good cardiovascular health could be due to genetics, diet, or occasional exercise rather than daily workouts.",
+      "Good cardiovascular health doesn't necessarily prove daily exercise."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude John exercises daily.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All computers can run software. Desktops are computers. Therefore, desktops can run software.",
+    "question": "Can desktops run software?",
+    "reasoning_steps": [
+      "All computers can run software.",
+      "Desktops are computers.",
+      "Therefore, desktops can run software."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, desktops can run software.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company invests in employee training, productivity increases. Productivity increased. Therefore, the company invested in employee training.",
+    "question": "Did the company invest in employee training?",
+    "reasoning_steps": [
+      "If a company invests in employee training, productivity increases.",
+      "Productivity increased.",
+      "However, productivity could increase due to new technology, process improvements, or market conditions.",
+      "Increased productivity doesn't necessarily prove investment in employee training."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company invested in employee training.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All insects have exoskeletons. Bees are insects. Therefore, bees have exoskeletons.",
+    "question": "Do bees have exoskeletons?",
+    "reasoning_steps": [
+      "All insects have exoskeletons.",
+      "Bees are insects.",
+      "Therefore, bees have exoskeletons."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, bees have exoskeletons.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a restaurant uses fresh ingredients, customers return frequently. Customers return frequently. Therefore, the restaurant uses fresh ingredients.",
+    "question": "Does the restaurant use fresh ingredients?",
+    "reasoning_steps": [
+      "If a restaurant uses fresh ingredients, customers return frequently.",
+      "Customers return frequently.",
+      "However, customer loyalty could be due to location, price, ambiance, or service quality rather than ingredient freshness.",
+      "Frequent customer returns don't necessarily prove the use of fresh ingredients."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the restaurant uses fresh ingredients.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All vehicles have wheels. Cars are vehicles. Therefore, cars have wheels.",
+    "question": "Do cars have wheels?",
+    "reasoning_steps": [
+      "All vehicles have wheels.",
+      "Cars are vehicles.",
+      "Therefore, cars have wheels."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, cars have wheels.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a student takes detailed notes, they perform well on exams. Tom performs well on exams. Therefore, Tom takes detailed notes.",
+    "question": "Does Tom take detailed notes?",
+    "reasoning_steps": [
+      "If a student takes detailed notes, they perform well on exams.",
+      "Tom performs well on exams.",
+      "However, exam success could come from auditory learning, visual aids, or practice tests rather than note-taking.",
+      "Performing well on exams doesn't necessarily prove detailed note-taking."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Tom takes detailed notes.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All stars produce light. The Sun is a star. Therefore, the Sun produces light.",
+    "question": "Does the Sun produce light?",
+    "reasoning_steps": [
+      "All stars produce light.",
+      "The Sun is a star.",
+      "Therefore, the Sun produces light."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, the Sun produces light.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a product is marketed effectively, sales increase. Sales increased. Therefore, the product was marketed effectively.",
+    "question": "Was the product marketed effectively?",
+    "reasoning_steps": [
+      "If a product is marketed effectively, sales increase.",
+      "Sales increased.",
+      "However, sales could increase due to word-of-mouth, seasonal demand, or competitor failures rather than effective marketing.",
+      "Increased sales don't necessarily prove effective marketing."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the product was marketed effectively.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All mammals have four-chambered hearts. Whales are mammals. Therefore, whales have four-chambered hearts.",
+    "question": "Do whales have four-chambered hearts?",
+    "reasoning_steps": [
+      "All mammals have four-chambered hearts.",
+      "Whales are mammals.",
+      "Therefore, whales have four-chambered hearts."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, whales have four-chambered hearts.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a person reads daily, their vocabulary improves. Sarah's vocabulary improved. Therefore, Sarah reads daily.",
+    "question": "Does Sarah read daily?",
+    "reasoning_steps": [
+      "If a person reads daily, their vocabulary improves.",
+      "Sarah's vocabulary improved.",
+      "However, vocabulary improvement could come from conversations, movies, podcasts, or educational apps rather than daily reading.",
+      "Improved vocabulary doesn't necessarily prove daily reading habits."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Sarah reads daily.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All birds build nests. Robins are birds. Therefore, robins build nests.",
+    "question": "Do robins build nests?",
+    "reasoning_steps": [
+      "All birds build nests.",
+      "Robins are birds.",
+      "Therefore, robins build nests."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, robins build nests.",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "A delivery robot starts at a warehouse facing north. It makes three consecutive right turns and moves 5 meters after each turn.",
+    "question": "What direction is the robot facing after its final movement?",
+    "reasoning_steps": [
+      "Starts facing north",
+      "First right turn: north → east (moves 5m)",
+      "Second right turn: east → south (moves 5m)",
+      "Third right turn: south → west (moves 5m)",
+      "Final direction is west"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "West",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A treasure hunter follows a map: walk north 20 paces, turn 90° clockwise, walk 15 paces, turn 135° counterclockwise, walk 10 paces.",
+    "question": "What is the final direction of movement?",
+    "reasoning_steps": [
+      "Start: moving north 20 paces",
+      "90° clockwise: north → east (walk 15 paces)",
+      "135° counterclockwise from east: east → northeast (walk 10 paces)",
+      "Final direction is northeast"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Northeast",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A drone takes off facing east. It rotates 450° to the right, then 270° to the left.",
+    "question": "What direction is the drone facing?",
+    "reasoning_steps": [
+      "Start: facing east",
+      "450° right = 360° + 90°: east → south (full circle + 90°)",
+      "270° left from south: south → east",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A lost hiker walks south for 30 minutes, then always turns sharply to his right and walks for 15 minutes. He repeats this right-turn pattern 5 times total.",
+    "question": "What direction is he walking at the end?",
+    "reasoning_steps": [
+      "Start: south",
+      "1st right: south → west",
+      "2nd right: west → north",
+      "3rd right: north → east",
+      "4th right: east → south",
+      "5th right: south → west",
+      "Final direction is west"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "West",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A submarine descends while facing northwest. It executes a 3-point turn: right 120°, right 120°, right 120°.",
+    "question": "What is its final facing direction?",
+    "reasoning_steps": [
+      "Start: northwest",
+      "First 120° right: northwest → north-northeast",
+      "Second 120° right: north-northeast → southeast",
+      "Third 120° right: southeast → southwest",
+      "Final direction is southwest"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Southwest",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A marching band starts facing east. They perform a complex maneuver: left face, about face, right face, left face.",
+    "question": "What direction are they facing?",
+    "reasoning_steps": [
+      "Start: east",
+      "Left face: east → north",
+      "About face: north → south",
+      "Right face: south → west",
+      "Left face: west → south",
+      "Final direction is south"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A weather vane points northeast. Strong winds cause it to spin 585° clockwise.",
+    "question": "What direction does it point now?",
+    "reasoning_steps": [
+      "Start: northeast",
+      "585° clockwise = 360° + 225°",
+      "360° brings it back to northeast",
+      "Additional 225° clockwise: northeast → southwest",
+      "Final direction is southwest"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Southwest",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A robot vacuum cleans in this pattern: forward (north), right 45°, forward, left 90°, forward, right 135°, forward.",
+    "question": "What is its final direction?",
+    "reasoning_steps": [
+      "Start: north",
+      "Right 45°: north → northeast",
+      "Left 90° from northeast: northeast → northwest",
+      "Right 135° from northwest: northwest → southeast",
+      "Final direction is southeast"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Southeast",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A compass needle pointing north is rotated 7 complete counterclockwise circles plus 45° more.",
+    "question": "Where does the needle point?",
+    "reasoning_steps": [
+      "Start: north",
+      "7 complete circles = 7 × 360° = 2520°",
+      "2520° brings it back to north (2520 ÷ 360 = 7 exactly)",
+      "Additional 45° counterclockwise: north → northwest",
+      "Final direction is northwest"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Northwest",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A soldier at attention facing north receives commands: 'Left turn!', 'Right turn!', 'About face!', 'Left turn!', 'Right turn!'",
+    "question": "What direction is he facing?",
+    "reasoning_steps": [
+      "Start: north",
+      "Left turn: north → west",
+      "Right turn: west → north",
+      "About face: north → south",
+      "Left turn: south → east",
+      "Right turn: east → south",
+      "Final direction is south"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A satellite's antenna starts aimed southeast. It rotates 1125° counterclockwise to track a new signal.",
+    "question": "What direction is it facing?",
+    "reasoning_steps": [
+      "Start: southeast",
+      "1125° counterclockwise = 3×360° + 45°",
+      "1080° brings it back to southeast",
+      "Additional 45° counterclockwise: southeast → east",
+      "Final direction is east"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "East",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A car exits a circular driveway making only left turns. It enters facing west and makes 7 left turns to exit.",
+    "question": "What direction does it exit facing?",
+    "reasoning_steps": [
+      "Start: west",
+      "1st left: west → south",
+      "2nd left: south → east",
+      "3rd left: east → north",
+      "4th left: north → west",
+      "5th left: west → south",
+      "6th left: south → east",
+      "7th left: east → north",
+      "Final direction is north"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "North",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A lighthouse beam starts pointing north. It sweeps 1575° clockwise across the ocean.",
+    "question": "What direction is it pointing?",
+    "reasoning_steps": [
+      "Start: north",
+      "1575° clockwise = 4×360° + 135°",
+      "1440° brings it back to north",
+      "Additional 135° clockwise: north → southeast",
+      "Final direction is southeast"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Southeast",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A figure skater spins while traveling northeast. She executes: half-turn, quarter-turn right, three-quarter turn left.",
+    "question": "What is her final direction?",
+    "reasoning_steps": [
+      "Start: northeast",
+      "Half-turn (180°): northeast → southwest",
+      "Quarter-turn right (90°): southwest → northwest",
+      "Three-quarter turn left (270°): northwest → south",
+      "Final direction is south"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A security camera starts facing east. Its programming makes it pan: 120° right, 240° left, 60° right.",
+    "question": "What direction is it facing?",
+    "reasoning_steps": [
+      "Start: east",
+      "120° right: east → south-southeast",
+      "240° left from south-southeast: south-southeast → northwest",
+      "60° right from northwest: northwest → north-northwest",
+      "Final direction is north-northwest"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "North-northwest",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A wind turbine blade pointing north gets stuck and rotates 2025° counterclockwise during a storm.",
+    "question": "What direction does it point?",
+    "reasoning_steps": [
+      "Start: north",
+      "2025° counterclockwise = 5×360° + 225°",
+      "1800° brings it back to north",
+      "Additional 225° counterclockwise: north → southwest",
+      "Final direction is southwest"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Southwest",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A parade float starts facing south. It follows this turn sequence: right, right, left, right, left, left.",
+    "question": "What is its final direction?",
+    "reasoning_steps": [
+      "Start: south",
+      "Right: south → west",
+      "Right: west → north",
+      "Left: north → west",
+      "Right: west → north",
+      "Left: north → west",
+      "Left: west → south",
+      "Final direction is south"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0, 0, 0],
+    "final_answer": "South",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A radar dish starts aimed northwest. It scans: 150° clockwise, 300° counterclockwise, 210° clockwise.",
+    "question": "What is its final direction?",
+    "reasoning_steps": [
+      "Start: northwest",
+      "150° clockwise: northwest → south-southwest",
+      "300° counterclockwise from south-southwest: south-southwest → northeast",
+      "210° clockwise from northeast: northeast → west-southwest",
+      "Final direction is west-southwest"
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "West-southwest",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A bicycle starts facing east. The rider makes alternating 60° left and 120° right turns, repeating this pattern 4 times.",
+    "question": "What is the final direction?",
+    "reasoning_steps": [
+      "Start: east",
+      "Cycle 1: 60° left: east → northeast, 120° right: northeast → southeast",
+      "Cycle 2: 60° left: southeast → east, 120° right: east → south",
+      "Cycle 3: 60° left: south → southeast, 120° right: southeast → west",
+      "Cycle 4: 60° left: west → southwest, 120° right: southwest → northwest",
+      "Final direction is northwest"
+    ],
+    "step_labels": [0, 0, 0, 0, 0, 0],
+    "final_answer": "Northwest",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "A sundial's gnomon starts pointing north. Over 9 hours, it appears to rotate 135° clockwise due to Earth's rotation.",
+    "question": "What direction does it point?",
+    "reasoning_steps": [
+      "Start: north",
+      "135° clockwise: north → southeast",
+      "Final direction is southeast"
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Southeast",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "If a medication has side effects, it will list them on the packaging. This medication lists side effects on its packaging. Therefore, it has side effects.",
+    "question": "Does this medication have side effects?",
+    "reasoning_steps": [
+      "If a medication has side effects, it will list them on the packaging.",
+      "This medication lists side effects on its packaging.",
+      "However, medications may list potential side effects as a regulatory requirement, even if they are rare or mild.",
+      "Listing side effects on packaging is a standard practice and does not necessarily indicate that the medication commonly causes them."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot definitively conclude the medication has significant side effects.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All cryptographic algorithms are designed to be difficult to reverse. SHA-256 is a cryptographic algorithm. Therefore, SHA-256 is designed to be difficult to reverse.",
+    "question": "Is SHA-256 designed to be difficult to reverse?",
+    "reasoning_steps": [
+      "All cryptographic algorithms are designed to be difficult to reverse.",
+      "SHA-256 is a cryptographic algorithm.",
+      "Therefore, SHA-256 is designed to be difficult to reverse."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, SHA-256 is designed to be difficult to reverse.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a film wins the Academy Award for Best Picture, it is critically acclaimed. The film is critically acclaimed. Therefore, it won the Academy Award for Best Picture.",
+    "question": "Did the film win the Academy Award for Best Picture?",
+    "reasoning_steps": [
+      "If a film wins the Academy Award for Best Picture, it is critically acclaimed.",
+      "The film is critically acclaimed.",
+      "However, many critically acclaimed films do not win the Academy Award for Best Picture due to competition, genre bias, or other factors.",
+      "Being critically acclaimed does not guarantee winning the top award."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the film won the Academy Award for Best Picture.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All prime numbers greater than 2 are odd. The number 7 is a prime number greater than 2. Therefore, the number 7 is odd.",
+    "question": "Is the number 7 odd?",
+    "reasoning_steps": [
+      "All prime numbers greater than 2 are odd.",
+      "The number 7 is a prime number greater than 2.",
+      "Therefore, the number 7 is odd."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, the number 7 is odd.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a software project is well-managed, it is delivered on schedule. The project was delivered on schedule. Therefore, it was well-managed.",
+    "question": "Was the software project well-managed?",
+    "reasoning_steps": [
+      "If a software project is well-managed, it is delivered on schedule.",
+      "The project was delivered on schedule.",
+      "However, a project might be delivered on time due to reduced scope, overtime work, or luck, despite poor management.",
+      "On-schedule delivery does not necessarily prove the project was well-managed."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the software project was well-managed.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All elements in the noble gas group are inert. Argon is in the noble gas group. Therefore, argon is inert.",
+    "question": "Is argon inert?",
+    "reasoning_steps": [
+      "All elements in the noble gas group are inert.",
+      "Argon is in the noble gas group.",
+      "Therefore, argon is inert."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, argon is inert.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a person is a world-class chef, they can create complex recipes. This person can create complex recipes. Therefore, they are a world-class chef.",
+    "question": "Is this person a world-class chef?",
+    "reasoning_steps": [
+      "If a person is a world-class chef, they can create complex recipes.",
+      "This person can create complex recipes.",
+      "However, many skilled home cooks, food scientists, or culinary enthusiasts can create complex recipes without being world-class chefs.",
+      "The ability to create complex recipes is not exclusive to world-class chefs."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude this person is a world-class chef.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All TCP-based protocols ensure reliable data delivery. HTTP is a TCP-based protocol. Therefore, HTTP ensures reliable data delivery.",
+    "question": "Does HTTP ensure reliable data delivery?",
+    "reasoning_steps": [
+      "All TCP-based protocols ensure reliable data delivery.",
+      "HTTP is a TCP-based protocol.",
+      "Therefore, HTTP ensures reliable data delivery."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, HTTP ensures reliable data delivery.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a stock is in a bull market, its price is rising. The stock's price is rising. Therefore, it is in a bull market.",
+    "question": "Is the stock in a bull market?",
+    "reasoning_steps": [
+      "If a stock is in a bull market, its price is rising.",
+      "The stock's price is rising.",
+      "However, a single stock's price can rise due to company-specific news or events, independent of a broader bull market.",
+      "A rising price for one stock does not necessarily indicate it is in a bull market, which typically refers to a sustained upward trend across a major market index."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the stock is in a bull market.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All JSON files are text files. config.json is a JSON file. Therefore, config.json is a text file.",
+    "question": "Is config.json a text file?",
+    "reasoning_steps": [
+      "All JSON files are text files.",
+      "config.json is a JSON file.",
+      "Therefore, config.json is a text file."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, config.json is a text file.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a musician is classically trained, they can read sheet music. This musician can read sheet music. Therefore, they are classically trained.",
+    "question": "Is this musician classically trained?",
+    "reasoning_steps": [
+      "If a musician is classically trained, they can read sheet music.",
+      "This musician can read sheet music.",
+      "However, musicians can learn to read sheet music through jazz programs, school bands, church choirs, or self-study.",
+      "The ability to read sheet music is not exclusive to classically trained musicians."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude this musician is classically trained.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All objects in orbit experience microgravity. The International Space Station is in orbit. Therefore, the International Space Station experiences microgravity.",
+    "question": "Does the International Space Station experience microgravity?",
+    "reasoning_steps": [
+      "All objects in orbit experience microgravity.",
+      "The International Space Station is in orbit.",
+      "Therefore, the International Space Station experiences microgravity."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, the International Space Station experiences microgravity.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company is a monopoly, it has no competitors. This company has no competitors. Therefore, it is a monopoly.",
+    "question": "Is this company a monopoly?",
+    "reasoning_steps": [
+      "If a company is a monopoly, it has no competitors.",
+      "This company has no competitors.",
+      "However, a company might have no competitors in a very niche market, which does not necessarily meet the economic definition of a monopoly controlling a significant market.",
+      "The absence of competitors in a small niche does not automatically constitute a monopoly."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude this company is a monopoly.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All Python scripts are interpreted, not compiled. my_script.py is a Python script. Therefore, my_script.py is interpreted, not compiled.",
+    "question": "Is my_script.py interpreted, not compiled?",
+    "reasoning_steps": [
+      "All Python scripts are interpreted, not compiled.",
+      "my_script.py is a Python script.",
+      "Therefore, my_script.py is interpreted, not compiled."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, my_script.py is interpreted, not compiled.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a person is a professional translator, they are fluent in multiple languages. Anna is fluent in multiple languages. Therefore, Anna is a professional translator.",
+    "question": "Is Anna a professional translator?",
+    "reasoning_steps": [
+      "If a person is a professional translator, they are fluent in multiple languages.",
+      "Anna is fluent in multiple languages.",
+      "However, many people are fluent in multiple languages without working as professional translators—they might be diplomats, teachers, or business people.",
+      "Multilingual fluency is a skill, not proof of a specific profession."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Anna is a professional translator.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All USB-C cables can transmit data. This cable is a USB-C cable. Therefore, this cable can transmit data.",
+    "question": "Can this cable transmit data?",
+    "reasoning_steps": [
+      "All USB-C cables can transmit data.",
+      "This cable is a USB-C cable.",
+      "Therefore, this cable can transmit data."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, this cable can transmit data.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a country is a democracy, it holds free elections. Country Z holds free elections. Therefore, Country Z is a democracy.",
+    "question": "Is Country Z a democracy?",
+    "reasoning_steps": [
+      "If a country is a democracy, it holds free elections.",
+      "Country Z holds free elections.",
+      "However, a country might hold free elections but lack other democratic features like press freedom, rule of law, or protection of minority rights.",
+      "Holding free elections is necessary but not sufficient to conclude a country is a full democracy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclusively determine Country Z is a democracy based solely on free elections.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All JPEG images use lossy compression. photo.jpg is a JPEG image. Therefore, photo.jpg uses lossy compression.",
+    "question": "Does photo.jpg use lossy compression?",
+    "reasoning_steps": [
+      "All JPEG images use lossy compression.",
+      "photo.jpg is a JPEG image.",
+      "Therefore, photo.jpg uses lossy compression."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, photo.jpg uses lossy compression.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a person is a certified public accountant (CPA), they have passed a rigorous exam. David has passed a rigorous exam. Therefore, David is a CPA.",
+    "question": "Is David a CPA?",
+    "reasoning_steps": [
+      "If a person is a certified public accountant (CPA), they have passed a rigorous exam.",
+      "David has passed a rigorous exam.",
+      "However, many professions require passing rigorous exams, such as lawyers, doctors, or engineers.",
+      "Passing a rigorous exam is not unique to becoming a CPA."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude David is a CPA.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All Wi-Fi networks use radio waves. My home network is a Wi-Fi network. Therefore, my home network uses radio waves.",
+    "question": "Does my home network use radio waves?",
+    "reasoning_steps": [
+      "All Wi-Fi networks use radio waves.",
+      "My home network is a Wi-Fi network.",
+      "Therefore, my home network uses radio waves."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, my home network uses radio waves.",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "If a person is a Nobel Prize winner, they have made a significant contribution to their field. Dr. Smith has made a significant contribution to his field. Therefore, Dr. Smith is a Nobel Prize winner.",
+    "question": "Is Dr. Smith a Nobel Prize winner?",
+    "reasoning_steps": [
+      "If a person is a Nobel Prize winner, they have made a significant contribution to their field.",
+      "Dr. Smith has made a significant contribution to his field.",
+      "However, many people make significant contributions without receiving Nobel Prizes due to competition, timing, or field of study.",
+      "Making a significant contribution does not guarantee Nobel Prize recognition."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Dr. Smith is a Nobel Prize winner.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All optical fibers transmit data using light. Fiber internet uses optical fibers. Therefore, fiber internet transmits data using light.",
+    "question": "Does fiber internet transmit data using light?",
+    "reasoning_steps": [
+      "All optical fibers transmit data using light.",
+      "Fiber internet uses optical fibers.",
+      "Therefore, fiber internet transmits data using light."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, fiber internet transmits data using light.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a building is earthquake-resistant, it has reinforced foundations. This building has reinforced foundations. Therefore, it is earthquake-resistant.",
+    "question": "Is this building earthquake-resistant?",
+    "reasoning_steps": [
+      "If a building is earthquake-resistant, it has reinforced foundations.",
+      "This building has reinforced foundations.",
+      "However, earthquake resistance requires multiple features like flexible structures, damping systems, and specific materials, not just reinforced foundations.",
+      "Reinforced foundations alone don't guarantee earthquake resistance."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude this building is earthquake-resistant.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All superconductors have zero electrical resistance. YBCO is a superconductor. Therefore, YBCO has zero electrical resistance.",
+    "question": "Does YBCO have zero electrical resistance?",
+    "reasoning_steps": [
+      "All superconductors have zero electrical resistance.",
+      "YBCO is a superconductor.",
+      "Therefore, YBCO has zero electrical resistance."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, YBCO has zero electrical resistance.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company practices corporate social responsibility, it publishes sustainability reports. Company A publishes sustainability reports. Therefore, Company A practices corporate social responsibility.",
+    "question": "Does Company A practice corporate social responsibility?",
+    "reasoning_steps": [
+      "If a company practices corporate social responsibility, it publishes sustainability reports.",
+      "Company A publishes sustainability reports.",
+      "However, companies might publish reports for regulatory compliance or public relations without genuine commitment to social responsibility.",
+      "Publishing sustainability reports doesn't necessarily prove authentic corporate social responsibility practices."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Company A practices corporate social responsibility.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All black holes have event horizons. Cygnus X-1 contains a black hole. Therefore, Cygnus X-1 has an event horizon.",
+    "question": "Does Cygnus X-1 have an event horizon?",
+    "reasoning_steps": [
+      "All black holes have event horizons.",
+      "Cygnus X-1 contains a black hole.",
+      "Therefore, Cygnus X-1 has an event horizon."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Cygnus X-1 has an event horizon.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a student uses active recall, they improve long-term memory. Maria improved her long-term memory. Therefore, Maria used active recall.",
+    "question": "Did Maria use active recall?",
+    "reasoning_steps": [
+      "If a student uses active recall, they improve long-term memory.",
+      "Maria improved her long-term memory.",
+      "However, memory improvement can result from various methods like spaced repetition, adequate sleep, or mnemonic devices.",
+      "Improved long-term memory doesn't necessarily prove the use of active recall."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Maria used active recall.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All quantum particles exhibit wave-particle duality. Electrons are quantum particles. Therefore, electrons exhibit wave-particle duality.",
+    "question": "Do electrons exhibit wave-particle duality?",
+    "reasoning_steps": [
+      "All quantum particles exhibit wave-particle duality.",
+      "Electrons are quantum particles.",
+      "Therefore, electrons exhibit wave-particle duality."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, electrons exhibit wave-particle duality.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a city has efficient waste management, recycling rates are high. Recycling rates are high. Therefore, the city has efficient waste management.",
+    "question": "Does the city have efficient waste management?",
+    "reasoning_steps": [
+      "If a city has efficient waste management, recycling rates are high.",
+      "Recycling rates are high.",
+      "However, high recycling rates could be due to citizen initiatives, private companies, or cultural factors rather than municipal efficiency.",
+      "High recycling rates don't necessarily prove efficient overall waste management."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the city has efficient waste management.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All enzymes are proteins. Amylase is an enzyme. Therefore, amylase is a protein.",
+    "question": "Is amylase a protein?",
+    "reasoning_steps": [
+      "All enzymes are proteins.",
+      "Amylase is an enzyme.",
+      "Therefore, amylase is a protein."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, amylase is a protein.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a team uses pair programming, code quality improves. Code quality improved. Therefore, the team used pair programming.",
+    "question": "Did the team use pair programming?",
+    "reasoning_steps": [
+      "If a team uses pair programming, code quality improves.",
+      "Code quality improved.",
+      "However, code quality can improve through code reviews, better tools, or individual developer growth.",
+      "Improved code quality doesn't necessarily prove the use of pair programming."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the team used pair programming.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All mammals have diaphragms for breathing. Humans are mammals. Therefore, humans have diaphragms for breathing.",
+    "question": "Do humans have diaphragms for breathing?",
+    "reasoning_steps": [
+      "All mammals have diaphragms for breathing.",
+      "Humans are mammals.",
+      "Therefore, humans have diaphragms for breathing."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, humans have diaphragms for breathing.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a product is biodegradable, it breaks down naturally in the environment. This product breaks down naturally in the environment. Therefore, it is biodegradable.",
+    "question": "Is this product biodegradable?",
+    "reasoning_steps": [
+      "If a product is biodegradable, it breaks down naturally in the environment.",
+      "This product breaks down naturally in the environment.",
+      "However, the term 'biodegradable' typically implies breaking down within a specific timeframe and without leaving toxic residues.",
+      "Natural breakdown alone doesn't necessarily meet the formal definition of biodegradability."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclusively determine the product is biodegradable without more information.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All semiconductors can act as either conductors or insulators. Silicon is a semiconductor. Therefore, silicon can act as either a conductor or insulator.",
+    "question": "Can silicon act as either a conductor or insulator?",
+    "reasoning_steps": [
+      "All semiconductors can act as either conductors or insulators.",
+      "Silicon is a semiconductor.",
+      "Therefore, silicon can act as either a conductor or insulator."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, silicon can act as either a conductor or insulator.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a person is a professional musician, they practice daily. This person practices daily. Therefore, they are a professional musician.",
+    "question": "Is this person a professional musician?",
+    "reasoning_steps": [
+      "If a person is a professional musician, they practice daily.",
+      "This person practices daily.",
+      "However, many amateur musicians, music students, or enthusiasts practice daily without being professionals.",
+      "Daily practice is a habit, not proof of professional status."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude this person is a professional musician.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All DNA molecules contain genetic information. Human DNA is a DNA molecule. Therefore, human DNA contains genetic information.",
+    "question": "Does human DNA contain genetic information?",
+    "reasoning_steps": [
+      "All DNA molecules contain genetic information.",
+      "Human DNA is a DNA molecule.",
+      "Therefore, human DNA contains genetic information."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, human DNA contains genetic information.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company has strong brand recognition, its logo is widely recognized. The company's logo is widely recognized. Therefore, it has strong brand recognition.",
+    "question": "Does the company have strong brand recognition?",
+    "reasoning_steps": [
+      "If a company has strong brand recognition, its logo is widely recognized.",
+      "The company's logo is widely recognized.",
+      "However, logo recognition could be due to controversy, advertising saturation, or mimicry rather than positive brand association.",
+      "Logo recognition alone doesn't necessarily indicate strong, positive brand recognition."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company has strong brand recognition.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All acids have a pH less than 7. Vinegar is an acid. Therefore, vinegar has a pH less than 7.",
+    "question": "Does vinegar have a pH less than 7?",
+    "reasoning_steps": [
+      "All acids have a pH less than 7.",
+      "Vinegar is an acid.",
+      "Therefore, vinegar has a pH less than 7."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, vinegar has a pH less than 7.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a person is a marathon runner, they have high endurance. This person has high endurance. Therefore, they are a marathon runner.",
+    "question": "Is this person a marathon runner?",
+    "reasoning_steps": [
+      "If a person is a marathon runner, they have high endurance.",
+      "This person has high endurance.",
+      "However, high endurance can be developed through cycling, swimming, or other sports, not just marathon running.",
+      "High endurance is not exclusive to marathon runners."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude this person is a marathon runner.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All electromagnetic waves travel at the speed of light. Radio waves are electromagnetic waves. Therefore, radio waves travel at the speed of light.",
+    "question": "Do radio waves travel at the speed of light?",
+    "reasoning_steps": [
+      "All electromagnetic waves travel at the speed of light.",
+      "Radio waves are electromagnetic waves.",
+      "Therefore, radio waves travel at the speed of light."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, radio waves travel at the speed of light.",
+    "final_answer_correct": 1
+  }
 ]
