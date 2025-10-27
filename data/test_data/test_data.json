@@ -1032,4 +1032,1472 @@
     "final_answer": "Yes, Shopify supports online payments.",
     "final_answer_correct": 1
   }
+,
+  {
+    "context": "X is the father of Y, Y is the sister of Z, and Z is the husband of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "X is the father of Y and Z, making Y and Z siblings.",
+      "Z is the husband of W, so W is Z's wife.",
+      "Since Z is the son of X, W is the daughter-in-law of X."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Daughter-in-law"
+  },
+  {
+    "context": "M is the sister of N, N is the mother of O, and O is the wife of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the sister of N, so M and N are siblings.",
+      "N is the mother of O, so O is the child of N.",
+      "O is the wife of P, so P is O's husband.",
+      "Since M is the sister of O's mother, M is O's maternal aunt.",
+      "Therefore, P is the nephew-in-law of M (husband of niece)."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Nephew-in-law"
+  },
+  {
+    "context": "A is the son of B, B is the daughter of C, and C is the father of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "B is the daughter of C, so C is B's father.",
+      "A is the son of B, so A is C's grandson.",
+      "C is the father of D, so D is the child of C.",
+      "Therefore, D is the uncle/aunt of A.",
+      "Since gender of D is not specified, answer is uncle/aunt."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Uncle/Aunt"
+  },
+  {
+    "context": "P is the brother of Q, Q is the wife of R, and R is the father of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P is the brother of Q, so P and Q are siblings.",
+      "Q is the wife of R, so R is P's brother-in-law.",
+      "R is the father of S, so S is the child of R.",
+      "Since Q is married to R, S is also Q's child.",
+      "Therefore, S is the nephew/niece of P."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Nephew/Niece"
+  },
+  {
+    "context": "X is the mother of Y, Y is the father of Z, and Z is the sister of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "X is the mother of Y, so Y is X's son.",
+      "Y is the father of Z, so Z is X's granddaughter.",
+      "Z is the sister of W, so W is also the child of Y.",
+      "Therefore, W is also X's granddaughter."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Granddaughter"
+  },
+  {
+    "context": "A is the husband of B, B is the sister of C, and C is the mother of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "A is the husband of B, so B is A's wife.",
+      "B is the sister of C, so C is A's sister-in-law.",
+      "C is the mother of D, so D is the child of C.",
+      "Therefore, D is the nephew/niece of A."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew/Niece"
+  },
+  {
+    "context": "M is the father of N, N is the brother of O, and O is the wife of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the father of N and O, so N and O are siblings.",
+      "O is the wife of P, so P is O's husband.",
+      "Since O is the daughter of M, P is the son-in-law of M."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Son-in-law"
+  },
+  {
+    "context": "X is the sister of Y, Y is the husband of Z, and Z is the mother of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "X is the sister of Y, so X and Y are siblings.",
+      "Y is the husband of Z, so Z is Y's wife.",
+      "Z is the mother of W, so W is the child of Z and Y.",
+      "Since Y is X's brother, W is the nephew/niece of X."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew/Niece"
+  },
+  {
+    "context": "A is the daughter of B, B is the son of C, and C is the wife of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "B is the son of C, so C is B's mother.",
+      "A is the daughter of B, so A is C's granddaughter.",
+      "C is the wife of D, so D is C's husband.",
+      "Therefore, D is A's grandfather."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Grandfather"
+  },
+  {
+    "context": "P is the brother of Q, Q is the father of R, and R is the husband of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P is the brother of Q, so P and Q are siblings.",
+      "Q is the father of R, so R is Q's son.",
+      "R is the husband of S, so S is R's wife.",
+      "Since R is the nephew of P, S is the niece-in-law of P."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Niece-in-law"
+  },
+  {
+    "context": "X is the mother of Y, Y is the sister of Z, and Z is the father of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "X is the mother of Y and Z, so Y and Z are siblings.",
+      "Z is the father of W, so W is the child of Z.",
+      "Therefore, W is the grandson/granddaughter of X.",
+      "Since gender of W is not specified, answer is grandson/granddaughter."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Grandson/Granddaughter"
+  },
+  {
+    "context": "A is the wife of B, B is the brother of C, and C is the mother of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "A is the wife of B, so B is A's husband.",
+      "B is the brother of C, so C is A's sister-in-law.",
+      "C is the mother of D, so D is the child of C.",
+      "Therefore, D is the nephew/niece of A."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew/Niece"
+  },
+  {
+    "context": "M is the father of N, N is the husband of O, and O is the sister of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the father of N, so N is M's son.",
+      "N is the husband of O, so O is M's daughter-in-law.",
+      "O is the sister of P, so P is the sibling of O.",
+      "Therefore, P is the brother/sister-in-law of M."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother/Sister-in-law"
+  },
+  {
+    "context": "X is the daughter of Y, Y is the brother of Z, and Z is the father of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "Y is the brother of Z, so Y and Z are siblings.",
+      "X is the daughter of Y, so X is Y's child.",
+      "Z is the father of W, so W is Z's child.",
+      "Since Y and Z are siblings, X and W are cousins."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Cousin"
+  },
+  {
+    "context": "A is the sister of B, B is the wife of C, and C is the brother of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "A is the sister of B, so A and B are siblings.",
+      "B is the wife of C, so C is A's brother-in-law.",
+      "C is the brother of D, so D is the sibling of C.",
+      "Therefore, D is the brother/sister-in-law of A."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother/Sister-in-law"
+  },
+  {
+    "context": "P is the mother of Q, Q is the father of R, and R is the brother of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P is the mother of Q, so Q is P's son.",
+      "Q is the father of R, so R is P's grandson.",
+      "R is the brother of S, so S is also the child of Q.",
+      "Therefore, S is also P's grandson/granddaughter.",
+      "Since gender of S is not specified, answer is grandson/granddaughter."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Grandson/Granddaughter"
+  },
+  {
+    "context": "X is the husband of Y, Y is the daughter of Z, and Z is the brother of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "X is the husband of Y, so Y is X's wife.",
+      "Y is the daughter of Z, so Z is X's father-in-law.",
+      "Z is the brother of W, so W is the sibling of Z.",
+      "Therefore, W is the uncle/aunt of X."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Uncle/Aunt"
+  },
+  {
+    "context": "A is the brother of B, B is the mother of C, and C is the wife of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "A is the brother of B, so A and B are siblings.",
+      "B is the mother of C, so C is B's daughter.",
+      "C is the wife of D, so D is C's husband.",
+      "Since C is the niece of A, D is the nephew-in-law of A."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew-in-law"
+  },
+  {
+    "context": "M is the father of N, N is the sister of O, and O is the husband of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the father of N and O, so N and O are siblings.",
+      "O is the husband of P, so P is O's wife.",
+      "Since O is the son of M, P is the daughter-in-law of M."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Daughter-in-law"
+  },
+  {
+    "context": "X is the son of Y, Y is the wife of Z, and Z is the brother of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "Y is the wife of Z, so Z is Y's husband.",
+      "X is the son of Y, so X is also the son of Z.",
+      "Z is the brother of W, so W is the sibling of Z.",
+      "Therefore, W is the uncle/aunt of X."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Uncle/Aunt"
+  }
+,
+  {
+    "context": "If a vaccine is effective, it reduces disease transmission. Disease transmission has reduced. Therefore, the vaccine is effective.",
+    "question": "Is the vaccine effective?",
+    "reasoning_steps": [
+      "If a vaccine is effective, it reduces disease transmission.",
+      "Disease transmission has reduced.",
+      "However, disease transmission could reduce due to seasonal factors, public health measures, or herd immunity from previous infections.",
+      "Reduced transmission doesn't necessarily prove vaccine effectiveness."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the vaccine is effective.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All quantum computers use qubits. IBM's quantum computer is a quantum computer. Therefore, IBM's quantum computer uses qubits.",
+    "question": "Does IBM's quantum computer use qubits?",
+    "reasoning_steps": [
+      "All quantum computers use qubits.",
+      "IBM's quantum computer is a quantum computer.",
+      "Therefore, IBM's quantum computer uses qubits."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, IBM's quantum computer uses qubits.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a forest has high biodiversity, it contains many species. The forest contains many species. Therefore, it has high biodiversity.",
+    "question": "Does the forest have high biodiversity?",
+    "reasoning_steps": [
+      "If a forest has high biodiversity, it contains many species.",
+      "The forest contains many species.",
+      "However, biodiversity considers species variety, distribution, and ecological balance, not just quantity.",
+      "Many species don't necessarily indicate high biodiversity if they're not diverse or balanced."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the forest has high biodiversity.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All blockchain networks are decentralized. Ethereum is a blockchain network. Therefore, Ethereum is decentralized.",
+    "question": "Is Ethereum decentralized?",
+    "reasoning_steps": [
+      "All blockchain networks are decentralized.",
+      "Ethereum is a blockchain network.",
+      "Therefore, Ethereum is decentralized."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Ethereum is decentralized.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company practices ethical sourcing, it has certified supply chains. The company has certified supply chains. Therefore, it practices ethical sourcing.",
+    "question": "Does the company practice ethical sourcing?",
+    "reasoning_steps": [
+      "If a company practices ethical sourcing, it has certified supply chains.",
+      "The company has certified supply chains.",
+      "However, certifications can be obtained through loopholes or may not cover all ethical concerns.",
+      "Having certified supply chains doesn't guarantee comprehensive ethical sourcing practices."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company practices ethical sourcing.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All artificial intelligence systems can process data. Machine learning models are AI systems. Therefore, machine learning models can process data.",
+    "question": "Can machine learning models process data?",
+    "reasoning_steps": [
+      "All artificial intelligence systems can process data.",
+      "Machine learning models are AI systems.",
+      "Therefore, machine learning models can process data."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, machine learning models can process data.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a city is smart, it uses IoT sensors. The city uses IoT sensors. Therefore, it is a smart city.",
+    "question": "Is the city a smart city?",
+    "reasoning_steps": [
+      "If a city is smart, it uses IoT sensors.",
+      "The city uses IoT sensors.",
+      "However, being a smart city requires integrated systems, data analytics, and citizen engagement, not just IoT sensors.",
+      "Using IoT sensors doesn't necessarily make a city smart."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the city is a smart city.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All neural networks have activation functions. Convolutional neural networks are neural networks. Therefore, convolutional neural networks have activation functions.",
+    "question": "Do convolutional neural networks have activation functions?",
+    "reasoning_steps": [
+      "All neural networks have activation functions.",
+      "Convolutional neural networks are neural networks.",
+      "Therefore, convolutional neural networks have activation functions."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, convolutional neural networks have activation functions.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a product is innovative, it receives patents. The product receives patents. Therefore, it is innovative.",
+    "question": "Is the product innovative?",
+    "reasoning_steps": [
+      "If a product is innovative, it receives patents.",
+      "The product receives patents.",
+      "However, patents can be granted for minor improvements or specific implementations rather than true innovation.",
+      "Receiving patents doesn't necessarily mean the product is fundamentally innovative."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the product is innovative.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All distributed systems have fault tolerance. Blockchain is a distributed system. Therefore, blockchain has fault tolerance.",
+    "question": "Does blockchain have fault tolerance?",
+    "reasoning_steps": [
+      "All distributed systems have fault tolerance.",
+      "Blockchain is a distributed system.",
+      "Therefore, blockchain has fault tolerance."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, blockchain has fault tolerance.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company has strong cybersecurity, it prevents data breaches. The company prevents data breaches. Therefore, it has strong cybersecurity.",
+    "question": "Does the company have strong cybersecurity?",
+    "reasoning_steps": [
+      "If a company has strong cybersecurity, it prevents data breaches.",
+      "The company prevents data breaches.",
+      "However, the absence of breaches could be due to luck, low attack interest, or other factors rather than strong security.",
+      "Preventing breaches doesn't necessarily prove strong cybersecurity."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company has strong cybersecurity.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All virtual reality systems require headsets. Oculus is a virtual reality system. Therefore, Oculus requires headsets.",
+    "question": "Does Oculus require headsets?",
+    "reasoning_steps": [
+      "All virtual reality systems require headsets.",
+      "Oculus is a virtual reality system.",
+      "Therefore, Oculus requires headsets."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Oculus requires headsets.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a building is green certified, it uses renewable energy. The building uses renewable energy. Therefore, it is green certified.",
+    "question": "Is the building green certified?",
+    "reasoning_steps": [
+      "If a building is green certified, it uses renewable energy.",
+      "The building uses renewable energy.",
+      "However, green certification requires meeting multiple criteria beyond just renewable energy use.",
+      "Using renewable energy doesn't guarantee green certification."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the building is green certified.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All cryptocurrencies have wallets. Cardano is a cryptocurrency. Therefore, Cardano has wallets.",
+    "question": "Does Cardano have wallets?",
+    "reasoning_steps": [
+      "All cryptocurrencies have wallets.",
+      "Cardano is a cryptocurrency.",
+      "Therefore, Cardano has wallets."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Cardano has wallets.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a team uses agile methodology, they have daily standups. The team has daily standups. Therefore, they use agile methodology.",
+    "question": "Does the team use agile methodology?",
+    "reasoning_steps": [
+      "If a team uses agile methodology, they have daily standups.",
+      "The team has daily standups.",
+      "However, teams can adopt standup meetings without fully implementing agile methodology.",
+      "Having daily standups doesn't necessarily mean the team follows agile methodology completely."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the team uses agile methodology.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All autonomous vehicles use sensors. Tesla's Autopilot is an autonomous vehicle system. Therefore, Tesla's Autopilot uses sensors.",
+    "question": "Does Tesla's Autopilot use sensors?",
+    "reasoning_steps": [
+      "All autonomous vehicles use sensors.",
+      "Tesla's Autopilot is an autonomous vehicle system.",
+      "Therefore, Tesla's Autopilot uses sensors."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Tesla's Autopilot uses sensors.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a software is open source, it has public repositories. The software has public repositories. Therefore, it is open source.",
+    "question": "Is the software open source?",
+    "reasoning_steps": [
+      "If a software is open source, it has public repositories.",
+      "The software has public repositories.",
+      "However, having public repositories doesn't guarantee open source licensing or accessibility.",
+      "Public repositories could contain proprietary code or limited access."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the software is open source.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All edge computing devices process data locally. IoT gateways are edge computing devices. Therefore, IoT gateways process data locally.",
+    "question": "Do IoT gateways process data locally?",
+    "reasoning_steps": [
+      "All edge computing devices process data locally.",
+      "IoT gateways are edge computing devices.",
+      "Therefore, IoT gateways process data locally."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, IoT gateways process data locally.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company values diversity, it has diversity hiring programs. The company has diversity hiring programs. Therefore, it values diversity.",
+    "question": "Does the company value diversity?",
+    "reasoning_steps": [
+      "If a company values diversity, it has diversity hiring programs.",
+      "The company has diversity hiring programs.",
+      "However, companies might implement diversity programs for compliance or PR reasons without genuinely valuing diversity.",
+      "Having diversity programs doesn't necessarily reflect genuine commitment to diversity values."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company values diversity.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All 5G networks support high-speed data transfer. Verizon's 5G network is a 5G network. Therefore, Verizon's 5G network supports high-speed data transfer.",
+    "question": "Does Verizon's 5G network support high-speed data transfer?",
+    "reasoning_steps": [
+      "All 5G networks support high-speed data transfer.",
+      "Verizon's 5G network is a 5G network.",
+      "Therefore, Verizon's 5G network supports high-speed data transfer."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Verizon's 5G network supports high-speed data transfer.",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "A is the father of B, B is the sister of C, and C is the mother of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "A is the father of B and C, so B and C are siblings.",
+      "C is the mother of D, so D is the child of C.",
+      "Therefore, D is the grandson/granddaughter of A."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Grandson/Granddaughter"
+  },
+  {
+    "context": "P is the brother of Q, Q is the husband of R, and R is the sister of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P is the brother of Q, so P and Q are siblings.",
+      "Q is the husband of R, so R is P's sister-in-law.",
+      "R is the sister of S, so S is the sibling of R.",
+      "Therefore, S is the brother/sister-in-law of P."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother/Sister-in-law"
+  },
+  {
+    "context": "X is the mother of Y, Y is the wife of Z, and Z is the father of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "Y is the wife of Z, so Z is Y's husband.",
+      "X is the mother of Y, so X is Y's mother.",
+      "Z is the father of W, so W is the child of Z and Y.",
+      "Therefore, W is the grandson/granddaughter of X."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Grandson/Granddaughter"
+  },
+  {
+    "context": "M is the sister of N, N is the father of O, and O is the husband of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the sister of N, so M and N are siblings.",
+      "N is the father of O, so O is M's nephew.",
+      "O is the husband of P, so P is O's wife.",
+      "Therefore, P is the niece-in-law of M."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Niece-in-law"
+  },
+  {
+    "context": "A is the son of B, B is the brother of C, and C is the mother of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "B is the brother of C, so B and C are siblings.",
+      "A is the son of B, so A is B's child.",
+      "C is the mother of D, so D is C's child.",
+      "Since B and C are siblings, A and D are cousins."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Cousin"
+  },
+  {
+    "context": "X is the husband of Y, Y is the sister of Z, and Z is the father of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "Y is the sister of Z, so Y and Z are siblings.",
+      "X is the husband of Y, so X is Y's husband.",
+      "Z is the father of W, so W is Z's child.",
+      "Since Y is the aunt of W, X is the uncle of W."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Uncle"
+  },
+  {
+    "context": "P is the father of Q, Q is the wife of R, and R is the brother of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P is the father of Q, so Q is P's daughter.",
+      "Q is the wife of R, so R is P's son-in-law.",
+      "R is the brother of S, so S is the sibling of R.",
+      "Therefore, S is the brother/sister-in-law of P."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother/Sister-in-law"
+  },
+  {
+    "context": "A is the daughter of B, B is the husband of C, and C is the mother of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "B is the husband of C, so C is B's wife.",
+      "A is the daughter of B, so A is also the daughter of C.",
+      "C is the mother of D, so D is also the child of C.",
+      "Therefore, D is the brother/sister of A."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother/Sister"
+  },
+  {
+    "context": "M is the brother of N, N is the wife of O, and O is the father of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the brother of N, so M and N are siblings.",
+      "N is the wife of O, so O is M's brother-in-law.",
+      "O is the father of P, so P is the child of O.",
+      "Therefore, P is the nephew/niece of M."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew/Niece"
+  },
+  {
+    "context": "X is the mother of Y, Y is the brother of Z, and Z is the wife of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "X is the mother of Y and Z, so Y and Z are siblings.",
+      "Z is the wife of W, so W is Z's husband.",
+      "Since Z is the daughter of X, W is the son-in-law of X."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Son-in-law"
+  },
+  {
+    "context": "A is the son of B, B is the sister of C, and C is the husband of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "B is the sister of C, so B and C are siblings.",
+      "A is the son of B, so A is B's child.",
+      "C is the husband of D, so D is C's wife.",
+      "Since C is the uncle of A, D is the aunt of A."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Aunt"
+  },
+  {
+    "context": "P is the father of Q, Q is the husband of R, and R is the sister of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P is the father of Q, so Q is P's son.",
+      "Q is the husband of R, so R is P's daughter-in-law.",
+      "R is the sister of S, so S is the sibling of R.",
+      "Therefore, S is the brother/sister-in-law of P."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother/Sister-in-law"
+  },
+  {
+    "context": "M is the wife of N, N is the brother of O, and O is the mother of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the wife of N, so N is M's husband.",
+      "N is the brother of O, so O is M's sister-in-law.",
+      "O is the mother of P, so P is the child of O.",
+      "Therefore, P is the nephew/niece of M."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew/Niece"
+  },
+  {
+    "context": "X is the daughter of Y, Y is the mother of Z, and Z is the brother of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "Y is the mother of X and Z, so X and Z are siblings.",
+      "Z is the brother of W, so W is also the child of Y.",
+      "Therefore, W is the brother/sister of X."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Brother/Sister"
+  },
+  {
+    "context": "A is the brother of B, B is the father of C, and C is the wife of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "A is the brother of B, so A and B are siblings.",
+      "B is the father of C, so C is A's niece/nephew.",
+      "C is the wife of D, so D is C's husband.",
+      "Since C is the niece of A, D is the nephew-in-law of A."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew-in-law"
+  },
+  {
+    "context": "P is the mother of Q, Q is the sister of R, and R is the husband of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P is the mother of Q and R, so Q and R are siblings.",
+      "R is the husband of S, so S is R's wife.",
+      "Since R is the son of P, S is the daughter-in-law of P."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Daughter-in-law"
+  },
+  {
+    "context": "X is the husband of Y, Y is the daughter of Z, and Z is the mother of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "Y is the daughter of Z, so Z is Y's mother.",
+      "X is the husband of Y, so X is Y's husband.",
+      "Z is the mother of W, so W is also the child of Z.",
+      "Therefore, W is the brother/sister-in-law of X."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother/Sister-in-law"
+  },
+  {
+    "context": "M is the father of N, N is the wife of O, and O is the brother of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the father of N, so N is M's daughter.",
+      "N is the wife of O, so O is M's son-in-law.",
+      "O is the brother of P, so P is the sibling of O.",
+      "Therefore, P is the brother/sister-in-law of M."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother/Sister-in-law"
+  },
+  {
+    "context": "A is the son of B, B is the husband of C, and C is the sister of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "B is the husband of C, so C is B's wife.",
+      "A is the son of B, so A is also the son of C.",
+      "C is the sister of D, so D is the sibling of C.",
+      "Therefore, D is the uncle/aunt of A."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Uncle/Aunt"
+  },
+  {
+    "context": "P is the brother of Q, Q is the mother of R, and R is the father of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P is the brother of Q, so P and Q are siblings.",
+      "Q is the mother of R, so R is P's nephew/niece.",
+      "R is the father of S, so S is the child of R.",
+      "Therefore, S is the grandnephew/grandniece of P."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Grandnephew/Grandniece"
+  }
+,
+  {
+    "context": "If a student uses spaced repetition, they retain information better. Maria retains information better. Therefore, Maria uses spaced repetition.",
+    "question": "Does Maria use spaced repetition?",
+    "reasoning_steps": [
+      "If a student uses spaced repetition, they retain information better.",
+      "Maria retains information better.",
+      "However, better information retention could be due to other factors like good sleep, mnemonics, or teaching methods.",
+      "Improved retention doesn't necessarily prove the use of spaced repetition."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Maria uses spaced repetition.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All deep learning models require gradient descent for training. GPT models are deep learning models. Therefore, GPT models require gradient descent for training.",
+    "question": "Do GPT models require gradient descent for training?",
+    "reasoning_steps": [
+      "All deep learning models require gradient descent for training.",
+      "GPT models are deep learning models.",
+      "Therefore, GPT models require gradient descent for training."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, GPT models require gradient descent for training.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a country invests in renewable energy, its carbon emissions decrease. Country X's carbon emissions decreased. Therefore, Country X invested in renewable energy.",
+    "question": "Did Country X invest in renewable energy?",
+    "reasoning_steps": [
+      "If a country invests in renewable energy, its carbon emissions decrease.",
+      "Country X's carbon emissions decreased.",
+      "However, carbon emissions could decrease due to economic downturn, efficiency improvements, or other environmental policies.",
+      "Decreased emissions don't necessarily prove investment in renewable energy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Country X invested in renewable energy.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All vector databases support similarity search. Pinecone is a vector database. Therefore, Pinecone supports similarity search.",
+    "question": "Does Pinecone support similarity search?",
+    "reasoning_steps": [
+      "All vector databases support similarity search.",
+      "Pinecone is a vector database.",
+      "Therefore, Pinecone supports similarity search."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Pinecone supports similarity search.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company has good customer service, it receives positive reviews. The company receives positive reviews. Therefore, it has good customer service.",
+    "question": "Does the company have good customer service?",
+    "reasoning_steps": [
+      "If a company has good customer service, it receives positive reviews.",
+      "The company receives positive reviews.",
+      "However, positive reviews could be for product quality, pricing, or features rather than customer service.",
+      "Positive reviews don't necessarily indicate good customer service."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company has good customer service.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All microservices architectures use API gateways. Kubernetes deployments are microservices architectures. Therefore, Kubernetes deployments use API gateways.",
+    "question": "Do Kubernetes deployments use API gateways?",
+    "reasoning_steps": [
+      "All microservices architectures use API gateways.",
+      "Kubernetes deployments are microservices architectures.",
+      "Therefore, Kubernetes deployments use API gateways."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Kubernetes deployments use API gateways.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a city has good public parks, residents report higher life satisfaction. Residents report higher life satisfaction. Therefore, the city has good public parks.",
+    "question": "Does the city have good public parks?",
+    "reasoning_steps": [
+      "If a city has good public parks, residents report higher life satisfaction.",
+      "Residents report higher life satisfaction.",
+      "However, life satisfaction could be due to employment opportunities, safety, healthcare, or cultural amenities.",
+      "Higher life satisfaction doesn't necessarily mean good public parks."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the city has good public parks.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All NoSQL databases are schema-less. MongoDB is a NoSQL database. Therefore, MongoDB is schema-less.",
+    "question": "Is MongoDB schema-less?",
+    "reasoning_steps": [
+      "All NoSQL databases are schema-less.",
+      "MongoDB is a NoSQL database.",
+      "Therefore, MongoDB is schema-less."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, MongoDB is schema-less.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a team uses CI/CD, they deploy code frequently. The team deploys code frequently. Therefore, they use CI/CD.",
+    "question": "Does the team use CI/CD?",
+    "reasoning_steps": [
+      "If a team uses CI/CD, they deploy code frequently.",
+      "The team deploys code frequently.",
+      "However, frequent deployments could be achieved through other development methodologies or manual processes.",
+      "Frequent deployments don't necessarily prove CI/CD usage."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the team uses CI/CD.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All reinforcement learning algorithms use reward signals. Q-learning is a reinforcement learning algorithm. Therefore, Q-learning uses reward signals.",
+    "question": "Does Q-learning use reward signals?",
+    "reasoning_steps": [
+      "All reinforcement learning algorithms use reward signals.",
+      "Q-learning is a reinforcement learning algorithm.",
+      "Therefore, Q-learning uses reward signals."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Q-learning uses reward signals.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a product is user-friendly, it has high adoption rates. The product has high adoption rates. Therefore, it is user-friendly.",
+    "question": "Is the product user-friendly?",
+    "reasoning_steps": [
+      "If a product is user-friendly, it has high adoption rates.",
+      "The product has high adoption rates.",
+      "However, high adoption could be due to network effects, marketing, or lack of alternatives.",
+      "High adoption rates don't necessarily mean the product is user-friendly."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the product is user-friendly.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All graph databases represent data as nodes and edges. Neo4j is a graph database. Therefore, Neo4j represents data as nodes and edges.",
+    "question": "Does Neo4j represent data as nodes and edges?",
+    "reasoning_steps": [
+      "All graph databases represent data as nodes and edges.",
+      "Neo4j is a graph database.",
+      "Therefore, Neo4j represents data as nodes and edges."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Neo4j represents data as nodes and edges.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company promotes work-life balance, employee turnover decreases. Employee turnover decreased. Therefore, the company promotes work-life balance.",
+    "question": "Does the company promote work-life balance?",
+    "reasoning_steps": [
+      "If a company promotes work-life balance, employee turnover decreases.",
+      "Employee turnover decreased.",
+      "However, decreased turnover could be due to economic conditions, competitive salaries, or good management.",
+      "Lower turnover doesn't necessarily prove work-life balance initiatives."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company promotes work-life balance.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All containerized applications use Docker images. Kubernetes pods run containerized applications. Therefore, Kubernetes pods use Docker images.",
+    "question": "Do Kubernetes pods use Docker images?",
+    "reasoning_steps": [
+      "All containerized applications use Docker images.",
+      "Kubernetes pods run containerized applications.",
+      "Therefore, Kubernetes pods use Docker images."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Kubernetes pods use Docker images.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a marketing campaign is successful, sales increase. Sales increased. Therefore, the marketing campaign was successful.",
+    "question": "Was the marketing campaign successful?",
+    "reasoning_steps": [
+      "If a marketing campaign is successful, sales increase.",
+      "Sales increased.",
+      "However, sales could increase due to seasonal demand, competitor issues, or product improvements.",
+      "Increased sales don't necessarily prove marketing campaign success."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the marketing campaign was successful.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All real-time databases support live data synchronization. Firebase is a real-time database. Therefore, Firebase supports live data synchronization.",
+    "question": "Does Firebase support live data synchronization?",
+    "reasoning_steps": [
+      "All real-time databases support live data synchronization.",
+      "Firebase is a real-time database.",
+      "Therefore, Firebase supports live data synchronization."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Firebase supports live data synchronization.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a school has good teachers, student test scores improve. Student test scores improved. Therefore, the school has good teachers.",
+    "question": "Does the school have good teachers?",
+    "reasoning_steps": [
+      "If a school has good teachers, student test scores improve.",
+      "Student test scores improved.",
+      "However, improved test scores could be due to student effort, tutoring, or curriculum changes.",
+      "Improved test scores don't necessarily prove the school has good teachers."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the school has good teachers.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All message brokers support asynchronous communication. RabbitMQ is a message broker. Therefore, RabbitMQ supports asynchronous communication.",
+    "question": "Does RabbitMQ support asynchronous communication?",
+    "reasoning_steps": [
+      "All message brokers support asynchronous communication.",
+      "RabbitMQ is a message broker.",
+      "Therefore, RabbitMQ supports asynchronous communication."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, RabbitMQ supports asynchronous communication.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company is innovative, it files many patents. The company files many patents. Therefore, it is innovative.",
+    "question": "Is the company innovative?",
+    "reasoning_steps": [
+      "If a company is innovative, it files many patents.",
+      "The company files many patents.",
+      "However, many patents could be for incremental improvements or defensive purposes rather than true innovation.",
+      "Filing many patents doesn't necessarily mean the company is fundamentally innovative."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company is innovative.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All serverless computing platforms automatically scale. AWS Lambda is a serverless computing platform. Therefore, AWS Lambda automatically scales.",
+    "question": "Does AWS Lambda automatically scale?",
+    "reasoning_steps": [
+      "All serverless computing platforms automatically scale.",
+      "AWS Lambda is a serverless computing platform.",
+      "Therefore, AWS Lambda automatically scales."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, AWS Lambda automatically scales.",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "A is the sister of B, B is the father of C, and C is the daughter of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "B is the father of C, and C is the daughter of D, so D must be B's wife.",
+      "A is the sister of B, so A and B are siblings.",
+      "Since D is B's wife, D is A's sister-in-law."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Sister-in-law"
+  },
+  {
+    "context": "X is the brother of Y, Y is the mother of Z, and Z is the husband of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "X is the brother of Y, so X and Y are siblings.",
+      "Y is the mother of Z, so Z is X's nephew.",
+      "Z is the husband of W, so W is Z's wife.",
+      "Therefore, W is X's niece-in-law."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Niece-in-law"
+  },
+  {
+    "context": "M is the father of N, N is the sister of O, and O is the wife of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the father of N and O, so N and O are siblings.",
+      "O is the wife of P, so P is O's husband.",
+      "Since O is M's daughter, P is M's son-in-law."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Son-in-law"
+  },
+  {
+    "context": "A is the husband of B, B is the daughter of C, and C is the sister of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "B is the daughter of C, so C is B's mother.",
+      "A is the husband of B, so A is B's husband.",
+      "C is the sister of D, so D is C's sibling.",
+      "Therefore, D is A's aunt/uncle.",
+      "Since gender is not specified, D is aunt/uncle."
+    ],
+    "step_labels": [0, 0, 0, 0, 0],
+    "final_answer": "Aunt/Uncle"
+  },
+  {
+    "context": "P is the mother of Q, Q is the brother of R, and R is the father of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P is the mother of Q and R, so Q and R are siblings.",
+      "R is the father of S, so S is R's child.",
+      "Therefore, S is P's grandson/granddaughter."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Grandson/Granddaughter"
+  },
+  {
+    "context": "X is the wife of Y, Y is the brother of Z, and Z is the mother of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "Y is the brother of Z, so Y and Z are siblings.",
+      "X is the wife of Y, so X is Y's wife.",
+      "Z is the mother of W, so W is Z's child.",
+      "Since Z is X's sister-in-law, W is X's nephew/niece."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew/Niece"
+  },
+  {
+    "context": "A is the son of B, B is the sister of C, and C is the wife of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "B is the sister of C, so B and C are siblings.",
+      "A is the son of B, so A is B's child.",
+      "C is the wife of D, so D is C's husband.",
+      "Since C is A's aunt, D is A's uncle."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Uncle"
+  },
+  {
+    "context": "M is the daughter of N, N is the husband of O, and O is the sister of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "N is the husband of O, so O is N's wife.",
+      "M is the daughter of N, so M is also O's daughter.",
+      "O is the sister of P, so P is O's sibling.",
+      "Therefore, P is M's aunt/uncle."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Aunt/Uncle"
+  },
+  {
+    "context": "X is the brother of Y, Y is the wife of Z, and Z is the father of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "X is the brother of Y, so X and Y are siblings.",
+      "Y is the wife of Z, so Z is X's brother-in-law.",
+      "Z is the father of W, so W is Z's child.",
+      "Therefore, W is X's nephew/niece."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew/Niece"
+  },
+  {
+    "context": "A is the father of B, B is the husband of C, and C is the sister of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "A is the father of B, so B is A's son.",
+      "B is the husband of C, so C is A's daughter-in-law.",
+      "C is the sister of D, so D is C's sibling.",
+      "Therefore, D is A's brother/sister-in-law."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother/Sister-in-law"
+  },
+  {
+    "context": "P is the mother of Q, Q is the wife of R, and R is the brother of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P is the mother of Q, so Q is P's daughter.",
+      "Q is the wife of R, so R is P's son-in-law.",
+      "R is the brother of S, so S is R's sibling.",
+      "Therefore, S is P's brother/sister-in-law."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Brother/Sister-in-law"
+  },
+  {
+    "context": "M is the sister of N, N is the father of O, and O is the mother of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the sister of N, so M and N are siblings.",
+      "N is the father of O, so O is M's niece/nephew.",
+      "O is the mother of P, so P is O's child.",
+      "Therefore, P is M's grandnephew/grandniece."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Grandnephew/Grandniece"
+  },
+  {
+    "context": "X is the husband of Y, Y is the mother of Z, and Z is the brother of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "Y is the mother of Z, and X is the husband of Y, so X is Z's father.",
+      "Z is the brother of W, so W is also the child of X and Y.",
+      "Therefore, W is X's son/daughter."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Son/Daughter"
+  },
+  {
+    "context": "A is the daughter of B, B is the sister of C, and C is the husband of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "B is the sister of C, so B and C are siblings.",
+      "A is the daughter of B, so A is B's child.",
+      "C is the husband of D, so D is C's wife.",
+      "Since C is A's uncle, D is A's aunt."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Aunt"
+  },
+  {
+    "context": "P is the brother of Q, Q is the mother of R, and R is the sister of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P is the brother of Q, so P and Q are siblings.",
+      "Q is the mother of R, so R is P's niece/nephew.",
+      "R is the sister of S, so S is also Q's child.",
+      "Therefore, S is also P's niece/nephew."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew/Niece"
+  },
+  {
+    "context": "M is the father of N, N is the wife of O, and O is the father of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the father of N, so N is M's daughter.",
+      "N is the wife of O, so O is M's son-in-law.",
+      "O is the father of P, so P is O's child.",
+      "Since N is P's mother, P is M's grandson/granddaughter."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Grandson/Granddaughter"
+  },
+  {
+    "context": "X is the son of Y, Y is the brother of Z, and Z is the wife of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "Y is the brother of Z, so Y and Z are siblings.",
+      "X is the son of Y, so X is Y's child.",
+      "Z is the wife of W, so W is Z's husband.",
+      "Since Z is X's aunt, W is X's uncle."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Uncle"
+  },
+  {
+    "context": "A is the mother of B, B is the brother of C, and C is the husband of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "A is the mother of B and C, so B and C are siblings.",
+      "C is the husband of D, so D is C's wife.",
+      "Since C is A's son, D is A's daughter-in-law."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Daughter-in-law"
+  },
+  {
+    "context": "P is the wife of Q, Q is the father of R, and R is the sister of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "Q is the father of R, and P is the wife of Q, so P is R's mother.",
+      "R is the sister of S, so S is also the child of Q and P.",
+      "Therefore, S is P's son/daughter."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Son/Daughter"
+  },
+  {
+    "context": "M is the brother of N, N is the husband of O, and O is the mother of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the brother of N, so M and N are siblings.",
+      "N is the husband of O, so O is M's sister-in-law.",
+      "O is the mother of P, so P is O's child.",
+      "Therefore, P is M's nephew/niece."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "Nephew/Niece"
+  }
+,
+  {
+    "context": "If a person is a professional athlete, they have excellent physical fitness. John has excellent physical fitness. Therefore, John is a professional athlete.",
+    "question": "Is John a professional athlete?",
+    "reasoning_steps": [
+      "If a person is a professional athlete, they have excellent physical fitness.",
+      "John has excellent physical fitness.",
+      "However, excellent physical fitness can be achieved through various means like regular exercise, good genetics, or active hobbies.",
+      "Having excellent physical fitness doesn't necessarily mean someone is a professional athlete."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude John is a professional athlete.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All electric cars produce zero emissions. Tesla Model 3 is an electric car. Therefore, Tesla Model 3 produces zero emissions.",
+    "question": "Does Tesla Model 3 produce zero emissions?",
+    "reasoning_steps": [
+      "All electric cars produce zero emissions.",
+      "Tesla Model 3 is an electric car.",
+      "Therefore, Tesla Model 3 produces zero emissions."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Tesla Model 3 produces zero emissions.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a student understands the material, they can solve complex problems. Sarah can solve complex problems. Therefore, Sarah understands the material.",
+    "question": "Does Sarah understand the material?",
+    "reasoning_steps": [
+      "If a student understands the material, they can solve complex problems.",
+      "Sarah can solve complex problems.",
+      "However, Sarah might solve problems through memorization, guessing, or external help rather than true understanding.",
+      "Solving complex problems doesn't necessarily prove deep understanding of the material."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Sarah understands the material.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All mammals have hair or fur. Elephants are mammals. Therefore, elephants have hair or fur.",
+    "question": "Do elephants have hair or fur?",
+    "reasoning_steps": [
+      "All mammals have hair or fur.",
+      "Elephants are mammals.",
+      "Therefore, elephants have hair or fur."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, elephants have hair or fur.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a software has no bugs, it passes all tests. The software passes all tests. Therefore, it has no bugs.",
+    "question": "Does the software have no bugs?",
+    "reasoning_steps": [
+      "If a software has no bugs, it passes all tests.",
+      "The software passes all tests.",
+      "However, tests might not cover all scenarios, or there could be edge cases not included in testing.",
+      "Passing all tests doesn't guarantee the software has no bugs."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the software has no bugs.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All planets in our solar system have moons. Jupiter is a planet in our solar system. Therefore, Jupiter has moons.",
+    "question": "Does Jupiter have moons?",
+    "reasoning_steps": [
+      "All planets in our solar system have moons.",
+      "Jupiter is a planet in our solar system.",
+      "Therefore, Jupiter has moons."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Jupiter has moons.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company is profitable, its revenue exceeds expenses. Company X's revenue exceeds expenses. Therefore, Company X is profitable.",
+    "question": "Is Company X profitable?",
+    "reasoning_steps": [
+      "If a company is profitable, its revenue exceeds expenses.",
+      "Company X's revenue exceeds expenses.",
+      "However, profitability also considers non-cash items, depreciation, taxes, and one-time charges.",
+      "Revenue exceeding expenses doesn't necessarily mean the company is profitable in accounting terms."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Company X is profitable.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All chemical elements have atomic numbers. Oxygen is a chemical element. Therefore, oxygen has an atomic number.",
+    "question": "Does oxygen have an atomic number?",
+    "reasoning_steps": [
+      "All chemical elements have atomic numbers.",
+      "Oxygen is a chemical element.",
+      "Therefore, oxygen has an atomic number."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, oxygen has an atomic number.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a person is allergic to peanuts, they avoid peanut products. Maria avoids peanut products. Therefore, Maria is allergic to peanuts.",
+    "question": "Is Maria allergic to peanuts?",
+    "reasoning_steps": [
+      "If a person is allergic to peanuts, they avoid peanut products.",
+      "Maria avoids peanut products.",
+      "However, Maria might avoid peanuts due to personal preference, dietary choices, or other health reasons.",
+      "Avoiding peanut products doesn't necessarily mean she has a peanut allergy."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Maria is allergic to peanuts.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All programming languages have syntax rules. Python is a programming language. Therefore, Python has syntax rules.",
+    "question": "Does Python have syntax rules?",
+    "reasoning_steps": [
+      "All programming languages have syntax rules.",
+      "Python is a programming language.",
+      "Therefore, Python has syntax rules."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Python has syntax rules.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a restaurant is popular, it has long waiting times. The restaurant has long waiting times. Therefore, it is popular.",
+    "question": "Is the restaurant popular?",
+    "reasoning_steps": [
+      "If a restaurant is popular, it has long waiting times.",
+      "The restaurant has long waiting times.",
+      "However, long waiting times could be due to slow service, limited seating, or understaffing rather than popularity.",
+      "Long waiting times don't necessarily mean the restaurant is popular."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the restaurant is popular.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All vertebrates have spinal cords. Humans are vertebrates. Therefore, humans have spinal cords.",
+    "question": "Do humans have spinal cords?",
+    "reasoning_steps": [
+      "All vertebrates have spinal cords.",
+      "Humans are vertebrates.",
+      "Therefore, humans have spinal cords."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, humans have spinal cords.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a student cheats on exams, they get good grades. Tom gets good grades. Therefore, Tom cheats on exams.",
+    "question": "Does Tom cheat on exams?",
+    "reasoning_steps": [
+      "If a student cheats on exams, they get good grades.",
+      "Tom gets good grades.",
+      "However, Tom could get good grades through studying, intelligence, or good teaching.",
+      "Good grades don't necessarily mean a student is cheating."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Tom cheats on exams.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All gases are compressible. Helium is a gas. Therefore, helium is compressible.",
+    "question": "Is helium compressible?",
+    "reasoning_steps": [
+      "All gases are compressible.",
+      "Helium is a gas.",
+      "Therefore, helium is compressible."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, helium is compressible.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a city has good public transportation, car ownership decreases. Car ownership decreased. Therefore, the city has good public transportation.",
+    "question": "Does the city have good public transportation?",
+    "reasoning_steps": [
+      "If a city has good public transportation, car ownership decreases.",
+      "Car ownership decreased.",
+      "However, car ownership could decrease due to economic factors, environmental awareness, or urban planning changes.",
+      "Decreased car ownership doesn't necessarily mean good public transportation exists."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the city has good public transportation.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All mammals give birth to live young. Dolphins are mammals. Therefore, dolphins give birth to live young.",
+    "question": "Do dolphins give birth to live young?",
+    "reasoning_steps": [
+      "All mammals give birth to live young.",
+      "Dolphins are mammals.",
+      "Therefore, dolphins give birth to live young."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, dolphins give birth to live young.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a person is wealthy, they own multiple properties. Lisa owns multiple properties. Therefore, Lisa is wealthy.",
+    "question": "Is Lisa wealthy?",
+    "reasoning_steps": [
+      "If a person is wealthy, they own multiple properties.",
+      "Lisa owns multiple properties.",
+      "However, Lisa might have high debt, inherited properties, or be property-rich but cash-poor.",
+      "Owning multiple properties doesn't necessarily mean someone is wealthy in terms of net worth or liquidity."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Lisa is wealthy.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All birds have beaks. Eagles are birds. Therefore, eagles have beaks.",
+    "question": "Do eagles have beaks?",
+    "reasoning_steps": [
+      "All birds have beaks.",
+      "Eagles are birds.",
+      "Therefore, eagles have beaks."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, eagles have beaks.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a product is high quality, it has good customer reviews. The product has good customer reviews. Therefore, it is high quality.",
+    "question": "Is the product high quality?",
+    "reasoning_steps": [
+      "If a product is high quality, it has good customer reviews.",
+      "The product has good customer reviews.",
+      "However, good reviews could be fake, incentivized, or based on factors other than quality like price or customer service.",
+      "Good customer reviews don't necessarily prove the product is high quality."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the product is high quality.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All computers have processors. Laptops are computers. Therefore, laptops have processors.",
+    "question": "Do laptops have processors?",
+    "reasoning_steps": [
+      "All computers have processors.",
+      "Laptops are computers.",
+      "Therefore, laptops have processors."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, laptops have processors.",
+    "final_answer_correct": 1
+  }
 ]
