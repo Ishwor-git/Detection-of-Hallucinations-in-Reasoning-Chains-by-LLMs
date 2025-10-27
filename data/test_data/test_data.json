@@ -531,3 +531,505 @@
     "final_answer_correct": 1
   }
 ,
+  {
+    "context": "If a plant gets sunlight, it grows. The plant is growing. Therefore, it gets sunlight.",
+    "question": "Does the plant get sunlight?",
+    "reasoning_steps": [
+      "If a plant gets sunlight, it grows.",
+      "The plant is growing.",
+      "However, plants can grow with artificial light or in shaded conditions.",
+      "Growth doesn't necessarily mean it gets direct sunlight."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the plant gets sunlight.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All carnivores eat meat. Lions are carnivores. Therefore, lions eat meat.",
+    "question": "Do lions eat meat?",
+    "reasoning_steps": [
+      "All carnivores eat meat.",
+      "Lions are carnivores.",
+      "Therefore, lions eat meat."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, lions eat meat.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the computer is connected to power, it turns on. The computer turns on. Therefore, it is connected to power.",
+    "question": "Is the computer connected to power?",
+    "reasoning_steps": [
+      "If the computer is connected to power, it turns on.",
+      "The computer turns on.",
+      "However, the computer could be running on battery power.",
+      "The computer turning on doesn't necessarily mean it's connected to power."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the computer is connected to power.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All liquids flow. Water is a liquid. Therefore, water flows.",
+    "question": "Does water flow?",
+    "reasoning_steps": [
+      "All liquids flow.",
+      "Water is a liquid.",
+      "Therefore, water flows."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, water flows.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If someone is swimming, they are in water. Tom is in water. Therefore, Tom is swimming.",
+    "question": "Is Tom swimming?",
+    "reasoning_steps": [
+      "If someone is swimming, they are in water.",
+      "Tom is in water.",
+      "However, Tom could be bathing, floating, or standing in water.",
+      "Being in water doesn't necessarily mean he's swimming."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Tom is swimming.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All mammals produce milk. Whales are mammals. Therefore, whales produce milk.",
+    "question": "Do whales produce milk?",
+    "reasoning_steps": [
+      "All mammals produce milk.",
+      "Whales are mammals.",
+      "Therefore, whales produce milk."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, whales produce milk.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the door is locked, it won't open. The door won't open. Therefore, it is locked.",
+    "question": "Is the door locked?",
+    "reasoning_steps": [
+      "If the door is locked, it won't open.",
+      "The door won't open.",
+      "However, the door could be stuck, blocked, or broken.",
+      "The door not opening doesn't necessarily mean it's locked."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the door is locked.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All planets in our solar system orbit the Sun. Mars is a planet in our solar system. Therefore, Mars orbits the Sun.",
+    "question": "Does Mars orbit the Sun?",
+    "reasoning_steps": [
+      "All planets in our solar system orbit the Sun.",
+      "Mars is a planet in our solar system.",
+      "Therefore, Mars orbits the Sun."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Mars orbits the Sun.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If someone is reading, they are looking at a book. Lisa is looking at a book. Therefore, Lisa is reading.",
+    "question": "Is Lisa reading?",
+    "reasoning_steps": [
+      "If someone is reading, they are looking at a book.",
+      "Lisa is looking at a book.",
+      "However, Lisa could be looking at pictures, checking the cover, or organizing books.",
+      "Looking at a book doesn't necessarily mean she's reading."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Lisa is reading.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All birds lay eggs. Eagles are birds. Therefore, eagles lay eggs.",
+    "question": "Do eagles lay eggs?",
+    "reasoning_steps": [
+      "All birds lay eggs.",
+      "Eagles are birds.",
+      "Therefore, eagles lay eggs."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, eagles lay eggs.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the TV is on, there is power. There is power. Therefore, the TV is on.",
+    "question": "Is the TV on?",
+    "reasoning_steps": [
+      "If the TV is on, there is power.",
+      "There is power.",
+      "However, the TV could be off even when there is power.",
+      "The presence of power doesn't guarantee the TV is on."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the TV is on.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All reptiles are cold-blooded. Lizards are reptiles. Therefore, lizards are cold-blooded.",
+    "question": "Are lizards cold-blooded?",
+    "reasoning_steps": [
+      "All reptiles are cold-blooded.",
+      "Lizards are reptiles.",
+      "Therefore, lizards are cold-blooded."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, lizards are cold-blooded.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If someone is running, they are moving quickly. Mark is moving quickly. Therefore, Mark is running.",
+    "question": "Is Mark running?",
+    "reasoning_steps": [
+      "If someone is running, they are moving quickly.",
+      "Mark is moving quickly.",
+      "However, Mark could be cycling, skating, or riding in a fast vehicle.",
+      "Moving quickly doesn't necessarily mean he's running."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Mark is running.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All insects undergo metamorphosis. Butterflies are insects. Therefore, butterflies undergo metamorphosis.",
+    "question": "Do butterflies undergo metamorphosis?",
+    "reasoning_steps": [
+      "All insects undergo metamorphosis.",
+      "Butterflies are insects.",
+      "Therefore, butterflies undergo metamorphosis."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, butterflies undergo metamorphosis.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the window is open, air flows in. Air is flowing in. Therefore, the window is open.",
+    "question": "Is the window open?",
+    "reasoning_steps": [
+      "If the window is open, air flows in.",
+      "Air is flowing in.",
+      "However, air could flow through vents, other windows, or cracks.",
+      "Air flowing in doesn't necessarily mean the window is open."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the window is open.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All marsupials have pouches. Kangaroos are marsupials. Therefore, kangaroos have pouches.",
+    "question": "Do kangaroos have pouches?",
+    "reasoning_steps": [
+      "All marsupials have pouches.",
+      "Kangaroos are marsupials.",
+      "Therefore, kangaroos have pouches."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, kangaroos have pouches.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If someone is cooking, they are in the kitchen. Maria is in the kitchen. Therefore, Maria is cooking.",
+    "question": "Is Maria cooking?",
+    "reasoning_steps": [
+      "If someone is cooking, they are in the kitchen.",
+      "Maria is in the kitchen.",
+      "However, Maria could be cleaning, eating, or socializing in the kitchen.",
+      "Being in the kitchen doesn't necessarily mean she's cooking."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Maria is cooking.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All gases expand to fill their containers. Oxygen is a gas. Therefore, oxygen expands to fill its container.",
+    "question": "Does oxygen expand to fill its container?",
+    "reasoning_steps": [
+      "All gases expand to fill their containers.",
+      "Oxygen is a gas.",
+      "Therefore, oxygen expands to fill its container."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, oxygen expands to fill its container.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If the phone rings, someone is calling. Someone is calling. Therefore, the phone rings.",
+    "question": "Does the phone ring?",
+    "reasoning_steps": [
+      "If the phone rings, someone is calling.",
+      "Someone is calling.",
+      "However, the phone could be on silent mode or vibrate.",
+      "Someone calling doesn't guarantee the phone will ring."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the phone rings.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All amphibians can live both in water and on land. Frogs are amphibians. Therefore, frogs can live both in water and on land.",
+    "question": "Can frogs live both in water and on land?",
+    "reasoning_steps": [
+      "All amphibians can live both in water and on land.",
+      "Frogs are amphibians.",
+      "Therefore, frogs can live both in water and on land."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, frogs can live both in water and on land.",
+    "final_answer_correct": 1
+  }
+,
+  {
+    "context": "If a restaurant has a Michelin star, it serves excellent food. This restaurant serves excellent food. Therefore, it has a Michelin star.",
+    "question": "Does this restaurant have a Michelin star?",
+    "reasoning_steps": [
+      "If a restaurant has a Michelin star, it serves excellent food.",
+      "This restaurant serves excellent food.",
+      "However, many restaurants serve excellent food without having Michelin stars.",
+      "Excellent food quality doesn't guarantee a Michelin star, as the rating involves other criteria."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude this restaurant has a Michelin star.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All cryptocurrencies use blockchain technology. Bitcoin is a cryptocurrency. Therefore, Bitcoin uses blockchain technology.",
+    "question": "Does Bitcoin use blockchain technology?",
+    "reasoning_steps": [
+      "All cryptocurrencies use blockchain technology.",
+      "Bitcoin is a cryptocurrency.",
+      "Therefore, Bitcoin uses blockchain technology."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Bitcoin uses blockchain technology.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a student attends all classes, they get good grades. Sarah gets good grades. Therefore, Sarah attends all classes.",
+    "question": "Does Sarah attend all classes?",
+    "reasoning_steps": [
+      "If a student attends all classes, they get good grades.",
+      "Sarah gets good grades.",
+      "However, Sarah could get good grades through self-study, tutoring, or natural aptitude.",
+      "Good grades don't necessarily prove perfect class attendance."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude Sarah attends all classes.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All programming languages can be used for web development. JavaScript is a programming language. Therefore, JavaScript can be used for web development.",
+    "question": "Can JavaScript be used for web development?",
+    "reasoning_steps": [
+      "All programming languages can be used for web development.",
+      "JavaScript is a programming language.",
+      "Therefore, JavaScript can be used for web development."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, JavaScript can be used for web development.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a company is profitable, its stock price increases. The company's stock price increased. Therefore, the company is profitable.",
+    "question": "Is the company profitable?",
+    "reasoning_steps": [
+      "If a company is profitable, its stock price increases.",
+      "The company's stock price increased.",
+      "However, stock prices can increase due to market speculation, industry trends, or external factors.",
+      "A stock price increase doesn't necessarily mean the company is currently profitable."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the company is profitable.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All electric vehicles use batteries. Tesla vehicles are electric vehicles. Therefore, Tesla vehicles use batteries.",
+    "question": "Do Tesla vehicles use batteries?",
+    "reasoning_steps": [
+      "All electric vehicles use batteries.",
+      "Tesla vehicles are electric vehicles.",
+      "Therefore, Tesla vehicles use batteries."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Tesla vehicles use batteries.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a website has high traffic, it generates significant revenue. The website generates significant revenue. Therefore, it has high traffic.",
+    "question": "Does the website have high traffic?",
+    "reasoning_steps": [
+      "If a website has high traffic, it generates significant revenue.",
+      "The website generates significant revenue.",
+      "However, a website could generate revenue through high-value transactions, premium subscriptions, or affiliate marketing with moderate traffic.",
+      "Significant revenue doesn't necessarily mean high traffic."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the website has high traffic.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All machine learning algorithms require data for training. Neural networks are machine learning algorithms. Therefore, neural networks require data for training.",
+    "question": "Do neural networks require data for training?",
+    "reasoning_steps": [
+      "All machine learning algorithms require data for training.",
+      "Neural networks are machine learning algorithms.",
+      "Therefore, neural networks require data for training."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, neural networks require data for training.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a city has good public transportation, traffic congestion decreases. Traffic congestion decreased. Therefore, the city has good public transportation.",
+    "question": "Does the city have good public transportation?",
+    "reasoning_steps": [
+      "If a city has good public transportation, traffic congestion decreases.",
+      "Traffic congestion decreased.",
+      "However, traffic congestion could decrease due to remote work policies, economic factors, or improved road infrastructure.",
+      "Reduced traffic congestion doesn't necessarily mean good public transportation exists."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the city has good public transportation.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All cloud computing services provide scalable storage. AWS is a cloud computing service. Therefore, AWS provides scalable storage.",
+    "question": "Does AWS provide scalable storage?",
+    "reasoning_steps": [
+      "All cloud computing services provide scalable storage.",
+      "AWS is a cloud computing service.",
+      "Therefore, AWS provides scalable storage."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, AWS provides scalable storage.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a mobile app has high user ratings, it gets more downloads. The app gets more downloads. Therefore, it has high user ratings.",
+    "question": "Does the app have high user ratings?",
+    "reasoning_steps": [
+      "If a mobile app has high user ratings, it gets more downloads.",
+      "The app gets more downloads.",
+      "However, apps can get more downloads through marketing, partnerships, or being featured in app stores.",
+      "Increased downloads don't necessarily mean high user ratings."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the app has high user ratings.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All renewable energy sources reduce carbon emissions. Solar power is a renewable energy source. Therefore, solar power reduces carbon emissions.",
+    "question": "Does solar power reduce carbon emissions?",
+    "reasoning_steps": [
+      "All renewable energy sources reduce carbon emissions.",
+      "Solar power is a renewable energy source.",
+      "Therefore, solar power reduces carbon emissions."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, solar power reduces carbon emissions.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a book becomes a bestseller, it gets movie adaptations. The book gets movie adaptations. Therefore, it was a bestseller.",
+    "question": "Was the book a bestseller?",
+    "reasoning_steps": [
+      "If a book becomes a bestseller, it gets movie adaptations.",
+      "The book gets movie adaptations.",
+      "However, books can get movie adaptations based on critical acclaim, niche popularity, or producer interest.",
+      "Movie adaptations don't necessarily mean the book was a bestseller."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the book was a bestseller.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All smartphones have touchscreens. iPhones are smartphones. Therefore, iPhones have touchscreens.",
+    "question": "Do iPhones have touchscreens?",
+    "reasoning_steps": [
+      "All smartphones have touchscreens.",
+      "iPhones are smartphones.",
+      "Therefore, iPhones have touchscreens."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, iPhones have touchscreens.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a country has strong intellectual property laws, it attracts tech companies. The country attracts tech companies. Therefore, it has strong intellectual property laws.",
+    "question": "Does the country have strong intellectual property laws?",
+    "reasoning_steps": [
+      "If a country has strong intellectual property laws, it attracts tech companies.",
+      "The country attracts tech companies.",
+      "However, tech companies might be attracted by tax incentives, skilled workforce, or market size.",
+      "Attracting tech companies doesn't necessarily prove strong IP laws."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the country has strong intellectual property laws.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All databases support SQL queries. MySQL is a database. Therefore, MySQL supports SQL queries.",
+    "question": "Does MySQL support SQL queries?",
+    "reasoning_steps": [
+      "All databases support SQL queries.",
+      "MySQL is a database.",
+      "Therefore, MySQL supports SQL queries."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, MySQL supports SQL queries.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a university has high rankings, it receives more research funding. The university receives more research funding. Therefore, it has high rankings.",
+    "question": "Does the university have high rankings?",
+    "reasoning_steps": [
+      "If a university has high rankings, it receives more research funding.",
+      "The university receives more research funding.",
+      "However, research funding can come from private donors, government projects, or corporate partnerships.",
+      "Increased research funding doesn't necessarily mean high university rankings."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the university has high rankings.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All operating systems have file management systems. Linux is an operating system. Therefore, Linux has a file management system.",
+    "question": "Does Linux have a file management system?",
+    "reasoning_steps": [
+      "All operating systems have file management systems.",
+      "Linux is an operating system.",
+      "Therefore, Linux has a file management system."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Linux has a file management system.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "If a social media post goes viral, it gets many shares. The post gets many shares. Therefore, it went viral.",
+    "question": "Did the post go viral?",
+    "reasoning_steps": [
+      "If a social media post goes viral, it gets many shares.",
+      "The post gets many shares.",
+      "However, posts can get many shares within specific communities or through paid promotion without going viral.",
+      "Many shares don't necessarily mean the post went viral in the broader sense."
+    ],
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "We cannot conclude the post went viral.",
+    "final_answer_correct": 1
+  },
+  {
+    "context": "All e-commerce platforms support online payments. Shopify is an e-commerce platform. Therefore, Shopify supports online payments.",
+    "question": "Does Shopify support online payments?",
+    "reasoning_steps": [
+      "All e-commerce platforms support online payments.",
+      "Shopify is an e-commerce platform.",
+      "Therefore, Shopify supports online payments."
+    ],
+    "step_labels": [0, 0, 0],
+    "final_answer": "Yes, Shopify supports online payments.",
+    "final_answer_correct": 1
+  }
+]
