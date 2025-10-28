@@ -84,11 +84,12 @@ def main_training_loop(data, glove_path,vocab_path, save_path, embedding_dim=100
 
     # Build vocab from training set
     vocab = build_vocab(train_data)
+    vocab_cp = vocab.copy()
     print(f"Vocab size: {len(vocab)}")
-    vocab["<IDX>"] = PAD_IDX
-    vocab["<UNK>"] = UNK_IDX
+    vocab_cp["<PAD>"] = PAD_IDX
+    vocab_cp["<UNK>"] = UNK_IDX
     with open(vocab_path, "w") as f:
-        json.dump(vocab, f)
+        json.dump(vocab_cp, f)
 
     # Load GloVe embeddings
     pretrained_embeddings = load_glove_embeddings(glove_path, vocab, embedding_dim)

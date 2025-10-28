@@ -29,4 +29,4 @@ if __name__ == "__main__":
                 print(f"saved to {injection_save_path}")
 
 
-        main_training_loop(data,GLOVE_PATH,vocab_path,detection_save_path, hidden_dim=128, epochs=20)
+        main_training_loop(data,GLOVE_PATH,vocab_path,detection_save_path, hidden_dim=128, epochs=50)
