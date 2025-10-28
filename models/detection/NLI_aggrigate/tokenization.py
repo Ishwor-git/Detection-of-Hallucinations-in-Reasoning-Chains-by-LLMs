@@ -2,7 +2,8 @@ import re
 from collections import Counter
 import torch
 from torch.utils.data import Dataset
-
+PAD_IDX = 0
+UNK_IDX = 1
 
 
 def tokenize(text):
