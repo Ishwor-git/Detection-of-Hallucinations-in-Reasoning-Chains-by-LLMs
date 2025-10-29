@@ -29,7 +29,7 @@ def train_epoch_step(model, dataloader, criterion, optimizer, device):
         total_loss += loss.item()
         preds = output.argmax(dim=1).cpu().tolist()
         all_preds.extend(preds)
-        all_labels.extend(labels.cpu().tolist())
+        all_labels.extend(labels.cpu().tolist()) #.cpu -> transfers memory from gpu to cpu as cuda tensors cannot be converted to list
     acc = accuracy_score(all_labels, all_preds)
     return total_loss / len(dataloader), acc
 

@@ -16,8 +16,8 @@ def build_vocab(data, min_freq = 1):
             counter.update(tokenize(step))
     return {word : idx+2 for idx, (word, freq) in enumerate(counter.items()) if freq >= min_freq}
 
-PAD_IDX = 0
-UNK_IDX = 1
+PAD_IDX = 0 #padding index for tokens > min_length
+UNK_IDX = 1 # unique index for tokens not in vocab
 
 
 
