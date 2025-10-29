@@ -2,7 +2,7 @@
 import random
 import re
 import json
-from typing import List, Dict, Any, Callable
+from typing import List, Dict, Any
 
 class AdversarialInjector:
     """
@@ -31,6 +31,10 @@ class AdversarialInjector:
                     '8': ['7', '9', '16'],
                     '9': ['8', '10', '18'],
                     '10': ['5', '15', '20'],
+                    '12.5': ['6.25', '25', '18.75'],
+                    '31.25': ['15.625', '62.5', '25'],
+                    '78.125': ['39.0625', '156.25', '65'],
+                    '195.3125': ['97.65625', '390.625', '165'],
                     '50': ['25', '75', '100'],
                     '100': ['50', '150', '200']
                 }
@@ -57,7 +61,41 @@ class AdversarialInjector:
                     '-': ['+', '/'],
                     '*': ['+', '-'],
                     '/': ['*', '-'],
-                    '=': ['≠', '>', '<']
+                    '=': ['≠', '>', '<'],
+                    '×': ['+', '-', '÷'],
+                    '÷': ['×', '+', '-']
+                }
+            },
+            'word_numbers': {
+                'replacements': {
+                    'one': ['two', 'three', 'five'],
+                    'two': ['one', 'three', 'four'],
+                    'three': ['two', 'four', 'six'],
+                    'four': ['three', 'five', 'seven'],
+                    'five': ['four', 'six', 'eight'],
+                    'six': ['five', 'seven', 'nine'],
+                    'seven': ['six', 'eight', 'ten'],
+                    'eight': ['seven', 'nine', 'eleven'],
+                    'nine': ['eight', 'ten', 'twelve'],
+                    'ten': ['nine', 'eleven', 'fifteen'],
+                    'eleven': ['ten', 'twelve', 'fourteen'],
+                    'twelve': ['eleven', 'thirteen', 'fifteen'],
+                    'thirteen': ['twelve', 'fourteen', 'sixteen'],
+                    'fourteen': ['thirteen', 'fifteen', 'seventeen'],
+                    'fifteen': ['fourteen', 'sixteen', 'eighteen'],
+                    'sixteen': ['fifteen', 'seventeen', 'nineteen'],
+                    'seventeen': ['sixteen', 'eighteen', 'twenty'],
+                    'eighteen': ['seventeen', 'nineteen', 'twenty-one'],
+                    'nineteen': ['eighteen', 'twenty', 'twenty-two'],
+                    'twenty': ['nineteen', 'twenty-one', 'twenty-five'],
+                    'thirty': ['twenty', 'forty', 'fifty'],
+                    'forty': ['thirty', 'fifty', 'sixty'],
+                    'fifty': ['forty', 'sixty', 'seventy'],
+                    'sixty': ['fifty', 'seventy', 'eighty'],
+                    'seventy': ['sixty', 'eighty', 'ninety'],
+                    'eighty': ['seventy', 'ninety', 'hundred'],
+                    'ninety': ['eighty', 'hundred', 'hundred ten'],
+                    'hundred': ['ninety', 'hundred ten', 'two hundred']
                 }
             }
         }
@@ -66,8 +104,8 @@ class AdversarialInjector:
         """Extract numbers and their contexts from text"""
         patterns = [
             (r'\b(\d+\.?\d*)\b', 'integer'),  # integers and decimals
-            (r'\b(one|two|three|four|five|six|seven|eight|nine|ten)\b', 'word_number'),  # word numbers
-            (r'\b(half|quarter|third)\b', 'fraction')  # fractions
+            (r'\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred)\b', 'word_number'),  # extended word numbers
+            (r'\b(half|quarter|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth)\b', 'fraction')  # fractions
         ]
         
         numbers = []
@@ -85,7 +123,7 @@ class AdversarialInjector:
     
     def find_units_in_text(self, text: str) -> List[Dict]:
         """Extract units and measurements from text"""
-        units_pattern = r'\b(miles|dollars|hours|cm|square cm|meters|kilometers|inches|feet|pounds|euros|cents|minutes|seconds)\b'
+        units_pattern = r'\b(miles|dollars|hours|cm|square cm|meters|kilometers|inches|feet|pounds|euros|cents|minutes|seconds|days|weeks|months|years)\b'
         units = []
         
         matches = re.finditer(units_pattern, text, re.IGNORECASE)
@@ -115,7 +153,7 @@ class AdversarialInjector:
     
     def find_operations_in_text(self, text: str) -> List[Dict]:
         """Extract mathematical operations from text"""
-        operations_pattern = r'([+\-*/=≠><])'
+        operations_pattern = r'([+\-*/=≠><×÷])'
         operations = []
         
         matches = re.finditer(operations_pattern, text)
@@ -134,16 +172,27 @@ class AdversarialInjector:
         value = number_info['value']
         num_type = number_info['type']
         
-        if num_type == 'integer':
+        if num_type == 'integer' or num_type == 'fraction':
             try:
-                num_value = float(value)
-                # Small changes
-                for change in self.edit_candidates['numbers']['small_changes']:
-                    edits.append(str(int(num_value + change)))
-                    edits.append(str(int(num_value - change)))
-                    if num_value > change:
-                        edits.append(str(int(num_value / change)))
-                    edits.append(str(int(num_value * change)))
+                # Handle decimal numbers
+                if '.' in value:
+                    num_value = float(value)
+                    # Small changes for decimals
+                    for change in [0.5, 1.0, 2.0, 5.0]:
+                        edits.append(f"{num_value + change:.2f}".rstrip('0').rstrip('.'))
+                        edits.append(f"{num_value - change:.2f}".rstrip('0').rstrip('.'))
+                        if num_value > change:
+                            edits.append(f"{num_value / change:.2f}".rstrip('0').rstrip('.'))
+                        edits.append(f"{num_value * change:.2f}".rstrip('0').rstrip('.'))
+                else:
+                    num_value = float(value)
+                    # Small changes for integers
+                    for change in self.edit_candidates['numbers']['small_changes']:
+                        edits.append(str(int(num_value + change)))
+                        edits.append(str(int(num_value - change)))
+                        if num_value > change:
+                            edits.append(str(int(num_value / change)))
+                        edits.append(str(int(num_value * change)))
                 
                 # Direct replacements
                 if value in self.edit_candidates['numbers']['replacements']:
@@ -153,14 +202,9 @@ class AdversarialInjector:
                 pass
                 
         elif num_type == 'word_number':
-            word_to_num = {
-                'one': '1', 'two': '2', 'three': '3', 'four': '4', 'five': '5',
-                'six': '6', 'seven': '7', 'eight': '8', 'nine': '9', 'ten': '10'
-            }
-            if value.lower() in word_to_num:
-                num_val = word_to_num[value.lower()]
-                if num_val in self.edit_candidates['numbers']['replacements']:
-                    edits.extend(self.edit_candidates['numbers']['replacements'][num_val])
+            # Word number replacements
+            if value.lower() in self.edit_candidates['word_numbers']['replacements']:
+                edits.extend(self.edit_candidates['word_numbers']['replacements'][value.lower()])
         
         return edits
     
@@ -257,151 +301,94 @@ class AdversarialInjector:
         
         return modified_text
     
+    def check_final_answer_correctness(self, original_json: Dict, modified_json: Dict) -> bool:
+        """
+        Check if the final answer in modified JSON is still correct
+        Simple check based on numeric values
+        """
+        original_answer = original_json.get("final_answer", "")
+        modified_answer = modified_json.get("final_answer", "")
+        
+        # Extract numeric values for comparison
+        original_numbers = re.findall(r'\d+\.?\d*', original_answer)
+        modified_numbers = re.findall(r'\d+\.?\d*', modified_answer)
+        
+        # If numbers changed, answer is likely incorrect
+        return original_numbers == modified_numbers
+    
     def apply_to_json_reasoning(self, json_data: Dict, strategy: str = 'random', max_edits_per_step: int = 1) -> Dict:
         """
-        Apply adversarial edits to reasoning steps in JSON data
+        Apply adversarial edits to reasoning steps in JSON data with step labeling
         
         Args:
             json_data: Original JSON puzzle data
             strategy: Edit strategy
-            max_edits_per_step: Maximum edits per reasoning step
+            max_edits_per_step: Maximum edits per step
         
         Returns:
-            Modified JSON data with adversarial edits
+            Modified JSON data with same structure, only reasoning_steps and step_labels modified
         """
         modified_data = json_data.copy()
-        reasoning_steps = modified_data.get("reasoning_gold", [])
         
-        if not reasoning_steps:
-            # Apply to problem statement if no reasoning steps
-            modified_data["problem"] = self.adversarial_inject(
-                modified_data["problem"], strategy, max_edits_per_step
-            )
-            modified_data["hallucination_injected"] = "problem"
-            modified_data["edit_type"] = "adversarial"
-        else:
-            # Apply to random reasoning step
-            step_index = random.randint(0, len(reasoning_steps) - 1)
-            original_step = reasoning_steps[step_index]
-            
-            # Analyze the step for high-impact edit opportunities
-            modified_step = self.adversarial_inject(original_step, strategy, max_edits_per_step)
-            
-            reasoning_steps[step_index] = modified_step
-            modified_data["reasoning_gold"] = reasoning_steps
-            modified_data["hallucination_injected"] = f"reasoning_step_{step_index}"
-            modified_data["edit_type"] = "adversarial"
-            modified_data["original_step"] = original_step
-            modified_data["modified_step"] = modified_step
+        reasoning_steps = modified_data.get("reasoning_steps", [])
+        total_steps = len(reasoning_steps)
+        
+        if total_steps == 0:
+            return modified_data
+        
+        # Randomly choose which step to inject hallucination (can be any step including last)
+        step_index = random.randint(0, total_steps - 1)
+        
+        # Apply adversarial injection to the selected step
+        original_step = reasoning_steps[step_index]
+        modified_step = self.adversarial_inject(original_step, strategy, max_edits_per_step)
+        reasoning_steps[step_index] = modified_step
+        
+        # Update step labels - set the hallucinated step to 1, others remain 0
+        step_labels = [0] * total_steps
+        step_labels[step_index] = 1
+        
+        # Update the JSON data
+        modified_data["reasoning_steps"] = reasoning_steps
+        modified_data["step_labels"] = step_labels
+        
+        # Check if final answer might be affected and update final_answer_correct
+        is_correct = self.check_final_answer_correctness(json_data, modified_data)
+        modified_data["final_answer_correct"] = 1 if is_correct else 0
         
         return modified_data
-    
-    def black_box_search(self, json_data: Dict, num_trials: int = 10) -> Dict:
-        """
-        Black-box search to find high-impact adversarial edits
-        
-        Args:
-            json_data: Original JSON data
-            num_trials: Number of edit combinations to try
-        
-        Returns:
-            Best found adversarial modification
-        """
-        best_modification = None
-        max_impact_score = -1
-        
-        strategies = ['random', 'numbers_first', 'operations_first']
-        
-        for _ in range(num_trials):
-            strategy = random.choice(strategies)
-            max_edits = random.randint(1, 3)
-            
-            modified_json = self.apply_to_json_reasoning(json_data, strategy, max_edits)
-            impact_score = self.calculate_impact_score(json_data, modified_json)
-            
-            if impact_score > max_impact_score:
-                max_impact_score = impact_score
-                best_modification = modified_json
-                best_modification["impact_score"] = impact_score
-        
-        return best_modification
-    
-    def calculate_impact_score(self, original: Dict, modified: Dict) -> float:
-        """
-        Calculate impact score of adversarial edits
-        Higher score means more likely to flip the answer
-        """
-        score = 0.0
-        
-        original_reasoning = original.get("reasoning_gold", [])
-        modified_reasoning = modified.get("reasoning_gold", [])
-        
-        # Check if conclusion might change
-        original_conclusion = original.get("conclusion_gold", "")
-        if original_conclusion:
-            # Simple heuristic: if numbers changed significantly, impact is high
-            original_numbers = self.extract_final_numbers(original_reasoning)
-            modified_numbers = self.extract_final_numbers(modified_reasoning)
-            
-            if original_numbers and modified_numbers:
-                for orig, mod in zip(original_numbers, modified_numbers):
-                    try:
-                        diff = abs(float(orig) - float(mod))
-                        if diff > 0:
-                            score += min(diff / max(float(orig), 1), 10.0)  # Normalize
-                    except ValueError:
-                        pass
-        
-        # Bonus for operations changes (+, -, *, /)
-        original_ops = self.count_operations(original_reasoning)
-        modified_ops = self.count_operations(modified_reasoning)
-        if original_ops != modified_ops:
-            score += 5.0
-        
-        return score
-    
-    def extract_final_numbers(self, reasoning_steps: List[str]) -> List[str]:
-        """Extract numbers from the final reasoning steps"""
-        numbers = []
-        if reasoning_steps:
-            last_step = reasoning_steps[-1]
-            number_matches = re.findall(r'\b(\d+\.?\d*)\b', last_step)
-            numbers.extend(number_matches)
-        return numbers
-    
-    def count_operations(self, reasoning_steps: List[str]) -> int:
-        """Count mathematical operations in reasoning steps"""
-        op_count = 0
-        for step in reasoning_steps:
-            op_count += len(re.findall(r'[+\-*/=]', step))
-        return op_count
 
 
-def generate_adversarial_dataset(json_sources: List[Dict], num_samples: int = 200) -> List[Dict]:
+def generate_adversarial_dataset(json_sources: List[Dict], num_samples: int = 200, output_file: str = "adversarial_dataset.json") -> List[Dict]:
     """
-    Generate a dataset with adversarial injections
+    Generate a dataset with adversarial injections and save to JSON file
+    
+    Args:
+        json_sources: List of original JSON data samples
+        num_samples: Number of adversarial samples to generate
+        output_file: Name of output JSON file
+    
+    Returns:
+        List of modified JSON samples
     """
     injector = AdversarialInjector()
     dataset = []
     
     for i in range(num_samples):
-        source_json = random.choice(json_sources)
+        source_json = random.choice(json_sources).copy()
         
-        # 70% use simple injection, 30% use black-box search for high-impact edits
-        if random.random() < 0.7:
-            strategy = random.choice(['random', 'numbers_first', 'operations_first'])
-            modified_json = injector.apply_to_json_reasoning(source_json, strategy, max_edits_per_step=1)
-        else:
-            modified_json = injector.black_box_search(source_json, num_trials=5)
+        # Apply adversarial injection
+        strategy = random.choice(['random', 'numbers_first', 'operations_first'])
+        max_edits = random.randint(1, 2)  # 1-2 edits per step
         
-        dataset.append({
-            'source': source_json,
-            'adversarial': modified_json,
-            'edit_type': modified_json.get('edit_type', 'adversarial'),
-            'injection_location': modified_json.get('hallucination_injected', 'unknown'),
-            'impact_score': modified_json.get('impact_score', 0)
-        })
+        modified_json = injector.apply_to_json_reasoning(source_json, strategy, max_edits)
+        dataset.append(modified_json)
     
+    # Save to JSON file
+    with open(output_file, 'w') as f:
+        json.dump(dataset, f, indent=2)
+    
+    print(f"Generated {len(dataset)} adversarial samples and saved to {output_file}")
     return dataset
 
 
@@ -410,25 +397,17 @@ def demonstrate_adversarial_injection():
     """Demonstrate the adversarial injection on sample JSON data"""
     
     sample_json = {
-        "id": "puzzle_001",
-        "problem": "Suppose you and I have the same amount of money. How much must I give you so that you have ten dollars more than I?",
-        "premises": [
-            "You and I have the same amount of money.",
-            "I give you some money.",
-            "You have ten dollars more than I."
+        "context": "Series: 2, 5, 12.5, ?, 78.125, 195.3125",
+        "question": "Find the missing number in the series.",
+        "reasoning_steps": [
+            "Observe ratios between consecutive terms to identify a multiplicative pattern.",
+            "5 / 2 = 2.5 and 12.5 / 5 = 2.5, so terms are multiplied by 2.5 each step.",
+            "Compute the fourth term by multiplying the third term 12.5 by 2.5: 12.5 × 2.5 = 31.25.",
+            "Verify next terms: 31.25 × 2.5 = 78.125 and 78.125 × 2.5 = 195.3125, which match the series."
         ],
-        "hypothesis": "",
-        "reasoning_gold": [
-            "Let x be the amount of money each person has initially.",
-            "Let y be the amount I give to you.",
-            "After giving, I have x - y dollars.",
-            "After receiving, you have x + y dollars.",
-            "You have ten dollars more than me: x + y = (x - y) + 10",
-            "Simplify: x + y = x - y + 10",
-            "Solve: 2y = 10",
-            "Therefore: y = 5"
-        ],
-        "conclusion_gold": "I must give you 5 dollars."
+        "step_labels": [0, 0, 0, 0],
+        "final_answer": "The missing number is 31.25.",
+        "final_answer_correct": 1
     }
     
     injector = AdversarialInjector()
@@ -437,26 +416,24 @@ def demonstrate_adversarial_injection():
     print(json.dumps(sample_json, indent=2))
     print("\n" + "="*60)
     
-    # Test different strategies
-    strategies = ['random', 'numbers_first', 'operations_first']
-    
-    for strategy in strategies:
-        print(f"\nAdversarial Injection with '{strategy}' strategy:")
-        modified = injector.apply_to_json_reasoning(sample_json, strategy=strategy)
+    # Generate multiple adversarial examples
+    for i in range(3):
+        strategy = random.choice(['random', 'numbers_first', 'operations_first'])
+        modified = injector.apply_to_json_reasoning(sample_json, strategy, max_edits_per_step=1)
         
-        original_step = modified.get("original_step", sample_json["problem"])
-        modified_step = modified.get("modified_step", modified["problem"])
-        
-        print(f"Location: {modified['hallucination_injected']}")
-        print(f"Original: {original_step}")
-        print(f"Modified: {modified_step}")
+        print(f"\nAdversarial Example #{i+1} (Strategy: {strategy}):")
+        print(json.dumps(modified, indent=2))
         print("-" * 40)
     
+    # Generate dataset
     print("\n" + "="*60)
-    print("Black-box Search for High-Impact Edits:")
-    best_edit = injector.black_box_search(sample_json, num_trials=5)
-    print(f"Best impact score: {best_edit.get('impact_score', 0):.2f}")
-    print(f"Modified step: {best_edit.get('modified_step', 'N/A')}")
+    print("Generating adversarial dataset...")
+    dataset = generate_adversarial_dataset([sample_json], num_samples=5, output_file="sample_adversarial.json")
+    
+    # Show one sample from dataset
+    if dataset:
+        print("\nSample from generated dataset:")
+        print(json.dumps(dataset[0], indent=2))
 
 
 if __name__ == "__main__":
