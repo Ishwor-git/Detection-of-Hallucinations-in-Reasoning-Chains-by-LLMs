@@ -21,14 +21,14 @@ class LSTM_Attention_HallucinationDetector(nn.Module):
         self.attn_proj = nn.Linear(hidden_dim*2, hidden_dim*2)
 
         # Step classifier
-        self.step_classifier = nn.Linear(hidden_dim*4, 2)  # step_repr + attended_context
+        self.step_classifier = nn.Linear(hidden_dim*4, 2)  # 4 --> step_repr + attended_context | 2 --> 2 predictions valid or invalid
 
     def forward(self, cq, steps):
         """
         cq: [B, cq_seq_len]
         steps: [B, num_steps, step_seq_len]
         """
-        B, N, L = steps.shape
+        B, N, L = steps.shape  #B = batch size | N = no of steps in array | L = step sequence length
 
         # --- Context + Question Encoding ---
         cq_emb = self.embedding(cq)                        # [B, cq_seq_len, emb_dim]
@@ -36,7 +36,7 @@ class LSTM_Attention_HallucinationDetector(nn.Module):
         cq_repr = torch.cat((cq_hidden[-2], cq_hidden[-1]), dim=-1)  # [B, hidden*2]
 
         # --- Reasoning Steps Encoding ---
-        steps_flat = steps.view(B*N, L)
+        steps_flat = steps.view(B*N, L) #This is done so the LSTM can process all individual steps across all batches sequentially.
         steps_emb = self.embedding(steps_flat)            # [B*N, L, emb_dim]
         _, (steps_hidden, _) = self.step_lstm(steps_emb)
         step_repr = torch.cat((steps_hidden[-2], steps_hidden[-1]), dim=-1)  # [B*N, hidden*2]
