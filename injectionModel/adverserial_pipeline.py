@@ -14,7 +14,7 @@ class AdversarialInjectionPipeline:
     """
 
     def __init__(self):
-        print("⚔️ Initializing Adversarial Injection Pipeline...")
+        print(" Initializing Adversarial Injection Pipeline...")
         self.injector = AdversarialInjector()
 
     def inject(

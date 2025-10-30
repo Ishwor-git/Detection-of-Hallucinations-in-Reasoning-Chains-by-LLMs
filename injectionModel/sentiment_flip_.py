@@ -140,7 +140,7 @@ def main():
     }
 
     model = SentimentFlipModel()
-    print("🚀 Running Sentiment Flip Model on example...")
+    print(" Running Sentiment Flip Model on example...")
 
     steps = example["reasoning_steps"]
     labels = [0] * len(steps)
