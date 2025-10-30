@@ -39,7 +39,7 @@ def detection_page():
     st.sidebar.header("Model Selection")
     model_choice = st.sidebar.radio(
         "Choose detection model:",
-        ["LSTM with Embedding", "LSTM with Attention", "Recursive Hybrid Model"]
+        ["LSTM", "LSTM with Embedding", "LSTM with Attention", "NLI", "Recursive Hybrid Model"]
     )
 
     st.sidebar.info(
@@ -64,8 +64,13 @@ def detection_page():
             endpoint = f"{DETECTION_API}/lstm_emb/predict"
         elif model_choice == "LSTM with Attention":
             endpoint = f"{DETECTION_API}/lstm_att/predict"
+        elif model_choice == "NLI":
+            endpoint = f"{DETECTION_API}/nli/predict"
+        elif model_choice == "LSTM":
+            endpoint = f"{DETECTION_API}/lstm/predict"
         else:
             endpoint = f"{DETECTION_API}/recursive_hybrid/predict"
+            
 
         try:
             with st.spinner(f"Running {model_choice}..."):
