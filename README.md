@@ -80,6 +80,23 @@ pip install -r requirements.txt
 
 ---
 
+### 🔧 Setup Note — Download Pretrained Model
+Before running the application, download the pretrained model and place it inside:
+
+```bash
+mlruns/recursive_hybrid/
+```
+
+📥 Download the model from Google Drive:
+👉 Click here to download (https://drive.google.com/file/d/1gcIDvl4SHzYAUGhXzlupGxOhG4mY9ui-/view?usp=sharing)
+
+After downloading, your directory should look like this:
+
+
+mlruns/
+└── recursive_hybrid/
+    └── best_recursive_model.pt
+
 ## 🚀 Usage
 
 ### Run the backend app:
