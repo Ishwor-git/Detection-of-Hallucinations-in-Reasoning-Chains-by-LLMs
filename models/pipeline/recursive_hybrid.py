@@ -1,11 +1,7 @@
-# ================================================================
-# Recursive Hybrid Hallucination Detection Pipeline
-# ================================================================
 
-# ---- Custom model function imports ----
 from models.common import load_data, check_data_integrity
 from injectionModel.heuristics import generate_pure_dataset
-from models.detection.recursive_hybrid.train import train_recursive_hybrid_model  # <-- new train function
+from models.detection.recursive_hybrid.training import train_recursive_hybrid_model  # <-- new train function
 
 # ---- Universal library imports ----
 import json
