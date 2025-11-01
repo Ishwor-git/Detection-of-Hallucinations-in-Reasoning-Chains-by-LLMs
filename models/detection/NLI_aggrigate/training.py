@@ -5,8 +5,8 @@ from torch.utils.data import DataLoader
 import torch.nn as nn
 import json
 
-from tokenization import NLIStepDataset, collate_fn, build_vocab
-from model import NLIModel, GlobalClassifier
+from models.detection.NLI_aggrigate.tokenization import NLIStepDataset, collate_fn, build_vocab
+from models.detection.NLI_aggrigate.model import NLIModel
 
 def load_data(path):
     with open(path, "r", encoding="utf-8") as f:
@@ -82,7 +82,7 @@ def evaluate_step(model, dataloader, criterion, device):
     return total_loss / len(dataloader), acc
 
 
-def main(train_data, test_data):
+def main_training_loop(train_data, test_data):
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     # device = torch.device("cpu")
 
@@ -105,31 +105,16 @@ def main(train_data, test_data):
     step_criterion = nn.NLLLoss()
     step_optimizer = optim.Adam(step_model.parameters(), lr=0.001)
 
-    epochs = 10
+    epochs = 20
     print("Training step level NLI model")
     for epoch in range(1, epochs+1):
         train_loss, train_acc = train_epoch_step(step_model, train_loader, step_criterion, step_optimizer, device)
         print(f"[Step NLI] Epoch {epoch}: Train Loss {train_loss:.4f}, Train Acc {train_acc:.4f}")
 
-    #Global classifier model
-    global_model = GlobalClassifier(hidden_dim=32).to(device)
-    global_criterion = nn.NLLLoss()
-    global_optimizer = optim.Adam(global_model.parameters(), lr=0.001)
-    print("\n### Training Global Classifier ###")
-    global_epochs = 5
-    for epoch in range(1, global_epochs+1):
-        global_loss, global_acc = train_epoch_global(step_model, global_model, train_loader, global_criterion, global_optimizer, device)
-        print(f"[Global Model] Epoch {epoch}: Train Loss {global_loss:.4f}, Train Accuracy {global_acc:.4f}")
-
-    # Final evaluation
-    # print("\n### Final Evaluation of Global Classifier ###")
-
     print("\n### Final Evaluation of Seep NLI Classifier ###")
     step_test_loss, step_test_acc =  evaluate_step(step_model, test_loader, step_criterion, device)
     print(f"[Step NLI Model] Test Loss {step_test_loss:.4f}, Test Acc {step_test_acc:.4f}")
 
-    glob_test_loss, glob_test_acc = train_epoch_global(step_model, global_model, test_loader, global_criterion, global_optimizer, device)
-    print(f"[Global Model] Test Loss {glob_test_loss:.4f}, Test Acc {glob_test_acc:.4f}")
 
 if __name__ == "__main__":
         train_file = ["../../../data/basic_language/gpt.json","../../../data/basic_language/gpt1.json"]
@@ -138,5 +123,3 @@ if __name__ == "__main__":
         for file in train_file:
             train_data += load_data(file)
         test_data = load_data(test_file)
-
-        main(train_data, test_data)

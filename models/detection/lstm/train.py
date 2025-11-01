@@ -56,7 +56,7 @@ def train_model(model, train_loader, criterion_step, optimizer, device, epochs=1
             # print("step_labels:", step_labels.shape)
             # print("After view:", step_logits.view(-1, step_logits.shape[-1]).shape, step_labels.view(-1).shape)
 
-        avg_loss = step_loss / len(train_loader)
+        avg_loss = step_loss
         print(f"Epoch [{epoch+1}/{epochs}] | Step Loss: {avg_loss:.4f}")
 
 def train_test_split(array, test_size=0.2):
