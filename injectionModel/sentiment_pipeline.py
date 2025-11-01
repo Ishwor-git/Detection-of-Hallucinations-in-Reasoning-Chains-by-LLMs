@@ -46,7 +46,7 @@ class SentimentInjectionPipeline:
         modified["final_answer_correct"] = 0 if any(step_labels) else example.get("final_answer_correct", 1)
         return modified
 
-    # 👇 Add this to make it API-compatible
+    #  Add this to make it API-compatible
     def inject(self, data: dict, num_steps_to_alter: int = 1, pure: bool = False, **kwargs):
         """
         API-compatible wrapper method.

@@ -71,9 +71,9 @@ def fallback_inject(puzzle):
 class PromptInjectionPipeline:
     def __init__(self):
         if not API_KEY:
-            raise ValueError("❌ No API key found — please set OPENROUTER_API_KEY.")
+            raise ValueError(" No API key found — please set OPENROUTER_API_KEY.")
         self.client = OpenAI(api_key=API_KEY, base_url="https://openrouter.ai/api/v1")
-        logging.info("✅ Prompt Injection Pipeline initialized.")
+        logging.info("Prompt Injection Pipeline initialized.")
 
     def _call_model_and_parse(self, puzzle, prompt, max_retries=2):
         for attempt in range(max_retries):

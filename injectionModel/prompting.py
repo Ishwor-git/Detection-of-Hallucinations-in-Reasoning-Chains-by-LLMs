@@ -194,11 +194,11 @@ def main():
     }
 
     # Print results
-    print("\n🔹 Altered reasoning (final):")
+    print("\n Altered reasoning (final):")
     for i, (s,l) in enumerate(zip(final_output["reasoning_steps"], final_output["step_labels"])):
         print(f"  Step {i+1}: {s}  [label={l}]")
 
-    print("\n🧠 Final JSON output:")
+    print("\n Final JSON output:")
     print(json.dumps(final_output, indent=2))
     
     return final_output

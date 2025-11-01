@@ -39,7 +39,7 @@ def detection_page():
     st.sidebar.header("Model Selection")
     model_choice = st.sidebar.radio(
         "Choose detection model:",
-        ["LSTM", "LSTM with Embedding", "LSTM with Attention", "NLI", "Recursive Hybrid Model"]
+        ["LSTM", "LSTM with Embedding", "LSTM with Attention", "NLI", "Recurrent Hybrid Model"]
     )
 
     st.sidebar.info(
