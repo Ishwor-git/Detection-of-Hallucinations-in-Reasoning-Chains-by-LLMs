@@ -1,6 +1,6 @@
 
 from models.common import load_data, check_data_integrity
-from injectionModel.heuristics import generate_pure_dataset
+from models.injection.heuristics import generate_pure_dataset
 from models.detection.recursive_hybrid.training import train_recursive_hybrid_model  # <-- new train function
 
 import json
@@ -14,10 +14,10 @@ from config import DATA_PATH, MODEL_SAVE_PATH, VOCAB_PATH, RECURSIVE_MODEL_PATH
 if __name__ == "__main__":
     # Define all relevant paths
     injection_save_path = MODEL_SAVE_PATH / "injected_data" / "heuristics.json"
-    detection_save_path = RECURSIVE_MODEL_PATH  # 
+    detection_save_path = RECURSIVE_MODEL_PATH  #
     vocab_path = VOCAB_PATH / "recursive_hybrid.json"
 
-   
+
     if os.path.exists(injection_save_path):
         with open(injection_save_path, "r") as f:
             data = json.load(f)
@@ -35,7 +35,7 @@ if __name__ == "__main__":
             json.dump(data, f, indent=2)
         print(f"Saved injected dataset to: {injection_save_path}")
 
-   
+
     print("\nStarting Recursive Hybrid Model training...")
     train_recursive_hybrid_model(
         data=data,

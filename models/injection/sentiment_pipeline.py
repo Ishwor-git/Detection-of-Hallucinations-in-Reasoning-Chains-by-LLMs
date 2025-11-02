@@ -9,7 +9,7 @@ Sentiment Injection Pipeline
 import random
 import json
 import logging
-from injectionModel.sentiment_flip_ import SentimentFlipModel
+from models.injection.sentiment_flip_ import SentimentFlipModel
 
 logging.basicConfig(level=logging.INFO)
 

@@ -11,6 +11,8 @@ RECURSIVE_MODEL_DIR = ROOT / "mlruns" / "recursive_hybrid"
 RECURSIVE_MODEL_PATH = RECURSIVE_MODEL_DIR / "best_recursive_model.pt"
 
 MODEL_SAVE_PATH = ROOT / "mlruns"
+MODEL_CACHE_PATH = ROOT / "mlruns/__model__/model.pt"
+
 MODEL_NAME = "microsoft/deberta-v3-small"
 MAX_SEQ_LEN = 256
 NUM_CLASSES = 2

@@ -1,16 +1,24 @@
-# training.py
+# imp
+import random
 import json
+
+#torch imports
 import torch
 import torch.nn as nn
 import torch.optim as optim
+
+#custom models import
 from torch.utils.data import DataLoader
 from models.detection.lstm_attention.tokenization import build_vocab, ReasoningDataset, collate_fn, PAD_IDX, UNK_IDX
 from models.detection.lstm_attention.model import LSTM_Attention_HallucinationDetector
-import random
+from models.common import save_checkpoint, load_checkpoint, train_test_split, load_data
+
+
+#config importr
+from config import MODEL_SAVE_PATH, MODEL_CACHE_PATH, GLOVE_PATH,VOCAB_PATH
 
 random.seed(42)
 torch.manual_seed(42)
-
 # -----------------------------
 # GloVe loader
 # -----------------------------
@@ -26,21 +34,13 @@ def load_glove_embeddings(glove_path, vocab, embedding_dim=100):
     return embeddings
 
 # -----------------------------
-# Train/Test split
-# -----------------------------
-def train_test_split(data, test_size=0.2):
-    random.shuffle(data)
-    split_idx = int(len(data) * (1-test_size))
-    return data[:split_idx], data[split_idx:]
-
-# -----------------------------
 # Training function
 # -----------------------------
-def train_model(model, train_loader, criterion, optimizer, device, epochs=10):
+def train_model(model, train_loader, criterion, optimizer, device,cache_path, epochs=10, total_loss = 0):
     model.to(device)
     for epoch in range(epochs):
         model.train()
-        total_loss = 0
+        total_loss = total_loss
         for cq, steps, step_labels in train_loader:
             if cq is None:
                 continue
@@ -54,6 +54,7 @@ def train_model(model, train_loader, criterion, optimizer, device, epochs=10):
             optimizer.step()
             total_loss += loss.item()
 
+        save_checkpoint(model,optimizer,epoch,loss)
         print(f"Epoch [{epoch+1}/{epochs}] | Step Loss: {total_loss/len(train_loader):.4f}")
 
 # -----------------------------
@@ -75,9 +76,15 @@ def evaluate_model(model, test_loader, device):
     print(f"Test Step-Level Accuracy: {acc:.4f}")
 
 # -----------------------------
+# Evaluation
+# -----------------------------
+
+
+
+# -----------------------------
 # Main training loop
 # -----------------------------
-def main_training_loop(data, glove_path,vocab_path, save_path, embedding_dim=100, hidden_dim=64, batch_size=16, epochs=10):
+def main_training_loop(data, glove_path,vocab_path, save_path,cache_path, embedding_dim=100, hidden_dim=64, batch_size=16, epochs=10):
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
     train_data, test_data = train_test_split(data)
@@ -114,10 +121,14 @@ def main_training_loop(data, glove_path,vocab_path, save_path, embedding_dim=100
     optimizer = optim.Adam(model.parameters(), lr=0.001)
 
     # Train
-    train_model(model, train_loader, criterion, optimizer, device, epochs=epochs)
+    start_epoch, loss = load_checkpoint(model,optimizer,cache_path)
+    train_model(model, train_loader, criterion, optimizer, device, cache_path,epochs=start_epoch, total_loss=loss)
 
     # Evaluate
     evaluate_model(model, test_loader, device)
+
+    #cache model
+
 
     # Save model
     torch.save(model.state_dict(), save_path)
@@ -127,8 +138,10 @@ def main_training_loop(data, glove_path,vocab_path, save_path, embedding_dim=100
 # Entry point
 # -----------------------------
 if __name__ == "__main__":
-    data_path = "./data/reasoning_dataset.json"
-    glove_path = "./GloVe/glove.6B.100d.txt"
-    save_path = "./model.pt"
+    injection_save_path = MODEL_SAVE_PATH / "injected_data/heuristics.json"
+    detection_save_path = MODEL_SAVE_PATH / "lstm_bi_attn/model.pt"
+    vocab_path = VOCAB_PATH / "lstm_bi_attn.json"
+    data = load_data(injection_save_path)
 
-    main_training_loop(data_path, glove_path, save_path)
+
+    main_training_loop(data,GLOVE_PATH,vocab_path,detection_save_path,MODEL_CACHE_PATH)
