@@ -6,14 +6,14 @@ import uvicorn
 import inspect
 
 # Existing imports
-from app.api.router import api_router  
-from injectionModel.injection_heuristics_pipeline import HeuristicInjectionPipeline
-from injectionModel.adverserial_pipeline import AdversarialInjectionPipeline
-from injectionModel.prompting_pipeline import PromptInjectionPipeline
-from injectionModel.sentiment_pipeline import SentimentInjectionPipeline
+from app.api.router import api_router
+from models.injection.injection_heuristics_pipeline import HeuristicInjectionPipeline
+from models.injection.adverserial_pipeline import AdversarialInjectionPipeline
+from models.injection.prompting_pipeline import PromptInjectionPipeline
+from models.injection.sentiment_pipeline import SentimentInjectionPipeline
 
 # NEW IMPORT for Recursive Hybrid Detection
-from app.api.detetction.recursive_hybrid import RecursiveHybridModel 
+from app.api.detetction.recursive_hybrid import RecursiveHybridModel
 
 app = FastAPI(
     title="Hallucination Detection & Injection API",
