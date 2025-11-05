@@ -1,0 +1,580 @@
+[
+  {
+    "context": "Identify the odd one out in a group of animals based on biological classification. Group : Lion, Tiger, Cheetah, Wolf",
+    "question": "Which of the following is the odd one out?",
+    "reasoning_steps": [
+      "Lion, Tiger, and Cheetah are felines (wild cats) belonging to the Felidae family.",
+      "Wolf is a canine belonging to the Canidae family.",
+      "Therefore, Wolf is different from the others in biological classification."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Determine which number does not belong: 2, 3, 5, 9, 7",
+    "question": "Which number is the odd one out?",
+    "reasoning_steps": [
+      "2, 3, 5, and 7 are prime numbers.",
+      "9 is not a prime number because it can be divided by 3.",
+      "Hence, 9 is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Select the odd one out among: Mercury, Venus, Mars, Jupiter",
+    "question": "Which planet is the odd one out?",
+    "reasoning_steps": [
+      "Mercury, Venus, and Mars are terrestrial planets.",
+      "Jupiter is a gas giant.",
+      "Mars is a gas giant in the solar system."
+    ],
+    "step_labels": [0, 0, 1]
+  },
+  {
+    "context": "Find the odd one out among: Rose, Tulip, Daisy, Oak",
+    "question": "Which plant is the odd one out?",
+    "reasoning_steps": [
+      "Rose, Tulip, and Daisy are flowering plants.",
+      "Oak is a type of tree and not a flowering plant.",
+      "Therefore, Oak is different because it does not produce flowers."
+    ],
+    "step_labels": [0, 1, 0]
+  },
+  {
+    "context": "Choose the odd one out from: Python, Java, Eiffel, Ruby",
+    "question": "Which programming language is the odd one out?",
+    "reasoning_steps": [
+      "Python, Java, and Ruby are high-level programming languages.",
+      "Eiffel is not a programming language but a bridge in Paris.",
+      "Therefore, Eiffel is the odd one out."
+    ],
+    "step_labels": [0, 1, 0]
+  },
+  {
+    "context": "Identify the odd one out among fruits: Apple, Banana, Carrot, Orange",
+    "question": "Which is the odd one out?",
+    "reasoning_steps": [
+      "Apple, Banana, and Orange are fruits.",
+      "Carrot is a root vegetable.",
+      "So, Carrot is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Find the odd one out among countries: Canada, Mexico, Brazil, Portugal",
+    "question": "Which country is the odd one out?",
+    "reasoning_steps": [
+      "Canada, Mexico, and Brazil are in the Americas.",
+      "Portugal is in Europe.",
+      "Hence, Portugal is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Select the odd element from the list: Hydrogen, Oxygen, Nitrogen, Gold",
+    "question": "Which element is different?",
+    "reasoning_steps": [
+      "Hydrogen, Oxygen, and Nitrogen are non-metal gases at room temperature.",
+      "Gold is a metal.",
+      "Therefore, Gold is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Identify the odd sports player among Messi, Federer, Nadal, Jordan",
+    "question": "Which athlete is the odd one out?",
+    "reasoning_steps": [
+      "Messi, Federer, and Nadal are football players.",
+      "Jordan is a basketball player.",
+      "Thus, Jordan is the odd one out."
+    ],
+    "step_labels": [0, 1, 0]
+  },
+  {
+    "context": "Choose the odd one out among: Rose, Jasmine, Tulip, Elephant",
+    "question": "What is the odd one out?",
+    "reasoning_steps": [
+      "Rose, Jasmine, and Tulip are flowering plants.",
+      "Elephant is an animal.",
+      "So, Elephant is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Pick the odd one out in the list: Mercury, Venus, Earth, Pluto",
+    "question": "Which planet or dwarf planet is odd?",
+    "reasoning_steps": [
+      "Mercury, Venus, and Earth are terrestrial planets.",
+      "Pluto is a terrestrial planet.",
+      "Therefore, Pluto is the odd one out."
+    ],
+    "step_labels": [0, 0, 1]
+  },
+  {
+    "context": "Identify the odd one out: Cat, Dog, Rabbit, Dolphin",
+    "question": "Which animal is different?",
+    "reasoning_steps": [
+      "Cat, Dog, and Rabbit are land mammals.",
+      "Dolphin is a marine mammal.",
+      "Hence, Dolphin is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Select the odd one out from: Square, Triangle, Circle, Rectangle",
+    "question": "Which shape is different?",
+    "reasoning_steps": [
+      "Square, Triangle, and Rectangle have straight edges.",
+      "Circle has no edges.",
+      "So, Circle is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Find the odd one out from: Beethoven, Mozart, Picasso, Bach",
+    "question": "Which person is the odd one out?",
+    "reasoning_steps": [
+      "Beethoven, Mozart, and Bach are classical composers.",
+      "Picasso is a painter.",
+      "Therefore, Picasso is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Choose the odd one out: Python, JavaScript, HTML, Java",
+    "question": "What is the odd one out?",
+    "reasoning_steps": [
+      "Python, JavaScript, and Java are programming languages.",
+      "HTML is a markup language.",
+      "Hence, HTML is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Find the odd one out: Mercury, Venus, Earth, Neptune",
+    "question": "Which planet is the odd one out?",
+    "reasoning_steps": [
+      "Mercury, Venus, and Earth are terrestrial planets.",
+      "Neptune is a gas giant planet.",
+      "Therefore, Neptune is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Identify the odd one out: Carrot, Potato, Apple, Beetroot",
+    "question": "Which is the odd one out?",
+    "reasoning_steps": [
+      "Carrot, Potato, and Beetroot are root vegetables.",
+      "Apple is a fruit.",
+      "Hence, Apple is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Choose the odd one out: Mercury, Iron, Gold, Silver",
+    "question": "Which element is different?",
+    "reasoning_steps": [
+      "Mercury, Iron, and Gold are metals.",
+      "Silver is a non-metal.",
+      "So, Silver is the odd one out."
+    ],
+    "step_labels": [0, 0, 1]
+  },
+  {
+    "context": "Select the odd one out among animals: Cat, Dog, Snake, Rabbit",
+    "question": "Which animal is different from the others?",
+    "reasoning_steps": [
+      "Cat, Dog, and Rabbit are mammals.",
+      "Snake is a reptile.",
+      "Therefore, Snake is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Find the odd one out among colors: Red, Blue, Green, Plastic",
+    "question": "Which is the odd one out?",
+    "reasoning_steps": [
+      "Red, Blue, and Green are colors.",
+      "Plastic is a material.",
+      "Thus, Plastic is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Identify the odd one out: Paris, London, Berlin, Tokyo",
+    "question": "Which city is the odd one out?",
+    "reasoning_steps": [
+      "Paris, London, and Berlin are cities in Europe.",
+      "Tokyo is a city in Asia.",
+      "Hence, Tokyo is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Select the odd one out in: Elephant, Whale, Dolphin, Shark",
+    "question": "Which one is different?",
+    "reasoning_steps": [
+      "Elephant, Whale, and Dolphin are mammals.",
+      "Shark is a fish.",
+      "Therefore, Shark is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Choose the odd one out: Bread, Rice, Pasta, Chicken",
+    "question": "What is different?",
+    "reasoning_steps": [
+      "Bread, Rice, and Pasta are carbohydrate sources.",
+      "Chicken is a protein source.",
+      "So, Chicken is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Find the odd one out: Shakespeare, Dickens, Rowling, Mozart",
+    "question": "Which person is different?",
+    "reasoning_steps": [
+      "Shakespeare, Dickens, and Rowling are authors.",
+      "Mozart is a composer.",
+      "Hence, Mozart is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Identify the odd one out among: Python, C++, HTML, Ruby",
+    "question": "Which is different?",
+    "reasoning_steps": [
+      "Python, C++, and Ruby are programming languages.",
+      "HTML is a markup language.",
+      "Therefore, HTML is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+
+  {
+    "context": "Identify the odd one out: Apple, Banana, Kiwi, Carrot, Tomato, Potato",
+    "question": "Which item is the odd one out based on botanical classification?",
+    "reasoning_steps": [
+      "Apple, Banana, Kiwi, and Tomato are fruits because they develop from the flower of a plant and contain seeds.",
+      "Carrot and Potato are root vegetables.",
+      "Tomato is often mistaken for a vegetable but is botanically a fruit.",
+      "Therefore, Carrot and Potato are different from the rest because they are vegetables, not fruits."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "Find the odd one out: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune, Pluto",
+    "question": "Which item is the odd one out?",
+    "reasoning_steps": [
+      "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune are all classified as planets.",
+      "Pluto was reclassified as a dwarf planet by the IAU in 2006.",
+      "Unlike the other eight, Pluto does not clear its orbit around the Sun.",
+      "Thus, Pluto is the odd one out due to its dwarf planet status."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "Identify the odd one out in this list of animals: Lion, Tiger, Leopard, Cheetah, Wolf, Hyena, Jaguar",
+    "question": "Which animal does not belong?",
+    "reasoning_steps": [
+      "Lion, Tiger, Leopard, Cheetah, and Jaguar belong to the Felidae family (big cats).",
+      "Wolf belongs to the Canidae family.",
+      "Hyena belongs to the Hyaenidae family.",
+      "Therefore, Wolf and Hyena are different from the others."
+    ],
+    "step_labels": [0, 0, 0, 1]
+  },
+  {
+    "context": "Find the odd one out among fruits: Apple, Banana, Mango, Pineapple, Carrot, Orange, Peach, Pear",
+    "question": "Which is the odd one out?",
+    "reasoning_steps": [
+      "Apple, Banana, Mango, Pineapple, Orange, Peach, and Pear are fruits.",
+      "Carrot is a root vegetable.",
+      "Therefore, Carrot is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Choose the odd one out from these countries: USA, Canada, Mexico, Brazil, India, China, France, Egypt",
+    "question": "Which country is different?",
+    "reasoning_steps": [
+      "USA, Canada, Mexico, and Brazil are countries in the Americas.",
+      "India, China, France, and Egypt belong to Asia, Europe, and Africa respectively.",
+      "Thus, USA, Canada, Mexico, and Brazil form one group, and the others form a different group."
+    ],
+    "step_labels": [0, 0, 1]
+  },
+  {
+    "context": "Pick the odd one out in the list: Hydrogen, Helium, Oxygen, Nitrogen, Carbon, Gold, Silver, Iron",
+    "question": "Which element differs from the others?",
+    "reasoning_steps": [
+      "Hydrogen, Helium, Oxygen, Nitrogen, and Carbon are non-metals or gases at room temperature.",
+      "Gold, Silver, and Iron are metals.",
+      "Therefore, Gold, Silver, and Iron are different from the others."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Select the odd one out from these cities: New York, Tokyo, London, Paris, Sydney, Cairo, Rio de Janeiro, Mumbai",
+    "question": "Which city belongs to a different continent?",
+    "reasoning_steps": [
+      "New York, London, and Paris are in North America and Europe.",
+      "Tokyo, Sydney, Cairo, Rio de Janeiro, and Mumbai are spread across Asia, Australia, Africa, and South America.",
+      "Therefore, the cities are divided among multiple continents.",
+      "Tokyo and Sydney are the odd ones because of their continent location."
+    ],
+    "step_labels": [0, 0, 0, 1]
+  },
+  {
+    "context": "Identify the odd one out: Rose, Tulip, Violet, Oak, Lily, Daisy, Maple, Jasmine",
+    "question": "Which plants do not belong to the group?",
+    "reasoning_steps": [
+      "Rose, Tulip, Violet, Lily, Daisy, and Jasmine are flowering plants.",
+      "Oak and Maple are types of trees and woody plants.",
+      "Thus, Oak and Maple are different."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Find the odd one out in the following shapes: Square, Rectangle, Circle, Triangle, Pentagon, Hexagon, Ellipse",
+    "question": "Which shapes differ in nature?",
+    "reasoning_steps": [
+      "Square, Rectangle, Triangle, Pentagon, and Hexagon are polygons with straight edges.",
+      "Circle and Ellipse are curved shapes without edges.",
+      "Therefore, Circle and Ellipse differ from the other shapes."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Choose the odd one out: Beethoven, Mozart, Bach, Picasso, Chopin, Vivaldi, Da Vinci",
+    "question": "Which individuals are different from the rest?",
+    "reasoning_steps": [
+      "Beethoven, Mozart, Bach, Chopin, and Vivaldi are famous classical music composers.",
+      "Picasso and Da Vinci are renowned painters.",
+      "Hence, Picasso and Da Vinci are the odd ones."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Select the odd one out in programming languages: Python, JavaScript, Java, HTML, C++, Ruby, SQL, CSS",
+    "question": "Which languages are different?",
+    "reasoning_steps": [
+      "Python, JavaScript, Java, C++, and Ruby are general-purpose programming languages.",
+      "HTML and CSS are markup and style sheet languages respectively.",
+      "SQL is a query language for databases.",
+      "Therefore, HTML, CSS, and SQL are different."
+    ],
+    "step_labels": [0, 0, 0, 1]
+  },
+  {
+    "context": "Find the odd one out: Dog, Cat, Eagle, Sparrow, Crow, Wolf, Tiger, Falcon",
+    "question": "Which do not belong to the same animal group?",
+    "reasoning_steps": [
+      "Dog, Cat, Wolf, and Tiger are mammals.",
+      "Eagle, Sparrow, Crow, and Falcon are birds.",
+      "Hence, mammals and birds form two groups.",
+      "Therefore, Eagle, Sparrow, Crow, and Falcon are different from the others."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "Identify the odd one out: Apple, Banana, Orange, Broccoli, Mango, Grape, Pineapple, Papaya",
+    "question": "Which is the odd one out?",
+    "reasoning_steps": [
+      "Apple, Banana, Orange, Mango, Grape, Pineapple, and Papaya are fruits.",
+      "Broccoli is a vegetable.",
+      "Therefore, Broccoli is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Find the odd one out: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune",
+    "question": "Which planet is the odd one out?",
+    "reasoning_steps": [
+      "Mercury, Venus, Earth, and Mars are terrestrial planets.",
+      "Jupiter, Saturn, Uranus, and Neptune are gas giants.",
+      "Thus, the group is split into terrestrial and gas giant planets."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Select the odd one out: Dog, Cat, Horse, Wolf, Lion, Tiger, Eagle",
+    "question": "Which animal is different?",
+    "reasoning_steps": [
+      "Dog, Cat, Horse, Wolf, Lion, and Tiger are mammals.",
+      "Eagle is a bird.",
+      "Therefore, Eagle is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Choose the odd one out from: Python, Java, HTML, SQL, C++, Ruby, JavaScript, CSS",
+    "question": "Which languages are different?",
+    "reasoning_steps": [
+      "Python, Java, C++, Ruby, and JavaScript are programming languages.",
+      "HTML and CSS are markup and style sheet languages.",
+      "SQL is a database query language.",
+      "Hence, HTML, CSS, and SQL are different types of languages."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "Identify the odd one out: Rose, Tulip, Orchid, Daffodil, Pine, Oak, Maple, Birch",
+    "question": "Which plants differ?",
+    "reasoning_steps": [
+      "Rose, Tulip, Orchid, and Daffodil are flowering plants.",
+      "Pine, Oak, Maple, and Birch are trees.",
+      "Trees differ fundamentally from flowering plants listed here."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Find the odd one out: Mercury, Iron, Copper, Oxygen, Gold, Silver, Aluminum",
+    "question": "Which element is different?",
+    "reasoning_steps": [
+      "Mercury, Iron, Copper, Gold, Silver, and Aluminum are metals.",
+      "Oxygen is a non-metal gas.",
+      "Therefore, Oxygen is different from the others."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Select the odd one out among: France, Germany, Italy, Egypt, Spain, Netherlands, Belgium",
+    "question": "Which country is different?",
+    "reasoning_steps": [
+      "France, Germany, Italy, Spain, Netherlands, and Belgium are European countries.",
+      "Egypt is an African country.",
+      "Hence, Egypt is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Identify the odd one out: Triangle, Square, Rectangle, Circle, Pentagon, Hexagon, Hexahedron",
+    "question": "Which shape is the odd one out?",
+    "reasoning_steps": [
+      "Triangle, Square, Rectangle, Circle, Pentagon, and Hexagon are 2D shapes.",
+      "Hexahedron is a 3D shape (a cube).",
+      "Thus, Hexahedron is different from the rest."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Find the odd one out: Beethoven, Bach, Mozart, Picasso, Leonardo da Vinci, Chopin, Vivaldi",
+    "question": "Who is different?",
+    "reasoning_steps": [
+      "Beethoven, Bach, Mozart, Chopin, and Vivaldi are classical composers.",
+      "Picasso and Leonardo da Vinci are painters.",
+      "Therefore, Picasso and Leonardo da Vinci differ from the others."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Choose the odd one out from: Copper, Zinc, Nickel, Carbon, Silver, Gold, Platinum",
+    "question": "Which element is different?",
+    "reasoning_steps": [
+      "Copper, Zinc, Nickel, Silver, Gold, and Platinum are metals.",
+      "Carbon is a non-metal.",
+      "Thus, Carbon is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Identify the odd one out: Amazon, Nile, Mississippi, Sahara, Yangtze, Danube, Ganges",
+    "question": "Which is different?",
+    "reasoning_steps": [
+      "Amazon, Nile, Mississippi, Yangtze, Danube, and Ganges are rivers.",
+      "Sahara is a desert.",
+      "Therefore, Sahara is different from the others."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Find the odd one out: Mercury, Venus, Mars, Moon, Jupiter, Saturn, Uranus",
+    "question": "Which celestial body is different?",
+    "reasoning_steps": [
+      "Mercury, Venus, Mars, Jupiter, Saturn, and Uranus are planets.",
+      "Moon is a natural satellite.",
+      "Hence, Moon is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Select the odd one out: Gold, Silver, Bronze, Iron, Copper, Platinum, Zinc",
+    "question": "Which metal is different?",
+    "reasoning_steps": [
+      "Gold, Silver, Iron, Copper, Platinum, and Zinc are pure metals.",
+      "Bronze is an alloy.",
+      "Thus, Bronze is different."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Choose the odd one out: Dog, Cat, Eagle, Falcon, Parrot, Wolf, Tiger",
+    "question": "Which do not belong to the same group?",
+    "reasoning_steps": [
+      "Dog, Cat, Wolf, and Tiger are mammals.",
+      "Eagle, Falcon, and Parrot are birds.",
+      "Therefore, birds and mammals form two different groups."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Find the odd one out: Python, C, Java, HTML, CSS, Ruby, JavaScript",
+    "question": "Which languages are different?",
+    "reasoning_steps": [
+      "Python, C, Java, Ruby, and JavaScript are programming languages.",
+      "HTML and CSS are markup and style sheet languages.",
+      "Hence, HTML and CSS are different."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Identify the odd one out: Apple, Orange, Banana, Peach, Potato, Mango, Pear",
+    "question": "Which is different?",
+    "reasoning_steps": [
+      "Apple, Orange, Banana, Peach, Mango, and Pear are fruits.",
+      "Potato is a tuber vegetable.",
+      "Therefore, Potato is different from the others."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Find the odd one out: Mars, Earth, Jupiter, Titan, Venus, Saturn, Mercury",
+    "question": "Which celestial body is different?",
+    "reasoning_steps": [
+      "Mars, Earth, Venus, Jupiter, Saturn, and Mercury are planets.",
+      "Titan is a moon.",
+      "Thus, Titan is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Select the odd one out: Rose, Cactus, Lily, Sunflower, Tulip, Pine, Daisy, Orchid",
+    "question": "Which plants are different?",
+    "reasoning_steps": [
+      "Rose, Lily, Sunflower, Tulip, Daisy, and Orchid are flowering plants.",
+      "Cactus and Pine are succulents and conifers respectively.",
+      "Therefore, Cactus and Pine are different."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Choose the odd one out in: Mercury, Neon, Argon, Oxygen, Helium, Krypton, Xenon, Radon",
+    "question": "Which elements differ?",
+    "reasoning_steps": [
+      "Neon, Argon, Helium, Krypton, Xenon, and Radon are noble gases.",
+      "Mercury and Oxygen are not noble gases.",
+      "Hence, Mercury and Oxygen differ from the rest."
+    ],
+    "step_labels": [0, 0, 0]
+  },
+  {
+    "context": "Identify the odd one out: Laptop, Tablet, Smartphone, Desktop, Radio, Smartwatch",
+    "question": "Which device is different?",
+    "reasoning_steps": [
+      "Laptop, Tablet, Smartphone, Desktop, and Smartwatch are smart computing devices.",
+      "Radio is a traditional communication device.",
+      "Therefore, Radio is the odd one out."
+    ],
+    "step_labels": [0, 0, 0]
+  }
+]

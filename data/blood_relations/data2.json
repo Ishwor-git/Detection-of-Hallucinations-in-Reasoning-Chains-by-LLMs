@@ -1,0 +1,321 @@
+[
+  {
+    "context": "A is the brother of B, C is the sister of B, and B is the father of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "A is the brother of B, so A and B are siblings.",
+      "B is the father of D, so D is the child of B.",
+      "Since A is the sibling of B, D is the nephew/niece of A.",
+      "The gender of D is not specified, so the answer is nephew/niece."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "X is the father of Y. Y is the mother of Z. Z is the brother of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "X is the father of Y, so Y is child of X.",
+      "Y is the mother of Z, so Z is grandchild of X.",
+      "Z is the brother of W, so W and Z are siblings.",
+      "Therefore, W is also a grandchild of X."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "P is the son of Q. Q is the daughter of R. R is the father of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "Q is the daughter of R, so Q and S are siblings.",
+      "P is the son of Q, so P is grandson of R.",
+      "Since S and Q are siblings, S is the aunt/uncle of P.",
+      "The gender of S is not specified, so the answer is aunt/uncle."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "M is the brother of N. N is the wife of O. O is the father of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M and N are siblings.",
+      "N is the wife of O, so M is brother-in-law of O.",
+      "O is father of P, so P is child of O and N.",
+      "Therefore, P is the nephew/niece of M."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "K is the father of L. L is the mother of M. M is the sister of N.",
+    "question": "How is N related to K?",
+    "reasoning_steps": [
+      "K is father of L, so L is child of K.",
+      "L is mother of M, so M is grandchild of K.",
+      "M is sister of N, so N and M are siblings.",
+      "Hence, N is also a grandchild of K."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "R is the uncle of S. S is the father of T. T is the brother of U.",
+    "question": "How is R related to U?",
+    "reasoning_steps": [
+      "R is uncle of S, so R is sibling of one of S’s parents.",
+      "S is father of T, so T is child of S.",
+      "T is brother of U, so U and T are siblings.",
+      "Therefore, R is great-uncle of U."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "C is the mother of D. D is the cousin of E. E is the son of F.",
+    "question": "How is C related to F?",
+    "reasoning_steps": [
+      "D and E are cousins, so their parents are siblings.",
+      "C is mother of D, so C is sibling of one of E’s parents.",
+      "E is son of F, so F is the sibling of C.",
+      "Thus, C and F are siblings."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "X is the grandfather of Y. Y is the mother of Z. Z is the wife of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "X is grandfather of Y, so Y is grandchild of X.",
+      "Y is mother of Z, so Z is great-grandchild of X.",
+      "Z is wife of W, so W is husband of Z.",
+      "Therefore, W is the great-grandchild’s husband related to X’s lineage."
+    ],
+    "step_labels": [0, 0, 0, 1]
+  },
+  {
+    "context": "P is the father of Q. Q is the brother of R. R is the son of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P is father of Q and R is brother of Q.",
+      "Both Q and R are children of the same parents.",
+      "R is the son of S, so S is also a parent of Q.",
+      "Therefore, S is P’s spouse."
+    ],
+    "step_labels": [0, 0, 0, 1]
+  },
+  {
+    "context": "A is the father of B. B is the mother of C. C is the brother of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "A is the father of B, so B is the child of A.",
+      "B is the mother of C, so C is the grandchild of A.",
+      "C is the brother of D, so D and C are siblings.",
+      "Therefore, D is the grandchild of A."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "M is the sister of N. N is the husband of O. O is the mother of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the sister of N, so M and N are siblings.",
+      "N is the husband of O, so M is the sister-in-law of O.",
+      "O is the mother of P, so P is the child of O and N.",
+      "Therefore, P is the nephew/niece of M."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "X is the father of Y. Z is the daughter of Y. Y is the brother of W.",
+    "question": "How is Z related to W?",
+    "reasoning_steps": [
+      "X is the father of Y, so Y is child of X.",
+      "Z is the daughter of Y, so Z is grandchild of X.",
+      "Y is the brother of W, so W and Y are siblings.",
+      "Therefore, Z is the niece of W."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "R is the mother of S. S is the father of T. T is the uncle of U.",
+    "question": "How is U related to R?",
+    "reasoning_steps": [
+      "R is the mother of S, so R is grandparent of T.",
+      "S is the father of T, so T is child of S.",
+      "T is the uncle of U, so U and T's sibling are siblings.",
+      "Therefore, U is the grandchild of R."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "D is the son of E. E is the brother of F. F is the father of G.",
+    "question": "How is G related to D?",
+    "reasoning_steps": [
+      "E and F are siblings.",
+      "D is the son of E, so D is nephew of F.",
+      "F is the father of G, so G is child of F.",
+      "Thus, D and G are cousins."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "L is the daughter of M. M is the wife of N. N is the brother of O.",
+    "question": "How is L related to O?",
+    "reasoning_steps": [
+      "L is the daughter of M.",
+      "M is the wife of N, so N is father of L.",
+      "N is the brother of O, so O is the uncle/aunt of L.",
+      "Therefore, L is niece of O."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "P is the father of Q. Q is the sister of R. R is the son of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "P is the father of Q.",
+      "Q is the sister of R, so R and Q share the same parents.",
+      "R is the son of S.",
+      "Therefore, S is the spouse of P."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "A is the grandfather of B. B is the mother of C. C is the wife of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "A is the grandfather of B, so B is the child of A’s child.",
+      "B is the mother of C, so C is the grandchild of A.",
+      "C is the wife of D, so D is husband of A’s grandchild.",
+      "Therefore, D is the grandson-in-law of A."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "S is the husband of T. T is the sister of U. U is the father of V.",
+    "question": "How is S related to V?",
+    "reasoning_steps": [
+      "S is the husband of T.",
+      "T is the sister of U, so S is brother-in-law of U.",
+      "U is the father of V, so V is child of U.",
+      "Hence, S is uncle of V."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "X is the son of Y. Y is the sister of Z. Z is the grandfather of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "X is the son of Y.",
+      "Y is the sister of Z, so Y and Z are siblings.",
+      "Z is the grandfather of W.",
+      "Therefore, W is the niece/nephew of X."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "E is the father of F. F is the mother of G. G is the sister of H.",
+    "question": "How is H related to E?",
+    "reasoning_steps": [
+      "E is the father of F.",
+      "F is the mother of G, so G is the grandchild of E.",
+      "G is the sister of H, so H and G are siblings.",
+      "Thus, H is also the grandchild of E."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "K is the brother of L. L is the mother of M. M is the father of N.",
+    "question": "How is N related to K?",
+    "reasoning_steps": [
+      "K is the brother of L.",
+      "L is the mother of M, so M is the nephew of K.",
+      "M is the father of N, so N is the grandchild of L.",
+      "Hence, N is the grandnephew/niece of K."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "Q is the uncle of R. R is the father of S. S is the mother of T.",
+    "question": "How is Q related to T?",
+    "reasoning_steps": [
+      "Q is the uncle of R.",
+      "R is the father of S, so S is the child of R.",
+      "S is the mother of T, so T is grandchild of R.",
+      "Therefore, Q is the great-uncle of T."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "A is the son of B. B is the sister of C. C is the mother of D.",
+    "question": "How is D related to A?",
+    "reasoning_steps": [
+      "A is the son of B.",
+      "B is the sister of C, so A and C are aunt/uncle and nephew/niece.",
+      "C is the mother of D.",
+      "Thus, D is the cousin of A."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "M is the daughter of N. N is the brother of O. O is the father of P.",
+    "question": "How is P related to M?",
+    "reasoning_steps": [
+      "M is the daughter of N.",
+      "N is the brother of O, so M and O are aunt/uncle and niece/nephew.",
+      "O is the father of P.",
+      "Therefore, P and M are cousins."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "X is the brother of Y. Y is the mother of Z. Z is the son of W.",
+    "question": "How is W related to X?",
+    "reasoning_steps": [
+      "X is the brother of Y.",
+      "Y is the mother of Z, so Z is the child of Y.",
+      "Z is the son of W, so W is parent of Z and spouse of Y.",
+      "Therefore, W is brother-in-law or sister-in-law of X."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "P is the son of Q. Q is the daughter of R. R is the father of S.",
+    "question": "How is S related to P?",
+    "reasoning_steps": [
+      "Q is daughter of R, so Q and S are siblings.",
+      "P is son of Q, so P is grandson of R.",
+      "S is sibling of Q.",
+      "Therefore, S is aunt/uncle of P."
+    ],
+    "step_labels": [0, 0, 1, 0]
+  },
+  {
+    "context": "E is the father of F. F is the uncle of G. G is the son of H.",
+    "question": "How is H related to E?",
+    "reasoning_steps": [
+      "E is the father of F.",
+      "F is the uncle of G, so G is nephew/niece of F.",
+      "G is the son of H.",
+      "Therefore, H is sibling of F and child of E."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "T is the brother of U. U is the father of V. V is the husband of W.",
+    "question": "How is W related to T?",
+    "reasoning_steps": [
+      "T is the brother of U.",
+      "U is the father of V, so V is nephew of T.",
+      "V is husband of W, so W is niece-in-law of T.",
+      "Thus, W is niece-in-law of T."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  },
+  {
+    "context": "S is the aunt of T. T is the mother of U. U is the sister of V.",
+    "question": "How is V related to S?",
+    "reasoning_steps": [
+      "S is the aunt of T, so S is sibling of one of T’s parents.",
+      "T is the mother of U, so U is child of T.",
+      "U is the sister of V, so V and U are siblings.",
+      "Hence, V is grand-niece/nephew of S."
+    ],
+    "step_labels": [0, 0, 0, 0]
+  }
+]
