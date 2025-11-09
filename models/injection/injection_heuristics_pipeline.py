@@ -1,10 +1,14 @@
-import random
+import os
 import json
+import random
 import spacy
-from .injection_heuristics import (
+from typing import List, Dict, Any
+from injection_heuristics import (
     rules,
     generate_all_injection_combinations,
 )
+from injection_heuristics import generate_all_injection_combinations
+
 
 class HeuristicInjectionPipeline:
     """
@@ -33,12 +37,10 @@ class HeuristicInjectionPipeline:
 
             step_labels = [0] * num_steps
 
-            
             if modified_steps[step_index] != original_step:
                 step_labels[step_index] = 1
             else:
-                
-                return data  
+                return data  # Skip if no actual change
 
             modified_data = data.copy()
             modified_data["reasoning_steps"] = modified_steps
@@ -64,7 +66,7 @@ class HeuristicInjectionPipeline:
 
                     # ✅ Skip if no actual change
                     if modified_steps[step_index] == original_step:
-                        continue  
+                        continue
 
                     step_labels = [0] * num_steps
                     step_labels[step_index] = 1
@@ -87,3 +89,45 @@ class HeuristicInjectionPipeline:
 
         else:
             raise ValueError("Invalid mode. Use 'single' or 'comprehensive'.")
+
+
+# ---------------- CLI ----------------
+if __name__ == "__main__":
+    import argparse
+
+    parser = argparse.ArgumentParser(
+        description="Run heuristic hallucination injection pipeline on JSON data."
+    )
+    parser.add_argument("--input", required=True, help="Path to input JSON file (list or single object).")
+    parser.add_argument("--output", required=True, help="Path to save injected output file.")
+    parser.add_argument("--mode", choices=["single", "comprehensive"], default="single", help="Injection mode.")
+    parser.add_argument("--pure", action="store_true", help="Remove internal metadata (_injection_info).")
+
+    args = parser.parse_args()
+
+    # Initialize pipeline
+    pipeline = HeuristicInjectionPipeline()
+
+    # Load input file
+    with open(args.input, "r", encoding="utf-8") as f:
+        data = json.load(f)
+
+    # Process
+    if isinstance(data, list):
+        results = []
+        for entry in data:
+            injected = pipeline.inject(entry, mode=args.mode, pure=args.pure)
+            if isinstance(injected, list):
+                results.extend(injected)
+            else:
+                results.append(injected)
+    else:
+        injected = pipeline.inject(data, mode=args.mode, pure=args.pure)
+        results = injected if isinstance(injected, list) else [injected]
+
+    # Save output
+    os.makedirs(os.path.dirname(args.output), exist_ok=True)
+    with open(args.output, "w", encoding="utf-8") as f:
+        json.dump(results, f, indent=2, ensure_ascii=False)
+
+    print(f"✅ Injection complete. {len(results)} entries saved to {args.output}")

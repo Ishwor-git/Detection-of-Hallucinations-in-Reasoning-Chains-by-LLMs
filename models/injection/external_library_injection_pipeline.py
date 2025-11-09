@@ -1,4 +1,3 @@
-# external_library_injection_pipeline.py
 import os
 import json
 import logging
@@ -45,14 +44,39 @@ class ExternalLibraryInjectionPipeline:
         self.model = WordInjectionPipeline()
         os.makedirs(output_dir, exist_ok=True)
 
-    def _has_changed(self, original: Dict, modified: Dict) -> bool:
-        """Check if JSON content changed (same structure, but reasoning modified)."""
-        return original.get("reasoning_steps") != modified.get("reasoning_steps")
+    def _has_changed(self, original, modified) -> bool:
+        """Check if JSON content changed (works for dicts or lists)."""
+        if isinstance(original, list) and isinstance(modified, list):
+            if len(original) != len(modified):
+                return True
+            for o, m in zip(original, modified):
+                if (
+                    isinstance(o, dict)
+                    and isinstance(m, dict)
+                    and o.get("reasoning_steps") != m.get("reasoning_steps")
+                ):
+                    return True
+            return False
+        elif isinstance(original, dict) and isinstance(modified, dict):
+            return original.get("reasoning_steps") != modified.get("reasoning_steps")
+        else:
+            return True
 
     def process_json(self, file_path: str):
-        """Process a .json file (single object)."""
+        """Process a .json file (single object or list)."""
         data = load_json_file(file_path)
-        injected = self.model.generate_injected_json(data)
+
+        if isinstance(data, list):  # Handle list of JSON objects
+            injected_list = []
+            for item in data:
+                if not isinstance(item, dict):
+                    logger.warning(f"Skipping non-dict entry in {file_path}")
+                    continue
+                injected = self.model.generate_injected_json(item)
+                injected_list.append(injected)
+            injected = injected_list
+        else:
+            injected = self.model.generate_injected_json(data)
 
         if not self._has_changed(data, injected):
             logger.info(f"No changes detected in {file_path} — skipping output.")
@@ -64,7 +88,7 @@ class ExternalLibraryInjectionPipeline:
         return True
 
     def process_jsonl(self, file_path: str):
-        """Process a .jsonl file (multiple lines)."""
+        """Process a .jsonl file (multiple JSON lines)."""
         changed_lines = []
         with open(file_path, "r", encoding="utf-8") as fin:
             for line in fin:

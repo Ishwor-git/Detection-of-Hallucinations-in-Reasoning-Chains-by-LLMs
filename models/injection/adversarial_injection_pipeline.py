@@ -1,132 +1,96 @@
-# number_injection_pipeline.py
-
 import json
-import random
 import logging
-from typing import List, Dict, Any, Optional
-from modular_injection_model import NumberRuleManager, InjectionResult
+import os
+from typing import Dict, Any, List
+from adversarial_advanced import NumberRuleManager, InjectionResult
 
 # Configure logging
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
-
 class NumberInjectionPipeline:
     """
-    Pipeline that orchestrates number-based injection across multiple rules.
-    Supports:
-      - Single sentence injection
-      - Batch injection (list or JSON)
-      - Random or targeted rule selection
-      - Logging and structured export
+    Pipeline that applies number-based hallucination injections
+    while keeping the JSON input-output structure identical.
     """
 
-    def __init__(self, seed: Optional[int] = None):
-        """
-        Initialize pipeline with reproducible randomness.
-        """
-        if seed is not None:
-            random.seed(seed)
-            logger.info(f"Random seed set to {seed}")
-
+    def __init__(self):
         self.rule_manager = NumberRuleManager()
-        self.available_rules = self.rule_manager.get_rule_names()
-        logger.info(f"Pipeline initialized with rules: {self.available_rules}")
+        logger.info("NumberInjectionPipeline initialized successfully")
 
-    def inject_single(self, text: str, rule_name: Optional[str] = None) -> InjectionResult:
+    def process_reasoning_step(self, step_text: str) -> Dict[str, Any]:
         """
-        Apply a single or random injection rule to text.
+        Apply random number injection rule on a reasoning step.
+        Returns a dictionary with modified text and hallucination label.
         """
-        if not text or not isinstance(text, str):
-            raise ValueError("Input must be a non-empty string")
-
-        if rule_name:
-            if rule_name not in self.available_rules:
-                raise ValueError(f"Rule '{rule_name}' not available. Use one of {self.available_rules}")
-            result = self.rule_manager.apply_rule(text, rule_name)
-        else:
-            result = self.rule_manager.apply_random_rule(text)
-
-        logger.info(f"Applied rule '{result.rule_name}' -> Success: {result.success}")
-        return result
-
-    def inject_batch(
-        self,
-        texts: List[str],
-        rule_name: Optional[str] = None,
-        shuffle_rules: bool = True
-    ) -> List[InjectionResult]:
-        """
-        Apply injections to a batch of texts.
-        Optionally shuffle rules for variety.
-        """
-        results = []
-        for text in texts:
-            chosen_rule = rule_name or random.choice(self.available_rules)
-            if shuffle_rules and not rule_name:
-                chosen_rule = random.choice(self.available_rules)
-
-            logger.debug(f"Injecting '{text}' with rule '{chosen_rule}'")
-            result = self.inject_single(text, chosen_rule)
-            results.append(result)
-
-        return results
-
-    def inject_json(
-        self,
-        json_path: str,
-        text_key: str = "text",
-        output_path: Optional[str] = None,
-        rule_name: Optional[str] = None
-    ) -> List[Dict[str, Any]]:
-        """
-        Apply injections to all text entries in a JSON file.
-        Each entry must contain a field specified by `text_key`.
-        """
-        with open(json_path, "r", encoding="utf-8") as f:
-            data = json.load(f)
-
-        if not isinstance(data, list):
-            raise ValueError("JSON must contain a list of objects.")
-
-        results_json = []
-        for entry in data:
-            text = entry.get(text_key, "")
-            if not text:
-                continue
-
-            result = self.inject_single(text, rule_name)
-            entry["modified_text"] = result.modified_text
-            entry["rule_applied"] = result.rule_name
-            entry["success"] = result.success
-            entry["metadata"] = result.metadata
-            results_json.append(entry)
-
-        if output_path:
-            with open(output_path, "w", encoding="utf-8") as f:
-                json.dump(results_json, f, indent=2, ensure_ascii=False)
-            logger.info(f"Saved injection results to {output_path}")
-
-        return results_json
-
-    def summarize_results(self, results: List[InjectionResult]) -> Dict[str, Any]:
-        """
-        Summarize results (useful for reporting or dataset analysis).
-        """
-        total = len(results)
-        success_count = sum(r.success for r in results)
-        by_rule = {}
-
-        for r in results:
-            if r.rule_name not in by_rule:
-                by_rule[r.rule_name] = {"count": 0, "success": 0}
-            by_rule[r.rule_name]["count"] += 1
-            if r.success:
-                by_rule[r.rule_name]["success"] += 1
+        result: InjectionResult = self.rule_manager.apply_random_rule(step_text)
+        hallucinated = 1 if result.success and result.modified_text != step_text else 0
 
         return {
-            "total_texts": total,
-            "successful": success_count,
-            "success_rate": round(success_count / total * 100, 2) if total > 0 else 0,
-            "by_rule": by_rule
+            "original": step_text,
+            "modified": result.modified_text,
+            "rule_applied": result.rule_name,
+            "hallucinated": hallucinated,
+            "metadata": result.metadata or {}
         }
+
+    def process_json_entry(self, data: Dict[str, Any]) -> Dict[str, Any]:
+        """
+        Process a single JSON entry — maintains structure and only modifies step_labels.
+        Expected keys: context, question, reasoning_steps (list), answer
+        """
+        if "reasoning_steps" not in data or not isinstance(data["reasoning_steps"], list):
+            logger.warning("Invalid input format: missing 'reasoning_steps'")
+            return data
+
+        modified_steps = []
+        step_labels = []
+
+        for step in data["reasoning_steps"]:
+            result = self.process_reasoning_step(step)
+            modified_steps.append(result["modified"])
+            step_labels.append(result["hallucinated"])
+
+        # Keep structure same
+        updated_data = {
+            "context": data.get("context", ""),
+            "question": data.get("question", ""),
+            "reasoning_steps": modified_steps,
+            "step_labels": step_labels,
+            "answer": data.get("answer", "")
+        }
+
+        return updated_data
+
+    def run_pipeline(self, input_path: str, output_path: str):
+        """
+        Run the full number injection pipeline on a JSON file.
+        """
+        if not os.path.exists(input_path):
+            raise FileNotFoundError(f"Input file not found: {input_path}")
+
+        logger.info(f"Loading input JSON: {input_path}")
+        with open(input_path, "r", encoding="utf-8") as infile:
+            data = json.load(infile)
+
+        # Support both single and list-based JSON
+        if isinstance(data, dict):
+            output_data = self.process_json_entry(data)
+        elif isinstance(data, list):
+            output_data = [self.process_json_entry(item) for item in data]
+        else:
+            raise ValueError("Input JSON must be a dictionary or list")
+
+        logger.info(f"Saving modified output to {output_path}")
+        with open(output_path, "w", encoding="utf-8") as outfile:
+            json.dump(output_data, outfile, indent=4, ensure_ascii=False)
+
+        logger.info("✅ Number Injection Pipeline completed successfully!")
+
+
+if __name__ == "__main__":
+    input_file = "D:\\Useless_rough\\fusemachines\\Detection-and-Benchmarking-Reasoning-Hallucinations-in-LLMs\\data\\merged_data.json"     # your input file
+    output_file = "D:\\Useless_rough\\fusemachines\\Detection-and-Benchmarking-Reasoning-Hallucinations-in-LLMs\\output\\number_injected_output.json"  # output file
+
+    pipeline = NumberInjectionPipeline()
+    pipeline.run_pipeline(input_file, output_file)
