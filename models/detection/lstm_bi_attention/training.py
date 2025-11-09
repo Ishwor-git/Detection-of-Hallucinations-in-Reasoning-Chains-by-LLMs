@@ -36,9 +36,9 @@ def load_glove_embeddings(glove_path, vocab, embedding_dim=100):
 # -----------------------------
 # Training function
 # -----------------------------
-def train_model(model, train_loader, criterion, optimizer, device,cache_path, epochs=10, total_loss = 0):
+def train_model(model, train_loader, criterion, optimizer, device,cache_path,start_epoch = 0, epochs=10, total_loss = 0):
     model.to(device)
-    for epoch in range(epochs):
+    for epoch in range(start_epoch, epochs):
         model.train()
         total_loss = total_loss
         for cq, steps, step_labels in train_loader:
@@ -54,7 +54,7 @@ def train_model(model, train_loader, criterion, optimizer, device,cache_path, ep
             optimizer.step()
             total_loss += loss.item()
 
-        save_checkpoint(model,optimizer,epoch,loss)
+        save_checkpoint(model,optimizer,epoch,loss, cache_path)
         print(f"Epoch [{epoch+1}/{epochs}] | Step Loss: {total_loss/len(train_loader):.4f}")
 
 # -----------------------------
@@ -122,7 +122,7 @@ def main_training_loop(data, glove_path,vocab_path, save_path,cache_path, embedd
 
     # Train
     start_epoch, loss = load_checkpoint(model,optimizer,cache_path)
-    train_model(model, train_loader, criterion, optimizer, device, cache_path,epochs=start_epoch, total_loss=loss)
+    train_model(model, train_loader, criterion, optimizer, device, cache_path,start_epoch=start_epoch,epochs=10, total_loss=loss)
 
     # Evaluate
     evaluate_model(model, test_loader, device)
