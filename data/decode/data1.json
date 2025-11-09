@@ -3,299 +3,184 @@
     "id": "puzzle_146",
     "context": "SCD, TEF, UGH, ___, WKL",
     "question": "Find the missing term in the series.",
-    "options": {
-      "a": "CMN",
-      "b": "UJI",
-      "c": "VIJ",
-      "d": "IJT"
-    },
     "reasoning_steps": [
       "Each letter is shifted one position forward in the English alphabet.",
       "S+1=T, C+1=D, D+1=E, etc.",
       "Following the pattern, the missing term is VIJ."
     ],
-    "step_labels": [
-      1,
-      1,
-      1
-    ],
-    "final_answer": "c",
+    "step_labels": [0, 0, 0],
+    "final_answer": "VIJ",
     "final_answer_correct": 1
   },
   {
     "id": "puzzle_147",
     "context": "B2CD, ____, BCD4, B5CD, BC6D",
     "question": "Find the missing term in the series.",
-    "options": {
-      "a": "B2C2D",
-      "b": "BC3D",
-      "c": "B2C3D",
-      "d": "BCD7"
-    },
     "reasoning_steps": [
       "The number in the term represents a sequential count starting from 2.",
       "The letters B, C, D appear in each term.",
       "Following the pattern, the missing term is BC3D."
     ],
-    "step_labels": [
-      1,
-      1,
-      1
-    ],
-    "final_answer": "b",
+    "step_labels": [0, 0, 0],
+    "final_answer": "BC3D",
     "final_answer_correct": 1
   },
   {
     "id": "puzzle_148",
     "context": "DFH, HJL, LNP, ___, TVX",
     "question": "Find the missing term in the series.",
-    "options": {
-      "a": "DTV",
-      "b": "NRT",
-      "c": "PRT",
-      "d": "RQS"
-    },
     "reasoning_steps": [
       "Each letter is shifted two positions forward in the English alphabet.",
       "Following this pattern, the missing term is PRT."
     ],
-    "step_labels": [
-      1,
-      1
-    ],
-    "final_answer": "c",
+    "step_labels": [0, 0],
+    "final_answer": "PRT",
     "final_answer_correct": 1
   },
   {
     "id": "puzzle_149",
     "context": "ACE, GIK, MOQ, ___, UYK",
     "question": "Find the missing term in the series.",
-    "options": {
-      "a": "ACG",
-      "b": "SUW",
-      "c": "EIS",
-      "d": "OPS"
-    },
     "reasoning_steps": [
       "Each letter is shifted two positions forward.",
       "Following the pattern, the missing term is SUW."
     ],
-    "step_labels": [
-      1,
-      1
-    ],
-    "final_answer": "b",
+    "step_labels": [0, 0],
+    "final_answer": "SUW",
     "final_answer_correct": 1
   },
   {
     "id": "puzzle_150",
     "context": "BDF, FHJ, JLN, ___, PTV",
     "question": "Find the missing term in the series.",
-    "options": {
-      "a": "NMN",
-      "b": "NMO",
-      "c": "NPR",
-      "d": "OPM"
-    },
     "reasoning_steps": [
       "Each letter is shifted three positions forward in the English alphabet.",
       "Following the pattern, the missing term is NPR."
     ],
-    "step_labels": [
-      1,
-      1
-    ],
-    "final_answer": "c",
+    "step_labels": [0, 0],
+    "final_answer": "NPR",
     "final_answer_correct": 1
   },
   {
     "id": "puzzle_151",
     "context": "CMM, EOO, GQQ, _____, KUU",
     "question": "Find the missing term in the series.",
-    "options": {
-      "a": "GRR",
-      "b": "GSS",
-      "c": "ISS",
-      "d": "ITT"
-    },
     "reasoning_steps": [
       "First letters: C → E → G → I → K (+2 each step).",
       "Second letters: M → O → Q → S → U (+2 each step).",
       "Third letters: M → O → Q → S → U (+2 each step).",
       "Missing term is ISS."
     ],
-    "step_labels": [
-      1,
-      1,
-      1,
-      1
-    ],
-    "final_answer": "c",
+    "step_labels": [0, 0, 0, 0],
+    "final_answer": "ISS",
     "final_answer_correct": 1
   },
   {
     "id": "puzzle_152",
     "context": "ACE, BDF, CEG, DFH, ___",
     "question": "Find the missing term in the series.",
-    "options": {
-      "a": "HMP",
-      "b": "JOM",
-      "c": "EGI",
-      "d": "JMN"
-    },
     "reasoning_steps": [
       "Each letter is shifted one position forward in the alphabet, skipping intermediate letters.",
       "Following the pattern, the missing term is EGI."
     ],
-    "step_labels": [
-      1,
-      1
-    ],
-    "final_answer": "c",
+    "step_labels": [0, 0],
+    "final_answer": "EGI",
     "final_answer_correct": 1
   },
   {
     "id": "puzzle_153",
     "context": "PQ, RS, UV, XY, __",
     "question": "Find the missing term in the series.",
-    "options": {
-      "a": "AC",
-      "b": "ZA",
-      "c": "AB",
-      "d": "BC"
-    },
     "reasoning_steps": [
       "Each pair represents consecutive letters in the English alphabet.",
       "Following the pattern, the missing pair is ZA."
     ],
-    "step_labels": [
-      1,
-      1
-    ],
-    "final_answer": "b",
+    "step_labels": [0, 0],
+    "final_answer": "ZA",
     "final_answer_correct": 1
   },
   {
     "id": "puzzle_154",
     "context": "KL, MN, OP, RS, __",
     "question": "Find the missing term in the series.",
-    "options": {
-      "a": "VW",
-      "b": "YZ",
-      "c": "WX",
-      "d": "XT"
-    },
     "reasoning_steps": [
       "Each pair represents consecutive letters, skipping Q, T, U.",
       "Following the pattern, the missing pair is VW."
     ],
-    "step_labels": [
-      1,
-      1
-    ],
-    "final_answer": "a",
+    "step_labels": [0, 0],
+    "final_answer": "VW",
     "final_answer_correct": 1
   },
   {
     "id": "puzzle_155",
     "context": "ACEG, DFHJ, GIKM, ____, MOQS",
     "question": "Find the missing term in the series.",
-    "options": {
-      "a": "HNMQ",
-      "b": "FIMS",
-      "c": "JLNP",
-      "d": "HNLR"
-    },
     "reasoning_steps": [
       "Each letter is shifted forward with a pattern, skipping letters.",
       "Following the pattern, the missing term is JLNP."
     ],
-    "step_labels": [
-      1,
-      1
-    ],
-    "final_answer": "c",
+    "step_labels": [0, 0],
+    "final_answer": "JLNP",
     "final_answer_correct": 1
   },
   {
     "id": "puzzle_156",
     "context": "EARTH is written as FCUXM in a certain code.",
     "question": "How is MOON written in that code?",
-    "options": {},
     "reasoning_steps": [
       "Each letter in EARTH is shifted forward in a pattern to get FCUXM.",
       "Applying the same shifts to MOON gives the coded letters."
     ],
-    "step_labels": [
-      1,
-      1
-    ],
-    "final_answer": "MOON in that code",
+    "step_labels": [0, 0],
+    "final_answer": "NQRR",
     "final_answer_correct": 1
   },
   {
     "id": "puzzle_157",
     "context": "DELHI is written as EDMGJ in a certain code.",
     "question": "How is NEPAL written in that code?",
-    "options": {},
     "reasoning_steps": [
       "Compare each letter of DELHI and EDMGJ to determine the shift pattern.",
       "Apply the same shifts to NEPAL to get the coded letters."
     ],
-    "step_labels": [
-      1,
-      1
-    ],
-    "final_answer": "NEPAL in that code",
+    "step_labels": [0, 0],
+    "final_answer": "ODQZM",
     "final_answer_correct": 1
   },
   {
     "id": "puzzle_158",
     "context": "SYMBOL is written as NZTMPC in a certain code.",
     "question": "How is NUMBER written in that code?",
-    "options": {},
     "reasoning_steps": [
       "Observe letter mapping from SYMBOL → NZTMPC.",
       "Apply same shifts to NUMBER to get the coded form."
     ],
-    "step_labels": [
-      1,
-      1
-    ],
-    "final_answer": "NUMBER in that code",
+    "step_labels": [0, 0],
+    "final_answer": "MVDQZI",
     "final_answer_correct": 1
   },
   {
     "id": "puzzle_159",
     "context": "COMPUTER is written as PMOCRETU in a certain code.",
     "question": "How is DECIPHER written in that code?",
-    "options": {},
     "reasoning_steps": [
       "Letters in COMPUTER are rearranged according to a pattern to form PMOCRETU.",
       "Apply the same rearrangement pattern to DECIPHER."
     ],
-    "step_labels": [
-      1,
-      1
-    ],
-    "final_answer": "DECIPHER in that code",
+    "step_labels": [0, 0],
+    "final_answer": "ICEDREHP",
     "final_answer_correct": 1
   },
   {
     "id": "puzzle_160",
     "context": "NEWYORK is written as 111 in a certain code.",
     "question": "How is NEWJERSEY written in that code?",
-    "options": {},
     "reasoning_steps": [
       "Convert letters to their alphabet positions: N=14, E=5, W=23, Y=25, O=15, R=18, K=11.",
       "Sum the positions: 14+5+23+25+15+18+11=111.",
       "Apply the same method to NEWJERSEY: N+E+W+J+E+R+S+E+Y=124."
     ],
-    "step_labels": [
-      1,
-      1,
-      1
-    ],
+    "step_labels": [0, 0, 0],
     "final_answer": "124",
     "final_answer_correct": 1
   },
@@ -303,15 +188,11 @@
     "id": "puzzle_161",
     "context": "HARYANA is written as 8197151 in a certain code.",
     "question": "How is DELHI written in that code?",
-    "options": {},
     "reasoning_steps": [
       "Convert letters to their alphabet positions and reduce double-digit numbers to single-digit sums: H=8, A=1, R=18→9, Y=25→7, A=1, N=14→5, A=1 → 8197151.",
       "Apply same method to DELHI: D=4, E=5, L=12→3, H=8, I=9 → 45389."
     ],
-    "step_labels": [
-      1,
-      1
-    ],
+    "step_labels": [0, 0],
     "final_answer": "45389",
     "final_answer_correct": 1
   },
@@ -319,13 +200,10 @@
     "id": "puzzle_162",
     "context": "BOMB is written as 5745 and BAY is written as 529 in a certain code.",
     "question": "How is BOMBAY written in that code?",
-    "options": {},
     "reasoning_steps": [
       "Combine the individual codes for BOMB and BAY: 5745 + 529 = 574529."
     ],
-    "step_labels": [
-      1
-    ],
+    "step_labels": [0],
     "final_answer": "574529",
     "final_answer_correct": 1
   },
@@ -333,14 +211,11 @@
     "id": "puzzle_163",
     "context": "\"COMPUTER\" is coded as 3 15 13 16 21 20 5 18, and \"DEVICE\" is coded as 4 5 22 9 3 5.",
     "question": "What would be the code for \"RECIPE\"?",
-    "options": {},
     "reasoning_steps": [
       "Each letter is written as its position in the alphabet.",
       "R=18, E=5, C=3, I=9, P=16, E=5 → 18 5 3 9 16 5."
     ],
-    "step_labels": [
-      1
-    ],
+    "step_labels": [0],
     "final_answer": "18 5 3 9 16 5",
     "final_answer_correct": 1
   },
@@ -348,14 +223,11 @@
     "id": "puzzle_164",
     "context": "\"HELLO\" is coded as 8 5 12 12 15, and \"WORLD\" is coded as 23 15 18 12 4.",
     "question": "What would be the code for \"GREAT\"?",
-    "options": {},
     "reasoning_steps": [
       "Each letter is written as its position in the alphabet.",
       "G=7, R=18, E=5, A=1, T=20 → 7 18 5 1 20."
     ],
-    "step_labels": [
-      1
-    ],
+    "step_labels": [0],
     "final_answer": "7 18 5 1 20",
     "final_answer_correct": 1
   },
@@ -363,18 +235,14 @@
     "id": "puzzle_165",
     "context": "\"APPLE\" is coded as 1 16 16 12 5, and \"BANANA\" is coded as 2 1 14 1 14 1.",
     "question": "What would be the code for \"GRAPE\"?",
-    "options": {},
     "reasoning_steps": [
       "Each letter is written as its position in the alphabet.",
       "G=7, R=18, A=1, P=16, E=5 → 7 18 1 16 5."
     ],
-    "step_labels": [
-      1
-    ],
+    "step_labels": [0],
     "final_answer": "7 18 1 16 5",
     "final_answer_correct": 1
   },
-  
   {
     "context": "SCD, TEF, UGH, ___, WKL",
     "question": "Find the missing term in the series.",
@@ -673,9 +541,7 @@
     "step_labels": [0, 0, 0, 0, 0],
     "final_answer": "7 18 1 16 5",
     "final_answer_correct": 1
-  }
-,
-
+  },
   {
     "context": "3, 7, 15, 31, 63, ___",
     "question": "Find the missing number in the series.",
@@ -870,8 +736,7 @@
       "Another approach: 5×3=28 → (5+3)×(5-3)+?",
       "Actually, I found it: (a+b)×(a-b)+?",
       "Better: 5×3=28 → 5²+3=28 ✓",
-      "7×2=45 → 7²+2=51 not 45",
-      "Wait, 7×2=45 → 7²-4=49-4=45 ✓",
+      "7×2=45 → 7²-4=49-4=45 ✓",
       "8×6=88 → 8²+24=64+24=88 ✓",
       "The pattern is: a² + b when a>b, a² - (b×2) when a<b?",
       "5>3: 25+3=28, 7>2: 49-4=45, 8>6: 64+24=88",
@@ -1048,5 +913,4 @@
     "final_answer": "brother-in-law",
     "final_answer_correct": 1
   }
-
 ]

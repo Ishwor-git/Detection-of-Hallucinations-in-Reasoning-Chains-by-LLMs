@@ -1811,7 +1811,7 @@
       "All statements are consistent.",
       "No contradiction arises."
     ],
-    "step_labels": [0, 0, 0, 0, 1, 0],
+    "step_labels": [0, 0, 0, 0, 0, 0],
     "final_answer": "Rita and Sam are Knights; Theo is a Knave.",
     "final_answer_correct": 1
   }

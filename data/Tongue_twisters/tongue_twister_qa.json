@@ -1,6 +1,5 @@
 [
   {
-    "id": "puzzle_121",
     "context": "Peter Piper picked a peck of pickled peppers. A peck of pickled peppers Peter Piper picked. If Peter Piper picked a peck of pickled peppers, Where's the peck of pickled peppers Peter Piper picked?",
     "question": "Where's the peck of pickled peppers Peter Piper picked?",
     "reasoning_steps": [
@@ -17,7 +16,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_122",
     "context": "Betty Botter bought some butter. But she said the butter's bitter. If I put it in my batter, it will make my batter bitter. But a bit of better butter will make my batter better. Betty Botter bought a bit of better butter.",
     "question": "So what was better?",
     "reasoning_steps": [
@@ -34,7 +32,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_123",
     "context": "How much wood would a woodchuck chuck if a woodchuck could chuck wood? He would chuck, he would, as much as he could, and chuck as much wood. As a woodchuck would if a woodchuck could chuck wood.",
     "question": "How much wood would a woodchuck chuck if a woodchuck could chuck wood?",
     "reasoning_steps": [
@@ -51,7 +48,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_124",
     "context": "She sells seashells by the seashore. And the shells she sells by the seashore are sea shells for sure.",
     "question": "Where does she sell seashells?",
     "reasoning_steps": [
@@ -68,7 +64,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_125",
     "context": "How can a clam cram in a clean cream can?",
     "question": "How can a clam cram in a clean cream can?",
     "reasoning_steps": [
@@ -85,7 +80,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_126",
     "context": "I saw Susie sitting in a shoeshine shop.",
     "question": "Where was Susie sitting?",
     "reasoning_steps": [
@@ -102,7 +96,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_127",
     "context": "I have got a date at a quarter to eight; I'll see you at the gate, so don't be late.",
     "question": "What time is the date?",
     "reasoning_steps": [
@@ -119,7 +112,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_128",
     "context": "Near an ear, a nearer ear, a nearly eerie ear.",
     "question": "What is near a nearer ear?",
     "reasoning_steps": [
@@ -136,7 +128,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_129",
     "context": "Fred fed Ted bread, and Ted fed Fred bread.",
     "question": "What did Fred and Ted do?",
     "reasoning_steps": [
@@ -153,7 +144,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_130",
     "context": "If one doctor doctors another doctor, Then which doctor is doctoring the doctored doctor? Does the doctor who doctors the doctor, doctor the doctor the way the doctor he is doctoring doctors? Or does he doctor the doctor the way the doctor who doctors doctors?",
     "question": "If one doctor doctors another doctor, Then which doctor is doctoring the doctored doctor? Does the doctor who doctors the doctor, doctor the doctor the way the doctor he is doctoring doctors? Or does he doctor the doctor the way the doctor who doctors doctors?",
     "reasoning_steps": [
@@ -170,7 +160,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_131",
     "context": "I thought a thought, But the thought I thought wasn't the thought I thought I thought. If the thought I thought I thought had been the thought I thought, I wouldn't have thought so much.",
     "question": "What did I think?",
     "reasoning_steps": [
@@ -187,7 +176,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_132",
     "context": "Fuzzy Wuzzy was a bear, Fuzzy Wuzzy had no hair, Fuzzy Wuzzy wasn't very fuzzy, was he?",
     "question": "Was Fuzzy Wuzzy fuzzy?",
     "reasoning_steps": [
@@ -204,7 +192,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_133",
     "context": "All I want is a proper cup of coffee, Made in a proper copper coffee pot. I may be off my dot. But I want a cup of coffee. From a proper coffee pot. Tin coffee pots and iron coffee pots. They're no use to me. If I can't have a proper cup of coffee. In a proper copper coffee pot. I'll have a cup of tea.",
     "question": "What kind of coffee pot is wanted?",
     "reasoning_steps": [
@@ -221,7 +208,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_134",
     "context": "Brave, bleeding boys battle bald, biting babies. Biting babies ride battle toys while bumbling boys brave bald biting babies.",
     "question": "What were babies biting?",
     "reasoning_steps": [
@@ -238,7 +224,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_135",
     "context": "Denise sees the fleece, Denise sees the fleas. At least Denise could sneeze. And feed and freeze the fleas.",
     "question": "What did Denise see?",
     "reasoning_steps": [
@@ -255,7 +240,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_136",
     "context": "To sit in solemn silence in a dull, dark dock, In a pestilential prison, with a life-long lock, Awaiting the sensation of a a short, sharp shock, From a cheap and chippy chopper on a big black block!",
     "question": "What does the speaker await?",
     "reasoning_steps": [
@@ -272,7 +256,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_137",
     "context": "Luke Luck likes lakes. Luke's duck likes lakes. Luke Luck licks lakes. Luke's duck licks lakes. Duck takes licks in lakes Luke Luck likes. Luke Luck takes licks in lakes duck likes.",
     "question": "What does Luke Luck do?",
     "reasoning_steps": [
@@ -289,7 +272,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_138",
     "context": "Through three cheese trees three free fleas flew. While these fleas flew, freezy breeze blew. Freezy breeze made these three trees freeze. Freezy trees made these trees' cheese freeze. That's what made these three free fleas sneeze.",
     "question": "What made the fleas sneeze?",
     "reasoning_steps": [
@@ -306,7 +288,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_139",
     "context": "Ned Nott and Sam Shott. Ned Nott was shot and Sam Shott was not. So it is better to be Shott than Nott. Some say Nott was not shot. But Shott says he shot Nott. Either the shot Shott shot at Nott was not shot, Or Nott was shot. If the shot Shott shot shot Nott, Nott was shot. But if the shot Shott shot shot Shott, Then Shott was shot, not Nott. However, the shot Shott shot shot not Shott, but Nott.",
     "question": "Who was shot?",
     "reasoning_steps": [
@@ -323,7 +304,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_140",
     "context": "Black background, brown background, Brown background, black background, Background background, black, black, brown, brown.",
     "question": "What is the color of the background?",
     "reasoning_steps": [
@@ -340,7 +320,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_141",
     "context": "Butter And Jelly. Yellow butter, purple jelly, red jam, black bread. Spread it thick, say it quick! Yellow butter, purple jelly, red jam, black bread, Spread it thicker, say it quicker! Yellow butter, purple jelly, red jam, black bread. Don't eat until you are spreading it like a spread!",
     "question": "How does yellow butter spread?",
     "reasoning_steps": [
@@ -357,7 +336,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_142",
     "context": "Chester Cheetah. Chester cheetah chews a chunk of cheap cheddar cheese. If the chunk of cheese chunked Chester cheetah, What would Chester cheetah chew and chunk on?",
     "question": "What would Chester cheetah chew and chunk on?",
     "reasoning_steps": [
@@ -374,7 +352,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_144",
     "context": "A quick witted cricket critic.",
     "question": "Who is a critic?",
     "reasoning_steps": [
@@ -391,7 +368,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_145",
     "context": "IF IF = THEN THEN THEN = ELSE ELSE ELSE = IF;",
     "question": "IF ELSE = IF THEN?",
     "reasoning_steps": [
@@ -408,7 +384,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_146",
     "context": "I saw Susie sitting in a shoe shine shop. Where she sits she shines, and where she shines she sits.",
     "question": "Where was Susie sitting?",
     "reasoning_steps": [
@@ -425,7 +400,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_147",
     "context": "How many boards Could the Mongols hoard If the Mongol hordes got bored?",
     "question": "How many boards Could the Mongols hoard If the Mongol hordes got bored?",
     "reasoning_steps": [
@@ -442,7 +416,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_149",
     "context": "Send toast to ten tense stout saints' ten tall tents.",
     "question": "Whom to send toast to?",
     "reasoning_steps": [
@@ -459,7 +432,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_151",
     "context": "Coy knows pseudonoise codes.",
     "question": "What is the main challenge in this tongue twister?",
     "reasoning_steps": [
@@ -476,7 +448,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_152",
     "context": "Sheena leads, Sheila needs.",
     "question": "What is the main challenge in this tongue twister?",
     "reasoning_steps": [
@@ -493,7 +464,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_153",
     "context": "The thirty-three thieves thought that they thrilled the throne throughout Thursday.",
     "question": "What is the main challenge in this tongue twister?",
     "reasoning_steps": [
@@ -510,7 +480,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_154",
     "context": "Something in a thirty-acre thermal thicket of thorns and thistles thumped and thundered threatening the three-D thoughts of Matthew the thug - although, theatrically, it was only the thirteen-thousand thistles and thorns through the underneath of his thigh that the thirty year old thug thought of that morning.",
     "question": "What did they threaten about?",
     "reasoning_steps": [
@@ -527,7 +496,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_155",
     "context": "Can you can a can as a canner can can a can?",
     "question": "Can you can a can as a canner can can a can?",
     "reasoning_steps": [
@@ -544,7 +512,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_156",
     "context": "Seth at Sainsbury's sells thick socks.",
     "question": "Where do they sell socks?",
     "reasoning_steps": [
@@ -561,7 +528,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_157",
     "context": "You cuss, I cuss, we all cuss, for asparagus!",
     "question": "Who cuss?",
     "reasoning_steps": [
@@ -578,7 +544,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_158",
     "context": "Roberta ran rings around the Roman ruins.",
     "question": "What did Roberta run about?",
     "reasoning_steps": [
@@ -595,7 +560,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_159",
     "context": "Clean clams crammed in clean cans.",
     "question": "What crammed?",
     "reasoning_steps": [
@@ -612,7 +576,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_160",
     "context": "Six sick hicks nick six slick bricks with picks and sticks.",
     "question": "What does six sick hicks do?",
     "reasoning_steps": [
@@ -629,7 +592,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_161",
     "context": "I wish to wish the wish you wish to wish, but if you wish the wish the witch wishes, I won't wish the wish you wish to wish.",
     "question": "What does the second person wish?",
     "reasoning_steps": [
@@ -646,7 +608,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_162",
     "context": "Stupid superstition!",
     "question": "What is a stupid superstition?",
     "reasoning_steps": [
@@ -663,7 +624,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_163",
     "context": "There was a fisherman named Fisher who fished for some fish in a fissure. Till a fish with a grin, pulled the fisherman in. Now they're fishing the fissure for Fisher.",
     "question": "What did the fish do?",
     "reasoning_steps": [
@@ -680,7 +640,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_164",
     "context": "World Wide Web",
     "question": "Is world wide web a tongue twister?",
     "reasoning_steps": [
@@ -697,7 +656,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_165",
     "context": "To sit in solemn silence in a dull dark dock In a pestilential prison with a life long lock Awaiting the sensation of a short sharp shock From a cheap and chippy chopper on a big black block.",
     "question": "What does a sharp shock from a cheap and chippy chopper come from?",
     "reasoning_steps": [
@@ -714,7 +672,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_166",
     "context": "Picky people pick Peter Pan Peanut-Butter, what is the peanut-butter picky people pick.",
     "question": "What is the peanut-butter picky people pick?",
     "reasoning_steps": [
@@ -731,7 +688,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_167",
     "context": "If Stu chews shoes, should Stu choose the shoes he chews?",
     "question": "If Stu chews shoes, should Stu choose the shoes he chews?",
     "reasoning_steps": [
@@ -748,7 +704,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_168",
     "context": "Luke's duck likes lakes. Luke Luck licks lakes. Luke's duck licks lakes. Duck takes licks in lakes Luke Luck likes. Luke Luck takes licks in lakes duck likes.",
     "question": "What does Luke Luck like?",
     "reasoning_steps": [
@@ -765,7 +720,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_169",
     "context": "Seventy seven benevolent elephants",
     "question": "How many non benevolent elephants?",
     "reasoning_steps": [
@@ -782,7 +736,6 @@
     "final_answer_correct": 1
   },
   {
-    "id": "puzzle_170",
     "context": "There those thousand thinkers were thinking how did the other three thieves go through.",
     "question": "How did the other three thieves go?",
     "reasoning_steps": [
