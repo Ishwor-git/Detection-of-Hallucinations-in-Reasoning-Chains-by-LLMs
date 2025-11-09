@@ -757,16 +757,16 @@ class ExternalLibraryJSONProcessor:
 def demonstrate_external_libraries_only():
     """Demonstrate only the external library injection capabilities"""
     
-    print("🚀 EXTERNAL LIBRARY INJECTION SYSTEM")
+    print("EXTERNAL LIBRARY INJECTION SYSTEM")
     print("=" * 70)
-    print(f"📚 NLTK Available: {NLTK_AVAILABLE}")
-    print(f"🤖 Transformers Available: {TRANSFORMERS_AVAILABLE}")
+    print(f"NLTK Available: {NLTK_AVAILABLE}")
+    print(f" Transformers Available: {TRANSFORMERS_AVAILABLE}")
     print("=" * 70)
     
     # Initialize external library system
     rule_manager = ExternalLibraryRuleManager()
     
-    print(f"\n🛠️  Available External Library Rules:")
+    print(f"\nAvailable External Library Rules:")
     for rule_name in rule_manager.get_rule_names():
         print(f"  - {rule_name}")
     
@@ -792,7 +792,7 @@ def demonstrate_external_libraries_only():
     # Show library capabilities
     if NLTK_AVAILABLE:
         print("\n" + "=" * 70)
-        print("📖 NLTK WORDNET CAPABILITIES")
+        print("NLTK WORDNET CAPABILITIES")
         print("=" * 70)
         
         test_words = ["good", "create", "fast", "beautiful", "begin"]
@@ -803,7 +803,7 @@ def demonstrate_external_libraries_only():
     
     # Test with JSON data
     print("\n" + "=" * 70)
-    print("📋 JSON PROCESSING WITH EXTERNAL LIBRARIES")
+    print("JSON PROCESSING WITH EXTERNAL LIBRARIES")
     print("=" * 70)
     
     sample_json = {

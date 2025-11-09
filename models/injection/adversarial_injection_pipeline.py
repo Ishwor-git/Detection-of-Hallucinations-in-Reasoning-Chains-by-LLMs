@@ -4,7 +4,7 @@ import json
 import random
 import logging
 from typing import List, Dict, Any, Optional
-from number_injection_model import NumberRuleManager, InjectionResult
+from modular_injection_model import NumberRuleManager, InjectionResult
 
 # Configure logging
 logging.basicConfig(level=logging.INFO)
