@@ -28,6 +28,21 @@ def check_data_integrity(data):
     print(f"{count_missed_data} faaulty data removed")
     return clean_data
 
+# -----------------------------
+# GloVe loader
+# -----------------------------
+def load_glove_embeddings(glove_path, vocab, embedding_dim=100):
+    embeddings = torch.randn(len(vocab)+2, embedding_dim) * 0.01
+    with open(glove_path, "r", encoding="utf-8") as f:
+        for line in f:
+            parts = line.strip().split()
+            word = parts[0]
+            vector = torch.tensor([float(x) for x in parts[1:]], dtype=torch.float)
+            if word in vocab:
+                embeddings[vocab[word]] = vector
+    return embeddings
+
+
 #-------------------------------------------
 #           MODEL CACHING
 #-------------------------------------------
@@ -71,20 +86,20 @@ def delete_checkpoint(cache_path, log):
     if os.path.exists(cache_path):
         try:
             os.remove(cache_path)
-            log.info(f"Successfully deleted: {cache_path}")
+            log.info(f"Successfully deleted cache file: {cache_path}")
         except OSError as e:
             log.info(f"Error: {cache_path} : {e.strerror}")
     else:
         log.info(f"File does not exist: {cache_path}")
 
-def save_model_outcome(save_path:str, outcome:dict, indent=4):
+def save_model_outcome(save_path:str, outcome:dict, indent=4, log):
     try:
         with open(save_path, 'w', encoding='utf-8') as f:
             json.dump(outcome, f, indent=indent)
     except TypeError as e:
-        print(f"Error: Dictionary contains unsupported data types for JSON serialization. Details: {e}")
+        log.error(f"Error: Dictionary contains unsupported data types for JSON serialization. Details: {e}")
     except Exception as e:
-        print(f"An unexpected error occurred: {e}")
+        log.print(f"An unexpected error occurred: {e}")
 
 
 #-------------------------------------------

@@ -8,13 +8,12 @@ import numpy as np
 import torch.nn as nn
 import torch.optim as optim
 from torch.utils.data import DataLoader
-import numpy as np
 import json
 import random
-from models.detection.lstm_with_embedding.model import LSTM_Based_Detector
-from models.detection.lstm_with_embedding.tokenization import build_vocab, ReasoningDataset, collate_fn, PAD_IDX, UNK_IDX
+from models.detection.lstm.model import LSTM_Based_Detector
+from models.detection.lstm.tokenization import build_vocab, ReasoningDataset, collate_fn, PAD_IDX, UNK_IDX
 
-from models.common import load_data, load_checkpoint, save_checkpoint, delete_checkpoint, setup_logging, save_model_outcome, check_data_integrity
+from models.common.utils import load_data, load_checkpoint, save_checkpoint, delete_checkpoint, setup_logging, save_model_outcome, check_data_integrity, load_glove_embeddings
 from config import VOCAB_PATH, MODEL_SAVE_PATH
 
 random.seed(42)
@@ -165,7 +164,7 @@ def evaluate_model(model, test_loader, device, log):
 #           MAIN FUNCTION
 #-------------------------------------------
 
-def main_training_loop(data,vocab_path, save_path,cache_path,log, embedding_dim = 100, hidden_dim = 64,freeze_emb = False, epoch = 10 ):
+def main_training_loop(data,vocab_path, save_path,cache_path,log, embedding_dim = 100, hidden_dim = 64,embedding_path = None, pre_trained_emb = False,freeze_emb = False, epoch = 10 ):
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
     train_data, test_data = train_test_split(data)
@@ -176,6 +175,14 @@ def main_training_loop(data,vocab_path, save_path,cache_path,log, embedding_dim 
     vocab_cp["<UNK>"] = UNK_IDX
     with open(vocab_path, "w") as f:
         json.dump(vocab_cp, f)
+
+    pre_emb = None
+    if pre_trained_emb:
+        try:
+            pre_emb = load_glove_embeddings(embedding_path, vocab, embedding_dim=embedding_dim)
+            log.info(f"loaded {len(pre_emb)} vectors from {embedding_path}")
+        except Exception as e:
+            log.error(f"Failled to load embeddings. {e}")
 
 
     train_dataset = ReasoningDataset(train_data, vocab)
@@ -188,7 +195,8 @@ def main_training_loop(data,vocab_path, save_path,cache_path,log, embedding_dim 
         embedding_dim=embedding_dim,
         hidden_dim=hidden_dim,
         vocab_size=len(vocab) + 2,
-        freeze_embeddings=freeze_emb  # You can freeze if you want static GloVe,
+        freeze_embeddings=freeze_emb,  # You can freeze if you want static GloVe,
+        pretrained_embeddings=pre_emb
     )
 
 
@@ -224,15 +232,9 @@ def main_training_loop(data,vocab_path, save_path,cache_path,log, embedding_dim 
     }
 
     torch.save(model.state_dict(), save_path)
-    save_model_outcome(cache_path.parent/"outcome.json",outcome)
+    save_model_outcome(cache_path.parent/"outcome.json",outcome, log)
     log.info(f"Training complete. Model saved to {save_path}")
     delete_checkpoint(cache_path, log)
-
-
-
-
-
-
 
 
 
@@ -257,4 +259,4 @@ if __name__ == "__main__":
     data = load_data(data_path)
     data = check_data_integrity(data)
 
-    main_training_loop(data,vocab_path,model_save_path,cache_path, LOG)
+    main_training_loop(data,vocab_path,model_save_path,cache_path, LOG, embedding_dim=100, hidden_dim=128)
