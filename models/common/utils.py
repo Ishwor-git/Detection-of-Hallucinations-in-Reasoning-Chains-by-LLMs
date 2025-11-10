@@ -78,7 +78,7 @@ def load_checkpoint(model, optimizer, filename, device, log):
     loss = checkpoint['loss']
 
     log.info(f"Checkpoint loaded successfully from {filename}")
-    log.info(f"Resuming training from epoch {start_epoch} with previous loss {loss}")
+    log.info(f"Resuming training from epoch {start_epoch} with previous loss {loss[-1]}")
 
     return start_epoch, loss
 

@@ -13,7 +13,7 @@ import random
 from models.detection.lstm.model import LSTM_Based_Detector
 from models.detection.lstm.tokenization import build_vocab, ReasoningDataset, collate_fn, PAD_IDX, UNK_IDX
 
-from models.common.utils import load_data, load_checkpoint, save_checkpoint, delete_checkpoint, setup_logging, save_model_outcome, check_data_integrity, load_glove_embeddings
+from models.common.utils import load_data, load_checkpoint, save_checkpoint, delete_checkpoint,train_test_split, setup_logging, save_model_outcome, check_data_integrity, load_glove_embeddings
 from config import VOCAB_PATH, MODEL_SAVE_PATH
 
 random.seed(42)
@@ -44,11 +44,6 @@ def train_model(model, train_loader, criterion_step, optimizer, device,log, cach
         save_checkpoint(model,optimizer,epoch,total_loss, cache_path)
         log.info(f"Epoch [{epoch+1}/{epochs}] | Loss: {loss:.4f}")
     return total_loss
-
-def train_test_split(array, test_size=0.2):
-    random.shuffle(array)
-    split_index = int(len(array) * (1 - test_size))
-    return array[:split_index], array[split_index:]
 
 def evaluate_model(model, test_loader, device, log):
     model.eval()
@@ -246,7 +241,8 @@ if __name__ == "__main__":
 
     # injection_save_path = MODEL_SAVE_PATH / "injected_data/heuristics.json"
     # data_path = "data/injected_data/output/merge_output.json"
-    data_path = "data/test_data/test_data.json"
+    # data_path = "data/test_data/test_data.json"
+    data_path = "data/injected_data/output/filtered.json"
 
 
     model_save_path = MODEL_SAVE_PATH / "lstm/model.pt"
@@ -259,4 +255,4 @@ if __name__ == "__main__":
     data = load_data(data_path)
     data = check_data_integrity(data)
 
-    main_training_loop(data,vocab_path,model_save_path,cache_path, LOG, embedding_dim=100, hidden_dim=128)
+    main_training_loop(data,vocab_path,model_save_path,cache_path, LOG, embedding_dim=100, hidden_dim=128, epoch=40)
