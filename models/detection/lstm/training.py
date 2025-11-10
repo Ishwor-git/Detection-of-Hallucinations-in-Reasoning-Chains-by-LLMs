@@ -14,36 +14,11 @@ import random
 from models.detection.lstm_with_embedding.model import LSTM_Based_Detector
 from models.detection.lstm_with_embedding.tokenization import build_vocab, ReasoningDataset, collate_fn, PAD_IDX, UNK_IDX
 
-from models.common import load_data, load_checkpoint, save_checkpoint, delete_checkpoint, setup_logging, save_model_outcome
+from models.common import load_data, load_checkpoint, save_checkpoint, delete_checkpoint, setup_logging, save_model_outcome, check_data_integrity
 from config import VOCAB_PATH, MODEL_SAVE_PATH
 
 random.seed(42)
 
-
-# GloVe Loading Function
-
-def load_glove_embeddings(glove_path, vocab,log, embedding_dim=100):
-    log.info(f"Loading GloVe embeddings from {glove_path}...")
-    embeddings_index = {}
-    with open(glove_path, "r", encoding="utf8") as f:
-        for line in f:
-            values = line.split()
-            word = values[0]
-            vector = np.asarray(values[1:], dtype="float32")
-            embeddings_index[word] = vector
-
-    embedding_matrix = np.zeros((len(vocab) + 2, embedding_dim))
-    oov_count = 0
-
-    for word, idx in vocab.items():
-        if word in embeddings_index:
-            embedding_matrix[idx] = embeddings_index[word]
-        else:
-            embedding_matrix[idx] = np.random.normal(scale=0.6, size=(embedding_dim,))
-            oov_count += 1
-
-    log.info(f"Loaded embeddings for {len(vocab) - oov_count} words, {oov_count} OOV.")
-    return torch.tensor(embedding_matrix, dtype=torch.float32)
 
 # Training Helpers
 
@@ -92,13 +67,17 @@ def evaluate_model(model, test_loader, device, log):
             cq, steps, step_labels = batch
             cq, steps, step_labels = cq.to(device), steps.to(device), step_labels.to(device)
 
+            threshold = 0.4  # try values < 0.5
+
+
             step_logits = model(cq, steps)              # [B, N, C] where C is number of classes (e.g., 2 for binary)
             step_probs = F.softmax(step_logits, dim=-1) # [B, N, C]
-            step_preds = step_logits.argmax(dim=-1)      # [B, N]
+            positive_probs = step_probs[..., 1]
+            step_preds = (positive_probs > threshold).long()
 
             # Assuming 0 is padding and class 1 is 'Not Hallucinated', Class 2 is 'Hallucinated'
             # Adjust the masking based on your actual padding value (often 0 or -100)
-            padding_value = 0
+            padding_value = -1
             mask = step_labels != padding_value
 
             # --- Flatten and Filter by Mask ---
@@ -212,7 +191,20 @@ def main_training_loop(data,vocab_path, save_path,cache_path,log, embedding_dim 
         freeze_embeddings=freeze_emb  # You can freeze if you want static GloVe,
     )
 
-    criterion_step = nn.CrossEntropyLoss()
+
+# Calculate class weights from the training dataset labels
+    # Flatten all step_labels into a 1D list to count occurrences
+    all_train_labels = []
+    for _, _, step_labels in train_dataset:
+        all_train_labels.extend(step_labels)
+    all_train_labels = np.array(all_train_labels)
+
+    class_counts = np.bincount(all_train_labels)
+    class_weights = 1.0 / class_counts
+    class_weights = class_weights / class_weights.sum() * len(class_counts)  # normalize (optional)
+    weights_tensor = torch.tensor(class_weights, dtype=torch.float).to(device)
+
+    criterion_step = nn.CrossEntropyLoss(weights_tensor)
     optimizer = optim.Adam(model.parameters(), lr=0.001)
 
     start_epoch, _total_loss = load_checkpoint(model,optimizer,cache_path, device, log)
@@ -251,7 +243,7 @@ if __name__ == "__main__":
     LOG.info("Initiating training ... ")
 
     # injection_save_path = MODEL_SAVE_PATH / "injected_data/heuristics.json"
-    # injection_save_path = "data/injected_data/output/merge_output.json"
+    # data_path = "data/injected_data/output/merge_output.json"
     data_path = "data/test_data/test_data.json"
 
 
@@ -263,5 +255,6 @@ if __name__ == "__main__":
 
     vocab_path = VOCAB_PATH / "lstm.json"
     data = load_data(data_path)
+    data = check_data_integrity(data)
 
     main_training_loop(data,vocab_path,model_save_path,cache_path, LOG)
