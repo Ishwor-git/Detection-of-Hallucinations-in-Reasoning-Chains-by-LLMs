@@ -5,7 +5,7 @@ from pydantic import BaseModel
 import torch
 import torch.nn.functional as F
 
-from models.detection.lstm_attention.model import LSTM_Attention_HallucinationDetector
+from models.detection.lstm_att.model import LSTM_Attention_HallucinationDetector
 from config import VOCAB_PATH, MODEL_SAVE_PATH
 
 lstm_att_router = APIRouter(prefix="/lstm_att", tags=["lstm_att"])
@@ -18,7 +18,7 @@ class InferenceInput(BaseModel):
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
-with open(VOCAB_PATH / "lstm_attention.json") as f:
+with open(VOCAB_PATH / "lstm_att.json") as f:
     vocab = json.load(f)
 word2idx = {w: i for i, w in enumerate(vocab)}
 
@@ -32,7 +32,7 @@ embedding_dim, hidden_dim = 100, 128
 vocab_size = len(vocab)
 
 model = LSTM_Attention_HallucinationDetector(embedding_dim, hidden_dim, vocab_size)
-model.load_state_dict(torch.load(MODEL_SAVE_PATH / "lstm_attention/model.pt", map_location=device))
+model.load_state_dict(torch.load(MODEL_SAVE_PATH / "lstm_att/model.pt", map_location=device))
 model.to(device)
 model.eval()
 

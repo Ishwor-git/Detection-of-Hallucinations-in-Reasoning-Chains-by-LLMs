@@ -5,7 +5,7 @@ from pydantic import BaseModel
 import torch
 import torch.nn.functional as F
 
-from models.detection.lstm_with_embedding.model import LSTM_Based_Detector
+from models.detection.lstm.model import LSTM_Based_Detector
 from config import VOCAB_PATH, MODEL_SAVE_PATH
 
 lstm_emb_router = APIRouter(prefix="/lstm_emb", tags=["lstm_emb"])
