@@ -2,7 +2,7 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-class LSTM_Attention_HallucinationDetector(nn.Module):
+class LSTM_biAttention_HallucinationDetector(nn.Module):
     def __init__(self, embedding_dim, hidden_dim, vocab_size, pretrained_embeddings=None, freeze_embeddings=False):
         super().__init__()
 
@@ -22,7 +22,7 @@ class LSTM_Attention_HallucinationDetector(nn.Module):
         self.attn_proj_steps = nn.Linear(hidden_dim*2, hidden_dim*2)
 
         # Step classifier
-        self.step_classifier = nn.Linear(hidden_dim*4, 2)  # 4 --> step_repr + attended_context | 2 --> 2 predictions valid or invalid
+        self.step_classifier = nn.Linear(hidden_dim*6, 2)  # 4 --> step_repr + attended_context | 2 --> 2 predictions valid or invalid
 
     def encode(self, x, type):     #type = 0 --> cq  type = 1 --> steps
         emb = self.embedding(x)
@@ -64,7 +64,7 @@ class LSTM_Attention_HallucinationDetector(nn.Module):
             # attention between steps
             if i > 0:
                 s_prev = step_repr[:, i -1 ]
-                step_att = self.attention(self.W_step(s_i), self.W_step(s_prev))
+                step_att = self.attention(self.attn_proj_steps(s_i), self.attn_proj_steps(s_prev))
             else:
                 step_att = torch.zeros_like(s_i)
 
@@ -73,5 +73,5 @@ class LSTM_Attention_HallucinationDetector(nn.Module):
             outputs.append(combined)
 
         outputs = torch.stack(outputs, dim=1)       # [B, N, hidden*6]
-        logits = self.classifier(outputs)           # [B, N, 2]
+        logits = self.step_classifier(outputs)           # [B, N, 2]
         return logits
