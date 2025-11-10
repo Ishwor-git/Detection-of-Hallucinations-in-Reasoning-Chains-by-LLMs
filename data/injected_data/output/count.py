@@ -15,5 +15,5 @@ def count_json_array(file_path: str):
 
 
 if __name__ == "__main__":
-    file = "filtered.json"  # change to your JSON file name
+    file = "merged_data.json"  # change to your JSON file name
     count_json_array(file)
