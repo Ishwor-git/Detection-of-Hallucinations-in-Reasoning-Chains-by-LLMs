@@ -2,7 +2,7 @@
 #custom model functions import
 from models.common import load_data, check_data_integrity
 # from models.injection.heuristics import generate_pure_dataset
-from models.detection.lstm.train import main_training_loop
+from models.detection.lstm.training import main_training_loop
 #universl librries import
 import json
 import os
@@ -15,6 +15,7 @@ from config import DATA_PAATH, MODEL_SAVE_PATH, VOCAB_PATH
 
 if __name__ == "__main__":
     injection_save_path = MODEL_SAVE_PATH / "injected_data/heuristics.json"
+    os.makedirs(injection_save_path)
     detection_save_path = MODEL_SAVE_PATH / "lstm/model.pt"
     vocab_path = VOCAB_PATH / "lstm.json"
 

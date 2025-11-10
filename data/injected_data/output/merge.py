@@ -16,14 +16,14 @@ def merge_json_lists(input_files, output_file):
                 raise ValueError(f"File '{file_path}' does not contain a JSON list.")
 
             merged_data.extend(data)
-            print(f"✅ Loaded {len(data)} items from {os.path.basename(file_path)}")
+            print(f"Loaded {len(data)} items from {os.path.basename(file_path)}")
 
     print(f"\n🔹 Total items after merging: {len(merged_data)}")
 
     with open(output_file, "w", encoding="utf-8") as f:
         json.dump(merged_data, f, indent=4, ensure_ascii=False)
 
-    print(f"💾 Merged list saved to {output_file}")
+    print(f"Merged list saved to {output_file}")
 
 
 if __name__ == "__main__":

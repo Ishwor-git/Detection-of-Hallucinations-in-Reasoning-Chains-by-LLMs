@@ -4,7 +4,7 @@ from torch.utils.data import Dataset
 import torch
 from torch.nn.utils.rnn import pad_sequence
 
-from models.common import load_data
+from models.common.utils import load_data
 from config import DATA_PAATH, VOCAB_PATH
 import json
 

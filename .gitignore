@@ -10,3 +10,4 @@ detectionModel/models/lstm-with-embedding/GloVe/
 .ipynb_checkpoints/
 */.pytest_cache/
 */GloVe/
+*.log
