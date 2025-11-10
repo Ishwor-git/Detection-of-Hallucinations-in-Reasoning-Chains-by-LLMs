@@ -1,7 +1,7 @@
 import json
 import logging
 import os
-from typing import Dict, Any, List
+from typing import Dict, Any
 from adversarial_advanced import NumberRuleManager, InjectionResult
 
 # Configure logging
@@ -19,10 +19,7 @@ class NumberInjectionPipeline:
         logger.info("NumberInjectionPipeline initialized successfully")
 
     def process_reasoning_step(self, step_text: str) -> Dict[str, Any]:
-        """
-        Apply random number injection rule on a reasoning step.
-        Returns a dictionary with modified text and hallucination label.
-        """
+        """Apply random number injection rule on a reasoning step."""
         result: InjectionResult = self.rule_manager.apply_random_rule(step_text)
         hallucinated = 1 if result.success and result.modified_text != step_text else 0
 
@@ -35,10 +32,7 @@ class NumberInjectionPipeline:
         }
 
     def process_json_entry(self, data: Dict[str, Any]) -> Dict[str, Any]:
-        """
-        Process a single JSON entry — maintains structure and only modifies step_labels.
-        Expected keys: context, question, reasoning_steps (list), answer
-        """
+        """Process a single JSON entry safely."""
         if "reasoning_steps" not in data or not isinstance(data["reasoning_steps"], list):
             logger.warning("Invalid input format: missing 'reasoning_steps'")
             return data
@@ -51,21 +45,20 @@ class NumberInjectionPipeline:
             modified_steps.append(result["modified"])
             step_labels.append(result["hallucinated"])
 
-        # Keep structure same
-        updated_data = {
-            "context": data.get("context", ""),
-            "question": data.get("question", ""),
-            "reasoning_steps": modified_steps,
-            "step_labels": step_labels,
-            "answer": data.get("answer", "")
-        }
+        updated_data = data.copy()
+        updated_data["reasoning_steps"] = modified_steps
+        updated_data["step_labels"] = step_labels
+
+        # Optional fields: keep them if present
+        if "final_answer" in data:
+            updated_data["final_answer"] = data["final_answer"]
+        if "final_answer_correct" in data:
+            updated_data["final_answer_correct"] = data["final_answer_correct"]
 
         return updated_data
 
     def run_pipeline(self, input_path: str, output_path: str):
-        """
-        Run the full number injection pipeline on a JSON file.
-        """
+        """Run the full number injection pipeline on a JSON file."""
         if not os.path.exists(input_path):
             raise FileNotFoundError(f"Input file not found: {input_path}")
 
@@ -73,7 +66,7 @@ class NumberInjectionPipeline:
         with open(input_path, "r", encoding="utf-8") as infile:
             data = json.load(infile)
 
-        # Support both single and list-based JSON
+        # Handle single dict or list
         if isinstance(data, dict):
             output_data = self.process_json_entry(data)
         elif isinstance(data, list):
@@ -89,8 +82,8 @@ class NumberInjectionPipeline:
 
 
 if __name__ == "__main__":
-    input_file = "D:\\Useless_rough\\fusemachines\\Detection-and-Benchmarking-Reasoning-Hallucinations-in-LLMs\\data\\merged_data.json"     # your input file
-    output_file = "D:\\Useless_rough\\fusemachines\\Detection-and-Benchmarking-Reasoning-Hallucinations-in-LLMs\\output\\number_injected_output.json"  # output file
+    input_file = "merged_data.json"
+    output_file = "number_injected_output.json"
 
     pipeline = NumberInjectionPipeline()
     pipeline.run_pipeline(input_file, output_file)
