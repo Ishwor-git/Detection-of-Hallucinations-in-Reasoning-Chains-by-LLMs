@@ -92,7 +92,7 @@ def delete_checkpoint(cache_path, log):
     else:
         log.info(f"File does not exist: {cache_path}")
 
-def save_model_outcome(save_path:str, outcome:dict, indent=4, log):
+def save_model_outcome(save_path:str, outcome:dict, log, indent=4):
     try:
         with open(save_path, 'w', encoding='utf-8') as f:
             json.dump(outcome, f, indent=indent)
