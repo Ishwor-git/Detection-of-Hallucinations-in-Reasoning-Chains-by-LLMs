@@ -32,7 +32,7 @@ class NLIStepDataset(Dataset):
                 premise = steps[i]
                 hypothesis = steps[i + 1]
                 label = labels[i + 1]
-                self.samples.append((premise, hypothesis, label, item["final_answer_correct"]))
+                self.samples.append((premise, hypothesis, label))
         self.vocab = vocab
 
     def text_to_ids(self, text):
@@ -42,13 +42,13 @@ class NLIStepDataset(Dataset):
         return len(self.samples)
 
     def __getitem__(self, idx):
-        premise, hypothesis, step_label, global_label = self.samples[idx]
+        premise, hypothesis, step_label = self.samples[idx]
         premise_ids = self.text_to_ids(premise)
         hypothesis_ids = self.text_to_ids(hypothesis)
-        return torch.tensor(premise_ids), torch.tensor(hypothesis_ids), torch.tensor(step_label), torch.tensor(global_label)
+        return torch.tensor(premise_ids), torch.tensor(hypothesis_ids), torch.tensor(step_label)
 
 def collate_fn(batch):
-    premises, hypotheses, step_labels, global_labels = zip(*batch)
+    premises, hypotheses, step_labels = zip(*batch)
     prem_lens = [len(x) for x in premises]
     hyp_lens = [len(x) for x in hypotheses]
 
@@ -62,4 +62,4 @@ def collate_fn(batch):
         prem_padded[i, :len(p)] = p
         hyp_padded[i, :len(h)] = h
 
-    return prem_padded, hyp_padded, torch.tensor(step_labels), torch.tensor(global_labels)
+    return prem_padded, hyp_padded, torch.tensor(step_labels)

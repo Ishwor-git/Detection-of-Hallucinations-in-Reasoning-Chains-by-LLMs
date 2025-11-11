@@ -5,7 +5,7 @@ from pydantic import BaseModel
 import torch
 import torch.nn.functional as F
 
-from models.detection.NLI_aggrigate.model import NLIModel
+from models.detection.nli.model import NLIModel
 from config import VOCAB_PATH, MODEL_SAVE_PATH
 
 nli_router = APIRouter(prefix="/nli", tags=["nli"])
