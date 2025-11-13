@@ -10,7 +10,6 @@ from models.detection.nli.tokenization import NLIStepDataset, collate_fn, build_
 from models.detection.nli.model import NLIModel
 from models.common.utils import load_data,check_data_integrity,save_model_outcome, load_checkpoint, save_checkpoint, delete_checkpoint, setup_logging, train_test_split
 from config import MODEL_SAVE_PATH, VOCAB_PATH
-from sklearn.metrics import accuracy_score, precision_recall_fscore_support, classification_report
 def train_epoch_step(model, dataloader, criterion, optimizer, device):
     model.train()
     total_loss = 0
