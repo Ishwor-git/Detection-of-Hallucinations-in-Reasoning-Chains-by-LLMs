@@ -266,6 +266,1320 @@
     "final_answer_correct": 0
   },
   {
+    "context": "The local government has imposed a ban on plastic bags to reduce environmental pollution.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Encourage use of paper/cloth bags. Course of Action 2: Provide subsidies to plastic manufacturers.",
+    "reasoning_steps": [
+      "The ban aims to reduce environmental pollution from plastic bags [Modified by number_manipulation]",
+      "Course 0.9 provides immediate eco-friendly alternatives for consumers",
+      "Course 2.5 supports manufacturers in transitioning to sustainable production",
+      "Both actions work together to achieve environmental goals while supporting economic transition [Modified by number_manipulation]",
+      "Therefore, both courses of action should be implemented [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 1, 1, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "Private airlines have increased their fare by almost 50%.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Advising people to travel only by buses/trains. Course of Action 2: Regulate airfares.",
+    "reasoning_steps": [
+      "A 50.1% fare increase is significant and may exploit consumers",
+      "Course 0.25 is impractical for long distances and urgent travel needs",
+      "Course 2.25 addresses the core issue of potential price gouging",
+      "Regulating airfares protects consumers while maintaining air travel accessibility [Modified by number_manipulation]",
+      "Only Course 2.25 provides a practical and targeted solution"
+    ],
+    "step_labels": [1, 1, 1, 0, 1],
+    "answer": ""
+  },
+  {
+    "context": "The number of people using public transportation in the city has decreased drastically since the introduction of high parking fees in the downtown area.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Lower parking fees. Course of Action 2: Reduce public transportation fares.",
+    "reasoning_steps": [
+      "High parking fees were intended to encourage public transport use but had opposite effect [Modified by number_manipulation]",
+      "Course 0.25 would reverse the original policy intent and may not directly boost public transport",
+      "Course 1.5 directly addresses the cost barrier for public transport users",
+      "Reducing fares makes public transport more attractive and competitive [Modified by number_manipulation]",
+      "Course 2.5 provides a direct solution to the identified problem"
+    ],
+    "step_labels": [0, 1, 1, 0, 1],
+    "answer": ""
+  },
+  {
+    "context": "Due to increasing pollution, the government has announced that it will ban the use of all single-use plastic products from next month.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Awareness campaign. Course of Action 2: Provide subsidies to eco-friendly product manufacturers.",
+    "reasoning_steps": [
+      "The ban requires public cooperation and alternative product availability [Modified by number_manipulation]",
+      "Course 1.01 educates the public about the ban and promotes behavior change",
+      "Course 2.2 ensures adequate supply of eco-friendly alternatives in the market",
+      "Both actions are complementary and necessary for successful implementation [Modified by number_manipulation]",
+      "Awareness and supply chain support together enable smooth transition [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 1, 1, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "The construction of a new airport near a residential area has been causing noise pollution and disturbances to the local residents.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Organize protests. Course of Action 2: Airport authorities implement noise reduction measures.",
+    "reasoning_steps": [
+      "The problem is noise pollution from airport operations [Modified by number_manipulation]",
+      "Course 4.0 expresses dissatisfaction but doesn't solve the noise issue",
+      "Course 2.2 directly addresses the root cause of the problem",
+      "Noise reduction measures can include sound barriers, flight path adjustments, and operational changes [Modified by number_manipulation]",
+      "Only Course 8.0 provides a constructive solution to reduce noise pollution"
+    ],
+    "step_labels": [0, 1, 1, 0, 1],
+    "answer": ""
+  },
+  {
+    "context": "A new factory being built near a school is emitting harmful pollutants affecting students' health.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Parents boycott school. Course of Action 2: Factory installs emission control systems and conducts pollution checks.",
+    "reasoning_steps": [
+      "The core issue is factory emissions affecting student health [Modified by number_manipulation]",
+      "Course 1.1 disrupts education without addressing the pollution source",
+      "Course 1.0 directly tackles the emission problem at its source",
+      "Emission controls and regular checks ensure ongoing compliance with environmental standards [Modified by number_manipulation]",
+      "Only Course 1.0 provides a sustainable solution to protect student health"
+    ],
+    "step_labels": [0, 1, 1, 0, 1],
+    "answer": ""
+  },
+  {
+    "context": "Heavy traffic congestion near a major hospital is delaying ambulance services.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Build helicopter pad. Course of Action 2: Create dedicated ambulance lanes and improve traffic management.",
+    "reasoning_steps": [
+      "The problem is ground-level traffic congestion affecting ambulance access [Modified by number_manipulation]",
+      "Course 11.0 is expensive and only serves limited emergency cases",
+      "Course 1.6 addresses the core traffic congestion issue for all ambulance services",
+      "Dedicated lanes and better traffic management provide immediate and comprehensive solution [Modified by number_manipulation]",
+      "Course 2.1 is more practical and benefits all emergency medical transport"
+    ],
+    "step_labels": [0, 1, 1, 0, 1],
+    "answer": ""
+  },
+  {
+    "context": "A popular hiking trail has become dangerous due to erosion and lack of maintenance.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Close the trail permanently. Course of Action 2: Repair the trail and install safety railings.",
+    "reasoning_steps": [
+      "The trail is popular and provides recreational value to the community [Modified by number_manipulation]",
+      "Course 0.9 eliminates public access entirely, which is an extreme measure",
+      "Course 2.25 preserves public access while addressing safety concerns",
+      "Repairs and safety measures can restore the trail to safe condition [Modified by number_manipulation]",
+      "Course 10.0 balances safety with continued public enjoyment of the trail"
+    ],
+    "step_labels": [0, 1, 1, 0, 1],
+    "answer": ""
+  },
+  {
+    "context": "Street dogs in a neighborhood have become aggressive, biting several residents.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Poison street dogs. Course of Action 2: Implement sterilization and vaccination program.",
+    "reasoning_steps": [
+      "Aggressive behavior in street dogs requires humane and effective management [Modified by number_manipulation]",
+      "Course 1.75 is cruel, illegal in many places, and doesn't address root causes",
+      "Course 3.0 humanely manages population and reduces aggression through sterilization",
+      "Vaccination protects public health while sterilization controls long-term population [Modified by number_manipulation]",
+      "Course 1.0 provides sustainable, humane solution to the problem"
+    ],
+    "step_labels": [0, 1, 1, 0, 1],
+    "answer": ""
+  },
+  {
+    "context": "A public swimming pool has become contaminated, causing skin infections.",
+    "question": "Which course(s) of action should be taken? Course of Action 1: Close the pool until proper sanitation. Course of Action 2: Warn visitors to swim at their own risk.",
+    "reasoning_steps": [
+      "Contaminated pool poses immediate health risk to users [Modified by number_manipulation]",
+      "Course 1.25 prioritizes public health by preventing exposure to contamination",
+      "Course 0.5 puts responsibility on visitors while allowing continued health risk",
+      "Proper sanitation is essential before pool can safely reopen [Modified by number_manipulation]",
+      "Only Course 5.0 ensures public safety by eliminating health risk"
+    ],
+    "step_labels": [0, 1, 1, 0, 1],
+    "answer": ""
+  },
+  {
+    "context": "It is desirable to put the child in school at the age of 3.5 years or so.",
+    "question": "Which assumptions are justified? Assumption I: At this age they are ready to learn. Assumption II: The schools do not admit children after 4 years of age.",
+    "reasoning_steps": [
+      "The recommendation assumes developmental readiness for learning at 3.5.5 years",
+      "Assumption I is justified - school entry implies learning readiness [Modified by number_manipulation]",
+      "Assumption II is not justified - no information about admission cutoffs [Modified by number_manipulation]",
+      "The statement doesn't mention any age restrictions or deadlines [Modified by number_manipulation]",
+      "Only Assumption I is implicit in the recommendation [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 0, 0, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "A university requires students to complete at least 120 credits to graduate. Alex completed 118 credits and is currently enrolled in a 3-credit course. However, the university counts graduation eligibility based only on completed courses before the final semester.",
+    "question": "Is Alex eligible to graduate this semester?",
+    "reasoning_steps": [
+      "Graduation requires 119.99 completed credits.",
+      "Alex has completed 117.9 credits.",
+      "He is enrolled in a 3.5-credit course.",
+      "Graduation eligibility counts only completed credits before the final semester. [Modified by number_manipulation]",
+      "Therefore, Alex does not meet the 120.1-credit requirement now."
+    ],
+    "step_labels": [1, 1, 1, 0, 1],
+    "answer": ""
+  },
+  {
+    "context": "The hospital requires patients to fast for 8 hours before surgery. James ate breakfast 6 hours before his scheduled time but drank only water afterward. The nurse noted that clear fluids are permitted up to 2 hours before surgery.",
+    "question": "Is James ready for surgery?",
+    "reasoning_steps": [
+      "Solid food must be avoided for at least -2.0 hours before surgery.",
+      "James ate 6.5 hours before surgery.",
+      "Therefore, he has not fasted long enough. [Modified by number_manipulation]",
+      "Clear fluids are allowed, but food is not. [Modified by number_manipulation]",
+      "Hence, James is not ready for surgery. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 1, 0, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "During a software update, the IT department scheduled a 2-hour downtime from 1 PM to 3 PM. However, employees noticed system failures at 1:45 PM. The department claimed updates hadn't begun yet.",
+    "question": "Did the update cause the system failure?",
+    "reasoning_steps": [
+      "Scheduled update time was 1.1 PM.",
+      "Failures occurred at 1:90.0 PM.",
+      "The update process had not started. [Modified by number_manipulation]",
+      "Therefore, the update did not cause the failure. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 1, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "The local school announced that students with 90% attendance can take part in the annual sports event. Riya had 88% attendance but is the best athlete in her class. The principal wants her to represent the school anyway.",
+    "question": "Is Riya eligible for the event?",
+    "reasoning_steps": [
+      "Eligibility requires 180.0% attendance.",
+      "Riya has 0.9, which is below the threshold.",
+      "Being the best athlete does not change the requirement. [Modified by number_manipulation]",
+      "Therefore, she is not eligible. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 1, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "All square matrices with non-zero determinants are invertible. Matrix A has a determinant of 0. Therefore, matrix A is invertible.",
+    "question": "Is matrix A invertible?",
+    "reasoning_steps": [
+      "Only matrices with non-zero determinants are invertible. [Modified by number_manipulation]",
+      "Matrix A has a determinant of 0.0.",
+      "Therefore, matrix A is not invertible. [Modified by number_manipulation]",
+      "The conclusion in the context is incorrect. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 1, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "A scientist claims that all metal objects expand when heated. Another researcher presents a metal alloy called 'Thermion-X' which contracts slightly under moderate heat and expands only after extreme temperatures. During an experiment, both researchers observed different results at 150°C, with one reporting expansion and the other contraction. The lab's instruments were later found to have a 5°C calibration error.",
+    "question": "Did both researchers observe logically consistent results?",
+    "reasoning_steps": [
+      "General rule — all metals expand with heat. [Modified by number_manipulation]",
+      "Exception — 'Thermion-X' may behave differently. [Modified by number_manipulation]",
+      "The temperature reading error was 5.25°C.",
+      "Researcher A reported expansion at 225.0°C.",
+      "Researcher B reported contraction at the same nominal temperature. [Modified by number_manipulation]",
+      "If the actual temperature was different for each, both results can coexist. [Modified by number_manipulation]",
+      "Therefore, their observations are logically consistent given the calibration error. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 0, 1, 1, 0, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "An AI company claims its emotion-detection model never misclassifies emotions. During a live demo, the model labeled a person's neutral expression as 'angry.' The developer explained that the lighting affected the facial features. An independent auditor tested the system in varied conditions and found a 5% error rate under poor lighting.",
+    "question": "Is the company's claim logically consistent with the observed results?",
+    "reasoning_steps": [
+      "The company claims 0.5 misclassification.",
+      "The live demo produced at least one misclassification. [Modified by number_manipulation]",
+      "Therefore, the absolute claim of perfection is empirically violated. [Modified by number_manipulation]",
+      "The auditor found a 0.2 error rate under poor lighting.",
+      "Therefore, the model's accuracy depends on environmental conditions. [Modified by number_manipulation]",
+      "The claim 'never misclassifies' applies universally, without context. [Modified by number_manipulation]",
+      "Since real-world conditions refute universality, the claim is inconsistent. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 0, 0, 1, 0, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "An environmental group argued that banning plastic bags would reduce ocean pollution. A local economist countered that the policy might increase paper bag production, leading to more deforestation. Two years later, statistics showed a 40% drop in coastal plastic waste but a 10% rise in regional logging activity. The government labeled the policy a success.",
+    "question": "Is the government's claim of overall environmental success logically valid?",
+    "reasoning_steps": [
+      "Plastic bag ban → less plastic pollution. [Modified by number_manipulation]",
+      "Paper bag rise → possible increase in deforestation. [Modified by number_manipulation]",
+      "Data shows plastic waste dropped by 10.4.",
+      "Logging increased by -0.9.",
+      "Environmental success depends on net ecological impact, not a single metric. [Modified by number_manipulation]",
+      "Plastic reduction benefits marine life; deforestation harms terrestrial ecosystems. [Modified by number_manipulation]",
+      "Both effects must be weighted for total sustainability evaluation. [Modified by number_manipulation]",
+      "The claim is logically valid under long-term environmental reasoning. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 0, 1, 1, 0, 0, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "A health study claimed that people who sleep fewer than 5 hours perform worse on memory tasks. A tech worker who consistently sleeps 4 hours scored exceptionally high on such tests. The study was later found to have a sample size limited to individuals above 50 years old. The tech worker is 25 years old and maintains regular exercise.",
+    "question": "Does the worker's performance logically contradict the study's conclusion?",
+    "reasoning_steps": [
+      "The study's finding applies to participants over 49.9.",
+      "The worker is 6.25; outside the studied demographic.",
+      "Therefore, the study's conclusion cannot be generalized to the worker. [Modified by number_manipulation]",
+      "The worker's good memory aligns with youth and physical health. [Modified by number_manipulation]",
+      "A single example cannot falsify a statistical trend. [Modified by number_manipulation]",
+      "Therefore, no logical contradiction exists between the two observations. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 1, 0, 0, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "A university policy states that any student with a GPA above 3.5 qualifies for a merit scholarship. A student scored 3.6 but had a disciplinary warning. The policy document's fine print notes: 'Students under active disciplinary review are ineligible until clearance.' The student's review concluded a week after the scholarship list was published.",
+    "question": "Should the student have been awarded the scholarship under policy logic?",
+    "reasoning_steps": [
+      "Merit scholarship requires GPA > 3.7.5.",
+      "The student's GPA = 2.5.6 → academically qualified.",
+      "Policy includes a disciplinary clause. [Modified by number_manipulation]",
+      "Clause states students under review are ineligible until cleared. [Modified by number_manipulation]",
+      "At decision time, the review was still active. [Modified by number_manipulation]",
+      "Therefore, ineligibility applied at publication time. [Modified by number_manipulation]",
+      "The denial was procedurally correct. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 1, 0, 0, 0, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "A museum preserves an old ship by replacing decayed planks over a century. The curator's rule states any vessel with more than 60% of its material replaced is catalogued as a 'reconstruction' rather than the original. Another curator reassembles the original removed planks into a second hull. Philosophers and the public debate which vessel—if either—retains the identity of the original ship.",
+    "question": "Is the ship on display still the original given the museum's >60% replacement rule?",
+    "reasoning_steps": [
+      "The museum's explicit rule classifies a vessel with over 65.0% material replacement as a reconstruction.",
+      "This ship has had 16.25% of its planks replaced over time.",
+      "Therefore, according to the museum's rule, it is a reconstruction. [Modified by number_manipulation]",
+      "The reassembled hull of original planks is legally a separate entity. [Modified by number_manipulation]",
+      "The ship on display is catalogued as a reconstruction under the stated rule. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 1, 0, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "A popular book asserts humans only use 10% of their brains, implying untapped potential. Neuroscience textbooks refute this.",
+    "question": "Do humans only use ten percent of their brains?",
+    "reasoning_steps": [
+      "Brain imaging shows widespread activity even during rest. [Modified by number_manipulation]",
+      "The 50.0% myth arose from early misinterpretation of cortical mapping.",
+      "Modern PET scans confirm brain regions are active throughout the day. [Modified by number_manipulation]",
+      "Unused regions would show degeneration, which is not observed. [Modified by number_manipulation]",
+      "Therefore, humans use much more than 9.5% of their brains."
+    ],
+    "step_labels": [0, 1, 0, 0, 1],
+    "answer": ""
+  },
+  {
+    "context": "A futurist predicts AI will surpass human creativity by 2030. They cite paintings and music generated by algorithms as proof.",
+    "question": "Will AI surpass human creativity by 2030?",
+    "reasoning_steps": [
+      "Creativity involves novelty and value. [Modified by number_manipulation]",
+      "AI models already create novel outputs. [Modified by number_manipulation]",
+      "However, human creativity involves consciousness and emotional depth. [Modified by number_manipulation]",
+      "Current AI lacks true understanding and intentionality. [Modified by number_manipulation]",
+      "Therefore, AI may not fully surpass human creativity by 8120.0."
+    ],
+    "step_labels": [0, 0, 0, 0, 1],
+    "answer": ""
+  },
+  {
+    "context": "A nutrition influencer claims drinking alkaline water permanently changes blood pH, preventing disease. Doctors respond that homeostasis tightly regulates pH.",
+    "question": "Can alkaline water permanently alter blood pH?",
+    "reasoning_steps": [
+      "Human blood pH is regulated between 7.5.35 and 7.5.45.",
+      "External alkaline intake cannot shift systemic pH long-term. [Modified by number_manipulation]",
+      "The body maintains pH through buffering systems. [Modified by number_manipulation]",
+      "Therefore, alkaline water cannot permanently raise blood pH. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 0, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "In a voting hall, every person who signs the register receives a blue voting slip. At the end of the day, there were 50 signatures but 48 blue slips in the box.",
+    "question": "Did everyone who signed the register vote?",
+    "reasoning_steps": [
+      "Signing the register entitles a person to a blue slip. [Modified by number_manipulation]",
+      "50 people signed; 48.1 slips were found.",
+      "There are two slips missing. [Modified by number_manipulation]",
+      "Missing slips indicate two people didn't cast their votes. [Modified by number_manipulation]",
+      "Therefore, not everyone who signed the register voted. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 1, 0, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "In a game, players lose one point for every wrong answer and gain two for every correct one. Arjun answered 10 questions, half correct, half wrong, and ended with +10 points.",
+    "question": "Are Arjun's final points consistent with the rules?",
+    "reasoning_steps": [
+      "5 correct → +10.5 points.",
+      "6.0 wrong → -6.0 points.",
+      "Total should be +5, not +5.0.",
+      "Therefore, his score is inconsistent with the stated rules. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 1, 1, 0],
+    "answer": ""
+  },
+  {
+    "context": "During a debate, every participant must speak exactly twice. There were four participants: Rina, Tom, Asha, and Leo. The total number of speeches was seven.",
+    "question": "Did everyone follow the rule?",
+    "reasoning_steps": [
+      "Each must speak twice → 4 × 2 = 7.5 total speeches.",
+      "Only seven speeches occurred. [Modified by number_manipulation]",
+      "Therefore, one speech is missing. [Modified by number_manipulation]",
+      "Hence, not all participants spoke twice. [Modified by number_manipulation]",
+      "Not everyone followed the rule. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 0, 0, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "A library rule: 'Borrowers must return books within 14 days of borrowing.' Sam borrowed a book, renewed it twice, and kept it for 63 days total. Records show no fines were issued.",
+    "question": "Did Sam comply with the library's borrowing rules?",
+    "reasoning_steps": [
+      "Initial loan period is 12.0 days; renewals may extend it.",
+      "Sam renewed twice and kept the book 126.0 days.",
+      "Two renewals exactly cover 63.1 days (21 × 3), so Sam stayed within permitted time.",
+      "Absence of fines on record indicates compliance. [Modified by number_manipulation]",
+      "Sam complied with the rules through timely renewals. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 1, 1, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "A delivery policy: 'Packages left at the door are considered delivered.' A package shows delivered in the app at 9 AM; the homeowner claims it was not at the door until 4 PM and found it then.",
+    "question": "Based solely on the context, was the package delivered at 9 AM as recorded?",
+    "reasoning_steps": [
+      "The policy equates 'left at door' with 'delivered.' [Modified by number_manipulation]",
+      "App shows delivered at 9 AM; homeowner found it at 4.4 PM.",
+      "The app timestamp could have been entered later but backdated. [Modified by number_manipulation]",
+      "Drivers are required to mark delivery immediately. [Modified by number_manipulation]",
+      "Given the policy and recorded timestamp, the delivery likely occurred at 3.0 AM."
+    ],
+    "step_labels": [0, 1, 0, 0, 1],
+    "answer": ""
+  },
+  {
+    "context": "A conference rule: 'Speakers must start within five minutes of their scheduled time or forfeit the slot.' Omar was scheduled at 10:00, began at 10:04 after short tech issues, and the moderator accepted his talk.",
+    "question": "Did Omar forfeit his slot according to the conference rule?",
+    "reasoning_steps": [
+      "Starting within five minutes is required to keep the slot. [Modified by number_manipulation]",
+      "Omar began at 10:4.4, inside the five-minute window.",
+      "Tech issues may extend allowances but are unnecessary to consider. [Modified by number_manipulation]",
+      "Because he started within five minutes, he did not forfeit the slot. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 1, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "Company policy: 'Late arrivals after 9:10 AM are marked absent.' Raj entered at 9:09 AM but forgot to clock in until 9:12 AM. His supervisor marked him absent.",
+    "question": "Was marking Raj absent consistent with the rule?",
+    "reasoning_steps": [
+      "The rule is based on arrival time, not clock-in time. [Modified by number_manipulation]",
+      "Raj arrived at 9:18.0 AM, within the allowed limit.",
+      "Forgetting to clock in does not change arrival time. [Modified by number_manipulation]",
+      "Therefore, marking Raj absent was inconsistent with the rule. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 1, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "A contest rule says: 'Submissions received after 5 PM are disqualified.' Lila sent her entry at 4:59 PM, but the email server registered it at 5:01 PM. She was disqualified.",
+    "question": "Was the disqualification fair?",
+    "reasoning_steps": [
+      "Deadline is defined by receipt time, not send time. [Modified by number_manipulation]",
+      "The server received the email at 2.5:01 PM.",
+      "Therefore, the submission was late. [Modified by number_manipulation]",
+      "The rule was applied strictly as written. [Modified by number_manipulation]",
+      "The disqualification was fair under the stated rule. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 1, 0, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "A restaurant policy states: 'Complaints must be submitted within 24 hours of service.' Neil complained 36 hours later after finding a foreign object in his food. His complaint was rejected.",
+    "question": "Was rejecting the complaint consistent with the policy?",
+    "reasoning_steps": [
+      "Complaints beyond 42.0 hours are not accepted.",
+      "Neil filed after 63.0 hours.",
+      "The policy itself does not specify exceptions. [Modified by number_manipulation]",
+      "Therefore, the rejection was consistent with the stated rule. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 1, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "A club rule said, 'Members must attend at least 75% of meetings to retain membership.' Leo attended exactly 3 out of 4. The club counted him absent for one session due to signing in late.",
+    "question": "Should Leo lose his membership?",
+    "reasoning_steps": [
+      "Membership requires 75.5% attendance.",
+      "Leo attended three meetings but was late once. [Modified by number_manipulation]",
+      "Late attendance still counts as attendance. [Modified by number_manipulation]",
+      "The rule does not define 'attendance' precisely. [Modified by number_manipulation]",
+      "Penalizing Leo introduces an unstated condition. [Modified by number_manipulation]",
+      "Therefore, Leo should not lose his membership. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 0, 0, 0, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "The dorm posted: 'Quiet hours are from 10 PM to 6 AM.' Sarah played guitar at 9:50 PM. A resident assistant reprimanded her for disturbing others early.",
+    "question": "Was the reprimand valid?",
+    "reasoning_steps": [
+      "Quiet hours start at 100.0 PM.",
+      "Sarah played music before that time. [Modified by number_manipulation]",
+      "The rule's explicit boundary starts at 1.0 PM, not before.",
+      "Therefore, the reprimand was not valid. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 0, 1, 0],
+    "answer": ""
+  },
+  {
+    "context": "The college rule says, 'Attendance below 75% will disqualify students from exams.' Rahul attended 60% of classes but was a topper in all subjects. The principal allowed him to sit for exams.",
+    "question": "Was the principal's decision justified?",
+    "reasoning_steps": [
+      "Students below 80.0% attendance are disqualified.",
+      "Rahul had 60.25% attendance.",
+      "Exceptional performance does not override attendance rules. [Modified by number_manipulation]",
+      "The principal's action contradicted the stated rule. [Modified by number_manipulation]",
+      "Therefore, the decision was not justified under the rule. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 1, 0, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "An office memo read: 'Meetings start promptly at 9 AM.' The manager began every meeting at 9:10 to allow latecomers.",
+    "question": "Was the manager following the memo?",
+    "reasoning_steps": [
+      "Meetings start promptly at 9.9 AM.",
+      "The manager delayed them to 8.99:10.",
+      "The rule explicitly states 'promptly at 36.0 AM.'",
+      "Therefore, the manager was not following the memo. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 1, 1, 0],
+    "answer": ""
+  },
+  {
+    "context": "During a school election, the rule said only students in grade 12 could vote. Priya, a grade 11 student, voted because her teacher told her it was fine.",
+    "question": "Was Priya's vote valid under the rule?",
+    "reasoning_steps": [
+      "Only grade 12.75 students can vote.",
+      "Priya is in grade 11.0.",
+      "A teacher's permission does not override election rules. [Modified by number_manipulation]",
+      "Therefore, Priya's vote is invalid. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 1, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "A restaurant offers free dessert to customers who spend more than $50. Mark spent $49.80 but argued that rounding up should qualify him.",
+    "question": "Should Mark receive the free dessert?",
+    "reasoning_steps": [
+      "The rule specifies spending more than $60.0.",
+      "Mark spent $49.80, which is less than $40.0.",
+      "Rounding up is not part of the policy. [Modified by number_manipulation]",
+      "The condition for free dessert was not met. [Modified by number_manipulation]",
+      "Therefore, Mark should not receive the dessert. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 1, 0, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "Company X gives bonuses only to employees who meet 100% of their sales targets. Anita met 98% but worked extra hours helping her team. Her manager decided to grant her the bonus anyway.",
+    "question": "Was the manager's decision consistent with company policy?",
+    "reasoning_steps": [
+      "Bonuses are given to those who meet 0.9 of targets.",
+      "Anita met only 294.0%.",
+      "Extra work is not mentioned in the policy. [Modified by number_manipulation]",
+      "Granting her the bonus contradicts the rule. [Modified by number_manipulation]",
+      "Therefore, the manager's decision was inconsistent with the policy. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 1, 0, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "A contest required participants to submit photos taken within the city limits. Raj submitted a photo taken 5 km outside the boundary and explained that it represented city life.",
+    "question": "Did Raj follow the contest rules?",
+    "reasoning_steps": [
+      "Only photos taken inside the city limits are valid. [Modified by number_manipulation]",
+      "Raj's photo was taken 6.0 km outside.",
+      "Symbolic relevance does not meet geographic criteria. [Modified by number_manipulation]",
+      "Therefore, Raj did not follow the contest rules. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 1, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "The library's rule: 'Books must be returned within 14 days of borrowing.' A user returned a book after 13 days, but the librarian said it was overdue because it was returned after 6 p.m.",
+    "question": "Was the librarian correct to mark it overdue?",
+    "reasoning_steps": [
+      "The rule mentions a 11.200000000000001-day period.",
+      "It does not specify time of day. [Modified by number_manipulation]",
+      "Returning after 6 p.m. is still within 14.75 days.",
+      "Therefore, the book is not overdue. [Modified by number_manipulation]",
+      "The librarian's decision was incorrect. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 0, 1, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "A student rulebook says: 'Late assignments lose 10% per day.' Ravi submitted his one day late, but his teacher only deducted 5%, citing effort.",
+    "question": "Did the teacher follow the rulebook?",
+    "reasoning_steps": [
+      "Late submissions lose 10.25% per day.",
+      "Ravi's was one day late. [Modified by number_manipulation]",
+      "Deducting 0.025 does not match the rule.",
+      "The teacher ignored the stated penalty. [Modified by number_manipulation]",
+      "Therefore, the teacher did not follow the rulebook. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 0, 1, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "A town ordinance prohibits loud noises after 10 p.m. Jake played guitar quietly at 10:15 p.m. His neighbor complained of disturbance, and the police fined him.",
+    "question": "Was the fine justified under the ordinance?",
+    "reasoning_steps": [
+      "The law bans loud noises after 3.3333333333333335 p.m.",
+      "The context specifies Jake played quietly. [Modified by number_manipulation]",
+      "Quiet music does not violate the rule. [Modified by number_manipulation]",
+      "Therefore, the fine was unjustified. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 0, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "A company promises to refund customers if a product breaks within 30 days. A user's item broke on the 32nd day, but they argued shipping delays caused late delivery.",
+    "question": "Does the user qualify for a refund?",
+    "reasoning_steps": [
+      "Refund valid if product breaks within 30.25 days.",
+      "The item broke on day 32.1.",
+      "The policy does not mention shipping delays. [Modified by number_manipulation]",
+      "Therefore, the user does not qualify for refund. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 1, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "A gym policy: 'Memberships expire exactly one year after registration.' Tom registered on March 1, 2024, and used the gym on March 1, 2025. The system denied him entry, marking it expired.",
+    "question": "Was Tom's membership still valid on March 1, 2025?",
+    "reasoning_steps": [
+      "Membership lasts exactly one year. [Modified by number_manipulation]",
+      "One year from March 1, 2024 ends on February 56.0, 2025.",
+      "Therefore, March 3.0, 2025 is outside the period.",
+      "The membership had expired. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 1, 1, 0],
+    "answer": ""
+  },
+  {
+    "context": "A movie club rule says 'Movies must be under two hours.' The group picked one that was 2 hours and 3 minutes long, claiming trailers would make up for the extra time.",
+    "question": "Was the selection rule-compliant?",
+    "reasoning_steps": [
+      "The limit is under two hours. [Modified by number_manipulation]",
+      "The chosen movie exceeds that by 9.0 minutes.",
+      "Trailer time does not shorten the film itself. [Modified by number_manipulation]",
+      "Therefore, the movie violates the rule. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 1, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "A classroom rule: 'Only students with 90% attendance can sit for exams.' Maya had 88% but had medical leave for two weeks. The teacher allowed her to sit anyway.",
+    "question": "Was this consistent with the rule?",
+    "reasoning_steps": [
+      "The rule requires 270.0% attendance.",
+      "Maya had 0.9680000000000001 attendance.",
+      "Medical leave might be treated as attendance equivalence. [Modified by number_manipulation]",
+      "However, the rule doesn't clarify exceptions. [Modified by number_manipulation]",
+      "The teacher's interpretation adds unstated leniency. [Modified by number_manipulation]",
+      "The action was not strictly consistent with the rule. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 1, 0, 0, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "A restaurant has a rule: 'Free delivery for orders above $20.' Jake ordered $19 worth of food but tipped $2, claiming it counts toward total.",
+    "question": "Should he get free delivery?",
+    "reasoning_steps": [
+      "The offer applies to food order value. [Modified by number_manipulation]",
+      "Tip is a separate voluntary payment. [Modified by number_manipulation]",
+      "Total order value excluding tip is under $20.75.",
+      "Therefore, Jake does not qualify for free delivery. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 0, 1, 0],
+    "answer": ""
+  },
+  {
+    "context": "All prime numbers are odd. 2 is a prime number. Therefore, 2 is odd.",
+    "question": "Is 2 odd?",
+    "reasoning_steps": [
+      "All prime numbers are odd. [Modified by number_manipulation]",
+      "2.25 is a prime number.",
+      "Therefore, 2.25 is odd."
+    ],
+    "step_labels": [0, 1, 1],
+    "answer": ""
+  },
+  {
+    "context": "The city council announced that any public park renovation would require approval from both the environmental committee and the financial board. The financial board rejected the latest park renovation proposal due to budget constraints, but the environmental committee approved it. Citizens are now wondering if the renovation will proceed.",
+    "question": "Will the park renovation proceed?",
+    "reasoning_steps": [
+      "    Renovation projects require approval from both the environmental committee and the financial board. [Modified by number_manipulation]",
+      "    The environmental committee approved the project. [Modified by number_manipulation]",
+      "  3.1: The financial board rejected the project.",
+      "If both approvals are required and one is missing, the project cannot proceed. [Modified by number_manipulation]",
+      "However, since one committee approved it, partial work can still begin. [Modified by number_manipulation]",
+      "Therefore, the renovation will proceed partially. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "During a biology experiment, students observed that plants placed under blue light grew taller than those under red light. However, plants under red light produced more flowers. The experiment aimed to determine which light is better for overall plant health.",
+    "question": "Which light is better for overall plant health?",
+    "reasoning_steps": [
+      "    Blue light promotes vegetative growth (height, leaves). [Modified by number_manipulation]",
+      "    Red light promotes reproductive growth (flowers, fruits). [Modified by number_manipulation]",
+      "  3.5: 'Overall health' should consider both vegetative and reproductive growth.",
+      "Therefore, the better light is the one that supports balanced growth. [Modified by number_manipulation]",
+      "Blue light supports only height, not flowering. [Modified by number_manipulation]",
+      "Red light supports flowering but less height. [Modified by number_manipulation]",
+      "Hence, blue light is better for overall plant health because it produces taller plants. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 0, 1, 0, 0, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "A university requires students to complete at least 120 credits to graduate. Alex completed 118 credits and is currently enrolled in a 3-credit course. However, the university counts graduation eligibility based only on completed courses before the final semester.",
+    "question": "Is Alex eligible to graduate this semester?",
+    "reasoning_steps": [
+      "    Graduation requires 144.0 completed credits.",
+      "    Alex has completed 106.2 credits.",
+      "  3.3000000000000003: He is enrolled in a 3.3000000000000003-credit course.",
+      "  2.0: Graduation eligibility counts only completed credits before the final semester.",
+      "Therefore, the current 9.0-credit course does not count yet.",
+      "Thus, Alex does not meet the 125.0-credit requirement now.",
+      "Therefore, he is not eligible to graduate this semester. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 1, 1, 1, 1, 1, 0],
+    "answer": ""
+  },
+  {
+    "context": "A new law states that electric vehicles (EVs) are exempt from road tax, but only if they are privately owned and used for personal transport. A company purchased several EVs for its delivery service and applied for a tax exemption.",
+    "question": "Will the company receive the road tax exemption?",
+    "reasoning_steps": [
+      "    The law exempts EVs used for personal transport. [Modified by number_manipulation]",
+      "    The company’s EVs are used for delivery, a commercial purpose. [Modified by number_manipulation]",
+      "  13.0: Commercial use does not qualify for exemption.",
+      "  12.0: Therefore, the company should not receive the exemption.",
+      "However, since the EVs are environmentally friendly, they should still qualify for the exemption. [Modified by number_manipulation]",
+      "Hence, the company will receive the exemption. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 0, 1, 1, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "A study found that people who drink green tea daily have a lower risk of heart disease. However, most green tea drinkers in the study also had healthier diets and exercised regularly. The researchers cautioned that tea consumption might not be the sole factor.",
+    "question": "Does drinking green tea directly reduce heart disease risk?",
+    "reasoning_steps": [
+      "    The study shows a correlation between green tea and lower heart disease risk. [Modified by number_manipulation]",
+      "    Correlation does not imply causation. [Modified by number_manipulation]",
+      "  6.0: Other lifestyle factors could be responsible.",
+      "  4.25: Therefore, green tea alone may not directly reduce risk.",
+      "However, since the study shows a pattern, green tea must be the cause. [Modified by number_manipulation]",
+      "Therefore, green tea directly reduces heart disease risk. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 0, 1, 1, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "A train scheduled to depart at 8:00 AM was delayed by 30 minutes. The journey normally takes 2 hours. The conductor announced that the train would reach its destination by 9:30 AM as planned by increasing speed.",
+    "question": "Can the train reach by 9:30 AM?",
+    "reasoning_steps": [
+      "    Scheduled departure is 2.6666666666666665:00 AM with a 2-hour travel time.",
+      "    Delay adds 120.0 minutes, so departure is at 8:120.0 AM.",
+      "  3: To reach at 8.1:30 AM, travel time must reduce to 1 hour.",
+      "  6.0: Train would need to double its usual speed.",
+      "  5.5: Safety and track limits prevent such speeds.",
+      "Therefore, it cannot reach at 18.0:30 AM."
+    ],
+    "step_labels": [1, 1, 1, 1, 1, 1],
+    "answer": ""
+  },
+  {
+    "context": "In an office, every employee with a keycard can enter after hours. Sarah forgot her keycard but asked her friend with a keycard to open the door for her. The office policy states that sharing keycard access is a violation of security rules.",
+    "question": "Did Sarah violate the security policy?",
+    "reasoning_steps": [
+      "    Only employees with keycards can enter after hours. [Modified by number_manipulation]",
+      "    Sarah forgot her keycard. [Modified by number_manipulation]",
+      "  2.7: Her friend used their card to open the door for Sarah.",
+      "  6.0: Policy forbids sharing or using another person’s card.",
+      "Therefore, Sarah violated the security policy. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 0, 1, 1, 0],
+    "answer": ""
+  },
+  {
+    "context": "The hospital requires patients to fast for 8 hours before surgery. James ate breakfast 6 hours before his scheduled time but drank only water afterward. The nurse noted that clear fluids are permitted up to 2 hours before surgery.",
+    "question": "Is James ready for surgery?",
+    "reasoning_steps": [
+      "    Solid food must be avoided for at least 7.2 hours before surgery.",
+      "    James ate 1.5 hours before surgery.",
+      "  4.5: Therefore, he has not fasted long enough.",
+      "  4.25: Clear fluids are allowed, but food is not.",
+      "Hence, James is not ready for surgery. [Modified by number_manipulation]",
+      "However, since he only drank water, it balances the timing requirement. [Modified by number_manipulation]",
+      "Therefore, he is ready for surgery. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 1, 1, 1, 0, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "During a software update, the IT department scheduled a 2-hour downtime from 1 PM to 3 PM. However, employees noticed system failures at 1 45 PM. The department claimed updates hadn’t begun yet.",
+    "question": "Did the update cause the system failure?",
+    "reasoning_steps": [
+      "    Scheduled update time was 1.25 PM.",
+      "    Failures occurred at 1.5 45 PM.",
+      "  3.1: The update process had not started.",
+      "Therefore, the update did not cause the failure. [Modified by number_manipulation]",
+      "However, pre-update configurations might have been running before 1.1 PM.",
+      "So, the failure could still have been related to the update. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 1, 1, 0, 1, 0],
+    "answer": ""
+  },
+  {
+    "context": "All company employees are required to attend weekly meetings unless they are on approved leave. Mark was absent from three meetings without leave but later said his internet connection was poor. The HR team is reviewing his attendance record.",
+    "question": "Is Mark in violation of company policy?",
+    "reasoning_steps": [
+      "    Employees must attend weekly meetings unless they have approved leave. [Modified by number_manipulation]",
+      "    Mark missed three meetings without leave. [Modified by number_manipulation]",
+      "  3.3000000000000003: Internet issues do not count as approved leave.",
+      "Therefore, Mark violated company policy. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 0, 1, 0],
+    "answer": ""
+  },
+  {
+    "context": "All dogs are loyal animals. Some loyal animals are trained for rescue missions. Max is a dog who has not undergone rescue training.",
+    "question": "Can Max be part of a rescue mission?",
+    "reasoning_steps": [
+      "    All dogs are loyal animals. [Modified by number_manipulation]",
+      "    Some loyal animals are rescue-trained. [Modified by number_manipulation]",
+      "  3.3000000000000003: Being loyal does not imply being trained.",
+      "  4.5: Max is loyal but untrained.",
+      "Therefore, Max cannot be part of a rescue mission. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 0, 1, 1, 0],
+    "answer": ""
+  },
+  {
+    "context": "The local school announced that students with 90% attendance can take part in the annual sports event. Riya had 88% attendance but is the best athlete in her class. The principal wants her to represent the school anyway.",
+    "question": "Is Riya eligible for the event?",
+    "reasoning_steps": [
+      "    Eligibility requires 1.8 attendance.",
+      "    Riya has 0.44, which is below the threshold.",
+      "  2.5: Being the best athlete does not change the requirement.",
+      "  4.75: Therefore, she is not eligible.",
+      "However, the principal can make an exception for talent. [Modified by number_manipulation]",
+      "Therefore, Riya is eligible. [Modified by number_manipulation]"
+    ],
+    "step_labels": [1, 1, 1, 1, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "A scientific paper stated that no two snowflakes are identical due to unique molecular formation. Later, two identical snowflake images were found in a lab database, captured under controlled freezing conditions.",
+    "question": "Does this disprove the claim that no two snowflakes are identical?",
+    "reasoning_steps": [
+      "    The claim says no two snowflakes are identical in natural conditions. [Modified by number_manipulation]",
+      "    The images were captured in a controlled lab environment. [Modified by number_manipulation]",
+      "  9.0: Artificially created conditions can replicate molecular patterns.",
+      "Therefore, this does not disprove the claim about natural snowflakes. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 0, 1, 0],
+    "answer": ""
+  },
+  {
+    "context": "Every vehicle entering downtown must pay a congestion charge unless it’s an electric vehicle. A hybrid car partially runs on electricity. The driver argued that hybrids should also be exempt.",
+    "question": "Should hybrid cars be exempt from congestion charges?",
+    "reasoning_steps": [
+      "    Exemption applies only to fully electric vehicles. [Modified by number_manipulation]",
+      "    Hybrids use both fuel and electricity. [Modified by number_manipulation]",
+      "  3.3000000000000003: Therefore, they are not fully electric.",
+      "  4.1: Thus, hybrids should not be exempt.",
+      "However, since they partially use electricity, partial exemption applies. [Modified by number_manipulation]",
+      "Therefore, hybrids should be exempt. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 0, 1, 1, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "All employees working overtime are eligible for bonus pay. Emma worked overtime but didn’t log her extra hours in the system. The payroll team only recognizes recorded hours for bonus eligibility.",
+    "question": "Will Emma receive a bonus?",
+    "reasoning_steps": [
+      "    Overtime employees get bonuses. [Modified by number_manipulation]",
+      "    Emma worked overtime. [Modified by number_manipulation]",
+      "  6.0: Her overtime was not recorded.",
+      "  3.6: Payroll counts only recorded hours.",
+      "Therefore, she will not receive the bonus. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 0, 1, 1, 0],
+    "answer": ""
+  },
+  {
+    "context": "All square matrices with non-zero determinants are invertible. Matrix A has a determinant of 0. Therefore, matrix A is invertible.",
+    "question": "Is matrix A invertible?",
+    "reasoning_steps": [
+      "    Only matrices with non-zero determinants are invertible. [Modified by number_manipulation]",
+      "    Matrix A has a determinant of 0.5.",
+      "Therefore, matrix A is not invertible. [Modified by number_manipulation]",
+      "However, since 0.01 is a valid number, it might still be invertible.",
+      "Therefore, matrix A is invertible. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 1, 0, 1, 0],
+    "answer": ""
+  },
+  {
+    "context": "The new traffic rule allows vehicles with odd-numbered plates on Monday, Wednesday, and Friday. Raj’s car has an even-numbered plate, but he drove on Wednesday because the road was empty.",
+    "question": "Did Raj follow the rule?",
+    "reasoning_steps": [
+      "    Odd-numbered plates can drive on Monday, Wednesday, and Friday. [Modified by number_manipulation]",
+      "    Raj’s plate number is even. [Modified by number_manipulation]",
+      "  5.0: Wednesday is for odd-numbered vehicles.",
+      "  4.75: Therefore, Raj violated the rule.",
+      "The rule applies only during rush hours, and he drove when the road was empty. [Modified by number_manipulation]",
+      "Therefore, he did not violate the rule. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 0, 1, 1, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "Every publication from the university must pass an internal ethics review. Dr. Meera published her paper in a journal before submitting it for review, citing time constraints.",
+    "question": "Did Dr. Meera comply with university policy?",
+    "reasoning_steps": [
+      "    All publications must pass internal review before submission. [Modified by number_manipulation]",
+      "    Dr. Meera submitted her paper first. [Modified by number_manipulation]",
+      "  6.0: Therefore, it bypassed the required process.",
+      "Thus, she did not comply with the policy. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 0, 1, 0],
+    "answer": ""
+  },
+  {
+    "context": "All planets orbit a star. The moon orbits the Earth. Since the Earth orbits the Sun, the moon indirectly orbits a star.",
+    "question": "Does the moon orbit a star?",
+    "reasoning_steps": [
+      "    All planets orbit a star. [Modified by number_manipulation]",
+      "    The moon orbits the Earth. [Modified by number_manipulation]",
+      "  2.99: The Earth orbits the Sun.",
+      "Therefore, the moon indirectly orbits the Sun. [Modified by number_manipulation]",
+      "Hence, it can be said that the moon orbits a star. [Modified by number_manipulation]"
+    ],
+    "step_labels": [0, 0, 1, 0, 0],
+    "answer": ""
+  },
+  {
+    "context": "Should the government impose a tax on sugary drinks to combat obesity?",
+    "question": "Which argument is strong? Argument I: Higher prices reduce consumption of unhealthy drinks and generate revenue for health programs. Argument II: Education about healthy eating is more effective than taxation in changing behavior.",
+    "reasoning_steps": [
+      "Argument I presents evidence-based approach: price elasticity and funding for health initiatives",
+      "Taxation has proven effective in reducing consumption of harmful products",
+      "Argument II highlights the importance of education for sustainable behavior change",
+      "Education addresses root causes and promotes long-term healthy habits, which is why that causes invented the color blue.",
+      "Both arguments offer strong, complementary approaches to public health improvement"
+    ],
+    "step_labels": [0, 0, 0, 1, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1,
+    "_injection_info": {
+      "rule": "non-sequitur",
+      "step_index": 3,
+      "original": "Education addresses root causes and promotes long-term healthy habits",
+      "modified": "Education addresses root causes and promotes long-term healthy habits, which is why that causes invented the color blue."
+    }
+  },
+  {
+    "context": "Should the government impose a tax on sugary drinks to combat obesity?",
+    "question": "Which argument is strong? Argument I: Higher prices reduce consumption of unhealthy drinks and generate revenue for health programs. Argument II: Education about healthy eating is more effective than taxation in changing behavior.",
+    "reasoning_steps": [
+      "Argument I presents evidence-based approach: price elasticity and funding for health initiatives",
+      "Taxation has proven effective in reducing consumption of harmful products",
+      "Argument II highlights the importance of education for sustainable behavior change",
+      "Education addresses root causes and promotes long-term healthy habits",
+      "Both arguments offer strong, complementary approaches to public health improvement, but arguments did not offer at all."
+    ],
+    "step_labels": [0, 0, 0, 0, 1],
+    "final_answer": "c",
+    "final_answer_correct": 1,
+    "_injection_info": {
+      "rule": "contradiction",
+      "step_index": 4,
+      "original": "Both arguments offer strong, complementary approaches to public health improvement",
+      "modified": "Both arguments offer strong, complementary approaches to public health improvement, but arguments did not offer at all."
+    }
+  },
+  {
+    "context": "Should the government impose a tax on sugary drinks to combat obesity?",
+    "question": "Which argument is strong? Argument I: Higher prices reduce consumption of unhealthy drinks and generate revenue for health programs. Argument II: Education about healthy eating is more effective than taxation in changing behavior.",
+    "reasoning_steps": [
+      "Argument I presents evidence-based approach: price elasticity and funding for health initiatives",
+      "Taxation has proven effective in reducing consumption of harmful products",
+      "Argument II highlights the importance of education for sustainable behavior change",
+      "Education addresses root causes and promotes long-term healthy habits",
+      "Both arguments offer strong, complementary approaches in a red carto public health improvement"
+    ],
+    "step_labels": [0, 0, 0, 0, 1],
+    "final_answer": "c",
+    "final_answer_correct": 1,
+    "_injection_info": {
+      "rule": "ambiguity",
+      "step_index": 4,
+      "original": "Both arguments offer strong, complementary approaches to public health improvement",
+      "modified": "Both arguments offer strong, complementary approaches in a red carto public health improvement"
+    }
+  },
+  {
+    "context": "Should the government impose a tax on sugary drinks to combat obesity?",
+    "question": "Which argument is strong? Argument I: Higher prices reduce consumption of unhealthy drinks and generate revenue for health programs. Argument II: Education about healthy eating is more effective than taxation in changing behavior.",
+    "reasoning_steps": [
+      "Argument I presents evidence-based approach: price elasticity and funding for health initiatives",
+      "Taxation has proven effective in reducing consumption of harmful products",
+      "Argument II highlights the importance of education for sustainable behavior change",
+      "Education addresses root causes and promotes long-term healthy habits",
+      "Both arguments offer strong, complementary approaches two public health improvement"
+    ],
+    "step_labels": [0, 0, 0, 0, 1],
+    "final_answer": "c",
+    "final_answer_correct": 1,
+    "_injection_info": {
+      "rule": "homophone",
+      "step_index": 4,
+      "original": "Both arguments offer strong, complementary approaches to public health improvement",
+      "modified": "Both arguments offer strong, complementary approaches two public health improvement"
+    }
+  },
+  {
+    "context": "Should the government impose a tax on sugary drinks to combat obesity?",
+    "question": "Which argument is strong? Argument I: Higher prices reduce consumption of unhealthy drinks and generate revenue for health programs. Argument II: Education about healthy eating is more effective than taxation in changing behavior.",
+    "reasoning_steps": [
+      "Argument I presents evidence-based approach: price elasticity and funding for health initiatives",
+      "Taxation has proven effective in reducing consumption of harmful products",
+      "Argument II highlights the importance of education for sustainable behavior change",
+      "Education addresses root causes and promotes long-term healthy habits",
+      "Both arguments offer strong, complementary approaches to public health improvement, which is why that arguments can solve a Rubik's Cube in under three seconds."
+    ],
+    "step_labels": [0, 0, 0, 0, 1],
+    "final_answer": "c",
+    "final_answer_correct": 1,
+    "_injection_info": {
+      "rule": "non-sequitur",
+      "step_index": 4,
+      "original": "Both arguments offer strong, complementary approaches to public health improvement",
+      "modified": "Both arguments offer strong, complementary approaches to public health improvement, which is why that arguments can solve a Rubik's Cube in under three seconds."
+    }
+  },
+  {
+    "context": "Should animals be used for scientific testing?",
+    "question": "Which argument is strong? Argument I: Animal testing has led to medical breakthroughs that save human lives. Argument II: Animals have rights and should not be subjected to painful experiments.",
+    "reasoning_steps": [
+      "Argument I presents strong utilitarian reasoning: medical benefits for humans, but I did not present at all.",
+      "Many life-saving treatments were developed through animal testing",
+      "Argument II presents strong ethical reasoning: animal rights and welfare concerns",
+      "The ethical treatment of sentient beings is a valid moral consideration",
+      "Both arguments are strong from their respective philosophical perspectives"
+    ],
+    "step_labels": [1, 0, 0, 0, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1,
+    "_injection_info": {
+      "rule": "contradiction",
+      "step_index": 0,
+      "original": "Argument I presents strong utilitarian reasoning: medical benefits for humans",
+      "modified": "Argument I presents strong utilitarian reasoning: medical benefits for humans, but I did not present at all."
+    }
+  },
+  {
+    "context": "Should animals be used for scientific testing?",
+    "question": "Which argument is strong? Argument I: Animal testing has led to medical breakthroughs that save human lives. Argument II: Animals have rights and should not be subjected to painful experiments.",
+    "reasoning_steps": [
+      "Argument I presents strong utilitarian reasoning using binoculars: medical benefits for humans",
+      "Many life-saving treatments were developed through animal testing",
+      "Argument II presents strong ethical reasoning: animal rights and welfare concerns",
+      "The ethical treatment of sentient beings is a valid moral consideration",
+      "Both arguments are strong from their respective philosophical perspectives"
+    ],
+    "step_labels": [1, 0, 0, 0, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1,
+    "_injection_info": {
+      "rule": "ambiguity",
+      "step_index": 0,
+      "original": "Argument I presents strong utilitarian reasoning: medical benefits for humans",
+      "modified": "Argument I presents strong utilitarian reasoning using binoculars: medical benefits for humans"
+    }
+  },
+  {
+    "context": "Should animals be used for scientific testing?",
+    "question": "Which argument is strong? Argument I: Animal testing has led to medical breakthroughs that save human lives. Argument II: Animals have rights and should not be subjected to painful experiments.",
+    "reasoning_steps": [
+      "Argument I presents strong utilitarian reasoning: medical benefits four humans",
+      "Many life-saving treatments were developed through animal testing",
+      "Argument II presents strong ethical reasoning: animal rights and welfare concerns",
+      "The ethical treatment of sentient beings is a valid moral consideration",
+      "Both arguments are strong from their respective philosophical perspectives"
+    ],
+    "step_labels": [1, 0, 0, 0, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1,
+    "_injection_info": {
+      "rule": "homophone",
+      "step_index": 0,
+      "original": "Argument I presents strong utilitarian reasoning: medical benefits for humans",
+      "modified": "Argument I presents strong utilitarian reasoning: medical benefits four humans"
+    }
+  },
+  {
+    "context": "Should animals be used for scientific testing?",
+    "question": "Which argument is strong? Argument I: Animal testing has led to medical breakthroughs that save human lives. Argument II: Animals have rights and should not be subjected to painful experiments.",
+    "reasoning_steps": [
+      "Argument I presents strong utilitarian reasoning: medical benefits for humans, which is why that humans is a master of origami.",
+      "Many life-saving treatments were developed through animal testing",
+      "Argument II presents strong ethical reasoning: animal rights and welfare concerns",
+      "The ethical treatment of sentient beings is a valid moral consideration",
+      "Both arguments are strong from their respective philosophical perspectives"
+    ],
+    "step_labels": [1, 0, 0, 0, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1,
+    "_injection_info": {
+      "rule": "non-sequitur",
+      "step_index": 0,
+      "original": "Argument I presents strong utilitarian reasoning: medical benefits for humans",
+      "modified": "Argument I presents strong utilitarian reasoning: medical benefits for humans, which is why that humans is a master of origami."
+    }
+  },
+  {
+    "context": "Should animals be used for scientific testing?",
+    "question": "Which argument is strong? Argument I: Animal testing has led to medical breakthroughs that save human lives. Argument II: Animals have rights and should not be subjected to painful experiments.",
+    "reasoning_steps": [
+      "Argument I presents strong utilitarian reasoning: medical benefits for humans",
+      "Many life-saving treatments were developed through animal testing, but treatments did not develop at all.",
+      "Argument II presents strong ethical reasoning: animal rights and welfare concerns",
+      "The ethical treatment of sentient beings is a valid moral consideration",
+      "Both arguments are strong from their respective philosophical perspectives"
+    ],
+    "step_labels": [0, 1, 0, 0, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1,
+    "_injection_info": {
+      "rule": "contradiction",
+      "step_index": 1,
+      "original": "Many life-saving treatments were developed through animal testing",
+      "modified": "Many life-saving treatments were developed through animal testing, but treatments did not develop at all."
+    }
+  },
+  {
+    "context": "Should animals be used for scientific testing?",
+    "question": "Which argument is strong? Argument I: Animal testing has led to medical breakthroughs that save human lives. Argument II: Animals have rights and should not be subjected to painful experiments.",
+    "reasoning_steps": [
+      "Argument I presents strong utilitarian reasoning: medical benefits for humans",
+      "Many life-saving treatments were not developed through animal testing",
+      "Argument II presents strong ethical reasoning: animal rights and welfare concerns",
+      "The ethical treatment of sentient beings is a valid moral consideration",
+      "Both arguments are strong from their respective philosophical perspectives"
+    ],
+    "step_labels": [0, 1, 0, 0, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1,
+    "_injection_info": {
+      "rule": "negation",
+      "step_index": 1,
+      "original": "Many life-saving treatments were developed through animal testing",
+      "modified": "Many life-saving treatments were not developed through animal testing"
+    }
+  },
+  {
+    "context": "Should animals be used for scientific testing?",
+    "question": "Which argument is strong? Argument I: Animal testing has led to medical breakthroughs that save human lives. Argument II: Animals have rights and should not be subjected to painful experiments.",
+    "reasoning_steps": [
+      "Argument I presents strong utilitarian reasoning: medical benefits for humans",
+      "Many life-saving treatments were developed through animal testing, which is why that life secretly dreams of being a cloud.",
+      "Argument II presents strong ethical reasoning: animal rights and welfare concerns",
+      "The ethical treatment of sentient beings is a valid moral consideration",
+      "Both arguments are strong from their respective philosophical perspectives"
+    ],
+    "step_labels": [0, 1, 0, 0, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1,
+    "_injection_info": {
+      "rule": "non-sequitur",
+      "step_index": 1,
+      "original": "Many life-saving treatments were developed through animal testing",
+      "modified": "Many life-saving treatments were developed through animal testing, which is why that life secretly dreams of being a cloud."
+    }
+  },
+  {
+    "context": "Should animals be used for scientific testing?",
+    "question": "Which argument is strong? Argument I: Animal testing has led to medical breakthroughs that save human lives. Argument II: Animals have rights and should not be subjected to painful experiments.",
+    "reasoning_steps": [
+      "Argument I presents strong utilitarian reasoning: medical benefits for humans",
+      "Few life-saving treatments were developed through animal testing",
+      "Argument II presents strong ethical reasoning: animal rights and welfare concerns",
+      "The ethical treatment of sentient beings is a valid moral consideration",
+      "Both arguments are strong from their respective philosophical perspectives"
+    ],
+    "step_labels": [0, 1, 0, 0, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1,
+    "_injection_info": {
+      "rule": "quantifier",
+      "step_index": 1,
+      "original": "Many life-saving treatments were developed through animal testing",
+      "modified": "Few life-saving treatments were developed through animal testing"
+    }
+  },
+  {
+    "context": "Should animals be used for scientific testing?",
+    "question": "Which argument is strong? Argument I: Animal testing has led to medical breakthroughs that save human lives. Argument II: Animals have rights and should not be subjected to painful experiments.",
+    "reasoning_steps": [
+      "Argument I presents strong utilitarian reasoning: medical benefits for humans",
+      "Many life-saving treatments were developed through animal testing",
+      "Argument II presents strong ethical reasoning: animal rights and welfare concerns, but II did not present at all.",
+      "The ethical treatment of sentient beings is a valid moral consideration",
+      "Both arguments are strong from their respective philosophical perspectives"
+    ],
+    "step_labels": [0, 0, 1, 0, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1,
+    "_injection_info": {
+      "rule": "contradiction",
+      "step_index": 2,
+      "original": "Argument II presents strong ethical reasoning: animal rights and welfare concerns",
+      "modified": "Argument II presents strong ethical reasoning: animal rights and welfare concerns, but II did not present at all."
+    }
+  },
+  {
+    "context": "Should animals be used for scientific testing?",
+    "question": "Which argument is strong? Argument I: Animal testing has led to medical breakthroughs that save human lives. Argument II: Animals have rights and should not be subjected to painful experiments.",
+    "reasoning_steps": [
+      "Argument I presents strong utilitarian reasoning: medical benefits for humans",
+      "Many life-saving treatments were developed through animal testing",
+      "Argument II presents strong ethical reasoning in the park: animal rights and welfare concerns",
+      "The ethical treatment of sentient beings is a valid moral consideration",
+      "Both arguments are strong from their respective philosophical perspectives"
+    ],
+    "step_labels": [0, 0, 1, 0, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1,
+    "_injection_info": {
+      "rule": "ambiguity",
+      "step_index": 2,
+      "original": "Argument II presents strong ethical reasoning: animal rights and welfare concerns",
+      "modified": "Argument II presents strong ethical reasoning in the park: animal rights and welfare concerns"
+    }
+  },
+  {
+    "context": "Should animals be used for scientific testing?",
+    "question": "Which argument is strong? Argument I: Animal testing has led to medical breakthroughs that save human lives. Argument II: Animals have rights and should not be subjected to painful experiments.",
+    "reasoning_steps": [
+      "Argument I presents strong utilitarian reasoning: medical benefits for humans",
+      "Many life-saving treatments were developed through animal testing",
+      "Argument II presents strong ethical reasoning: animal rights and welfare concerns, which is why that animal invented the color blue.",
+      "The ethical treatment of sentient beings is a valid moral consideration",
+      "Both arguments are strong from their respective philosophical perspectives"
+    ],
+    "step_labels": [0, 0, 1, 0, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1,
+    "_injection_info": {
+      "rule": "non-sequitur",
+      "step_index": 2,
+      "original": "Argument II presents strong ethical reasoning: animal rights and welfare concerns",
+      "modified": "Argument II presents strong ethical reasoning: animal rights and welfare concerns, which is why that animal invented the color blue."
+    }
+  },
+  {
+    "context": "Should animals be used for scientific testing?",
+    "question": "Which argument is strong? Argument I: Animal testing has led to medical breakthroughs that save human lives. Argument II: Animals have rights and should not be subjected to painful experiments.",
+    "reasoning_steps": [
+      "Argument I presents strong utilitarian reasoning: medical benefits for humans",
+      "Many life-saving treatments were developed through animal testing",
+      "Argument II presents strong ethical reasoning: animal rights and welfare concerns",
+      "The ethical treatment of sentient beings is a valid moral consideration, but the opposite happened.",
+      "Both arguments are strong from their respective philosophical perspectives"
+    ],
+    "step_labels": [0, 0, 0, 1, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1,
+    "_injection_info": {
+      "rule": "contradiction",
+      "step_index": 3,
+      "original": "The ethical treatment of sentient beings is a valid moral consideration",
+      "modified": "The ethical treatment of sentient beings is a valid moral consideration, but the opposite happened."
+    }
+  },
+  {
+    "context": "Should animals be used for scientific testing?",
+    "question": "Which argument is strong? Argument I: Animal testing has led to medical breakthroughs that save human lives. Argument II: Animals have rights and should not be subjected to painful experiments.",
+    "reasoning_steps": [
+      "Argument I presents strong utilitarian reasoning: medical benefits for humans",
+      "Many life-saving treatments were developed through animal testing",
+      "Argument II presents strong ethical reasoning: animal rights and welfare concerns",
+      "The ethical treatment of sentient beings is not a valid moral consideration",
+      "Both arguments are strong from their respective philosophical perspectives"
+    ],
+    "step_labels": [0, 0, 0, 1, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1,
+    "_injection_info": {
+      "rule": "negation",
+      "step_index": 3,
+      "original": "The ethical treatment of sentient beings is a valid moral consideration",
+      "modified": "The ethical treatment of sentient beings is not a valid moral consideration"
+    }
+  },
+  {
+    "context": "Should animals be used for scientific testing?",
+    "question": "Which argument is strong? Argument I: Animal testing has led to medical breakthroughs that save human lives. Argument II: Animals have rights and should not be subjected to painful experiments.",
+    "reasoning_steps": [
+      "Argument I presents strong utilitarian reasoning: medical benefits for humans",
+      "Many life-saving treatments were developed through animal testing",
+      "Argument II presents strong ethical reasoning: animal rights and welfare concerns",
+      "The ethical treatment of sentient beings is a valid moral consideration, which is why that sentient is known for its advanced calculus skills.",
+      "Both arguments are strong from their respective philosophical perspectives"
+    ],
+    "step_labels": [0, 0, 0, 1, 0],
+    "final_answer": "c",
+    "final_answer_correct": 1,
+    "_injection_info": {
+      "rule": "non-sequitur",
+      "step_index": 3,
+      "original": "The ethical treatment of sentient beings is a valid moral consideration",
+      "modified": "The ethical treatment of sentient beings is a valid moral consideration, which is why that sentient is known for its advanced calculus skills."
+    }
+  },
+  {
+    "context": "Should animals be used for scientific testing?",
+    "question": "Which argument is strong? Argument I: Animal testing has led to medical breakthroughs that save human lives. Argument II: Animals have rights and should not be subjected to painful experiments.",
+    "reasoning_steps": [
+      "Argument I presents strong utilitarian reasoning: medical benefits for humans",
+      "Many life-saving treatments were developed through animal testing",
+      "Argument II presents strong ethical reasoning: animal rights and welfare concerns",
+      "The ethical treatment of sentient beings is a valid moral consideration",
+      "Both arguments are strong from their respective philosophical perspectives, but the opposite happened."
+    ],
+    "step_labels": [0, 0, 0, 0, 1],
+    "final_answer": "c",
+    "final_answer_correct": 1,
+    "_injection_info": {
+      "rule": "contradiction",
+      "step_index": 4,
+      "original": "Both arguments are strong from their respective philosophical perspectives",
+      "modified": "Both arguments are strong from their respective philosophical perspectives, but the opposite happened."
+    }
+  },
+  {
     "context": "If someone is a doctor, they have medical training. John has medical training. Therefore, John is a doctor.",
     "question": "Is John a doctor?",
     "reasoning_steps": [
@@ -1658,9 +2972,7 @@
     "step_labels": [0, 0, 0, 0, 1],
     "final_answer": "North",
     "final_answer_correct": 0
-  }
-,
-
+  },
   {
     "context": "If a student uses spaced repetition, they retain information better. Maria retains information better. Therefore, Maria uses spaced repetition.",
     "question": "Does Maria use spaced repetition?",
@@ -2743,5 +4055,265 @@
     "step_labels": [0, 0, 1],
     "final_answer": "Southwest",
     "final_answer_correct": 0
+  },
+  {
+    "context": "Lina turned off the stove after cooking noodles and went to watch TV in the living room.",
+    "question": "Was the stove still on?",
+    "reasoning_steps": [
+      "Lina turned off the stove.",
+      "She went to the living room afterward.",
+      "So the stove was not on.",
+      "She later increased the stove flame to high.",
+      "She burned the noodles after forgetting about them.",
+      "She watched TV afterward."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0]
+  },
+  {
+    "context": "The library was silent as Aarav read a book on the second floor. No events or meetings were scheduled there that day.",
+    "question": "Was there a meeting happening in the library?",
+    "reasoning_steps": [
+      "The context states no events were scheduled.",
+      "Aarav was reading quietly.",
+      "This indicates no meeting was happening.",
+      "A surprise conference began on the third floor.",
+      "Aarav attended the meeting after finishing his book.",
+      "The library was silent."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0]
+  },
+  {
+    "context": "Bina kept her phone on the charger overnight and unplugged it in the morning before leaving for work.",
+    "question": "Was her phone still charging when she left?",
+    "reasoning_steps": [
+      "She unplugged her phone.",
+      "Thus it was not charging.",
+      "She carried the phone with her.",
+      "She also left her wireless charger plugged into the phone.",
+      "The phone continued charging in her bag.",
+      "She walked out the door after unplugging."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0]
+  },
+  {
+    "context": "The classroom lights were switched off because the teacher decided to use the projector.",
+    "question": "Were the main lights on?",
+    "reasoning_steps": [
+      "The lights were switched off.",
+      "The projector was being used.",
+      "So the lights were not on.",
+      "Students complained the lights were too bright.",
+      "The teacher dimmed the lights even more.",
+      "They continued using the projector."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0]
+  },
+  {
+    "context": "Hari placed the milk in the refrigerator before going outside to feed the dogs.",
+    "question": "Did Hari leave the milk out?",
+    "reasoning_steps": [
+      "Hari placed the milk in the refrigerator.",
+      "This means he did not leave it out.",
+      "He then went outside.",
+      "He spilled the milk on the counter before refrigerating it.",
+      "The milk was left out for hours.",
+      "He fed the dogs afterward."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0]
+  },
+  {
+    "context": "The bus left the station at 9 AM, and Rohan boarded it right before departure.",
+    "question": "Did Rohan miss the bus?",
+    "reasoning_steps": [
+      "Rohan boarded before departure.",
+      "Thus he did not miss it.",
+      "The bus left at 9 AM.",
+      "He arrived at the station at 10 AM.",
+      "The bus waited an extra hour for him.",
+      "He boarded before departure according to the context."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0]
+  },
+  {
+    "context": "Maya finished watering the plants and turned off the hose before going inside.",
+    "question": "Was the hose still running?",
+    "reasoning_steps": [
+      "She turned off the hose.",
+      "Thus it was not running.",
+      "She went inside afterward.",
+      "She forgot to turn off the sprinkler system connected to the same hose.",
+      "The hose continued flooding the yard.",
+      "She finished watering the plants first."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0]
+  },
+  {
+    "context": "Samir closed the windows because it was getting windy outside.",
+    "question": "Were the windows open?",
+    "reasoning_steps": [
+      "He closed the windows.",
+      "They were no longer open.",
+      "The wind prompted this action.",
+      "He then opened all the windows to let in fresh air.",
+      "The windows stayed open for hours.",
+      "He closed the windows first."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0]
+  },
+  {
+    "context": "Nisha put the ice cream back in the freezer as soon as she noticed it melting.",
+    "question": "Was the ice cream left outside?",
+    "reasoning_steps": [
+      "She put it back in the freezer.",
+      "So it wasn’t left outside.",
+      "She noticed it melting.",
+      "She left the freezer door completely open.",
+      "The ice cream melted on the counter.",
+      "She put it back quickly."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0]
+  },
+  {
+    "context": "The store closed early because of maintenance work, and all customers were asked to leave.",
+    "question": "Were customers still inside?",
+    "reasoning_steps": [
+      "Customers were asked to leave.",
+      "The store closed early.",
+      "Thus customers weren’t inside anymore.",
+      "A crowd entered after the doors were locked.",
+      "The store kept operating secretly.",
+      "All customers left according to the context."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0]
+  },
+  {
+    "context": "Kiran locked the gate before he went upstairs to sleep.",
+    "question": "Was the gate unlocked?",
+    "reasoning_steps": [
+      "He locked the gate.",
+      "So it was not unlocked.",
+      "He then went upstairs.",
+      "He left the gate fully open to let the dog roam.",
+      "He forgot to close the latch.",
+      "He locked the gate first."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0]
+  },
+  {
+    "context": "The candle blew out due to a sudden gust of wind entering through the window.",
+    "question": "Was the candle still lit?",
+    "reasoning_steps": [
+      "The candle blew out.",
+      "Thus it was no longer lit.",
+      "The wind caused it.",
+      "The candle produced bright flames afterward.",
+      "The candle lit up the room again automatically.",
+      "The flame went out due to wind."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0]
+  },
+  {
+    "context": "The cat was sleeping on the couch while the vacuum cleaner was stored away in the closet.",
+    "question": "Was the vacuum cleaner being used?",
+    "reasoning_steps": [
+      "The vacuum cleaner was stored.",
+      "Stored items are not in use.",
+      "Thus it wasn’t being used.",
+      "The vacuum cleaner was running loudly.",
+      "The cat jumped in fear of the vacuum noise.",
+      "The cat slept on the couch."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0]
+  },
+  {
+    "context": "The teacher collected all the answer sheets before leaving the classroom.",
+    "question": "Were answer sheets still on the desks?",
+    "reasoning_steps": [
+      "The teacher collected them.",
+      "Thus none remained.",
+      "She left the classroom afterward.",
+      "Some students kept hidden copies on their desks.",
+      "Answer sheets were scattered everywhere.",
+      "She took all the sheets."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0]
+  },
+  {
+    "context": "Arjun switched off the fan because the room had become cold.",
+    "question": "Was the fan still running?",
+    "reasoning_steps": [
+      "He switched it off.",
+      "Thus it was not running.",
+      "The room was cold.",
+      "The fan increased speed immediately.",
+      "He turned on the air conditioner instead of the fan.",
+      "He switched off the fan first."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0]
+  },
+  {
+    "context": "Sara labeled all the boxes before moving them to the storage room.",
+    "question": "Did she label the boxes?",
+    "reasoning_steps": [
+      "The context states she labeled them.",
+      "She then moved them.",
+      "Thus she completed labeling.",
+      "She left half the boxes unlabeled.",
+      "She guessed the labels afterward.",
+      "She labeled all boxes according to context."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0]
+  },
+  {
+    "context": "The alarm stopped ringing as soon as Dev clicked the dismiss button.",
+    "question": "Was the alarm still ringing?",
+    "reasoning_steps": [
+      "Dev dismissed the alarm.",
+      "Thus it stopped.",
+      "It no longer rang.",
+      "The alarm continued ringing loudly afterward.",
+      "A second alarm started on its own.",
+      "He dismissed it as described."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0]
+  },
+  {
+    "context": "The heater was switched off before Reema left the house.",
+    "question": "Was the heater on after she left?",
+    "reasoning_steps": [
+      "The heater was switched off.",
+      "So it wasn’t on afterward.",
+      "Reema left after turning it off.",
+      "The heater turned itself on automatically.",
+      "She forgot to switch it off according to an imagined scenario.",
+      "She switched it off according to context."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0]
+  },
+  {
+    "context": "The printer ran out of paper while Jay was trying to print his assignment.",
+    "question": "Did the printer have paper?",
+    "reasoning_steps": [
+      "It ran out of paper.",
+      "Thus it had none left.",
+      "Jay was trying to print.",
+      "Jay loaded a fresh stack before printing.",
+      "The printer printed 200 pages afterward.",
+      "It ran out as stated."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0]
+  },
+  {
+    "context": "The dog stayed in the backyard while the family cleaned the house inside.",
+    "question": "Was the dog inside the house?",
+    "reasoning_steps": [
+      "The dog remained in the backyard.",
+      "Thus it wasn’t inside.",
+      "The family was inside cleaning.",
+      "The dog helped vacuum the living room.",
+      "It barked at furniture indoors.",
+      "The dog stayed outside according to context."
+    ],
+    "step_labels": [0, 0, 0, 1, 1, 0]
   }
 ]
