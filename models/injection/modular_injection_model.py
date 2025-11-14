@@ -785,7 +785,7 @@ def demonstrate_external_libraries_only():
         print(f"\nTest {i+1}: '{sentence}'")
         for rule_name in rule_manager.get_rule_names():
             result = rule_manager.apply_rule(sentence, rule_name)
-            status = "✅" if result.success else "⚠️ "
+            status = "done" if result.success else "trouble"
             method = result.metadata.get("method", "unknown") if result.metadata else "unknown"
             print(f"  {status} {rule_name:25} [{method:20}]: {result.modified_text}")
     
