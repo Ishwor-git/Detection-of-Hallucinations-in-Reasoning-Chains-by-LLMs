@@ -126,7 +126,7 @@ class ExternalLibraryInjectionPipeline:
                 if self.process_json(file_path):
                     total_changed += 1
 
-        logger.info(f"✅ Pipeline complete — {total_changed} modified file(s) saved.")
+        logger.info(f"Pipeline complete — {total_changed} modified file(s) saved.")
 
 
 # ---------------- CLI ----------------
