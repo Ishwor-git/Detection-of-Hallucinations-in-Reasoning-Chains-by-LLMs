@@ -602,7 +602,7 @@ def demonstrate_word_number_injection():
         for rule_name in ['word_number', 'mixed_number', 'ordinal_number']:
             try:
                 result = rule_manager.apply_rule(sentence, rule_name)
-                status = "✅" if result.success else "⚠️ "
+                status = "DONE" if result.success else "ALERT"
                 print(f"  {status} {rule_name:15}: {result.modified_text}")
                 if result.metadata:
                     print(f"     Metadata: {result.metadata}")
