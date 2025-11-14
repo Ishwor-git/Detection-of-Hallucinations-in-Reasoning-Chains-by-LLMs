@@ -78,7 +78,7 @@ class NumberInjectionPipeline:
         with open(output_path, "w", encoding="utf-8") as outfile:
             json.dump(output_data, outfile, indent=4, ensure_ascii=False)
 
-        logger.info("✅ Number Injection Pipeline completed successfully!")
+        logger.info(" Number Injection Pipeline completed successfully!")
 
 
 if __name__ == "__main__":
