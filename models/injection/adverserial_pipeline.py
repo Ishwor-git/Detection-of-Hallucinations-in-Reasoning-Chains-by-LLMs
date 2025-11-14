@@ -96,7 +96,7 @@ class AdversarialInjectionPipeline:
         with open(output_path, "w", encoding="utf-8") as f:
             json.dump(results, f, indent=2, ensure_ascii=False)
 
-        print(f"✅ Adversarially injected file saved to: {output_path}")
+        print(f"Adversarially injected file saved to: {output_path}")
         print(f"Total entries written: {len(results)}")
 
     @staticmethod
@@ -137,7 +137,7 @@ class AdversarialInjectionPipeline:
         if output_file:
             with open(output_file, "w", encoding="utf-8") as f:
                 _json.dump(dataset, f, indent=2, ensure_ascii=False)
-            print(f"✅ Saved dataset to {output_file}")
+            print(f"Saved dataset to {output_file}")
 
         return dataset
 
@@ -169,3 +169,4 @@ if __name__ == "__main__":
         num_variants=args.num_variants,
         pure=args.pure,
     )
+
