@@ -114,9 +114,9 @@ class SentimentFlipPipeline:
         with open(self.output_path, "w", encoding="utf-8") as f:
             json.dump(results, f, indent=2, ensure_ascii=False)
 
-        logger.info(f"✅ Injection complete — {len(results)} modified entries saved to {self.output_path}")
+        logger.info(f"Injection complete — {len(results)} modified entries saved to {self.output_path}")
         if not results:
-            logger.warning("⚠️ No reasoning was changed in any entry.")
+            logger.warning(" No reasoning was changed in any entry.")
 
 
 # ---------------- CLI ----------------
@@ -133,3 +133,4 @@ if __name__ == "__main__":
 
     pipeline = SentimentFlipPipeline(args.input, args.output)
     pipeline.run()
+
