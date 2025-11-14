@@ -88,7 +88,7 @@ mlruns/recursive_hybrid/
 ```
 
 📥 Download the model from Google Drive:
-👉 Click here to download (https://drive.google.com/file/d/1gcIDvl4SHzYAUGhXzlupGxOhG4mY9ui-/view?usp=sharing)
+👉 Click here to download (https://drive.google.com/file/d/1VN_IuBrTv7FN3VudpJH3iYjQBz7GeyS4/view?usp=drive_link)
 
 After downloading, your directory should look like this:
 
@@ -134,5 +134,6 @@ This repository is part of ongoing research on:
 ## 🤝 Contributors
 - [ISHWOR POKHREL RHYTHM BHETWAL/ SAJJAN ACHARYA]
 - Special thanks to the Fusemachines AI Fellowship & Research team.
+
 
 
