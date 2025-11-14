@@ -2,7 +2,7 @@ import os
 import json
 import logging
 from typing import List, Dict, Any
-from external_library_injection_model import WordInjectionPipeline
+from models.injection.external_library_injection_model import WordInjectionPipeline
 
 # ---------------- Logging ----------------
 logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")

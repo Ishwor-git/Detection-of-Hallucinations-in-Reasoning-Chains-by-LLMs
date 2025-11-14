@@ -3,11 +3,10 @@ import json
 import random
 import spacy
 from typing import List, Dict, Any
-from injection_heuristics import (
+from models.injection.injection_heuristics import (
     rules,
     generate_all_injection_combinations,
 )
-from injection_heuristics import generate_all_injection_combinations
 
 
 class HeuristicInjectionPipeline:

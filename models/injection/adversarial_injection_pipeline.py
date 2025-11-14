@@ -2,7 +2,7 @@ import json
 import logging
 import os
 from typing import Dict, Any
-from adversarial_advanced import NumberRuleManager, InjectionResult
+from models.injection.adversarial_advanced import NumberRuleManager, InjectionResult
 
 # Configure logging
 logging.basicConfig(level=logging.INFO)

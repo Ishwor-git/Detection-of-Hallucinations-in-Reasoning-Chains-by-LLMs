@@ -3,7 +3,7 @@ import json
 import random
 import copy
 from typing import List, Dict, Any, Union
-from adverserial import AdversarialInjector
+from models.injection.adverserial import AdversarialInjector
 
 
 class AdversarialInjectionPipeline:

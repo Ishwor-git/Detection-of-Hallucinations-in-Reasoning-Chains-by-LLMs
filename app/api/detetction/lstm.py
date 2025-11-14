@@ -16,7 +16,6 @@ class InferenceInput(BaseModel):
     reasoning_steps: list[str]
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 with open(VOCAB_PATH / "lstm.json") as f:
     vocab = json.load(f)

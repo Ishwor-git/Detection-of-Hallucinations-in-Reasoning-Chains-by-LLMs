@@ -13,7 +13,7 @@ import random
 import logging
 from copy import deepcopy
 from typing import List, Optional
-from sentiment_flip_ import SentimentFlipModel  # ← make sure this file exists
+from models.injection.sentiment_flip_ import SentimentFlipModel  # ← make sure this file exists
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
 logger = logging.getLogger(__name__)

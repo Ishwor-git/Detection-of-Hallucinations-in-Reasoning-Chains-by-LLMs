@@ -27,7 +27,7 @@ model.load_state_dict(torch.load(RECURSIVE_MODEL_PATH, map_location=DEVICE))
 model.to(DEVICE)
 model.eval()
 
-print(f"✅ Recursive Hybrid Model loaded from: {RECURSIVE_MODEL_PATH}")
+print(f"Recursive Hybrid Model loaded from: {RECURSIVE_MODEL_PATH}")
 
 
 # ---------------- Prediction Endpoint ----------------

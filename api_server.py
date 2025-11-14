@@ -9,11 +9,11 @@ import inspect
 from app.api.router import api_router
 from models.injection.injection_heuristics_pipeline import HeuristicInjectionPipeline
 from models.injection.adverserial_pipeline import AdversarialInjectionPipeline
-from models.injection.prompting_pipeline import PromptInjectionPipeline
-from models.injection.sentiment_pipeline import SentimentInjectionPipeline
+# from models.injection.prompting_pipeline_working import BatchPromptInjectionPipeline
+# from models.injection.sentiment_pipeline import SentimentFlipPipeline
 
 # NEW IMPORT for Recursive Hybrid Detection
-from app.api.detetction.recursive_hybrid import RecursiveHybridModel
+# from app.api.detetction.recursive_hybrid import RecursiveHybridModel
 
 app = FastAPI(
     title="Hallucination Detection & Injection API",
@@ -40,11 +40,11 @@ app.include_router(api_router, prefix="/api/detection", tags=["Detection"])
 # Initialize Injection Pipelines
 heuristic_pipeline = HeuristicInjectionPipeline()
 adversarial_pipeline = AdversarialInjectionPipeline()
-prompt_pipeline = PromptInjectionPipeline()
-sentiment_pipeline = SentimentInjectionPipeline()
+# prompt_pipeline = BatchPromptInjectionPipeline()
+# sentiment_pipeline = SentimentFlipPipeline()
 
 # Initialize Recursive Hybrid Detection Model
-recursive_model = RecursiveHybridModel()  # ✅ path to your saved model
+# recursive_model = RecursiveHybridModel()  # path to your saved model
 
 # ---------- Request Models ----------
 class DetectionRequest(BaseModel):

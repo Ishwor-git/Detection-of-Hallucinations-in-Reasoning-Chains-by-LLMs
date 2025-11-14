@@ -2,7 +2,7 @@ import os
 import json
 import logging
 from typing import List, Dict, Any
-from external_library_injection_model import (
+from models.injection.external_library_injection_model import (
     ExternalLibraryRuleManager,
     ExternalLibraryJSONProcessor,
     generate_pure_dataset_external,

@@ -27,7 +27,7 @@ def tokenize(sentence, max_len=50):
     ids += [0] * (max_len - len(ids))
     return torch.tensor(ids, dtype=torch.long)
 
-embedding_dim, hidden_dim = 100, 64
+embedding_dim, hidden_dim = 100, 128
 vocab_size = len(vocab)
 
 model = NLIModel(vocab_size, embedding_dim, hidden_dim )
