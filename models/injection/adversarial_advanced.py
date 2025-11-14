@@ -577,7 +577,7 @@ class NumberRuleManager:
 def demonstrate_word_number_injection():
     """Demonstrate word number injection capabilities"""
     
-    print("🔢 WORD NUMBER INJECTION SYSTEM")
+    print("WORD NUMBER INJECTION SYSTEM")
     print("=" * 70)
     print(f"word2number available: {WORD2NUMBER_AVAILABLE}")
     print(f"inflect available: {INFLECT_AVAILABLE}")
