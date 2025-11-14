@@ -64,7 +64,7 @@ class HeuristicInjectionPipeline:
                     original_step = reasoning_steps[step_index]
                     modified_steps[step_index] = rule_func(original_step)
 
-                    # ✅ Skip if no actual change
+                    # Skip if no actual change
                     if modified_steps[step_index] == original_step:
                         continue
 
@@ -130,4 +130,5 @@ if __name__ == "__main__":
     with open(args.output, "w", encoding="utf-8") as f:
         json.dump(results, f, indent=2, ensure_ascii=False)
 
-    print(f"✅ Injection complete. {len(results)} entries saved to {args.output}")
+    print(f"Injection complete. {len(results)} entries saved to {args.output}")
+
